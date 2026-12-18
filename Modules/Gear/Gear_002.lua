@@ -1,0 +1,1972 @@
+if not (BayzUI_Data and BayzUI_Data._RegisterChunk) then return end
+BayzUI_Data._RegisterChunk("Gear", function()
+local T
+T = BayzUI_Data._Table("Gear", "gearCrafting")
+T[7925]={{boss="도안 필요",inst="대장기술",skill=220,spell=9942}}
+T[7926]={{boss="도안 필요",inst="대장기술",skill=220,spell=9945}}
+T[7927]={{boss="도안 필요",inst="대장기술",skill=220,spell=9950}}
+T[7928]={{boss="도안 필요",inst="대장기술",skill=225,spell=9952}}
+T[7929]={{boss="도안 필요",inst="대장기술",skill=230,spell=9957}}
+T[7930]={{boss="",inst="대장기술",skill=230,spell=9959}}
+T[7931]={{boss="",inst="대장기술",skill=230,spell=9961}}
+T[7932]={{boss="도안 필요",inst="대장기술",skill=235,spell=9966}}
+T[7933]={{boss="",inst="대장기술",skill=235,spell=9968}}
+T[7934]={{boss="도안 필요",inst="대장기술",skill=245,spell=9970}}
+T[7935]={{boss="도안 필요",inst="대장기술",skill=240,spell=9972}}
+T[7936]={{boss="도안 필요",inst="대장기술",skill=245,spell=9979}}
+T[7937]={{boss="도안 필요",inst="대장기술",skill=245,spell=9980}}
+T[7938]={{boss="",inst="대장기술",skill=225,spell=9954}}
+T[7939]={{boss="",inst="대장기술",skill=245,spell=9974}}
+T[7941]={{boss="",inst="대장기술",skill=210,spell=9993}}
+T[7942]={{boss="도안 필요",inst="대장기술",skill=220,spell=9995}}
+T[7943]={{boss="도안 필요",inst="대장기술",skill=225,spell=9997}}
+T[7944]={{boss="도안 필요",inst="대장기술",skill=240,spell=10005}}
+T[7945]={{boss="",inst="대장기술",skill=230,spell=10001}}
+T[7946]={{boss="도안 필요",inst="대장기술",skill=245,spell=10009}}
+T[7947]={{boss="도안 필요",inst="대장기술",skill=255,spell=10013}}
+T[7954]={{boss="",inst="대장기술",skill=235,spell=10003}}
+T[7959]={{boss="",inst="대장기술",skill=250,spell=10011}}
+T[7960]={{boss="",inst="대장기술",skill=260,spell=10015}}
+T[7961]={{boss="",inst="대장기술",skill=245,spell=10007}}
+T[7963]={{boss="",inst="대장기술",skill=200,spell=9916}}
+T[8174]={{boss="도안 필요",inst="가죽세공",skill=200,spell=10490}}
+T[8175]={{boss="",inst="가죽세공",skill=205,spell=10499}}
+T[8176]={{boss="",inst="가죽세공",skill=205,spell=10507}}
+T[8185]={{boss="",inst="가죽세공",skill=235,spell=10556}}
+T[8187]={{boss="도안 필요",inst="가죽세공",skill=205,spell=10509}}
+T[8189]={{boss="",inst="가죽세공",skill=210,spell=10511}}
+T[8191]={{boss="",inst="가죽세공",skill=230,spell=10552}}
+T[8192]={{boss="도안 필요",inst="가죽세공",skill=210,spell=10516}}
+T[8193]={{boss="",inst="가죽세공",skill=235,spell=10548}}
+T[8195]={{boss="도안 필요",inst="가죽세공",skill=230,spell=10550}}
+T[8197]={{boss="",inst="가죽세공",skill=235,spell=10558}}
+T[8198]={{boss="",inst="가죽세공",skill=210,spell=10518}}
+T[8200]={{boss="도안 필요",inst="가죽세공",skill=215,spell=10520}}
+T[8201]={{boss="도안 필요",inst="가죽세공",skill=220,spell=10531}}
+T[8202]={{boss="도안 필요",inst="가죽세공",skill=240,spell=10560}}
+T[8203]={{boss="도안 필요",inst="가죽세공",skill=220,spell=10525}}
+T[8204]={{boss="도안 필요",inst="가죽세공",skill=225,spell=10542}}
+T[8205]={{boss="도안 필요",inst="가죽세공",skill=220,spell=10533}}
+T[8206]={{boss="도안 필요",inst="가죽세공",skill=245,spell=10568}}
+T[8207]={{boss="도안 필요",inst="가죽세공",skill=240,spell=10564}}
+T[8208]={{boss="도안 필요",inst="가죽세공",skill=250,spell=10570}}
+T[8209]={{boss="도안 필요",inst="가죽세공",skill=235,spell=10554}}
+T[8210]={{boss="도안 필요",inst="가죽세공",skill=220,spell=10529}}
+T[8211]={{boss="도안 필요",inst="가죽세공",skill=225,spell=10544}}
+T[8212]={{boss="도안 필요",inst="가죽세공",skill=250,spell=10572}}
+T[8213]={{boss="도안 필요",inst="가죽세공",skill=245,spell=10566}}
+T[8214]={{boss="도안 필요",inst="가죽세공",skill=225,spell=10546}}
+T[8215]={{boss="도안 필요",inst="가죽세공",skill=250,spell=10574}}
+T[8216]={{boss="도안 필요",inst="가죽세공",skill=240,spell=10562}}
+T[8345]={{boss="",inst="가죽세공",skill=225,spell=10621}}
+T[8346]={{boss="",inst="가죽세공",skill=230,spell=10630}}
+T[8347]={{boss="",inst="가죽세공",skill=225,spell=10619}}
+T[8348]={{boss="",inst="가죽세공",skill=250,spell=10632}}
+T[8349]={{boss="",inst="가죽세공",skill=250,spell=10647}}
+T[8367]={{boss="",inst="가죽세공",skill=255,spell=10650}}
+T[9366]={{boss="도안 필요",inst="대장기술",skill=205,spell=11643}}
+T[9998]={{boss="",inst="재봉술",skill=205,spell=12048}}
+T[9999]={{boss="",inst="재봉술",skill=205,spell=12049}}
+T[10001]={{boss="",inst="재봉술",skill=210,spell=12050}}
+T[10002]={{boss="",inst="재봉술",skill=210,spell=12052}}
+T[10003]={{boss="",inst="재봉술",skill=215,spell=12053}}
+T[10004]={{boss="",inst="재봉술",skill=215,spell=12055}}
+T[10007]={{boss="도안 필요",inst="재봉술",skill=215,spell=12056}}
+T[10008]={{boss="도안 필요",inst="재봉술",skill=215,spell=12059}}
+T[10009]={{boss="도안 필요",inst="재봉술",skill=215,spell=12060}}
+T[10010]={{boss="도안 필요",inst="재봉술",skill=220,spell=12062}}
+T[10011]={{boss="도안 필요",inst="재봉술",skill=220,spell=12063}}
+T[10018]={{boss="도안 필요",inst="재봉술",skill=225,spell=12066}}
+T[10019]={{boss="",inst="재봉술",skill=225,spell=12067}}
+T[10020]={{boss="도안 필요",inst="재봉술",skill=225,spell=12068}}
+T[10021]={{boss="",inst="재봉술",skill=225,spell=12070}}
+T[10023]={{boss="",inst="재봉술",skill=225,spell=12071}}
+T[10024]={{boss="",inst="재봉술",skill=230,spell=12072}}
+T[10025]={{boss="도안 필요",inst="재봉술",skill=245,spell=12086}}
+T[10026]={{boss="",inst="재봉술",skill=230,spell=12073}}
+T[10027]={{boss="",inst="재봉술",skill=230,spell=12074}}
+T[10028]={{boss="",inst="재봉술",skill=235,spell=12076}}
+T[10029]={{boss="도안 필요",inst="재봉술",skill=235,spell=12078}}
+T[10030]={{boss="도안 필요",inst="재봉술",skill=240,spell=12081}}
+T[10031]={{boss="",inst="재봉술",skill=240,spell=12082}}
+T[10032]={{boss="도안 필요",inst="재봉술",skill=240,spell=12083}}
+T[10033]={{boss="도안 필요",inst="재봉술",skill=240,spell=12084}}
+T[10038]={{boss="도안 필요",inst="재봉술",skill=245,spell=12087}}
+T[10039]={{boss="도안 필요",inst="재봉술",skill=250,spell=12090}}
+T[10041]={{boss="",inst="재봉술",skill=250,spell=12092}}
+T[10042]={{boss="",inst="재봉술",skill=225,spell=12069}}
+T[10044]={{boss="",inst="재봉술",skill=245,spell=12088}}
+T[10048]={{boss="도안 필요",inst="재봉술",skill=120,spell=12047}}
+T[10423]={{boss="도안 필요",inst="대장기술",skill=155,spell=12259}}
+T[10499]={{boss="도안 필요",inst="기계공학",skill=175,spell=12587}}
+T[10500]={{boss="",inst="기계공학",skill=205,spell=12594}}
+T[10501]={{boss="도안 필요",inst="기계공학",skill=220,spell=12607}}
+T[10502]={{boss="도안 필요",inst="기계공학",skill=225,spell=12615}}
+T[10503]={{boss="",inst="기계공학",skill=230,spell=12618}}
+T[10504]={{boss="",inst="기계공학",skill=245,spell=12622}}
+T[10506]={{boss="도안 필요",inst="기계공학",skill=230,spell=12617}}
+T[10508]={{boss="",inst="기계공학",skill=205,spell=12595}}
+T[10510]={{boss="도안 필요",inst="기계공학",skill=220,spell=12614}}
+T[10518]={{boss="도안 필요",inst="기계공학",skill=225,spell=12616}}
+T[10542]={{boss="",inst="기계공학",skill=205,spell=12717}}
+T[10543]={{boss="",inst="기계공학",skill=205,spell=12718}}
+T[10545]={{boss="",inst="기계공학",skill=210,spell=12897}}
+T[10588]={{boss="",inst="기계공학",skill=245,spell=12758}}
+T[10721]={{boss="",inst="기계공학",skill=215,spell=12903}}
+T[10724]={{boss="",inst="기계공학",skill=225,spell=12905}}
+T[10726]={{boss="",inst="기계공학",skill=235,spell=12907}}
+T[11287]={{boss="",inst="마법부여",skill=10,spell=14293}}
+T[11288]={{boss="",inst="마법부여",skill=70,spell=14807}}
+T[11289]={{boss="",inst="마법부여",skill=155,spell=14809}}
+T[11290]={{boss="",inst="마법부여",skill=175,spell=14810}}
+T[11604]={{boss="도안 필요",inst="대장기술",skill=285,spell=15296}}
+T[11605]={{boss="도안 필요",inst="대장기술",skill=280,spell=15295}}
+T[11606]={{boss="도안 필요",inst="대장기술",skill=270,spell=15293}}
+T[11607]={{boss="도안 필요",inst="대장기술",skill=275,spell=15294}}
+T[11608]={{boss="도안 필요",inst="대장기술",skill=265,spell=15292}}
+T[11811]={{boss="도안 필요",inst="마법부여",skill=265,spell=15596}}
+T[12259]={{boss="",inst="대장기술",skill=180,spell=15972}}
+T[12260]={{boss="도안 필요",inst="대장기술",skill=190,spell=15973}}
+T[12405]={{boss="도안 필요",inst="대장기술",skill=250,spell=16642}}
+T[12406]={{boss="도안 필요",inst="대장기술",skill=250,spell=16643}}
+T[12408]={{boss="도안 필요",inst="대장기술",skill=255,spell=16644}}
+T[12409]={{boss="도안 필요",inst="대장기술",skill=280,spell=16652}}
+T[12410]={{boss="도안 필요",inst="대장기술",skill=280,spell=16653}}
+T[12414]={{boss="도안 필요",inst="대장기술",skill=300,spell=16662}}
+T[12415]={{boss="도안 필요",inst="대장기술",skill=270,spell=16648}}
+T[12416]={{boss="도안 필요",inst="대장기술",skill=260,spell=16645}}
+T[12417]={{boss="도안 필요",inst="대장기술",skill=295,spell=16659}}
+T[12418]={{boss="도안 필요",inst="대장기술",skill=285,spell=16654}}
+T[12419]={{boss="도안 필요",inst="대장기술",skill=290,spell=16656}}
+T[12420]={{boss="도안 필요",inst="대장기술",skill=300,spell=16725}}
+T[12422]={{boss="도안 필요",inst="대장기술",skill=300,spell=16663}}
+T[12424]={{boss="도안 필요",inst="대장기술",skill=265,spell=16647}}
+T[12425]={{boss="도안 필요",inst="대장기술",skill=270,spell=16649}}
+T[12426]={{boss="도안 필요",inst="대장기술",skill=295,spell=16657}}
+T[12427]={{boss="도안 필요",inst="대장기술",skill=295,spell=16658}}
+T[12428]={{boss="도안 필요",inst="대장기술",skill=265,spell=16646}}
+T[12429]={{boss="도안 필요",inst="대장기술",skill=300,spell=16730}}
+T[12610]={{boss="도안 필요",inst="대장기술",skill=300,spell=16664}}
+T[12611]={{boss="도안 필요",inst="대장기술",skill=300,spell=16665}}
+T[12612]={{boss="도안 필요",inst="대장기술",skill=300,spell=16726}}
+T[12613]={{boss="도안 필요",inst="대장기술",skill=300,spell=16731}}
+T[12614]={{boss="도안 필요",inst="대장기술",skill=300,spell=16732}}
+T[12618]={{boss="도안 필요",inst="대장기술",skill=300,spell=16745}}
+T[12619]={{boss="도안 필요",inst="대장기술",skill=300,spell=16744}}
+T[12620]={{boss="도안 필요",inst="대장기술",skill=300,spell=16742}}
+T[12624]={{boss="도안 필요",inst="대장기술",skill=270,spell=16650}}
+T[12625]={{boss="도안 필요",inst="대장기술",skill=290,spell=16660}}
+T[12628]={{boss="도안 필요",inst="대장기술",skill=285,spell=16667}}
+T[12631]={{boss="도안 필요",inst="대장기술",skill=290,spell=16655}}
+T[12632]={{boss="도안 필요",inst="대장기술",skill=295,spell=16661}}
+T[12633]={{boss="도안 필요",inst="대장기술",skill=300,spell=16724}}
+T[12636]={{boss="도안 필요",inst="대장기술",skill=300,spell=16728}}
+T[12639]={{boss="도안 필요",inst="대장기술",skill=300,spell=16741}}
+T[12640]={{boss="도안 필요",inst="대장기술",skill=300,spell=16729}}
+T[12641]={{boss="도안 필요",inst="대장기술",skill=300,spell=16746}}
+T[12764]={{boss="도안 필요",inst="대장기술",skill=260,spell=16960}}
+T[12769]={{boss="도안 필요",inst="대장기술",skill=270,spell=16965}}
+T[12772]={{boss="도안 필요",inst="대장기술",skill=270,spell=16967}}
+T[12773]={{boss="도안 필요",inst="대장기술",skill=275,spell=16969}}
+T[12774]={{boss="도안 필요",inst="대장기술",skill=275,spell=16970}}
+T[12775]={{boss="도안 필요",inst="대장기술",skill=280,spell=16971}}
+T[12776]={{boss="도안 필요",inst="대장기술",skill=280,spell=16973}}
+T[12777]={{boss="도안 필요",inst="대장기술",skill=280,spell=16978}}
+T[12779]={{boss="도안 필요",inst="대장기술",skill=285,spell=16980}}
+T[12781]={{boss="도안 필요",inst="대장기술",skill=285,spell=16983}}
+T[12782]={{boss="도안 필요",inst="대장기술",skill=290,spell=16985}}
+T[12783]={{boss="도안 필요",inst="대장기술",skill=300,spell=16995}}
+T[12784]={{boss="도안 필요",inst="대장기술",skill=300,spell=16994}}
+T[12790]={{boss="도안 필요",inst="대장기술",skill=300,spell=16990}}
+T[12792]={{boss="도안 필요",inst="대장기술",skill=290,spell=16984}}
+T[12794]={{boss="도안 필요",inst="대장기술",skill=300,spell=16993}}
+T[12795]={{boss="도안 필요",inst="대장기술",skill=300,spell=16986}}
+T[12796]={{boss="도안 필요",inst="대장기술",skill=300,spell=16988}}
+T[12797]={{boss="도안 필요",inst="대장기술",skill=300,spell=16992}}
+T[12798]={{boss="도안 필요",inst="대장기술",skill=300,spell=16991}}
+T[12802]={{boss="도안 필요",inst="대장기술",skill=300,spell=16987}}
+T[13856]={{boss="",inst="재봉술",skill=255,spell=18402}}
+T[13857]={{boss="도안 필요",inst="재봉술",skill=260,spell=18407}}
+T[13858]={{boss="도안 필요",inst="재봉술",skill=260,spell=18406}}
+T[13860]={{boss="도안 필요",inst="재봉술",skill=265,spell=18409}}
+T[13863]={{boss="도안 필요",inst="재봉술",skill=275,spell=18417}}
+T[13864]={{boss="도안 필요",inst="재봉술",skill=280,spell=18423}}
+T[13865]={{boss="도안 필요",inst="재봉술",skill=285,spell=18438}}
+T[13866]={{boss="도안 필요",inst="재봉술",skill=295,spell=18444}}
+T[13867]={{boss="도안 필요",inst="재봉술",skill=300,spell=18449}}
+T[13868]={{boss="도안 필요",inst="재봉술",skill=255,spell=18404}}
+T[13869]={{boss="도안 필요",inst="재봉술",skill=255,spell=18403}}
+T[13870]={{boss="도안 필요",inst="재봉술",skill=265,spell=18411}}
+T[13871]={{boss="도안 필요",inst="재봉술",skill=280,spell=18424}}
+T[14042]={{boss="도안 필요",inst="재봉술",skill=260,spell=18408}}
+T[14043]={{boss="도안 필요",inst="재봉술",skill=270,spell=18412}}
+T[14044]={{boss="도안 필요",inst="재봉술",skill=275,spell=18418}}
+T[14045]={{boss="도안 필요",inst="재봉술",skill=280,spell=18434}}
+T[14100]={{boss="도안 필요",inst="재봉술",skill=270,spell=18414}}
+T[14101]={{boss="도안 필요",inst="재봉술",skill=270,spell=18415}}
+T[14103]={{boss="도안 필요",inst="재봉술",skill=275,spell=18420}}
+T[14104]={{boss="도안 필요",inst="재봉술",skill=290,spell=18439}}
+T[14106]={{boss="도안 필요",inst="재봉술",skill=300,spell=18451}}
+T[14107]={{boss="도안 필요",inst="재봉술",skill=275,spell=18419}}
+T[14108]={{boss="도안 필요",inst="재봉술",skill=285,spell=18437}}
+T[14111]={{boss="도안 필요",inst="재봉술",skill=290,spell=18442}}
+T[14112]={{boss="도안 필요",inst="재봉술",skill=300,spell=18453}}
+T[14128]={{boss="도안 필요",inst="재봉술",skill=300,spell=18446}}
+T[14130]={{boss="도안 필요",inst="재봉술",skill=300,spell=18450}}
+T[14132]={{boss="도안 필요",inst="재봉술",skill=275,spell=18421}}
+T[14134]={{boss="도안 필요",inst="재봉술",skill=275,spell=18422}}
+T[14136]={{boss="도안 필요",inst="재봉술",skill=285,spell=18436}}
+T[14137]={{boss="도안 필요",inst="재봉술",skill=290,spell=18440}}
+T[14138]={{boss="도안 필요",inst="재봉술",skill=300,spell=18447}}
+T[14139]={{boss="도안 필요",inst="재봉술",skill=300,spell=18448}}
+T[14140]={{boss="도안 필요",inst="재봉술",skill=300,spell=18452}}
+T[14141]={{boss="도안 필요",inst="재봉술",skill=275,spell=18416}}
+T[14142]={{boss="도안 필요",inst="재봉술",skill=270,spell=18413}}
+T[14143]={{boss="도안 필요",inst="재봉술",skill=265,spell=18410}}
+T[14144]={{boss="도안 필요",inst="재봉술",skill=290,spell=18441}}
+T[14146]={{boss="도안 필요",inst="재봉술",skill=300,spell=18454}}
+T[14152]={{boss="도안 필요",inst="재봉술",skill=300,spell=18457}}
+T[14153]={{boss="도안 필요",inst="재봉술",skill=300,spell=18458}}
+T[14154]={{boss="도안 필요",inst="재봉술",skill=300,spell=18456}}
+T[15045]={{boss="도안 필요",inst="가죽세공",skill=260,spell=19050}}
+T[15046]={{boss="도안 필요",inst="가죽세공",skill=270,spell=19060}}
+T[15047]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19054}}
+T[15048]={{boss="도안 필요",inst="가죽세공",skill=285,spell=19077}}
+T[15049]={{boss="도안 필요",inst="가죽세공",skill=295,spell=19089}}
+T[15050]={{boss="도안 필요",inst="가죽세공",skill=290,spell=19085}}
+T[15051]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19094}}
+T[15052]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19107}}
+T[15053]={{boss="도안 필요",inst="가죽세공",skill=285,spell=19076}}
+T[15054]={{boss="도안 필요",inst="가죽세공",skill=270,spell=19059}}
+T[15055]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19101}}
+T[15056]={{boss="도안 필요",inst="가죽세공",skill=285,spell=19079}}
+T[15057]={{boss="도안 필요",inst="가죽세공",skill=275,spell=19067}}
+T[15058]={{boss="도안 필요",inst="가죽세공",skill=295,spell=19090}}
+T[15059]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19095}}
+T[15060]={{boss="도안 필요",inst="가죽세공",skill=285,spell=19078}}
+T[15061]={{boss="도안 필요",inst="가죽세공",skill=270,spell=19061}}
+T[15062]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19097}}
+T[15063]={{boss="도안 필요",inst="가죽세공",skill=290,spell=19084}}
+T[15064]={{boss="도안 필요",inst="가죽세공",skill=275,spell=19068}}
+T[15065]={{boss="도안 필요",inst="가죽세공",skill=285,spell=19080}}
+T[15066]={{boss="도안 필요",inst="가죽세공",skill=290,spell=19086}}
+T[15067]={{boss="도안 필요",inst="가죽세공",skill=270,spell=19062}}
+T[15068]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19104}}
+T[15069]={{boss="도안 필요",inst="가죽세공",skill=285,spell=19074}}
+T[15070]={{boss="도안 필요",inst="가죽세공",skill=295,spell=19087}}
+T[15071]={{boss="도안 필요",inst="가죽세공",skill=275,spell=19066}}
+T[15072]={{boss="도안 필요",inst="가죽세공",skill=280,spell=19073}}
+T[15073]={{boss="도안 필요",inst="가죽세공",skill=275,spell=19063}}
+T[15074]={{boss="도안 필요",inst="가죽세공",skill=265,spell=19053}}
+T[15075]={{boss="도안 필요",inst="가죽세공",skill=290,spell=19081}}
+T[15076]={{boss="도안 필요",inst="가죽세공",skill=265,spell=19051}}
+T[15077]={{boss="도안 필요",inst="가죽세공",skill=255,spell=19048}}
+T[15078]={{boss="도안 필요",inst="가죽세공",skill=275,spell=19064}}
+T[15079]={{boss="도안 필요",inst="가죽세공",skill=285,spell=19075}}
+T[15080]={{boss="도안 필요",inst="가죽세공",skill=295,spell=19088}}
+T[15081]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19100}}
+T[15082]={{boss="도안 필요",inst="가죽세공",skill=280,spell=19070}}
+T[15083]={{boss="도안 필요",inst="가죽세공",skill=260,spell=19049}}
+T[15084]={{boss="도안 필요",inst="가죽세공",skill=265,spell=19052}}
+T[15085]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19098}}
+T[15086]={{boss="도안 필요",inst="가죽세공",skill=280,spell=19071}}
+T[15087]={{boss="도안 필요",inst="가죽세공",skill=290,spell=19083}}
+T[15088]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19092}}
+T[15090]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19102}}
+T[15091]={{boss="도안 필요",inst="가죽세공",skill=270,spell=19055}}
+T[15092]={{boss="도안 필요",inst="가죽세공",skill=275,spell=19065}}
+T[15093]={{boss="도안 필요",inst="가죽세공",skill=280,spell=19072}}
+T[15094]={{boss="도안 필요",inst="가죽세공",skill=290,spell=19082}}
+T[15095]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19091}}
+T[15096]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19103}}
+T[15138]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19093}}
+T[15141]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19106}}
+T[15995]={{boss="도안 필요",inst="기계공학",skill=260,spell=19792}}
+T[15999]={{boss="도안 필요",inst="기계공학",skill=270,spell=19794}}
+T[16004]={{boss="도안 필요",inst="기계공학",skill=275,spell=19796}}
+T[16007]={{boss="도안 필요",inst="기계공학",skill=300,spell=19833}}
+T[16008]={{boss="도안 필요",inst="기계공학",skill=290,spell=19825}}
+T[16009]={{boss="도안 필요",inst="기계공학",skill=290,spell=19819}}
+T[16022]={{boss="도안 필요",inst="기계공학",skill=300,spell=19830}}
+T[16979]={{boss="도안 필요",inst="재봉술",skill=300,spell=20849}}
+T[16980]={{boss="도안 필요",inst="재봉술",skill=300,spell=20848}}
+T[16982]={{boss="도안 필요",inst="가죽세공",skill=295,spell=20853}}
+T[16983]={{boss="도안 필요",inst="가죽세공",skill=300,spell=20854}}
+T[16984]={{boss="도안 필요",inst="가죽세공",skill=300,spell=20855}}
+T[16988]={{boss="도안 필요",inst="대장기술",skill=300,spell=20873}}
+T[16989]={{boss="도안 필요",inst="대장기술",skill=295,spell=20872}}
+T[17013]={{boss="도안 필요",inst="대장기술",skill=300,spell=20876}}
+T[17014]={{boss="도안 필요",inst="대장기술",skill=295,spell=20874}}
+T[17015]={{boss="도안 필요",inst="대장기술",skill=300,spell=20890}}
+T[17016]={{boss="도안 필요",inst="대장기술",skill=300,spell=20897}}
+T[17193]={{boss="도안 필요",inst="대장기술",skill=300,spell=21161}}
+T[17704]={{boss="도안 필요",inst="대장기술",skill=190,spell=21913}}
+T[17721]={{boss="도안 필요",inst="가죽세공",skill=190,spell=21943}}
+T[18168]={{boss="도안 필요",inst="기계공학",skill=300,spell=22797}}
+T[18238]={{boss="도안 필요",inst="가죽세공",skill=200,spell=22711}}
+T[18263]={{boss="도안 필요",inst="재봉술",skill=300,spell=22759}}
+T[18282]={{boss="도안 필요",inst="기계공학",skill=300,spell=22795}}
+T[18405]={{boss="도안 필요",inst="재봉술",skill=300,spell=22866}}
+T[18407]={{boss="도안 필요",inst="재봉술",skill=300,spell=22867}}
+T[18408]={{boss="도안 필요",inst="재봉술",skill=300,spell=22868}}
+T[18409]={{boss="도안 필요",inst="재봉술",skill=300,spell=22869}}
+T[18413]={{boss="도안 필요",inst="재봉술",skill=300,spell=22870}}
+T[18486]={{boss="도안 필요",inst="재봉술",skill=300,spell=22902}}
+T[18504]={{boss="도안 필요",inst="가죽세공",skill=300,spell=22921}}
+T[18506]={{boss="도안 필요",inst="가죽세공",skill=300,spell=22922}}
+T[18508]={{boss="도안 필요",inst="가죽세공",skill=300,spell=22923}}
+T[18509]={{boss="도안 필요",inst="가죽세공",skill=300,spell=22926}}
+T[18510]={{boss="도안 필요",inst="가죽세공",skill=300,spell=22927}}
+T[18511]={{boss="도안 필요",inst="가죽세공",skill=300,spell=22928}}
+T[18634]={{boss="도안 필요",inst="기계공학",skill=260,spell=23077}}
+T[18637]={{boss="도안 필요",inst="기계공학",skill=275,spell=23079}}
+T[18638]={{boss="도안 필요",inst="기계공학",skill=290,spell=23081}}
+T[18639]={{boss="도안 필요",inst="기계공학",skill=300,spell=23082}}
+T[18948]={{boss="도안 필요",inst="가죽세공",skill=155,spell=23399}}
+T[19043]={{boss="도안 필요",inst="대장기술",skill=290,spell=23628}}
+T[19044]={{boss="도안 필요",inst="가죽세공",skill=290,spell=23703}}
+T[19047]={{boss="도안 필요",inst="재봉술",skill=290,spell=23662}}
+T[19048]={{boss="도안 필요",inst="대장기술",skill=300,spell=23629}}
+T[19049]={{boss="도안 필요",inst="가죽세공",skill=300,spell=23704}}
+T[19050]={{boss="도안 필요",inst="재봉술",skill=300,spell=23663}}
+T[19051]={{boss="도안 필요",inst="대장기술",skill=290,spell=23632}}
+T[19052]={{boss="도안 필요",inst="가죽세공",skill=290,spell=23705}}
+T[19056]={{boss="도안 필요",inst="재봉술",skill=290,spell=23664}}
+T[19057]={{boss="도안 필요",inst="대장기술",skill=300,spell=23633}}
+T[19058]={{boss="도안 필요",inst="가죽세공",skill=300,spell=23706}}
+T[19059]={{boss="도안 필요",inst="재봉술",skill=300,spell=23665}}
+T[19148]={{boss="도안 필요",inst="대장기술",skill=300,spell=23636}}
+T[19149]={{boss="도안 필요",inst="가죽세공",skill=300,spell=23707}}
+T[19156]={{boss="도안 필요",inst="재봉술",skill=300,spell=23666}}
+T[19157]={{boss="도안 필요",inst="가죽세공",skill=300,spell=23708}}
+T[19162]={{boss="도안 필요",inst="가죽세공",skill=300,spell=23709}}
+T[19163]={{boss="도안 필요",inst="가죽세공",skill=300,spell=23710}}
+T[19164]={{boss="도안 필요",inst="대장기술",skill=300,spell=23637}}
+T[19165]={{boss="도안 필요",inst="재봉술",skill=300,spell=23667}}
+T[19166]={{boss="도안 필요",inst="대장기술",skill=300,spell=23638}}
+T[19167]={{boss="도안 필요",inst="대장기술",skill=300,spell=23639}}
+T[19168]={{boss="도안 필요",inst="대장기술",skill=300,spell=23652}}
+T[19169]={{boss="도안 필요",inst="대장기술",skill=300,spell=23653}}
+T[19170]={{boss="도안 필요",inst="대장기술",skill=300,spell=23650}}
+T[19682]={{boss="도안 필요",inst="재봉술",skill=300,spell=24091}}
+T[19683]={{boss="도안 필요",inst="재봉술",skill=300,spell=24092}}
+T[19684]={{boss="도안 필요",inst="재봉술",skill=300,spell=24093}}
+T[19685]={{boss="도안 필요",inst="가죽세공",skill=300,spell=24121}}
+T[19686]={{boss="도안 필요",inst="가죽세공",skill=300,spell=24122}}
+T[19687]={{boss="도안 필요",inst="가죽세공",skill=300,spell=24123}}
+T[19688]={{boss="도안 필요",inst="가죽세공",skill=300,spell=24124}}
+T[19689]={{boss="도안 필요",inst="가죽세공",skill=300,spell=24125}}
+T[19690]={{boss="도안 필요",inst="대장기술",skill=300,spell=24136}}
+T[19691]={{boss="도안 필요",inst="대장기술",skill=300,spell=24137}}
+T[19692]={{boss="도안 필요",inst="대장기술",skill=300,spell=24138}}
+T[19693]={{boss="도안 필요",inst="대장기술",skill=300,spell=24139}}
+T[19694]={{boss="도안 필요",inst="대장기술",skill=300,spell=24140}}
+T[19695]={{boss="도안 필요",inst="대장기술",skill=300,spell=24141}}
+T[19998]={{boss="도안 필요",inst="기계공학",skill=300,spell=24357}}
+T[19999]={{boss="도안 필요",inst="기계공학",skill=300,spell=24356}}
+T[20039]={{boss="도안 필요",inst="대장기술",skill=300,spell=24399}}
+T[20295]={{boss="",inst="가죽세공",skill=300,spell=24654}}
+T[20296]={{boss="",inst="가죽세공",skill=280,spell=24655}}
+T[20380]={{boss="도안 필요",inst="가죽세공",skill=300,spell=24703}}
+T[20476]={{boss="도안 필요",inst="가죽세공",skill=300,spell=24849}}
+T[20477]={{boss="도안 필요",inst="가죽세공",skill=300,spell=24850}}
+T[20478]={{boss="도안 필요",inst="가죽세공",skill=300,spell=24851}}
+T[20479]={{boss="도안 필요",inst="가죽세공",skill=300,spell=24848}}
+T[20480]={{boss="도안 필요",inst="가죽세공",skill=300,spell=24847}}
+T[20481]={{boss="도안 필요",inst="가죽세공",skill=300,spell=24846}}
+T[20537]={{boss="도안 필요",inst="재봉술",skill=300,spell=24903}}
+T[20538]={{boss="도안 필요",inst="재봉술",skill=300,spell=24901}}
+T[20539]={{boss="도안 필요",inst="재봉술",skill=300,spell=24902}}
+T[20549]={{boss="도안 필요",inst="대장기술",skill=300,spell=24912}}
+T[20550]={{boss="도안 필요",inst="대장기술",skill=300,spell=24914}}
+T[20551]={{boss="도안 필요",inst="대장기술",skill=300,spell=24913}}
+T[20575]={{boss="도안 필요",inst="가죽세공",skill=100,spell=24940}}
+T[21278]={{boss="도안 필요",inst="가죽세공",skill=300,spell=26279}}
+T[22191]={{boss="도안 필요",inst="대장기술",skill=300,spell=27590}}
+T[22194]={{boss="도안 필요",inst="대장기술",skill=300,spell=27589}}
+T[22195]={{boss="도안 필요",inst="대장기술",skill=300,spell=27588}}
+T[22196]={{boss="도안 필요",inst="대장기술",skill=300,spell=27587}}
+T[22197]={{boss="도안 필요",inst="대장기술",skill=300,spell=27585}}
+T[22198]={{boss="도안 필요",inst="대장기술",skill=300,spell=27586}}
+T[22383]={{boss="도안 필요",inst="대장기술",skill=300,spell=27832}}
+T[22384]={{boss="도안 필요",inst="대장기술",skill=300,spell=27830}}
+T[22385]={{boss="도안 필요",inst="대장기술",skill=300,spell=27829}}
+T[22652]={{boss="도안 필요",inst="재봉술",skill=300,spell=28207}}
+T[22654]={{boss="도안 필요",inst="재봉술",skill=300,spell=28205}}
+T[22655]={{boss="도안 필요",inst="재봉술",skill=300,spell=28209}}
+T[22658]={{boss="도안 필요",inst="재봉술",skill=300,spell=28208}}
+T[22660]={{boss="도안 필요",inst="재봉술",skill=300,spell=28210}}
+T[22661]={{boss="도안 필요",inst="가죽세공",skill=300,spell=28219}}
+T[22662]={{boss="도안 필요",inst="가죽세공",skill=300,spell=28220}}
+T[22663]={{boss="도안 필요",inst="가죽세공",skill=300,spell=28221}}
+T[22664]={{boss="도안 필요",inst="가죽세공",skill=300,spell=28222}}
+T[22665]={{boss="도안 필요",inst="가죽세공",skill=300,spell=28224}}
+T[22666]={{boss="도안 필요",inst="가죽세공",skill=300,spell=28223}}
+T[22669]={{boss="도안 필요",inst="대장기술",skill=300,spell=28242}}
+T[22670]={{boss="도안 필요",inst="대장기술",skill=300,spell=28243}}
+T[22671]={{boss="도안 필요",inst="대장기술",skill=300,spell=28244}}
+T[22756]={{boss="도안 필요",inst="재봉술",skill=300,spell=28480}}
+T[22757]={{boss="도안 필요",inst="재봉술",skill=300,spell=28481}}
+T[22758]={{boss="도안 필요",inst="재봉술",skill=300,spell=28482}}
+T[22759]={{boss="도안 필요",inst="가죽세공",skill=300,spell=28472}}
+T[22760]={{boss="도안 필요",inst="가죽세공",skill=300,spell=28473}}
+T[22761]={{boss="도안 필요",inst="가죽세공",skill=300,spell=28474}}
+T[22762]={{boss="도안 필요",inst="대장기술",skill=300,spell=28461}}
+T[22763]={{boss="도안 필요",inst="대장기술",skill=300,spell=28462}}
+T[22764]={{boss="도안 필요",inst="대장기술",skill=300,spell=28463}}
+T = BayzUI_Data._Table("Gear", "craftInfo")
+T[118]={reag={{3371,1},{2678,1},{2447,1}},src="",srcEn=""}
+T[724]={reag={{723,1},{2678,1}},src="조리법 · 켄로드 카본카 (스톰윈드 77.5, 52.7) 판매",srcEn="Recipe · sold by Kendor Kabonka (Stormwind City 77.5, 52.7)"}
+T[733]={reag={{729,1},{730,1},{731,1}},src="조리법 · 켄로드 카본카 (스톰윈드 77.5, 52.7) 판매",srcEn="Recipe · sold by Kendor Kabonka (Stormwind City 77.5, 52.7)"}
+T[787]={reag={{6303,1}},src="조리법 · 크리곤 탈손 (서부 몰락지대 36.2, 90.2) / 탄지 퍼들피즈 (아이언포지 48.2, 6.5) 판매\n조리법 · 마틴 트램블레이 (티리스팔 숲 65.9, 59.6) / 잔소아 (듀로타 56.1, 73.4) 판매",srcEn="Recipe · sold by Kriggon Talsone (Westfall 36.2, 90.2) / Tansy Puddlefizz (Ironforge 48.2, 6.5)\nRecipe · sold by Martine Tramblay (Tirisfal Glades 65.9, 59.6) / Zansoa (Durotar 56.1, 73.4)"}
+T[858]={reag={{3371,1},{2678,2},{2450,1}},src="",srcEn=""}
+T[929]={reag={{3372,1},{2692,1},{2453,1}},src="",srcEn=""}
+T[1017]={reag={{1015,2},{2678,1}},src="조리법 · 켄로드 카본카 (스톰윈드 77.5, 52.7) 판매",srcEn="Recipe · sold by Kendor Kabonka (Stormwind City 77.5, 52.7)"}
+T[1082]={reag={{1081,1},{1080,1}},src="조리법 · 켄로드 카본카 (스톰윈드 77.5, 52.7) 판매",srcEn="Recipe · sold by Kendor Kabonka (Stormwind City 77.5, 52.7)"}
+T[1251]={reag={{2589,1}},src="기본 제조법",srcEn="Known from the start"}
+T[1710]={reag={{3372,1},{2692,3},{3357,1}},src="",srcEn=""}
+T[2300]={reag={{2318,8},{2320,4}},src="교관",srcEn="Trainer"}
+T[2302]={reag={{2318,2},{2320,1}},src="기본 제조법",srcEn="Known from the start"}
+T[2303]={reag={{2318,4},{2320,1}},src="교관",srcEn="Trainer"}
+T[2304]={reag={{2318,1}},src="기본 제조법",srcEn="Known from the start"}
+T[2307]={reag={{2318,7},{2320,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[2308]={reag={{2318,10},{2321,2}},src="교관",srcEn="Trainer"}
+T[2309]={reag={{2318,8},{2320,5}},src="교관",srcEn="Trainer"}
+T[2310]={reag={{2318,5},{2320,2}},src="교관",srcEn="Trainer"}
+T[2311]={reag={{2318,8},{2320,2},{2324,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[2312]={reag={{4231,1},{2318,4},{2320,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[2313]={reag={{2319,4},{2320,1}},src="교관",srcEn="Trainer"}
+T[2314]={reag={{2319,10},{4231,2},{2321,2}},src="교관",srcEn="Trainer"}
+T[2315]={reag={{2319,4},{2321,2},{4340,1}},src="교관",srcEn="Trainer"}
+T[2316]={reag={{2319,8},{2321,1},{4340,1}},src="교관",srcEn="Trainer"}
+T[2317]={reag={{2319,6},{2321,1},{4340,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[2318]={reag={{2934,3}},src="기본 제조법",srcEn="Known from the start"}
+T[2319]={reag={{2318,4}},src="교관",srcEn="Trainer"}
+T[2454]={reag={{2449,1},{765,1},{3371,1}},src="",srcEn=""}
+T[2455]={reag={{785,1},{2447,1},{3371,1}},src="교관",srcEn="Trainer"}
+T[2456]={reag={{785,2},{2447,1},{3371,1}},src="교관",srcEn="Trainer"}
+T[2457]={reag={{2452,1},{765,1},{3371,1}},src="조제법 · 월드 드랍",srcEn="Recipe · world drop"}
+T[2458]={reag={{2449,2},{2447,1},{3371,1}},src="교관",srcEn="Trainer"}
+T[2459]={reag={{2452,1},{2450,1},{3371,1}},src="조제법 · 월드 드랍",srcEn="Recipe · world drop"}
+T[2460]={reag={{2449,2},{785,2},{3371,1}},src="",srcEn=""}
+T[2568]={reag={{2996,1},{2320,1}},src="교관",srcEn="Trainer"}
+T[2569]={reag={{2996,3},{2320,1},{2318,1}},src="교관",srcEn="Trainer"}
+T[2570]={reag={{2996,1},{2320,1}},src="기본 제조법",srcEn="Known from the start"}
+T[2572]={reag={{2996,3},{2320,2},{2604,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[2575]={reag={{2996,2},{2320,1},{2604,1}},src="교관",srcEn="Trainer"}
+T[2576]={reag={{2996,1},{2320,1},{2324,1}},src="교관",srcEn="Trainer"}
+T[2577]={reag={{2996,2},{2320,1},{6260,1}},src="교관",srcEn="Trainer"}
+T[2578]={reag={{2996,4},{2318,1},{2321,1}},src="교관",srcEn="Trainer"}
+T[2579]={reag={{2996,3},{2321,1},{2605,1}},src="교관",srcEn="Trainer"}
+T[2580]={reag={{2996,2},{2320,3}},src="교관",srcEn="Trainer"}
+T[2581]={reag={{2589,2}},src="교관",srcEn="Trainer"}
+T[2582]={reag={{2997,2},{2321,2},{2605,1}},src="교관",srcEn="Trainer"}
+T[2583]={reag={{2997,4},{2321,2},{2318,2}},src="교관",srcEn="Trainer"}
+T[2584]={reag={{2997,1},{2321,1}},src="교관",srcEn="Trainer"}
+T[2585]={reag={{2997,4},{2321,3},{4340,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[2587]={reag={{2997,2},{2321,1},{4340,1}},src="교관",srcEn="Trainer"}
+T[2679]={reag={{2672,1}},src="기본 제조법",srcEn="Known from the start"}
+T[2680]={reag={{2672,1},{2678,1}},src="교관",srcEn="Trainer"}
+T[2681]={reag={{769,1}},src="기본 제조법",srcEn="Known from the start"}
+T[2682]={reag={{2675,1},{2678,1}},src="조리법 · 켄로드 카본카 (스톰윈드 77.5, 52.7) 판매\n조리법 · 월드 드랍",srcEn="Recipe · sold by Kendor Kabonka (Stormwind City 77.5, 52.7)\nRecipe · world drop"}
+T[2683]={reag={{2674,1},{2678,1}},src="교관",srcEn="Trainer"}
+T[2684]={reag={{2673,1}},src="교관",srcEn="Trainer"}
+T[2685]={reag={{2677,2},{2692,1}},src="조리법 · 켄로드 카본카 (스톰윈드 77.5, 52.7) 판매\n조리법 · 월드 드랍",srcEn="Recipe · sold by Kendor Kabonka (Stormwind City 77.5, 52.7)\nRecipe · world drop"}
+T[2687]={reag={{2677,1},{2678,1}},src="교관",srcEn="Trainer"}
+T[2840]={reag={{2770,1}},src="기본 제조법",srcEn="Known from the start"}
+T[2841]={reag={{2840,1},{3576,1}},src="교관",srcEn="Trainer"}
+T[2842]={reag={{2775,1}},src="교관",srcEn="Trainer"}
+T[2844]={reag={{2840,6},{2880,1},{2589,2}},src="교관",srcEn="Trainer"}
+T[2845]={reag={{2840,6},{2880,1},{2589,2}},src="교관",srcEn="Trainer"}
+T[2847]={reag={{2840,6},{2880,1},{2589,2}},src="교관",srcEn="Trainer"}
+T[2848]={reag={{2841,6},{2880,4},{2319,1}},src="교관",srcEn="Trainer"}
+T[2849]={reag={{2841,7},{2880,4},{2319,1}},src="교관",srcEn="Trainer"}
+T[2850]={reag={{2841,5},{2880,4},{2319,2}},src="교관",srcEn="Trainer"}
+T[2851]={reag={{2840,6}},src="교관",srcEn="Trainer"}
+T[2852]={reag={{2840,4}},src="교관",srcEn="Trainer"}
+T[2853]={reag={{2840,2}},src="기본 제조법",srcEn="Known from the start"}
+T[2854]={reag={{2840,10},{3470,3}},src="교관",srcEn="Trainer"}
+T[2857]={reag={{2840,10}},src="교관",srcEn="Trainer"}
+T[2862]={reag={{2835,1}},src="기본 제조법",srcEn="Known from the start"}
+T[2863]={reag={{2836,1}},src="교관",srcEn="Trainer"}
+T[2864]={reag={{2840,12},{1210,1},{3470,2}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[2865]={reag={{2841,6}},src="교관",srcEn="Trainer"}
+T[2866]={reag={{2841,7}},src="교관",srcEn="Trainer"}
+T[2867]={reag={{2841,4}},src="",srcEn=""}
+T[2868]={reag={{2841,5},{3478,2}},src="교관",srcEn="Trainer"}
+T[2869]={reag={{2841,10},{2842,2},{3478,2},{1705,1}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[2870]={reag={{2841,20},{1206,2},{1705,2},{5500,2},{2842,4}},src="교관",srcEn="Trainer"}
+T[2871]={reag={{2838,1}},src="교관",srcEn="Trainer"}
+T[2888]={reag={{2886,1},{2894,1}},src="조리법 · 켄로드 카본카 (스톰윈드 77.5, 52.7) 판매",srcEn="Recipe · sold by Kendor Kabonka (Stormwind City 77.5, 52.7)"}
+T[2996]={reag={{2589,2}},src="기본 제조법",srcEn="Known from the start"}
+T[2997]={reag={{2592,3}},src="교관",srcEn="Trainer"}
+T[3220]={reag={{3173,1},{3172,1},{3174,1}},src="조리법 · 켄로드 카본카 (스톰윈드 77.5, 52.7) 판매",srcEn="Recipe · sold by Kendor Kabonka (Stormwind City 77.5, 52.7)"}
+T[3239]={reag={{2835,1}},src="기본 제조법",srcEn="Known from the start"}
+T[3240]={reag={{2836,1}},src="교관",srcEn="Trainer"}
+T[3241]={reag={{2838,1}},src="교관",srcEn="Trainer"}
+T[3382]={reag={{2447,1},{2449,2},{3371,1}},src="교관",srcEn="Trainer"}
+T[3383]={reag={{785,1},{2450,2},{3371,1}},src="교관",srcEn="Trainer"}
+T[3384]={reag={{785,3},{3355,1},{3371,1}},src="조제법 · 월드 드랍",srcEn="Recipe · world drop"}
+T[3385]={reag={{785,1},{3820,1},{3371,1}},src="교관",srcEn="Trainer"}
+T[3386]={reag={{1288,1},{2453,1},{3372,1}},src="조제법 · 월드 드랍",srcEn="Recipe · world drop"}
+T[3387]={reag={{8839,2},{8845,1},{8925,1}},src="조제법 · 월드 드랍",srcEn="Recipe · world drop"}
+T[3388]={reag={{2453,2},{2450,2},{3372,1}},src="교관",srcEn="Trainer"}
+T[3389]={reag={{3355,1},{3820,1},{3372,1}},src="교관",srcEn="Trainer"}
+T[3390]={reag={{3355,1},{2452,1},{3372,1}},src="조제법 · 월드 드랍",srcEn="Recipe · world drop"}
+T[3391]={reag={{2449,1},{3356,1},{3372,1}},src="조제법 · 월드 드랍",srcEn="Recipe · world drop"}
+T[3469]={reag={{2840,8}},src="교관",srcEn="Trainer"}
+T[3470]={reag={{2835,2}},src="교관",srcEn="Trainer"}
+T[3471]={reag={{2840,8},{774,1},{3470,2}},src="도면 · 퀘스트 「전방 보급품 조달」\n도면 · 월드 드랍",srcEn="Plans · quest “Supplying the Front”\nPlans · world drop"}
+T[3472]={reag={{2840,8},{3470,2}},src="교관",srcEn="Trainer"}
+T[3473]={reag={{2840,8},{2320,3},{3470,3}},src="교관",srcEn="Trainer"}
+T[3474]={reag={{2840,8},{818,1},{774,1}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[3478]={reag={{2836,2}},src="교관",srcEn="Trainer"}
+T[3480]={reag={{2841,5},{1210,1},{3478,1}},src="교관",srcEn="Trainer"}
+T[3481]={reag={{2841,8},{2842,2},{3478,2}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[3482]={reag={{2841,6},{2842,1},{3478,2}},src="교관",srcEn="Trainer"}
+T[3483]={reag={{2841,8},{2842,1},{3478,2}},src="교관",srcEn="Trainer"}
+T[3484]={reag={{3575,4},{1705,2},{3478,2},{2605,1}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[3485]={reag={{3575,4},{5498,2},{3478,2},{2605,1}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[3486]={reag={{2838,3}},src="교관",srcEn="Trainer"}
+T[3487]={reag={{2840,14},{2880,2},{818,2},{2319,2}},src="교관",srcEn="Trainer"}
+T[3488]={reag={{2840,12},{2880,2},{774,2},{3470,2},{2318,2}},src="교관",srcEn="Trainer"}
+T[3489]={reag={{2840,10},{2880,2},{2842,2},{3470,2},{2318,2}},src="교관",srcEn="Trainer"}
+T[3490]={reag={{2841,4},{3466,1},{2459,1},{1210,2},{3478,2},{2319,2}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[3491]={reag={{2841,8},{3466,1},{1206,1},{1210,1},{3478,2},{2319,2}},src="교관",srcEn="Trainer"}
+T[3492]={reag={{3575,6},{3466,2},{3391,1},{1705,2},{3478,2},{2319,2}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[3530]={reag={{2592,1}},src="교관",srcEn="Trainer"}
+T[3531]={reag={{2592,2}},src="교관",srcEn="Trainer"}
+T[3575]={reag={{2772,1}},src="교관",srcEn="Trainer"}
+T[3576]={reag={{2771,1}},src="교관",srcEn="Trainer"}
+T[3577]={reag={{3575,1}},src="조제법 · 연금술사 페슬저그 (타나리스 50.9, 27) 판매",srcEn="Recipe · sold by Alchemist Pestlezugg (Tanaris 50.9, 27)"}
+T[3662]={reag={{2924,1},{2678,1}},src="조리법 · 켄로드 카본카 (스톰윈드 77.5, 52.7) 판매",srcEn="Recipe · sold by Kendor Kabonka (Stormwind City 77.5, 52.7)"}
+T[3663]={reag={{1468,2},{2692,1}},src="조리법 · 켄로드 카본카 (스톰윈드 77.5, 52.7) 판매",srcEn="Recipe · sold by Kendor Kabonka (Stormwind City 77.5, 52.7)"}
+T[3664]={reag={{3667,1},{2692,1}},src="조리법 · 켄로드 카본카 (스톰윈드 77.5, 52.7) 판매",srcEn="Recipe · sold by Kendor Kabonka (Stormwind City 77.5, 52.7)"}
+T[3665]={reag={{3685,1},{2692,1}},src="조리법 · 켄로드 카본카 (스톰윈드 77.5, 52.7) 판매\n조리법 · 네리스트 (가시덤불 골짜기 32.7, 29.2) / 키나 (아라시 고원 74.1, 32.7) 판매",srcEn="Recipe · sold by Kendor Kabonka (Stormwind City 77.5, 52.7)\nRecipe · sold by Nerrist (Stranglethorn Vale 32.7, 29.2) / Keena (Arathi Highlands 74.1, 32.7)"}
+T[3666]={reag={{2251,2},{2692,1}},src="조리법 · 켄로드 카본카 (스톰윈드 77.5, 52.7) 판매",srcEn="Recipe · sold by Kendor Kabonka (Stormwind City 77.5, 52.7)"}
+T[3719]={reag={{4234,5},{2321,2}},src="교관",srcEn="Trainer"}
+T[3726]={reag={{3730,1},{2692,1}},src="조리법 · 울샨 (잿빛 골짜기 50, 66.6) / 슈퍼 판매기 680 (잊혀진 땅 40.6, 79.2) 판매\n조리법 · 슈퍼 판매기 680 (잊혀진 땅 40.6, 79.2) 판매",srcEn="Recipe · sold by Ulthaan (Ashenvale 50, 66.6) / Super-Seller 680 (Desolace 40.6, 79.2)\nRecipe · sold by Super-Seller 680 (Desolace 40.6, 79.2)"}
+T[3727]={reag={{3731,1},{2692,1}},src="조리법 · 자동 판매기 1000 (잊혀진 땅 60.2, 38.2) 판매\n조리법 · 자르그 (불모의 땅 52.6, 29.8) / 자동 판매기 1000 (잊혀진 땅 60.2, 38.2) 판매",srcEn="Recipe · sold by Vendor-Tron 1000 (Desolace 60.2, 38.2)\nRecipe · sold by Zargh (The Barrens 52.6, 29.8) / Vendor-Tron 1000 (Desolace 60.2, 38.2)"}
+T[3728]={reag={{3731,2},{3713,1}},src="조리법 · 퀘스트 「크나큰 위협」",srcEn="Recipe · quest “Costly Menace”"}
+T[3729]={reag={{3712,1},{3713,1}},src="조리법 · 퀘스트 「독특한 거북이 비스크」",srcEn="Recipe · quest “Soothing Turtle Bisque”"}
+T[3823]={reag={{3818,1},{3355,1},{3372,1}},src="교관",srcEn="Trainer"}
+T[3824]={reag={{3818,4},{3369,4},{3372,1}},src="조제법 · 블리즈틱 (그늘숲 18, 54.4) / 자동 판매기 1000 (잊혀진 땅 60.2, 38.2) 판매\n조제법 · 블리즈틱 (그늘숲 18, 54.4) / 몬타르 (버섯구름 봉우리 45.1, 50.8) 판매",srcEn="Recipe · sold by Bliztik (Duskwood 18, 54.4) / Vendor-Tron 1000 (Desolace 60.2, 38.2)\nRecipe · sold by Bliztik (Duskwood 18, 54.4) / Montarr (Thousand Needles 45.1, 50.8)"}
+T[3825]={reag={{3355,1},{3821,1},{3372,1}},src="조제법 · 월드 드랍",srcEn="Recipe · world drop"}
+T[3826]={reag={{3357,1},{2453,1},{3372,1}},src="교관",srcEn="Trainer"}
+T[3827]={reag={{3820,1},{3356,1},{3372,1}},src="교관",srcEn="Trainer"}
+T[3828]={reag={{3358,1},{3818,1},{3372,1}},src="조제법 · 월드 드랍",srcEn="Recipe · world drop"}
+T[3829]={reag={{3358,4},{3819,2},{3372,1}},src="조제법 · 브로킨 (알터랙 산맥 38.2, 38.9) 판매",srcEn="Recipe · sold by Bro'kin (Alterac Mountains 38.2, 38.9)"}
+T[3835]={reag={{3575,6},{2605,1}},src="교관",srcEn="Trainer"}
+T[3836]={reag={{3575,12},{3864,1},{2605,1}},src="교관",srcEn="Trainer"}
+T[3837]={reag={{3859,8},{3577,2},{3486,2}},src="도면 · 크린클 굿스틸 (타나리스 51.5, 28.8) 판매",srcEn="Plans · sold by Krinkle Goodsteel (Tanaris 51.5, 28.8)"}
+T[3840]={reag={{3575,7},{3486,1},{2605,1}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[3841]={reag={{3859,6},{3577,2},{3486,1}},src="도면 · 붉은십자군 수도원 · 아라시 고원 · 황야의 땅 … 드랍",srcEn="Plans · drops in Scarlet Monastery · Arathi Highlands · Badlands …"}
+T[3842]={reag={{3575,8},{3486,1},{2605,1}},src="교관",srcEn="Trainer"}
+T[3843]={reag={{3575,10},{3577,2},{3486,1}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[3844]={reag={{3575,20},{3486,4},{1529,2},{1206,2},{4255,1}},src="교관",srcEn="Trainer"}
+T[3845]={reag={{3859,12},{3577,2},{3486,4},{1529,2}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[3846]={reag={{3859,8},{3864,1},{1705,1},{3486,2}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[3847]={reag={{3859,10},{3577,4},{3486,4},{3864,1}},src="도면 · 붉은십자군 수도원 · 황야의 땅 · 알터랙 산맥 … 드랍",srcEn="Plans · drops in Scarlet Monastery · Badlands · Alterac Mountains …"}
+T[3848]={reag={{2841,6},{2880,4},{3470,2},{818,1},{2319,1}},src="교관",srcEn="Trainer"}
+T[3849]={reag={{3575,6},{3466,2},{3486,1},{1705,2},{4234,3}},src="도면 · 주타크 (가시덤불 골짜기 27.5, 77.5) / 카이타 딥포지 (스톰윈드 63.3, 37.7) 판매\n도면 · 주타크 (가시덤불 골짜기 27.5, 77.5) / 수미 (오그리마 82.6, 24) 판매",srcEn="Plans · sold by Jutak (Stranglethorn Vale 27.5, 77.5) / Kaita Deepforge (Stormwind City 63.3, 37.7)\nPlans · sold by Jutak (Stranglethorn Vale 27.5, 77.5) / Sumi (Orgrimmar 82.6, 24)"}
+T[3850]={reag={{3575,8},{3466,2},{3486,2},{1529,2},{4234,3}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[3851]={reag={{3575,8},{3466,2},{3486,1},{2842,4},{4234,2}},src="도면 · 야노스 아이언윌 (아라시 고원 46, 47.7) / 자즈릭 (황야의 땅 42.5, 52.5) 판매\n도면 · 무란 (잊혀진 땅 55.6, 56.5) / 자즈릭 (황야의 땅 42.5, 52.5) 판매",srcEn="Plans · sold by Jannos Ironwill (Arathi Highlands 46, 47.7) / Jazzrik (Badlands 42.5, 52.5)\nPlans · sold by Muuran (Desolace 55.6, 56.5) / Jazzrik (Badlands 42.5, 52.5)"}
+T[3852]={reag={{3575,10},{3577,4},{1705,2},{3466,2},{4234,2},{3486,2}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[3853]={reag={{3859,8},{3466,2},{3486,2},{1705,3},{4234,3}},src="도면 · 자레나 크롬윈드 (가시덤불 골짜기 28.3, 75.5) 판매",srcEn="Plans · sold by Zarena Cromwind (Stranglethorn Vale 28.3, 75.5)"}
+T[3854]={reag={{3859,8},{3466,2},{3486,2},{1529,2},{3829,1},{4234,4}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[3855]={reag={{3575,14},{3466,2},{3486,2},{3577,4},{4234,2}},src="도면 · 자킬리나 드라메트 (가시덤불 골짜기 35.8, 10.7) 판매\n도면 · 바르 (가시덤불 골짜기 32.4, 28) / 자킬리나 드라메트 (가시덤불 골짜기 35.8, 10.7) 판매",srcEn="Plans · sold by Jaquilina Dramet (Stranglethorn Vale 35.8, 10.7)\nPlans · sold by Vharr (Stranglethorn Vale 32.4, 28) / Jaquilina Dramet (Stranglethorn Vale 35.8, 10.7)"}
+T[3856]={reag={{3859,10},{3466,2},{3486,3},{3864,2},{3824,1},{4234,3}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[3859]={reag={{3575,1},{3857,1}},src="교관",srcEn="Trainer"}
+T[3860]={reag={{3858,1}},src="교관",srcEn="Trainer"}
+T[3928]={reag={{8925,1},{3713,1},{8838,1}},src="",srcEn=""}
+T[4231]={reag={{783,1},{4289,1}},src="교관",srcEn="Trainer"}
+T[4233]={reag={{4232,1},{4289,1}},src="교관",srcEn="Trainer"}
+T[4234]={reag={{2319,5}},src="교관",srcEn="Trainer"}
+T[4236]={reag={{4235,1},{4289,3}},src="교관",srcEn="Trainer"}
+T[4237]={reag={{2318,6},{2320,1}},src="교관",srcEn="Trainer"}
+T[4238]={reag={{2996,3},{2320,3}},src="기본 제조법",srcEn="Known from the start"}
+T[4239]={reag={{2318,3},{2320,2}},src="교관",srcEn="Trainer"}
+T[4240]={reag={{2997,3},{2321,1}},src="교관",srcEn="Trainer"}
+T[4241]={reag={{2997,5},{2605,1},{2321,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[4242]={reag={{4231,1},{2318,6},{2320,2}},src="교관",srcEn="Trainer"}
+T[4243]={reag={{4231,3},{2318,6},{2320,4}},src="교관",srcEn="Trainer"}
+T[4244]={reag={{4243,1},{4231,2},{2320,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[4245]={reag={{4305,3},{4234,2},{2321,3}},src="교관",srcEn="Trainer"}
+T[4246]={reag={{2318,6},{2320,2}},src="교관",srcEn="Trainer"}
+T[4247]={reag={{2319,14},{2321,4}},src="교관",srcEn="Trainer"}
+T[4248]={reag={{2312,1},{4233,1},{2321,1},{4340,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[4249]={reag={{4246,1},{4233,1},{2321,2},{4340,1}},src="교관",srcEn="Trainer"}
+T[4250]={reag={{2319,8},{3383,1},{2321,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[4251]={reag={{4233,1},{2319,4},{2321,1}},src="교관",srcEn="Trainer"}
+T[4252]={reag={{2319,12},{3390,1},{4340,1},{2321,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[4253]={reag={{2319,4},{4233,2},{3389,2},{3182,2},{2321,2}},src="교관",srcEn="Trainer"}
+T[4254]={reag={{4234,6},{5637,2},{2321,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[4255]={reag={{4234,9},{2605,2},{2321,4}},src="도안 · 웨나 실크비어드 (저습지 25.6, 25.8) / 자동 판매기 1000 (잊혀진 땅 60.2, 38.2) 판매\n도안 · 조지 칸다테 (힐스브래드 구릉지 92, 38.2) / 자동 판매기 1000 (잊혀진 땅 60.2, 38.2) 판매",srcEn="Pattern · sold by Wenna Silkbeard (Wetlands 25.6, 25.8) / Vendor-Tron 1000 (Desolace 60.2, 38.2)\nPattern · sold by George Candarte (Hillsbrad Foothills 92, 38.2) / Vendor-Tron 1000 (Desolace 60.2, 38.2)"}
+T[4256]={reag={{4236,2},{4234,12},{3824,1},{2321,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[4257]={reag={{4236,1},{4234,5},{2321,1},{2605,1},{7071,1}},src="교관",srcEn="Trainer"}
+T[4258]={reag={{4236,2},{4234,4},{2321,1},{7071,1}},src="도안 · 붉은십자군 수도원 · 아라시 고원 · 황야의 땅 … 드랍",srcEn="Pattern · drops in Scarlet Monastery · Arathi Highlands · Badlands …"}
+T[4259]={reag={{4236,2},{4234,6},{2605,1},{2321,1}},src="교관",srcEn="Trainer"}
+T[4260]={reag={{4234,6},{4236,2},{4291,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[4262]={reag={{4236,4},{5500,2},{1529,2},{3864,1},{2321,1}},src="도안 · 릭키즈 (가시덤불 골짜기 28.5, 76) 판매",srcEn="Pattern · sold by Rikqiz (Stranglethorn Vale 28.5, 76)"}
+T[4264]={reag={{4234,6},{4236,2},{4096,2},{5633,1},{4291,1},{7071,1}},src="도안 · 황야의 땅 · 붉은십자군 수도원 · 가시덩굴 구릉 … 드랍",srcEn="Pattern · drops in Badlands · Scarlet Monastery · Razorfen Downs …"}
+T[4265]={reag={{4234,5},{2321,1}},src="교관",srcEn="Trainer"}
+T[4304]={reag={{4234,6}},src="교관",srcEn="Trainer"}
+T[4305]={reag={{4306,4}},src="교관",srcEn="Trainer"}
+T[4307]={reag={{2996,2},{2320,1}},src="교관",srcEn="Trainer"}
+T[4308]={reag={{2996,3},{2320,2},{2605,1}},src="교관",srcEn="Trainer"}
+T[4309]={reag={{2996,4},{2321,2}},src="교관",srcEn="Trainer"}
+T[4310]={reag={{2997,3},{2321,1}},src="교관",srcEn="Trainer"}
+T[4311]={reag={{2997,3},{2321,2},{5498,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[4312]={reag={{2996,5},{2318,2},{2321,1}},src="교관",srcEn="Trainer"}
+T[4313]={reag={{2997,4},{2318,2},{2321,1},{2604,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[4314]={reag={{2997,3},{2321,2}},src="교관",srcEn="Trainer"}
+T[4315]={reag={{2997,6},{2319,2},{2321,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[4316]={reag={{2997,5},{2321,4}},src="교관",srcEn="Trainer"}
+T[4317]={reag={{2997,6},{5500,1},{2321,3}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[4318]={reag={{2997,4},{2321,3},{3383,1}},src="교관",srcEn="Trainer"}
+T[4319]={reag={{4305,3},{4234,2},{6260,2},{2321,2}},src="도안 · 웨나 실크비어드 (저습지 25.6, 25.8) 판매\n도안 · 키리나 (잊혀진 땅 51, 53.6) 판매",srcEn="Pattern · sold by Wenna Silkbeard (Wetlands 25.6, 25.8)\nPattern · sold by Kireena (Desolace 51, 53.6)"}
+T[4320]={reag={{4305,2},{2319,4},{3182,4},{5500,1}},src="교관",srcEn="Trainer"}
+T[4321]={reag={{4305,3},{3182,1},{2321,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[4322]={reag={{4305,3},{2321,2},{4337,2}},src="도안 · 시즈크 굿스티치 (가시덤불 골짜기 28.7, 76.9) / 슈퍼 판매기 680 (잊혀진 땅 40.6, 79.2) 판매",srcEn="Pattern · sold by Xizk Goodstitch (Stranglethorn Vale 28.7, 76.9) / Super-Seller 680 (Desolace 40.6, 79.2)"}
+T[4323]={reag={{4305,4},{4291,1},{3824,1}},src="도안 · 붉은십자군 수도원 · 가시덤불 골짜기 · 가시덩굴 구릉 … 드랍",srcEn="Pattern · drops in Scarlet Monastery · Stranglethorn Vale · Razorfen Downs …"}
+T[4324]={reag={{4305,5},{6260,4}},src="교관",srcEn="Trainer"}
+T[4325]={reag={{4305,4},{4291,1},{4337,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[4326]={reag={{4305,4},{3827,1},{4291,1}},src="교관",srcEn="Trainer"}
+T[4327]={reag={{4339,3},{4291,2},{3829,1},{4337,2}},src="도안 · 미카 얀스 (힐스브래드 구릉지 48.9, 55) 판매\n도안 · 그호카 (먼지진흙 습지대 35.1, 30.8) 판매",srcEn="Pattern · sold by Micha Yance (Hillsbrad Foothills 48.9, 55)\nPattern · sold by Ghok'kah (Dustwallow Marsh 35.1, 30.8)"}
+T[4328]={reag={{4305,4},{4337,2},{7071,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[4329]={reag={{4339,4},{4234,4},{3864,1},{7071,1},{4291,1}},src="도안 · 붉은십자군 수도원 · 아라시 고원 · 줄파락 … 드랍",srcEn="Pattern · drops in Scarlet Monastery · Arathi Highlands · Zul'Farrak …"}
+T[4330]={reag={{2997,3},{2604,2},{2321,1}},src="교관",srcEn="Trainer"}
+T[4331]={reag={{2997,4},{5500,1},{2321,4},{2324,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[4332]={reag={{4305,1},{4341,1},{2321,1}},src="도안 · 다니엘 집스티치 (그늘숲 75.9, 45.6) 판매",srcEn="Pattern · sold by Danielle Zipstitch (Duskwood 75.9, 45.6)"}
+T[4333]={reag={{4305,2},{4340,2},{2321,1}},src="도안 · 셰리 집스티치 (그늘숲 75.7, 45.6) / 슈퍼 판매기 680 (잊혀진 땅 40.6, 79.2) 판매\n도안 · 말렌 스웨인 (힐스브래드 구릉지 61.9, 21) / 슈퍼 판매기 680 (잊혀진 땅 40.6, 79.2) 판매",srcEn="Pattern · sold by Sheri Zipstitch (Duskwood 75.7, 45.6) / Super-Seller 680 (Desolace 40.6, 79.2)\nPattern · sold by Mallen Swain (Hillsbrad Foothills 61.9, 21) / Super-Seller 680 (Desolace 40.6, 79.2)"}
+T[4334]={reag={{4305,3},{2324,2},{2321,1}},src="교관",srcEn="Trainer"}
+T[4335]={reag={{4305,4},{4342,1},{4291,1}},src="도안 · 붉은십자군 수도원 · 먼지진흙 습지대 · 울다만 … 드랍",srcEn="Pattern · drops in Scarlet Monastery · Dustwallow Marsh · Uldaman …"}
+T[4336]={reag={{4305,5},{2325,1},{4291,1}},src="도안 · 나르크 (가시덤불 골짜기 28.1, 74.4) 판매",srcEn="Pattern · sold by Narkk (Stranglethorn Vale 28.1, 74.4)"}
+T[4339]={reag={{4338,5}},src="교관",srcEn="Trainer"}
+T[4343]={reag={{2996,2},{2320,1}},src="교관",srcEn="Trainer"}
+T[4344]={reag={{2996,1},{2320,1}},src="기본 제조법",srcEn="Known from the start"}
+T[4357]={reag={{2835,1}},src="기본 제조법",srcEn="Known from the start"}
+T[4358]={reag={{4357,1},{2589,1}},src="기본 제조법",srcEn="Known from the start"}
+T[4359]={reag={{2840,1}},src="교관",srcEn="Trainer"}
+T[4360]={reag={{2840,1},{4359,1},{4357,2},{2589,1}},src="교관",srcEn="Trainer"}
+T[4361]={reag={{2840,2},{2880,1}},src="교관",srcEn="Trainer"}
+T[4362]={reag={{4361,1},{4359,1},{4399,1}},src="교관",srcEn="Trainer"}
+T[4363]={reag={{4359,2},{2840,1},{2589,2}},src="교관",srcEn="Trainer"}
+T[4364]={reag={{2836,1}},src="교관",srcEn="Trainer"}
+T[4365]={reag={{4364,3},{2589,1}},src="교관",srcEn="Trainer"}
+T[4366]={reag={{4363,1},{4359,2},{2841,1},{2592,1}},src="교관",srcEn="Trainer"}
+T[4367]={reag={{4364,2},{4363,1},{2318,1},{159,1}},src="설계도 · 월드 드랍",srcEn="Schematic · world drop"}
+T[4368]={reag={{2318,6},{818,2}},src="교관",srcEn="Trainer"}
+T[4369]={reag={{4361,2},{4359,4},{4399,1},{2319,2}},src="교관",srcEn="Trainer"}
+T[4370]={reag={{2840,3},{4364,4},{4404,1}},src="교관",srcEn="Trainer"}
+T[4371]={reag={{2841,2},{2880,1}},src="교관",srcEn="Trainer"}
+T[4372]={reag={{4371,2},{4359,2},{4400,1},{1206,3}},src="설계도 · 프래드 스위프트기어 (저습지 26.4, 25.8) / 진키 트위즐픽시트 (버섯구름 봉우리 77.7, 77.9) 판매\n설계도 · 진키 트위즐픽시트 (버섯구름 봉우리 77.7, 77.9) 판매",srcEn="Schematic · sold by Fradd Swiftgear (Wetlands 26.4, 25.8) / Jinky Twizzlefixxit (Thousand Needles 77.7, 77.9)\nSchematic · sold by Jinky Twizzlefixxit (Thousand Needles 77.7, 77.9)"}
+T[4373]={reag={{2319,4},{1210,2}},src="설계도 · 월드 드랍",srcEn="Schematic · world drop"}
+T[4374]={reag={{4364,4},{2841,2},{4404,1},{2592,1}},src="교관",srcEn="Trainer"}
+T[4375]={reag={{2841,2},{2592,1}},src="교관",srcEn="Trainer"}
+T[4376]={reag={{4375,1},{4402,1}},src="설계도 · 놈리건 드랍",srcEn="Schematic · drops in Gnomeregan"}
+T[4377]={reag={{2838,1}},src="교관",srcEn="Trainer"}
+T[4378]={reag={{4377,2},{2592,1}},src="교관",srcEn="Trainer"}
+T[4379]={reag={{4371,2},{4375,2},{4400,1},{2842,3}},src="교관",srcEn="Trainer"}
+T[4380]={reag={{4377,2},{2841,3},{4404,1}},src="교관",srcEn="Trainer"}
+T[4381]={reag={{4371,1},{4375,2},{2319,2},{1206,1}},src="설계도 · 프래드 스위프트기어 (저습지 26.4, 25.8) / 남도 비즈피즐 (던 모로 21.9, 31.9) 판매\n설계도 · 저습지 드랍",srcEn="Schematic · sold by Fradd Swiftgear (Wetlands 26.4, 25.8) / Namdo Bizzfizzle (Dun Morogh 21.9, 31.9)\nSchematic · drops in Wetlands"}
+T[4382]={reag={{2841,2},{2319,1},{2592,1}},src="교관",srcEn="Trainer"}
+T[4383]={reag={{4371,3},{4375,3},{4400,1},{1705,2}},src="설계도 · 월드 드랍",srcEn="Schematic · world drop"}
+T[4384]={reag={{4382,1},{4375,1},{4377,2},{2592,2}},src="교관",srcEn="Trainer"}
+T[4385]={reag={{2319,4},{1206,2},{4368,1}},src="교관",srcEn="Trainer"}
+T[4386]={reag={{4375,1},{3829,1}},src="설계도 · 리즈 루즈볼트 (알터랙 산맥 47.3, 35.2) / 슈퍼 판매기 680 (잊혀진 땅 40.6, 79.2) 판매",srcEn="Schematic · sold by Rizz Loosebolt (Alterac Mountains 47.3, 35.2) / Super-Seller 680 (Desolace 40.6, 79.2)"}
+T[4387]={reag={{3575,2}},src="교관",srcEn="Trainer"}
+T[4388]={reag={{4375,3},{4306,2},{1529,1},{4371,1}},src="설계도 · 놈리건 드랍",srcEn="Schematic · drops in Gnomeregan"}
+T[4389]={reag={{3575,1},{10558,1}},src="교관",srcEn="Trainer"}
+T[4390]={reag={{3575,1},{4377,1},{4306,1}},src="교관",srcEn="Trainer"}
+T[4391]={reag={{4387,2},{4382,1},{4389,2},{4234,4}},src="교관",srcEn="Trainer"}
+T[4392]={reag={{4387,1},{4382,1},{4389,1},{4234,4}},src="교관",srcEn="Trainer"}
+T[4393]={reag={{4234,6},{3864,2}},src="설계도 · 놈리건 · 붉은십자군 수도원 · 가시덩굴 구릉 … 드랍",srcEn="Schematic · drops in Gnomeregan · Scarlet Monastery · Razorfen Downs …"}
+T[4394]={reag={{3575,3},{4377,3},{4404,1}},src="교관",srcEn="Trainer"}
+T[4395]={reag={{4377,3},{3575,2},{4389,1}},src="설계도 · 월드 드랍",srcEn="Schematic · world drop"}
+T[4396]={reag={{4382,1},{4387,4},{4389,4},{3864,2},{7191,1}},src="설계도 · 그나즈 블런더플레임 (가시덤불 골짜기 51, 35.2) 판매",srcEn="Schematic · sold by Gnaz Blunderflame (Stranglethorn Vale 51, 35.2)"}
+T[4397]={reag={{4389,4},{1529,2},{1705,2},{3864,2},{7191,1}},src="설계도 · 잰 쉬브스프로켓 (알터랙 산맥 86, 80) 판매",srcEn="Schematic · sold by Zan Shivsproket (Alterac Mountains 86, 80)"}
+T[4398]={reag={{10505,2},{4234,2},{159,1}},src="설계도 · 월드 드랍",srcEn="Schematic · world drop"}
+T[4401]={reag={{4363,1},{4359,1},{2840,1},{774,2}},src="설계도 · 월드 드랍",srcEn="Schematic · world drop"}
+T[4403]={reag={{4371,4},{4387,1},{4377,4},{2319,4}},src="설계도 · 월드 드랍",srcEn="Schematic · world drop"}
+T[4404]={reag={{2842,1}},src="교관",srcEn="Trainer"}
+T[4405]={reag={{4361,1},{774,1},{4359,1}},src="교관",srcEn="Trainer"}
+T[4406]={reag={{4371,1},{1206,1}},src="교관",srcEn="Trainer"}
+T[4407]={reag={{4371,1},{1529,1},{3864,1}},src="설계도 · 마즈크 스나이프샷 (가시덤불 골짜기 28.5, 75.1) / 슈퍼 판매기 680 (잊혀진 땅 40.6, 79.2) 판매",srcEn="Schematic · sold by Mazk Snipeshot (Stranglethorn Vale 28.5, 75.1) / Super-Seller 680 (Desolace 40.6, 79.2)"}
+T[4455]={reag={{4461,6},{4234,4},{2321,2}},src="도안 · 저습지 드랍\n도안 · 텅크 (아라시 고원 74.8, 34.6) 판매",srcEn="Pattern · drops in Wetlands\nPattern · sold by Tunkk (Arathi Highlands 74.8, 34.6)"}
+T[4456]={reag={{4461,4},{4234,4},{2321,2}},src="도안 · 안드로드 패드랜 (아라시 고원 45.1, 46.8) 판매\n도안 · 힐스브래드 구릉지 드랍",srcEn="Pattern · sold by Androd Fadran (Arathi Highlands 45.1, 46.8)\nPattern · drops in Hillsbrad Foothills"}
+T[4457]={reag={{3404,1},{2692,1}},src="교관",srcEn="Trainer"}
+T[4592]={reag={{6289,1}},src="조리법 · 타린 바우던 (엘윈 숲 41.8, 67.2) / 카라 딥워터 (모단 호수 40.3, 39.3) 판매\n조리법 · 나알 미스트러너 (썬더 블러프 51, 52.5) / 리즈베스 크롬웰 (언더시티 81, 30.8) 판매",srcEn="Recipe · sold by Tharynn Bouden (Elwynn Forest 41.8, 67.2) / Khara Deepwater (Loch Modan 40.3, 39.3)\nRecipe · sold by Naal Mistrunner (Thunder Bluff 51, 52.5) / Lizbeth Cromwell (Undercity 81, 30.8)"}
+T[4593]={reag={{6308,1}},src="조리법 · 린디아 라본느 (힐스브래드 구릉지 50.6, 60.9) / 킬륵스 (불모의 땅 62.8, 38.2) 판매\n조리법 · 데락 나이트폴 (힐스브래드 구릉지 63.1, 19.4) / 나알 미스트러너 (썬더 블러프 51, 52.5) 판매",srcEn="Recipe · sold by Lindea Rabonne (Hillsbrad Foothills 50.6, 60.9) / Kilxx (The Barrens 62.8, 38.2)\nRecipe · sold by Derak Nightfall (Hillsbrad Foothills 63.1, 19.4) / Naal Mistrunner (Thunder Bluff 51, 52.5)"}
+T[4594]={reag={{6362,1}},src="조리법 · 린디아 라본느 (힐스브래드 구릉지 50.6, 60.9) / 켈시 얀스 (가시덤불 골짜기 28.2, 74.3) 판매\n조리법 · 켈시 얀스 (가시덤불 골짜기 28.2, 74.3) / 샨키스 (오그리마 70, 29.8) 판매",srcEn="Recipe · sold by Lindea Rabonne (Hillsbrad Foothills 50.6, 60.9) / Kelsey Yance (Stranglethorn Vale 28.2, 74.3)\nRecipe · sold by Kelsey Yance (Stranglethorn Vale 28.2, 74.3) / Shankys (Orgrimmar 70, 29.8)"}
+T[4596]={reag={{3371,1},{2447,1},{730,1}},src="조제법 · 퀘스트 「생애 첫 진짜 물약」\n조제법 · 퀘스트 「야생의 눈」",srcEn="Recipe · quest “My First Real Potion”\nRecipe · quest “Wild Eyes”"}
+T[4623]={reag={{3858,1},{3821,1},{3372,1}},src="조제법 · 퀘스트 「액체 돌」",srcEn="Recipe · quest “Liquid Stone”"}
+T[4852]={reag={{4611,1},{4377,1},{4306,1}},src="설계도 · 퀘스트 「섬광탄 제조법」",srcEn="Schematic · quest “Flash Bomb Recipe”"}
+T[5081]={reag={{5082,3},{2318,4},{2320,1}},src="도안 · 퀘스트 「코도 가죽 자루」",srcEn="Pattern · quest “Kodo Hide Bag”"}
+T[5095]={reag={{6361,1}},src="조리법 · 스튜어트 플레밍 (저습지 8, 58.3) / 킬륵스 (불모의 땅 62.8, 38.2) 판매\n조리법 · 샨키스 (오그리마 70, 29.8) / 킬륵스 (불모의 땅 62.8, 38.2) 판매",srcEn="Recipe · sold by Stuart Fleming (Wetlands 8, 58.3) / Kilxx (The Barrens 62.8, 38.2)\nRecipe · sold by Shankys (Orgrimmar 70, 29.8) / Kilxx (The Barrens 62.8, 38.2)"}
+T[5472]={reag={{5465,1}},src="조리법 · 퀘스트 「칼도레이 조리법」",srcEn="Recipe · quest “Recipe of the Kaldorei”"}
+T[5473]={reag={{5466,1}},src="조리법 · 그림탁 (듀로타 51.1, 42.6) / Naluk (강물터 57.8, 45.8) 판매",srcEn="Recipe · sold by Grimtak (Durotar 51.1, 42.6) / Naluk (Riverglades 57.8, 45.8)"}
+T[5474]={reag={{5467,1},{2678,1}},src="조리법 · 우나 다크메인 (멀고어 45.6, 61.7) 판매",srcEn="Recipe · sold by Wunna Darkmane (Mulgore 45.6, 61.7)"}
+T[5476]={reag={{5468,1},{2678,1}},src="조리법 · 레어드 (어둠의 해안 36.8, 44.3) 판매",srcEn="Recipe · sold by Laird (Darkshore 36.8, 44.3)"}
+T[5477]={reag={{5469,1},{4536,1}},src="조리법 · 퀘스트 「간단한 타조 요리」\n조리법 · 타리카 (불모의 땅 51.7, 30) 판매",srcEn="Recipe · quest “Easy Strider Living”\nRecipe · sold by Tari'qa (The Barrens 51.7, 30)"}
+T[5478]={reag={{5051,1}},src="조리법 · 퀘스트 「들쥐 고기 스튜」",srcEn="Recipe · quest “Dig Rat Stew”"}
+T[5479]={reag={{5470,1},{2692,1}},src="조리법 · 타리카 (불모의 땅 51.7, 30) 판매",srcEn="Recipe · sold by Tari'qa (The Barrens 51.7, 30)"}
+T[5480]={reag={{5471,1},{2678,4}},src="조리법 · 울샨 (잿빛 골짜기 50, 66.6) / 자동 판매기 1000 (잊혀진 땅 60.2, 38.2) 판매\n조리법 · 자동 판매기 1000 (잊혀진 땅 60.2, 38.2) 판매",srcEn="Recipe · sold by Ulthaan (Ashenvale 50, 66.6) / Vendor-Tron 1000 (Desolace 60.2, 38.2)\nRecipe · sold by Vendor-Tron 1000 (Desolace 60.2, 38.2)"}
+T[5507]={reag={{4371,2},{4375,2},{4363,1},{1206,1}},src="교관",srcEn="Trainer"}
+T[5525]={reag={{5503,1},{159,1}},src="교관",srcEn="Trainer"}
+T[5526]={reag={{5503,1},{1179,1},{2678,1}},src="조리법 · 크리곤 탈손 (서부 몰락지대 36.2, 90.2) / 헬단 게일송 (어둠의 해안 37, 56.4) 판매",srcEn="Recipe · sold by Kriggon Talsone (Westfall 36.2, 90.2) / Heldan Galesong (Darkshore 37, 56.4)"}
+T[5527]={reag={{5504,1},{2692,1}},src="교관",srcEn="Trainer"}
+T[5540]={reag={{2841,6},{3466,1},{5498,2},{3478,2}},src="교관",srcEn="Trainer"}
+T[5541]={reag={{2841,10},{3466,1},{5500,1},{3478,2},{2319,2}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[5542]={reag={{2997,3},{2321,2},{5498,1}},src="교관",srcEn="Trainer"}
+T[5631]={reag={{5635,1},{2450,1},{3371,1}},src="조제법 · 데피아즈단 악덕업자 (서부 몰락지대 43.5, 66.8) / 샨다르 굿비어드 (모단 호수 82.5, 63.4) 판매\n조제법 · 데피아즈단 악덕업자 (서부 몰락지대 43.5, 66.8) / 하그루스 (오그리마 46, 45.7) 판매",srcEn="Recipe · sold by Defias Profiteer (Westfall 43.5, 66.8) / Xandar Goodbeard (Loch Modan 82.5, 63.4)\nRecipe · sold by Defias Profiteer (Westfall 43.5, 66.8) / Hagrus (Orgrimmar 46, 45.7)"}
+T[5633]={reag={{5637,1},{3356,1},{3372,1}},src="조제법 · 울시르 (다르나서스 55.8, 24.5) / 자동 판매기 1000 (잊혀진 땅 60.2, 38.2) 판매\n조제법 · 하그루스 (오그리마 46, 45.7) / 자동 판매기 1000 (잊혀진 땅 60.2, 38.2) 판매",srcEn="Recipe · sold by Ulthir (Darnassus 55.8, 24.5) / Vendor-Tron 1000 (Desolace 60.2, 38.2)\nRecipe · sold by Hagrus (Orgrimmar 46, 45.7) / Vendor-Tron 1000 (Desolace 60.2, 38.2)"}
+T[5634]={reag={{6370,2},{3820,1},{3372,1}},src="조제법 · 울시르 (다르나서스 55.8, 24.5) / 술리 베리피즈 (아이언포지 66.2, 54.5) 판매\n조제법 · 코르겔드 (오그리마 56.1, 34.1) / 자동 판매기 1000 (잊혀진 땅 60.2, 38.2) 판매",srcEn="Recipe · sold by Ulthir (Darnassus 55.8, 24.5) / Soolie Berryfizz (Ironforge 66.2, 54.5)\nRecipe · sold by Kor'geld (Orgrimmar 56.1, 34.1) / Vendor-Tron 1000 (Desolace 60.2, 38.2)"}
+T[5739]={reag={{4234,14},{2321,2},{7071,1}},src="교관",srcEn="Trainer"}
+T[5762]={reag={{2996,4},{2321,1},{2604,1}},src="도안 · 지나 맥그레거 (서부 몰락지대 57.6, 54.1) / 발다론 (어둠의 해안 38.2, 40.6) 판매\n도안 · 마후 (썬더 블러프 43.8, 45.1) / 앤드류 힐버트 (은빛소나무 숲 43.2, 40.7) 판매",srcEn="Pattern · sold by Gina MacGregor (Westfall 57.6, 54.1) / Valdaron (Darkshore 38.2, 40.6)\nPattern · sold by Mahu (Thunder Bluff 43.8, 45.1) / Andrew Hilbert (Silverpine Forest 43.2, 40.7)"}
+T[5763]={reag={{2997,5},{2604,1},{2321,1}},src="도안 · 에이미 데이븐포트 (붉은마루 산맥 24, 47.3) / 제나빙크 파워심 (저습지 8.1, 55.8) 판매\n도안 · 마후 (썬더 블러프 43.8, 45.1) / 보르야 (오그리마 63.1, 51.4) 판매",srcEn="Pattern · sold by Amy Davenport (Redridge Mountains 24, 47.3) / Jennabink Powerseam (Wetlands 8.1, 55.8)\nPattern · sold by Mahu (Thunder Bluff 43.8, 45.1) / Borya (Orgrimmar 63.1, 51.4)"}
+T[5764]={reag={{4305,5},{4234,3},{2321,3},{2605,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[5765]={reag={{4305,6},{2325,1},{2321,4}},src="도안 · 알터랙 산맥 · 먼지진흙 습지대 · 힐스브래드 구릉지 드랍",srcEn="Pattern · drops in Alterac Mountains · Dustwallow Marsh · Hillsbrad Foothills"}
+T[5766]={reag={{4305,2},{2321,2},{3182,2}},src="교관",srcEn="Trainer"}
+T[5770]={reag={{4305,4},{2321,2},{3182,2}},src="도안 · 그늘숲 · 어둠의 해안 드랍",srcEn="Pattern · drops in Duskwood · Darkshore"}
+T[5780]={reag={{5784,8},{2318,6},{2321,1}},src="도안 · 지나 맥그레거 (서부 몰락지대 57.6, 54.1) / 마브라린 (어둠의 해안 37, 41.2) 판매\n도안 · 앤드류 힐버트 (은빛소나무 숲 43.2, 40.7) 판매",srcEn="Pattern · sold by Gina MacGregor (Westfall 57.6, 54.1) / Mavralyn (Darkshore 37, 41.2)\nPattern · sold by Andrew Hilbert (Silverpine Forest 43.2, 40.7)"}
+T[5781]={reag={{5784,12},{4231,1},{2318,8},{2321,1}},src="도안 · 지나 맥그레거 (서부 몰락지대 57.6, 54.1) / 마브라린 (어둠의 해안 37, 41.2) 판매\n도안 · 앤드류 힐버트 (은빛소나무 숲 43.2, 40.7) 판매",srcEn="Pattern · sold by Gina MacGregor (Westfall 57.6, 54.1) / Mavralyn (Darkshore 37, 41.2)\nPattern · sold by Andrew Hilbert (Silverpine Forest 43.2, 40.7)"}
+T[5782]={reag={{5785,12},{4236,1},{4234,10},{2321,3}},src="도안 · 미카 얀스 (힐스브래드 구릉지 48.9, 55) / 블릭스레즈 굿스티치 (가시덤불 골짜기 28.2, 77.5) 판매\n도안 · 크리스토프 제프코트 (힐스브래드 구릉지 62.3, 19) / 블릭스레즈 굿스티치 (가시덤불 골짜기 28.2, 77.5) 판매",srcEn="Pattern · sold by Micha Yance (Hillsbrad Foothills 48.9, 55) / Blixrez Goodstitch (Stranglethorn Vale 28.2, 77.5)\nPattern · sold by Christoph Jeffcoat (Hillsbrad Foothills 62.3, 19) / Blixrez Goodstitch (Stranglethorn Vale 28.2, 77.5)"}
+T[5783]={reag={{5785,16},{4236,1},{4234,14},{4291,1}},src="도안 · 블릭스레즈 굿스티치 (가시덤불 골짜기 28.2, 77.5) / 헬레니아 올든 (먼지진흙 습지대 66.4, 51.5) 판매\n도안 · 블릭스레즈 굿스티치 (가시덤불 골짜기 28.2, 77.5) 판매",srcEn="Pattern · sold by Blixrez Goodstitch (Stranglethorn Vale 28.2, 77.5) / Helenia Olden (Dustwallow Marsh 66.4, 51.5)\nPattern · sold by Blixrez Goodstitch (Stranglethorn Vale 28.2, 77.5)"}
+T[5957]={reag={{2318,3},{2320,1}},src="기본 제조법",srcEn="Known from the start"}
+T[5958]={reag={{2319,8},{2997,1},{2321,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[5961]={reag={{2319,12},{4340,1},{2321,1}},src="교관",srcEn="Trainer"}
+T[5962]={reag={{4234,12},{4305,2},{2321,2}},src="교관",srcEn="Trainer"}
+T[5963]={reag={{4234,10},{2321,2},{1206,1}},src="도안 · 하몬 카른 (아라시 고원 46.5, 47.4) / 라드란 (잿빛 골짜기 34.8, 49.8) 판매\n도안 · 키나 (아라시 고원 74.1, 32.7) / 잔디아 (버섯구름 봉우리 46.2, 51.5) 판매",srcEn="Pattern · sold by Hammon Karwn (Arathi Highlands 46.5, 47.4) / Lardan (Ashenvale 34.8, 49.8)\nPattern · sold by Keena (Arathi Highlands 74.1, 32.7) / Jandia (Thousand Needles 46.2, 51.5)"}
+T[5964]={reag={{4234,8},{4236,1},{2321,2}},src="교관",srcEn="Trainer"}
+T[5965]={reag={{4234,14},{4305,2},{4291,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[5966]={reag={{4234,4},{4236,1},{4291,1}},src="교관",srcEn="Trainer"}
+T[5996]={reag={{3820,1},{6370,2},{3371,1}},src="교관",srcEn="Trainer"}
+T[5997]={reag={{765,1},{2447,1},{3371,1}},src="기본 제조법",srcEn="Known from the start"}
+T[6037]={reag={{3860,1}},src="조제법 · 연금술사 페슬저그 (타나리스 50.9, 27) 판매",srcEn="Recipe · sold by Alchemist Pestlezugg (Tanaris 50.9, 27)"}
+T[6038]={reag={{4655,1},{2692,1}},src="조리법 · 켈시 얀스 (가시덤불 골짜기 28.2, 74.3) 판매",srcEn="Recipe · sold by Kelsey Yance (Stranglethorn Vale 28.2, 74.3)"}
+T[6040]={reag={{3859,5},{3486,2}},src="교관",srcEn="Trainer"}
+T[6041]={reag={{3859,8},{3486,2},{4234,4}},src="도면 · 황야의 땅 · 붉은십자군 수도원 · 먼지진흙 습지대 … 드랍",srcEn="Plans · drops in Badlands · Scarlet Monastery · Dustwallow Marsh …"}
+T[6042]={reag={{3575,6},{3478,4}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[6043]={reag={{3575,4},{3478,2},{1705,1}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[6048]={reag={{3369,1},{3356,1},{3372,1}},src="조제법 · 하클란 문그로브 (잿빛 골짜기 50.8, 67) 판매\n조제법 · 크리스토프 제프코트 (힐스브래드 구릉지 62.3, 19) 판매",srcEn="Recipe · sold by Harklan Moongrove (Ashenvale 50.8, 67)\nRecipe · sold by Christoph Jeffcoat (Hillsbrad Foothills 62.3, 19)"}
+T[6049]={reag={{4402,1},{6371,1},{3372,1}},src="조제법 · 난다르 브랜슨 (힐스브래드 구릉지 50.9, 57.1) 판매\n조제법 · 지다 (돌발톱 산맥 47.6, 61.6) 판매",srcEn="Recipe · sold by Nandar Branson (Hillsbrad Foothills 50.9, 57.1)\nRecipe · sold by Jeeda (Stonetalon Mountains 47.6, 61.6)"}
+T[6050]={reag={{3819,1},{3821,1},{3372,1}},src="조제법 · 드로브나르 스트롱브루 (아라시 고원 46.3, 47) / 글릭스 브루라이트 (가시덤불 골짜기 28.1, 78.1) 판매\n조제법 · 글릭스 브루라이트 (가시덤불 골짜기 28.1, 78.1) 판매",srcEn="Recipe · sold by Drovnar Strongbrew (Arathi Highlands 46.3, 47) / Glyx Brewright (Stranglethorn Vale 28.1, 78.1)\nRecipe · sold by Glyx Brewright (Stranglethorn Vale 28.1, 78.1)"}
+T[6051]={reag={{2453,1},{2452,1},{3371,1}},src="조제법 · 샨다르 굿비어드 (모단 호수 82.5, 63.4) / 크직스 (그늘숲 81.8, 19.8) 판매\n조제법 · 크직스 (그늘숲 81.8, 19.8) / 훌라마히 (불모의 땅 51.4, 30.2) 판매",srcEn="Recipe · sold by Xandar Goodbeard (Loch Modan 82.5, 63.4) / Kzixx (Duskwood 81.8, 19.8)\nRecipe · sold by Kzixx (Duskwood 81.8, 19.8) / Hula'mahi (The Barrens 51.4, 30.2)"}
+T[6052]={reag={{3357,1},{3820,1},{3372,1}},src="조제법 · 글릭스 브루라이트 (가시덤불 골짜기 28.1, 78.1) / 연금술사 페슬저그 (타나리스 50.9, 27) 판매",srcEn="Recipe · sold by Glyx Brewright (Stranglethorn Vale 28.1, 78.1) / Alchemist Pestlezugg (Tanaris 50.9, 27)"}
+T[6149]={reag={{3358,1},{3821,1},{3372,1}},src="교관",srcEn="Trainer"}
+T[6214]={reag={{2840,12},{2880,2},{2318,2}},src="교관",srcEn="Trainer"}
+T[6217]={reag={{2840,1}},src="기본 제조법",srcEn="Known from the start"}
+T[6218]={reag={{6217,1},{247786,1}},src="기본 제조법",srcEn="Known from the start"}
+T[6219]={reag={{2840,6}},src="교관",srcEn="Trainer"}
+T[6238]={reag={{2996,3},{2320,1}},src="교관",srcEn="Trainer"}
+T[6239]={reag={{2996,3},{2320,1},{2604,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[6240]={reag={{2996,3},{2320,1},{6260,1}},src="도안 · 타린 바우던 (엘윈 숲 41.8, 67.2) / 발다론 (어둠의 해안 38.2, 40.6) 판매\n도안 · 보르야 (오그리마 63.1, 51.4) / 레이크 (불모의 땅 52.2, 31.7) 판매",srcEn="Pattern · sold by Tharynn Bouden (Elwynn Forest 41.8, 67.2) / Valdaron (Darkshore 38.2, 40.6)\nPattern · sold by Borya (Orgrimmar 63.1, 51.4) / Wrahk (The Barrens 52.2, 31.7)"}
+T[6241]={reag={{2996,3},{2320,1},{2324,1}},src="교관",srcEn="Trainer"}
+T[6242]={reag={{2996,4},{2320,2},{6260,2}},src="도안 · 드레이크 린드그렌 (엘윈 숲 83.3, 66.7) / 래니크 (불모의 땅 61.9, 38.7) 판매\n도안 · 레이크 (불모의 땅 52.2, 31.7) / 래니크 (불모의 땅 61.9, 38.7) 판매",srcEn="Pattern · sold by Drake Lindgren (Elwynn Forest 83.3, 66.7) / Ranik (The Barrens 61.9, 38.7)\nPattern · sold by Wrahk (The Barrens 52.2, 31.7) / Ranik (The Barrens 61.9, 38.7)"}
+T[6243]={reag={{2997,3},{2321,2},{2605,1}},src="",srcEn=""}
+T[6263]={reag={{2997,4},{2321,2},{6260,2}},src="도안 · 지나 맥그레거 (서부 몰락지대 57.6, 54.1) / 알렉산드라 볼레로 (스톰윈드 53.1, 81.8) 판매\n도안 · 말렌 스웨인 (힐스브래드 구릉지 61.9, 21) / 보르야 (오그리마 63.1, 51.4) 판매",srcEn="Pattern · sold by Gina MacGregor (Westfall 57.6, 54.1) / Alexandra Bolero (Stormwind City 53.1, 81.8)\nPattern · sold by Mallen Swain (Hillsbrad Foothills 61.9, 21) / Borya (Orgrimmar 63.1, 51.4)"}
+T[6264]={reag={{2997,5},{2321,3},{2604,3}},src="도안 · 제나빙크 파워심 (저습지 8.1, 55.8) / 랜 플레임스피너 (모단 호수 35.9, 45.9) 판매\n도안 · 래니크 (불모의 땅 61.9, 38.7) / 밀리 그레고리안 (언더시티 70.6, 30.1) 판매",srcEn="Pattern · sold by Jennabink Powerseam (Wetlands 8.1, 55.8) / Rann Flamespinner (Loch Modan 35.9, 45.9)\nPattern · sold by Ranik (The Barrens 61.9, 38.7) / Millie Gregorian (Undercity 70.6, 30.1)"}
+T[6290]={reag={{6291,1}},src="조리법 · 타린 바우던 (엘윈 숲 41.8, 67.2) / 카라 딥워터 (모단 호수 40.3, 39.3) 판매\n조리법 · 세와 미스트러너 (썬더 블러프 55.8, 47) / 마틴 트램블레이 (티리스팔 숲 65.9, 59.6) 판매",srcEn="Recipe · sold by Tharynn Bouden (Elwynn Forest 41.8, 67.2) / Khara Deepwater (Loch Modan 40.3, 39.3)\nRecipe · sold by Sewa Mistrunner (Thunder Bluff 55.8, 47) / Martine Tramblay (Tirisfal Glades 65.9, 59.6)"}
+T[6316]={reag={{6317,1},{2678,1}},src="조리법 · 카라 딥워터 (모단 호수 40.3, 39.3) 판매",srcEn="Recipe · sold by Khara Deepwater (Loch Modan 40.3, 39.3)"}
+T[6338]={reag={{2842,1},{3470,2}},src="교관",srcEn="Trainer"}
+T[6339]={reag={{6338,1},{10940,3},{10938,4},{1210,1}},src="교관",srcEn="Trainer"}
+T[6350]={reag={{2841,6},{3470,6}},src="교관",srcEn="Trainer"}
+T[6370]={reag={{6358,2},{3371,1}},src="교관",srcEn="Trainer"}
+T[6371]={reag={{6359,2},{3371,1}},src="교관",srcEn="Trainer"}
+T[6372]={reag={{2452,1},{6370,1},{3371,1}},src="교관",srcEn="Trainer"}
+T[6373]={reag={{6371,2},{3356,1},{3372,1}},src="교관",srcEn="Trainer"}
+T[6384]={reag={{2997,4},{6260,2},{4340,1},{2321,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[6385]={reag={{2997,4},{2605,2},{4340,1},{2321,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[6450]={reag={{4306,1}},src="교관",srcEn="Trainer"}
+T[6451]={reag={{4306,2}},src="처방전 · 데네브 워커 (아라시 고원 27, 58.8) 판매\n처방전 · 발라이 로크웨인 (먼지진흙 습지대 36.5, 30.4) 판매",srcEn="Manual · sold by Deneb Walker (Arathi Highlands 27, 58.8)\nManual · sold by Balai Lok'Wein (Dustwallow Marsh 36.5, 30.4)"}
+T[6452]={reag={{1475,1}},src="교관",srcEn="Trainer"}
+T[6453]={reag={{1288,1}},src="처방전 · 월드 드랍",srcEn="Manual · world drop"}
+T[6466]={reag={{6470,8},{4231,1},{2321,1}},src="도안 · 칼단 펠문 (불모의 땅 45.9, 35.7) 판매",srcEn="Pattern · sold by Kalldan Felmoon (The Barrens 45.9, 35.7)"}
+T[6467]={reag={{6471,2},{6470,6},{2321,2}},src="도안 · 칼단 펠문 (불모의 땅 45.9, 35.7) 판매",srcEn="Pattern · sold by Kalldan Felmoon (The Barrens 45.9, 35.7)"}
+T[6468]={reag={{6471,10},{6470,10},{2321,2}},src="도안 · 퀘스트 「돌연변이 짐승 섬멸」",srcEn="Pattern · quest “Deviate Eradication”"}
+T[6533]={reag={{2841,2},{6530,1},{4364,1}},src="교관",srcEn="Trainer"}
+T[6657]={reag={{6522,1},{2678,1}},src="조리법 · 월드 드랍",srcEn="Recipe · world drop"}
+T[6662]={reag={{6522,1},{2449,1},{3371,1}},src="조제법 · 월드 드랍",srcEn="Recipe · world drop"}
+T[6709]={reag={{2318,6},{4231,1},{2320,4},{5498,1}},src="도안 · 퀘스트 「달빛 조끼」",srcEn="Pattern · quest “Moonglow Vest”"}
+T[6712]={reag={{2841,1},{4359,2},{2880,1}},src="교관",srcEn="Trainer"}
+T[6714]={reag={{4364,3},{2589,1},{260794,1}},src="설계도 · 월드 드랍",srcEn="Schematic · world drop"}
+T[6730]={reag={{2840,12},{774,2},{3470,2}},src="",srcEn=""}
+T[6731]={reag={{2840,16},{818,2},{3470,3}},src="도면 · 퀘스트 「붉은마루산맥 무기 조달」",srcEn="Plans · quest “Gearing Redridge”"}
+T[6733]={reag={{2841,8},{1210,3},{3478,4}},src="",srcEn=""}
+T[6786]={reag={{2996,2},{2320,1},{6260,1},{2324,1}},src="교관",srcEn="Trainer"}
+T[6787]={reag={{2997,3},{2324,4},{2321,1}},src="교관",srcEn="Trainer"}
+T[6795]={reag={{4305,3},{2324,2},{4291,1}},src="교관",srcEn="Trainer"}
+T[6796]={reag={{4305,3},{2604,2},{4291,1}},src="교관",srcEn="Trainer"}
+T[6887]={reag={{4603,1}},src="조리법 · 긱킥스 (타나리스 66.6, 22.1) 판매",srcEn="Recipe · sold by Gikkix (Tanaris 66.6, 22.1)"}
+T[6888]={reag={{6889,1},{2678,1}},src="기본 제조법",srcEn="Known from the start"}
+T[6890]={reag={{3173,1}},src="조리법 · 드락 러프컷 (모단 호수 35.6, 49.2) 판매\n조리법 · 앤드류 힐버트 (은빛소나무 숲 43.2, 40.7) 판매",srcEn="Recipe · sold by Drac Roughcut (Loch Modan 35.6, 49.2)\nRecipe · sold by Andrew Hilbert (Silverpine Forest 43.2, 40.7)"}
+T[7026]={reag={{2996,1},{2320,1}},src="교관",srcEn="Trainer"}
+T[7027]={reag={{4305,3},{2319,2},{6048,1},{2321,2}},src="",srcEn=""}
+T[7046]={reag={{4305,4},{6260,2},{2321,3}},src="교관",srcEn="Trainer"}
+T[7047]={reag={{4305,3},{4234,2},{6048,2},{2321,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[7048]={reag={{4305,2},{6260,2},{2321,1}},src="교관",srcEn="Trainer"}
+T[7049]={reag={{4305,3},{4234,2},{929,4},{2321,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[7050]={reag={{4305,3},{2321,2}},src="교관",srcEn="Trainer"}
+T[7051]={reag={{4305,3},{7067,1},{2321,2}},src="교관",srcEn="Trainer"}
+T[7052]={reag={{4305,4},{7070,1},{6260,2},{2321,2},{7071,1}},src="교관",srcEn="Trainer"}
+T[7053]={reag={{4305,3},{6260,2},{2321,2}},src="도안 · 브리에나 스타글로 (페랄라스 89, 46) / Norvin Alderman (알터랙 산맥 16, 65.5) 판매\n도안 · 준하 (아라시 고원 72.7, 36.5) 판매",srcEn="Pattern · sold by Brienna Starglow (Feralas 89, 46) / Norvin Alderman (Alterac Mountains 16, 65.5)\nPattern · sold by Jun'ha (Arathi Highlands 72.7, 36.5)"}
+T[7054]={reag={{4339,2},{7067,2},{7070,2},{7068,2},{7069,2},{4291,2}},src="교관",srcEn="Trainer"}
+T[7055]={reag={{4305,4},{7071,1},{2604,2},{4291,1}},src="교관",srcEn="Trainer"}
+T[7056]={reag={{4305,5},{2604,2},{6371,2},{4291,1}},src="도안 · 시즈크 굿스티치 (가시덤불 골짜기 28.7, 76.9) / 슈퍼 판매기 680 (잊혀진 땅 40.6, 79.2) 판매",srcEn="Pattern · sold by Xizk Goodstitch (Stranglethorn Vale 28.7, 76.9) / Super-Seller 680 (Desolace 40.6, 79.2)"}
+T[7057]={reag={{4305,5},{4291,2}},src="교관",srcEn="Trainer"}
+T[7058]={reag={{4305,4},{2604,2},{2321,2}},src="교관",srcEn="Trainer"}
+T[7059]={reag={{4305,5},{6371,2},{2604,2},{4291,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[7060]={reag={{4305,6},{7072,2},{6260,2},{4291,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[7061]={reag={{4305,5},{7067,4},{4234,4},{7071,1},{4291,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[7062]={reag={{4305,4},{2604,2},{4291,2}},src="교관",srcEn="Trainer"}
+T[7063]={reag={{4305,8},{7068,4},{3827,2},{2604,4},{4291,1}},src="도안 · 비즈클릭 (타나리스 51, 27.4) / 스티치 핀위즐 (강물터 77.2, 51.5) 판매",srcEn="Pattern · sold by Vizzklick (Tanaris 51, 27.4) / Stitch Pinwizzle (Riverglades 77.2, 51.5)"}
+T[7064]={reag={{4305,6},{7068,2},{6371,2},{4304,2},{2604,4},{4291,2}},src="교관",srcEn="Trainer"}
+T[7065]={reag={{4305,5},{2605,2},{4291,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[7068]={reag={{7077,1}},src="조제법 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Recipe · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[7071]={reag={{3575,1}},src="교관",srcEn="Trainer"}
+T[7076]={reag={{7078,1}},src="조제법 · 플러거 스파즈링 (검은바위 나락) 판매",srcEn="Recipe · sold by Plugger Spazzring (Blackrock Depths)"}
+T[7078]={reag={{7082,1}},src="조제법 · 은빛병참장교 하사나 (티리스팔 숲 83.3, 68.1) / 은빛병참장교 라이트스파크 (서부 역병지대 42.8, 83.7) 판매",srcEn="Recipe · sold by Argent Quartermaster Hasana (Tirisfal Glades 83.3, 68.1) / Argent Quartermaster Lightspark (Western Plaguelands 42.8, 83.7)"}
+T[7080]={reag={{7076,1}},src="조제법 · 메일로쉬 (악령의 숲 65.7, 2.8) 판매",srcEn="Recipe · sold by Meilosh (Felwood 65.7, 2.8)"}
+T[7082]={reag={{7080,1}},src="조제법 · 마그누스 프로스트웨이크 (서부 역병지대 68.1, 77.6) 판매",srcEn="Recipe · sold by Magnus Frostwake (Western Plaguelands 68.1, 77.6)"}
+T[7148]={reag={{3575,6},{4375,2},{814,2},{4306,2},{1210,2},{7191,1}},src="설계도 · 크직스 (그늘숲 81.8, 19.8) / 직실 (힐스브래드 구릉지 55.6, 34.8) 판매",srcEn="Schematic · sold by Kzixx (Duskwood 81.8, 19.8) / Zixil (Hillsbrad Foothills 55.6, 34.8)"}
+T[7166]={reag={{2840,6},{2880,1},{3470,1},{2318,1}},src="교관",srcEn="Trainer"}
+T[7189]={reag={{10026,1},{10559,2},{4234,4},{9061,2},{10560,1}},src="교관",srcEn="Trainer"}
+T[7276]={reag={{2318,2},{2320,1}},src="기본 제조법",srcEn="Known from the start"}
+T[7277]={reag={{2318,2},{2320,3}},src="기본 제조법",srcEn="Known from the start"}
+T[7278]={reag={{2318,4},{2320,2}},src="교관",srcEn="Trainer"}
+T[7279]={reag={{2318,3},{2320,4}},src="교관",srcEn="Trainer"}
+T[7280]={reag={{2318,5},{2320,5}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[7281]={reag={{2318,6},{2320,4}},src="교관",srcEn="Trainer"}
+T[7282]={reag={{2318,10},{4231,1},{2321,1}},src="교관",srcEn="Trainer"}
+T[7283]={reag={{7286,12},{2319,4},{2321,1}},src="도안 · 클라이드 랜덜 (붉은마루 산맥 83.9, 70.9) 판매\n도안 · 붉은마루 산맥 드랍",srcEn="Pattern · sold by Clyde Ranthal (Redridge Mountains 83.9, 70.9)\nPattern · drops in Redridge Mountains"}
+T[7284]={reag={{7287,6},{2319,4},{2321,1}},src="도안 · 웨나 실크비어드 (저습지 25.6, 25.8) 판매\n도안 · 저습지 드랍",srcEn="Pattern · sold by Wenna Silkbeard (Wetlands 25.6, 25.8)\nPattern · drops in Wetlands"}
+T[7285]={reag={{2457,1},{2319,6},{2321,1}},src="교관",srcEn="Trainer"}
+T[7348]={reag={{2319,8},{5116,4},{2321,2}},src="교관",srcEn="Trainer"}
+T[7349]={reag={{2319,8},{3356,4},{2321,2}},src="도안 · 하론 다크위브 (잿빛 골짜기 18.2, 60) 판매\n도안 · 잿빛 골짜기 드랍",srcEn="Pattern · sold by Harlown Darkweave (Ashenvale 18.2, 60)\nPattern · drops in Ashenvale"}
+T[7352]={reag={{2319,6},{7067,1},{2321,2}},src="도안 · 직실 (힐스브래드 구릉지 55.6, 34.8) 판매",srcEn="Pattern · sold by Zixil (Hillsbrad Foothills 55.6, 34.8)"}
+T[7358]={reag={{2319,10},{5373,2},{2321,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[7359]={reag={{2319,12},{7067,2},{2997,2},{2321,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[7371]={reag={{4234,8},{2321,2}},src="교관",srcEn="Trainer"}
+T[7372]={reag={{4234,8},{2321,2}},src="교관",srcEn="Trainer"}
+T[7373]={reag={{4234,10},{2325,1},{2321,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[7374]={reag={{4234,10},{3824,1},{2321,2}},src="교관",srcEn="Trainer"}
+T[7375]={reag={{7392,4},{4234,10},{2321,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[7377]={reag={{4234,6},{7067,2},{7070,2},{2321,2}},src="교관",srcEn="Trainer"}
+T[7378]={reag={{4234,16},{2325,1},{4291,2}},src="교관",srcEn="Trainer"}
+T[7386]={reag={{7392,6},{4234,8},{4291,2}},src="도안 · 새노리온 (다르나서스 63.7, 22.3) / 프랫 맥그루벤 (페랄라스 30.6, 42.7) 판매\n도안 · 조셉 무어 (언더시티 70.1, 58.4) / 장도르 스위프트스트라이더 (페랄라스 74.4, 42.9) 판매",srcEn="Pattern · sold by Saenorion (Darnassus 63.7, 22.3) / Pratt McGrubben (Feralas 30.6, 42.7)\nPattern · sold by Joseph Moore (Undercity 70.1, 58.4) / Jangdor Swiftstrider (Feralas 74.4, 42.9)"}
+T[7387]={reag={{4234,10},{4305,2},{2325,2},{7071,1}},src="교관",srcEn="Trainer"}
+T[7390]={reag={{4234,8},{7428,2},{3824,1},{4291,2}},src="도안 · 붉은십자군 수도원 · 가시덤불 골짜기 · 알터랙 산맥 … 드랍",srcEn="Pattern · drops in Scarlet Monastery · Stranglethorn Vale · Alterac Mountains …"}
+T[7391]={reag={{4234,10},{2459,2},{4337,2},{4291,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[7506]={reag={{2841,6},{4375,1},{814,2},{818,1},{774,1}},src="설계도 · 기어커터 코그스피너 (아이언포지 67.8, 42.5) / 진키 트위즐픽시트 (버섯구름 봉우리 77.7, 77.9) 판매\n설계도 · 진키 트위즐픽시트 (버섯구름 봉우리 77.7, 77.9) 판매",srcEn="Schematic · sold by Gearcutter Cogspinner (Ironforge 67.8, 42.5) / Jinky Twizzlefixxit (Thousand Needles 77.7, 77.9)\nSchematic · sold by Jinky Twizzlefixxit (Thousand Needles 77.7, 77.9)"}
+T[7676]={reag={{2452,1},{159,1}},src="조리법 · 스머지 썬더우드 (알터랙 산맥 86.1, 79.6) 판매",srcEn="Recipe · sold by Smudge Thunderwood (Alterac Mountains 86.1, 79.6)"}
+T[7913]={reag={{3575,8},{5635,4},{1210,2},{3486,2}},src="도면 · 퀘스트 「강철 어깨갑옷」",srcEn="Plans · quest “On Iron Pauldrons”"}
+T[7914]={reag={{3575,20},{3486,4}},src="도면 · 퀘스트 「야만전사의 갑옷」",srcEn="Plans · quest “Barbaric Battlements”"}
+T[7915]={reag={{3575,10},{5637,2},{5635,2}},src="도면 · 퀘스트 「광란의 뿔」",srcEn="Plans · quest “Horns of Frenzy”"}
+T[7916]={reag={{3575,12},{5637,4},{818,4},{3486,2}},src="도면 · 퀘스트 「발 밑의 적」",srcEn="Plans · quest “Trampled Under Foot”"}
+T[7917]={reag={{3575,14},{3486,3},{5637,2}},src="도면 · 퀘스트 「오모쉬의 기쁨」",srcEn="Plans · quest “Joys of Omosh”"}
+T[7918]={reag={{3860,8},{4234,6}},src="교관",srcEn="Trainer"}
+T[7919]={reag={{3860,6},{4338,4}},src="교관",srcEn="Trainer"}
+T[7920]={reag={{3860,12}},src="교관",srcEn="Trainer"}
+T[7921]={reag={{3860,10},{1705,2}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[7922]={reag={{3859,14},{7966,1}},src="교관",srcEn="Trainer"}
+T[7924]={reag={{3860,8},{3864,2}},src="도면 · 하르간 (동부 내륙지 13.4, 44.1) 판매\n도면 · 가라쉬 (슬픔의 늪 45.5, 51.4) 판매",srcEn="Plans · sold by Harggan (The Hinterlands 13.4, 44.1)\nPlans · sold by Gharash (Swamp of Sorrows 45.5, 51.4)"}
+T[7925]={reag={{3860,8},{4234,6},{4338,4}},src="",srcEn=""}
+T[7926]={reag={{3860,12},{6037,1},{7966,1},{7909,1}},src="도면 · 퀘스트 「대장기술과 채광」",srcEn="Plans · quest “Smelt On, Smelt Off”"}
+T[7927]={reag={{3860,10},{4338,6},{6037,1},{7966,1}},src="도면 · 퀘스트 「훌륭한 가짜배기 은」",srcEn="Plans · quest “The Great Silver Deceiver”"}
+T[7928]={reag={{3860,12},{6037,1},{4304,6}},src="도면 · 퀘스트 「보석 채취」",srcEn="Plans · quest “The Art of the Imbue”"}
+T[7929]={reag={{3860,12},{7067,1}},src="",srcEn=""}
+T[7930]={reag={{3860,16}},src="교관",srcEn="Trainer"}
+T[7931]={reag={{3860,10},{4338,6}},src="교관",srcEn="Trainer"}
+T[7932]={reag={{3860,14},{4304,4},{3864,4}},src="도면 · 검은날개 둥지 · 그늘숲 · 동부 내륙지 … 드랍",srcEn="Plans · drops in Blackwing Lair · Duskwood · The Hinterlands …"}
+T[7933]={reag={{3860,14},{4304,4}},src="교관",srcEn="Trainer"}
+T[7934]={reag={{3860,14},{7909,1}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[7935]={reag={{3860,16},{6037,6},{7077,1},{7966,1}},src="",srcEn=""}
+T[7936]={reag={{3860,14},{6037,2},{4304,4},{7966,1},{7909,1}},src="",srcEn=""}
+T[7937]={reag={{3860,16},{6037,2},{7971,1},{7966,1}},src="",srcEn=""}
+T[7938]={reag={{3860,10},{6037,8},{7909,3},{3864,3},{5966,1},{7966,2}},src="교관",srcEn="Trainer"}
+T[7939]={reag={{3860,12},{6037,24},{7910,4},{7971,4},{7966,2}},src="교관",srcEn="Trainer"}
+T[7941]={reag={{3860,12},{3864,2},{7966,1},{4234,4}},src="교관",srcEn="Trainer"}
+T[7942]={reag={{3860,16},{7909,2},{7966,1},{4304,4}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[7943]={reag={{3860,14},{6037,4},{7966,1},{4304,2}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[7944]={reag={{3860,14},{7909,1},{1705,2},{1206,2},{7966,1},{4338,2}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[7945]={reag={{3860,16},{7971,1},{1210,4},{7966,1},{4304,2}},src="교관",srcEn="Trainer"}
+T[7946]={reag={{3860,18},{7075,2},{7966,1},{4304,4}},src="도면 · 검은날개 둥지 · 동부 내륙지 · 아즈샤라 … 드랍",srcEn="Plans · drops in Blackwing Lair · The Hinterlands · Azshara …"}
+T[7947]={reag={{3860,12},{6037,6},{7910,2},{7966,1},{4304,2}},src="도면 · 마그누스 프로스트웨이크 (서부 역병지대 68.1, 77.6) 판매",srcEn="Plans · sold by Magnus Frostwake (Western Plaguelands 68.1, 77.6)"}
+T[7954]={reag={{3860,24},{7075,4},{6037,6},{3864,5},{1529,5},{7966,4},{4304,4}},src="교관",srcEn="Trainer"}
+T[7955]={reag={{2840,10},{2880,2},{3470,1},{2318,1}},src="교관",srcEn="Trainer"}
+T[7956]={reag={{2841,8},{3466,1},{2319,1}},src="교관",srcEn="Trainer"}
+T[7957]={reag={{2841,12},{3466,2},{2319,2}},src="교관",srcEn="Trainer"}
+T[7958]={reag={{2841,14},{3466,1},{2319,2}},src="교관",srcEn="Trainer"}
+T[7959]={reag={{3860,28},{7972,10},{6037,10},{7966,6},{4304,6}},src="교관",srcEn="Trainer"}
+T[7960]={reag={{3860,30},{6037,16},{7910,6},{7081,4},{7966,8},{4304,6}},src="교관",srcEn="Trainer"}
+T[7961]={reag={{3860,28},{7081,6},{6037,8},{3823,2},{7909,6},{7966,4},{4304,2}},src="교관",srcEn="Trainer"}
+T[7963]={reag={{3859,16},{3486,3}},src="교관",srcEn="Trainer"}
+T[7964]={reag={{7912,1}},src="교관",srcEn="Trainer"}
+T[7965]={reag={{7912,1}},src="교관",srcEn="Trainer"}
+T[7966]={reag={{7912,4}},src="교관",srcEn="Trainer"}
+T[7967]={reag={{3860,4},{6037,2},{7966,4}},src="도면 · 검은날개 둥지 · 동부 내륙지 · 잿빛 골짜기 … 드랍",srcEn="Plans · drops in Blackwing Lair · The Hinterlands · Ashenvale …"}
+T[7969]={reag={{3860,4},{7966,3}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[8067]={reag={{4357,1},{2840,1}},src="기본 제조법",srcEn="Known from the start"}
+T[8068]={reag={{4364,1},{2840,1}},src="교관",srcEn="Trainer"}
+T[8069]={reag={{4377,1},{2841,1}},src="교관",srcEn="Trainer"}
+T[8170]={reag={{4304,6}},src="교관",srcEn="Trainer"}
+T[8172]={reag={{8169,1},{8150,1}},src="교관",srcEn="Trainer"}
+T[8173]={reag={{4304,5},{4291,1}},src="교관",srcEn="Trainer"}
+T[8174]={reag={{4234,12},{4236,2},{4291,2}},src="도안 · 붉은십자군 수도원 · 황야의 땅 · 가시덩굴 구릉 … 드랍",srcEn="Pattern · drops in Scarlet Monastery · Badlands · Razorfen Downs …"}
+T[8175]={reag={{4304,7},{4291,2}},src="교관",srcEn="Trainer"}
+T[8176]={reag={{4304,5},{4291,2}},src="교관",srcEn="Trainer"}
+T[8185]={reag={{4304,14},{8167,28},{8343,1}},src="교관",srcEn="Trainer"}
+T[8187]={reag={{4304,6},{8167,8},{8343,1}},src="도안 · 프랫 맥그루벤 (페랄라스 30.6, 42.7) 판매\n도안 · 장도르 스위프트스트라이더 (페랄라스 74.4, 42.9) 판매",srcEn="Pattern · sold by Pratt McGrubben (Feralas 30.6, 42.7)\nPattern · sold by Jangdor Swiftstrider (Feralas 74.4, 42.9)"}
+T[8189]={reag={{4304,6},{8167,12},{8343,1}},src="교관",srcEn="Trainer"}
+T[8191]={reag={{4304,14},{8167,24},{8343,1}},src="교관",srcEn="Trainer"}
+T[8192]={reag={{4304,8},{4338,6},{4291,3}},src="도안 · 니오마 (동부 내륙지 13.3, 43.4) 판매\n도안 · 장도르 스위프트스트라이더 (페랄라스 74.4, 42.9) 판매",srcEn="Pattern · sold by Nioma (The Hinterlands 13.3, 43.4)\nPattern · sold by Jangdor Swiftstrider (Feralas 74.4, 42.9)"}
+T[8193]={reag={{4304,14},{4291,4}},src="교관",srcEn="Trainer"}
+T[8195]={reag={{4304,12},{4291,4}},src="",srcEn=""}
+T[8197]={reag={{4304,16},{8343,2}},src="교관",srcEn="Trainer"}
+T[8198]={reag={{4304,8},{8167,12},{8343,1}},src="교관",srcEn="Trainer"}
+T[8200]={reag={{4304,10},{8151,4},{8343,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[8201]={reag={{4304,8},{8151,6},{8343,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[8202]={reag={{4304,10},{8152,6},{8343,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[8203]={reag={{4304,12},{8154,12},{4291,4}},src="도안 · 타나리스 드랍",srcEn="Pattern · drops in Tanaris"}
+T[8204]={reag={{4304,6},{8154,8},{4291,2}},src="도안 · 타나리스 드랍",srcEn="Pattern · drops in Tanaris"}
+T[8205]={reag={{4304,10},{8154,4},{4291,2}},src="도안 · 타나리스 드랍",srcEn="Pattern · drops in Tanaris"}
+T[8206]={reag={{4304,14},{8154,8},{8343,2}},src="도안 · 타나리스 드랍",srcEn="Pattern · drops in Tanaris"}
+T[8207]={reag={{4304,12},{8154,16},{8343,2}},src="도안 · 타나리스 드랍",srcEn="Pattern · drops in Tanaris"}
+T[8208]={reag={{4304,10},{8154,20},{8343,2}},src="도안 · 타나리스 드랍",srcEn="Pattern · drops in Tanaris"}
+T[8209]={reag={{4304,12},{8154,12},{4291,6}},src="도안 · 타나리스 드랍",srcEn="Pattern · drops in Tanaris"}
+T[8210]={reag={{4304,10},{8153,1},{8172,1}},src="도안 · 퀘스트 「야생 가죽 어깨보호구」",srcEn="Pattern · quest “Wild Leather Shoulders”"}
+T[8211]={reag={{4304,12},{8153,2},{8172,1}},src="도안 · 퀘스트 「야생 가죽 조끼」",srcEn="Pattern · quest “Wild Leather Vest”"}
+T[8212]={reag={{4304,16},{8153,2},{8172,2}},src="도안 · 퀘스트 「야생 가죽 다리보호구」",srcEn="Pattern · quest “Wild Leather Leggings”"}
+T[8213]={reag={{4304,14},{8153,4},{8172,2}},src="도안 · 퀘스트 「야생 가죽 장화」",srcEn="Pattern · quest “Wild Leather Boots”"}
+T[8214]={reag={{4304,10},{8153,2},{8172,1}},src="도안 · 퀘스트 「야생 가죽 투구」",srcEn="Pattern · quest “Wild Leather Helmet”"}
+T[8215]={reag={{4304,16},{8153,2},{8172,2}},src="도안 · 퀘스트 「야생 가죽 세공의 대가」",srcEn="Pattern · quest “Master of the Wild Leather”"}
+T[8216]={reag={{4304,14},{8152,4},{8343,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[8217]={reag={{4304,12},{8172,1},{8949,1},{4291,4}},src="교관",srcEn="Trainer"}
+T[8218]={reag={{4304,10},{8172,1},{8951,1},{4291,6}},src="교관",srcEn="Trainer"}
+T[8345]={reag={{4304,18},{8368,2},{8146,8},{8343,4},{8172,2}},src="교관",srcEn="Trainer"}
+T[8346]={reag={{4304,20},{7079,8},{7075,2},{8172,1},{8343,4}},src="교관",srcEn="Trainer"}
+T[8347]={reag={{4304,24},{8165,12},{8343,4},{8172,2}},src="교관",srcEn="Trainer"}
+T[8348]={reag={{4304,40},{7077,8},{7075,4},{8172,2},{8343,4}},src="교관",srcEn="Trainer"}
+T[8349]={reag={{4304,40},{8168,40},{7971,2},{8172,4},{8343,4}},src="교관",srcEn="Trainer"}
+T[8364]={reag={{8365,1}},src="조리법 · 린디아 라본느 (힐스브래드 구릉지 50.6, 60.9) / 켈시 얀스 (가시덤불 골짜기 28.2, 74.3) 판매\n조리법 · 켈시 얀스 (가시덤불 골짜기 28.2, 74.3) / 샨키스 (오그리마 70, 29.8) 판매",srcEn="Recipe · sold by Lindea Rabonne (Hillsbrad Foothills 50.6, 60.9) / Kelsey Yance (Stranglethorn Vale 28.2, 74.3)\nRecipe · sold by Kelsey Yance (Stranglethorn Vale 28.2, 74.3) / Shankys (Orgrimmar 70, 29.8)"}
+T[8367]={reag={{4304,40},{8165,30},{8343,4},{8172,4}},src="교관",srcEn="Trainer"}
+T[8544]={reag={{4338,1}},src="처방전 · 데네브 워커 (아라시 고원 27, 58.8) 판매\n처방전 · 발라이 로크웨인 (먼지진흙 습지대 36.5, 30.4) 판매",srcEn="Manual · sold by Deneb Walker (Arathi Highlands 27, 58.8)\nManual · sold by Balai Lok'Wein (Dustwallow Marsh 36.5, 30.4)"}
+T[8545]={reag={{4338,2}},src="교관",srcEn="Trainer"}
+T[8827]={reag={{6370,1},{3357,1},{3372,1}},src="",srcEn=""}
+T[8949]={reag={{3820,1},{3821,1},{3372,1}},src="교관",srcEn="Trainer"}
+T[8951]={reag={{3355,1},{3821,1},{3372,1}},src="교관",srcEn="Trainer"}
+T[8956]={reag={{4625,1},{3821,1},{8925,1}},src="교관",srcEn="Trainer"}
+T[8957]={reag={{8959,1}},src="",srcEn=""}
+T[9030]={reag={{7067,1},{3821,1},{8925,1}},src="",srcEn=""}
+T[9036]={reag={{3358,1},{8831,1},{8925,1}},src="조제법 · 월드 드랍",srcEn="Recipe · world drop"}
+T[9060]={reag={{3860,5},{3577,1},{6037,1}},src="",srcEn=""}
+T[9061]={reag={{4625,1},{9260,1},{3372,1}},src="",srcEn=""}
+T[9088]={reag={{8836,1},{8839,1},{8925,1}},src="조제법 · 서부 역병지대 드랍",srcEn="Recipe · drops in Western Plaguelands"}
+T[9144]={reag={{8153,1},{8831,1},{8925,1}},src="조제법 · 월드 드랍",srcEn="Recipe · world drop"}
+T[9149]={reag={{3575,4},{9262,1},{8831,4},{4625,4}},src="조제법 · 연금술사 페슬저그 (타나리스 50.9, 27) 판매",srcEn="Recipe · sold by Alchemist Pestlezugg (Tanaris 50.9, 27)"}
+T[9154]={reag={{8836,1},{8925,1}},src="교관",srcEn="Trainer"}
+T[9155]={reag={{8839,1},{3821,1},{8925,1}},src="교관",srcEn="Trainer"}
+T[9172]={reag={{8845,1},{8838,1},{8925,1}},src="조제법 · 월드 드랍",srcEn="Recipe · world drop"}
+T[9179]={reag={{8839,1},{3358,1},{8925,1}},src="교관",srcEn="Trainer"}
+T[9187]={reag={{8838,1},{3821,1},{8925,1}},src="교관",srcEn="Trainer"}
+T[9197]={reag={{8831,3},{8925,1}},src="조제법 · 검은날개 둥지 · 동부 내륙지 · 그늘숲 … 드랍",srcEn="Recipe · drops in Blackwing Lair · The Hinterlands · Duskwood …"}
+T[9206]={reag={{8838,1},{8846,1},{8925,1}},src="조제법 · 월드 드랍",srcEn="Recipe · world drop"}
+T[9210]={reag={{8845,2},{4342,1},{8925,1}},src="조제법 · 로간나스 (페랄라스 32.7, 44) 판매\n조제법 · 브론크 (페랄라스 76.1, 43.3) 판매",srcEn="Recipe · sold by Logannas (Feralas 32.7, 44)\nRecipe · sold by Bronk (Feralas 76.1, 43.3)"}
+T[9224]={reag={{8846,1},{8845,1},{8925,1}},src="조제법 · 니나 라이트브루 (저주받은 땅 66.9, 18.2) 판매\n조제법 · 라르타르 (슬픔의 늪 45.4, 56.9) 판매",srcEn="Recipe · sold by Nina Lightbrew (Blasted Lands 66.9, 18.2)\nRecipe · sold by Rartar (Swamp of Sorrows 45.4, 56.9)"}
+T[9233]={reag={{8846,2},{8925,1}},src="교관",srcEn="Trainer"}
+T[9264]={reag={{8845,2},{8925,1}},src="조제법 · 마리아 루메르 (스톰윈드 55.9, 85.6) 판매\n조제법 · 알게르논 (언더시티 51.7, 74.7) 판매",srcEn="Recipe · sold by Maria Lumere (Stormwind City 55.9, 85.6)\nRecipe · sold by Algernon (Undercity 51.7, 74.7)"}
+T[9312]={reag={{4377,1},{4234,1}},src="설계도 · 다리안 싱그 (스톰윈드 42.4, 76.9) / 기어커터 코그스피너 (아이언포지 67.8, 42.5) 판매",srcEn="Schematic · sold by Darian Singh (Stormwind City 42.4, 76.9) / Gearcutter Cogspinner (Ironforge 67.8, 42.5)"}
+T[9313]={reag={{4377,1},{4234,1}},src="설계도 · 크라즈크 스팍스 (가시덤불 골짜기 28.4, 76.7) / 객스프로켓 (불모의 땅 62.6, 36.3) 판매",srcEn="Schematic · sold by Crazk Sparks (Stranglethorn Vale 28.4, 76.7) / Gagsprocket (The Barrens 62.6, 36.3)"}
+T[9318]={reag={{4377,1},{4234,1}},src="설계도 · 소빅 (오그리마 75.5, 25.4) 판매",srcEn="Schematic · sold by Sovik (Orgrimmar 75.5, 25.4)"}
+T[9366]={reag={{3859,10},{3577,4},{3486,4},{3864,1}},src="도면 · 퀘스트 「대장기술의 근원」",srcEn="Plans · quest “The Origins of Smithing”"}
+T[9998]={reag={{4339,2},{4291,3}},src="교관",srcEn="Trainer"}
+T[9999]={reag={{4339,2},{4291,3}},src="교관",srcEn="Trainer"}
+T[10001]={reag={{4339,3},{8343,1}},src="교관",srcEn="Trainer"}
+T[10002]={reag={{4339,3},{10285,2},{8343,1}},src="교관",srcEn="Trainer"}
+T[10003]={reag={{4339,2},{8343,2}},src="교관",srcEn="Trainer"}
+T[10004]={reag={{4339,3},{10285,2},{8343,1}},src="교관",srcEn="Trainer"}
+T[10007]={reag={{4339,3},{2604,2},{8343,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[10008]={reag={{4339,1},{2324,1},{8343,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[10009]={reag={{4339,3},{2604,2},{8343,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[10010]={reag={{4339,4},{7079,2},{8343,2}},src="",srcEn=""}
+T[10011]={reag={{4339,3},{7079,2},{8343,2}},src="도안 · Molkar (잊혀진 땅 35.6, 92) / Gorhak (잊혀진 땅 66.2, 79.4) 판매 · 조각한 켄타우로스 토템 ×15",srcEn="Pattern · sold by Molkar (Desolace 35.6, 92) / Gorhak (Desolace 66.2, 79.4) · Carved Centaur Totem ×15"}
+T[10018]={reag={{4339,3},{2604,2},{8343,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[10019]={reag={{4339,4},{8153,4},{10286,2},{8343,2}},src="교관",srcEn="Trainer"}
+T[10020]={reag={{4339,5},{7079,3},{8343,2}},src="",srcEn=""}
+T[10021]={reag={{4339,6},{8153,6},{10286,2},{8343,2}},src="교관",srcEn="Trainer"}
+T[10023]={reag={{4339,5},{10285,5},{8343,2}},src="교관",srcEn="Trainer"}
+T[10024]={reag={{4339,3},{8343,2}},src="교관",srcEn="Trainer"}
+T[10025]={reag={{4339,2},{10285,8},{8343,2}},src="도안 · 퀘스트 「암거래상단」",srcEn="Pattern · quest “The Undermarket”"}
+T[10026]={reag={{4339,3},{8343,2},{4304,2}},src="교관",srcEn="Trainer"}
+T[10027]={reag={{4339,3},{8343,2}},src="교관",srcEn="Trainer"}
+T[10028]={reag={{4339,5},{10285,4},{8343,2}},src="교관",srcEn="Trainer"}
+T[10029]={reag={{4339,4},{2604,2},{8343,3}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[10030]={reag={{4339,3},{4589,6},{8343,2}},src="도안 · 겁쟁이 크로스비 (가시덤불 골짜기 27, 82.5) 판매",srcEn="Pattern · sold by Cowardly Crosby (Stranglethorn Vale 27, 82.5)"}
+T[10031]={reag={{4339,6},{10285,6},{8343,3},{4304,2}},src="교관",srcEn="Trainer"}
+T[10032]={reag={{4339,4},{7079,4},{8343,2}},src="",srcEn=""}
+T[10033]={reag={{4339,4},{2604,2},{8343,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[10034]={reag={{4339,4},{8343,2}},src="도안 · 재단사 에릭 (아이언포지 43.4, 29.3) 판매\n도안 · 밀리 그레고리안 (언더시티 70.6, 30.1) 판매",srcEn="Pattern · sold by Outfitter Eric (Ironforge 43.4, 29.3)\nPattern · sold by Millie Gregorian (Undercity 70.6, 30.1)"}
+T[10035]={reag={{4339,4},{8343,3}},src="도안 · 재단사 에릭 (아이언포지 43.4, 29.3) 판매\n도안 · 밀리 그레고리안 (언더시티 70.6, 30.1) 판매",srcEn="Pattern · sold by Outfitter Eric (Ironforge 43.4, 29.3)\nPattern · sold by Millie Gregorian (Undercity 70.6, 30.1)"}
+T[10036]={reag={{4339,5},{8343,3}},src="도안 · 재단사 에릭 (아이언포지 43.4, 29.3) 판매\n도안 · 밀리 그레고리안 (언더시티 70.6, 30.1) 판매",srcEn="Pattern · sold by Outfitter Eric (Ironforge 43.4, 29.3)\nPattern · sold by Millie Gregorian (Undercity 70.6, 30.1)"}
+T[10038]={reag={{4339,5},{7079,6},{8343,3}},src="",srcEn=""}
+T[10039]={reag={{4339,6},{7079,6},{8343,3},{4304,2}},src="",srcEn=""}
+T[10040]={reag={{4339,5},{8343,3},{2324,1}},src="도안 · 알렉산드라 볼레로 (스톰윈드 53.1, 81.8) 판매\n도안 · 마후 (썬더 블러프 43.8, 45.1) 판매",srcEn="Pattern · sold by Alexandra Bolero (Stormwind City 53.1, 81.8)\nPattern · sold by Mahu (Thunder Bluff 43.8, 45.1)"}
+T[10041]={reag={{4339,8},{8153,4},{10286,2},{8343,3},{6037,1},{1529,1}},src="교관",srcEn="Trainer"}
+T[10042]={reag={{4339,5},{7077,2},{8343,2}},src="교관",srcEn="Trainer"}
+T[10044]={reag={{4339,5},{7077,1},{8343,3},{4304,2}},src="교관",srcEn="Trainer"}
+T[10045]={reag={{2996,1},{2320,1}},src="기본 제조법",srcEn="Known from the start"}
+T[10046]={reag={{2996,2},{2318,1},{2320,1}},src="교관",srcEn="Trainer"}
+T[10047]={reag={{2996,4},{2321,1}},src="교관",srcEn="Trainer"}
+T[10048]={reag={{2997,5},{2604,3},{2321,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[10050]={reag={{4339,4},{4291,2}},src="교관",srcEn="Trainer"}
+T[10051]={reag={{4339,5},{2604,2},{8343,2}},src="교관",srcEn="Trainer"}
+T[10052]={reag={{4339,2},{6261,2},{8343,1}},src="도안 · 엘리나 (다르나서스 64.6, 21.6) 판매\n도안 · 마후 (썬더 블러프 43.8, 45.1) 판매",srcEn="Pattern · sold by Elynna (Darnassus 64.6, 21.6)\nPattern · sold by Mahu (Thunder Bluff 43.8, 45.1)"}
+T[10053]={reag={{4339,3},{2325,1},{8343,1},{2324,1}},src="교관",srcEn="Trainer"}
+T[10054]={reag={{4339,2},{4342,2},{8343,2}},src="도안 · 재단사 에릭 (아이언포지 43.4, 29.3) 판매\n도안 · 보르야 (오그리마 63.1, 51.4) 판매",srcEn="Pattern · sold by Outfitter Eric (Ironforge 43.4, 29.3)\nPattern · sold by Borya (Orgrimmar 63.1, 51.4)"}
+T[10055]={reag={{4339,3},{10290,1},{8343,1}},src="도안 · 재단사 에릭 (아이언포지 43.4, 29.3) 판매\n도안 · 보르야 (오그리마 63.1, 51.4) 판매",srcEn="Pattern · sold by Outfitter Eric (Ironforge 43.4, 29.3)\nPattern · sold by Borya (Orgrimmar 63.1, 51.4)"}
+T[10056]={reag={{4339,1},{6261,1},{8343,1}},src="교관",srcEn="Trainer"}
+T[10421]={reag={{2840,4}},src="기본 제조법",srcEn="Known from the start"}
+T[10423]={reag={{2841,12},{2842,4},{3478,2}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[10498]={reag={{3859,4}},src="교관",srcEn="Trainer"}
+T[10499]={reag={{4234,6},{3864,2}},src="설계도 · 월드 드랍",srcEn="Schematic · world drop"}
+T[10500]={reag={{4385,1},{3864,2},{7068,2},{4234,4}},src="교관",srcEn="Trainer"}
+T[10501]={reag={{4304,4},{7909,2},{10592,1}},src="설계도 · 월드 드랍",srcEn="Schematic · world drop"}
+T[10502]={reag={{4304,4},{7910,2}},src="설계도 · 검은날개 둥지 · 잿빛 골짜기 · 동부 내륙지 … 드랍",srcEn="Schematic · drops in Blackwing Lair · Ashenvale · The Hinterlands …"}
+T[10503]={reag={{4304,6},{7910,2}},src="교관",srcEn="Trainer"}
+T[10504]={reag={{4304,8},{1529,3},{7909,3},{10286,2},{8153,2}},src="교관",srcEn="Trainer"}
+T[10505]={reag={{7912,2}},src="교관",srcEn="Trainer"}
+T[10506]={reag={{3860,8},{10561,1},{6037,1},{818,4},{774,4}},src="설계도 · 주비 가젯스프링 (아즈샤라 45.3, 90.9) 판매",srcEn="Schematic · sold by Jubie Gadgetspring (Azshara 45.3, 90.9)"}
+T[10507]={reag={{10505,1},{4306,1}},src="교관",srcEn="Trainer"}
+T[10508]={reag={{10559,1},{10560,1},{4400,1},{3860,4},{7068,2}},src="교관",srcEn="Trainer"}
+T[10510]={reag={{10559,2},{10560,1},{4400,1},{3860,6},{3864,2}},src="설계도 · 월드 드랍",srcEn="Schematic · world drop"}
+T[10512]={reag={{3860,1},{10505,1}},src="교관",srcEn="Trainer"}
+T[10513]={reag={{3860,2},{10505,2}},src="교관",srcEn="Trainer"}
+T[10514]={reag={{10561,1},{10560,1},{10505,1}},src="교관",srcEn="Trainer"}
+T[10518]={reag={{4339,4},{10285,2},{10560,1},{10505,4}},src="설계도 · 월드 드랍",srcEn="Schematic · world drop"}
+T[10542]={reag={{3860,8},{3864,1},{7067,4}},src="교관",srcEn="Trainer"}
+T[10543]={reag={{3860,8},{3864,1},{7068,4}},src="교관",srcEn="Trainer"}
+T[10545]={reag={{10500,1},{10559,1},{10558,2},{8151,2},{4234,2}},src="교관",srcEn="Trainer"}
+T[10546]={reag={{10559,1},{7909,2},{4304,2}},src="설계도 · 크나즈 블런더플레임 (가시덤불 골짜기 51.1, 35.2) / 유카 스크류스피곳 (불타는 평원 66.1, 22) 판매",srcEn="Schematic · sold by Knaz Blunderflame (Stranglethorn Vale 51.1, 35.2) / Yuka Screwspigot (Burning Steppes 66.1, 22)"}
+T[10548]={reag={{10559,1},{7910,1},{6037,2}},src="설계도 · 검은날개 둥지 · 그늘숲 · 동부 내륙지 … 드랍",srcEn="Schematic · drops in Blackwing Lair · Duskwood · The Hinterlands …"}
+T[10558]={reag={{3577,1}},src="교관",srcEn="Trainer"}
+T[10559]={reag={{3860,3}},src="교관",srcEn="Trainer"}
+T[10560]={reag={{3860,1},{4338,1},{10505,1}},src="교관",srcEn="Trainer"}
+T[10561]={reag={{3860,3}},src="교관",srcEn="Trainer"}
+T[10562]={reag={{10561,2},{10560,1},{10505,2}},src="교관",srcEn="Trainer"}
+T[10576]={reag={{3860,14},{7077,4},{6037,4},{9060,2},{9061,2},{7910,2}},src="설계도 · 루포 집코일 (동부 내륙지 34.3, 37.8) 판매",srcEn="Schematic · sold by Ruppo Zipcoil (The Hinterlands 34.3, 37.8)"}
+T[10577]={reag={{10559,2},{3860,4},{10505,5},{10558,1},{7068,1}},src="교관",srcEn="Trainer"}
+T[10579]={reag={{3030,100},{10505,2},{3860,2}},src="",srcEn=""}
+T[10580]={reag={{10561,1},{10505,2},{10558,1},{3860,2}},src="",srcEn=""}
+T[10585]={reag={{10561,1},{3860,2},{4389,1},{10560,1}},src="",srcEn=""}
+T[10586]={reag={{10561,1},{9061,1},{10507,6},{10560,1}},src="교관",srcEn="Trainer"}
+T[10587]={reag={{10561,2},{10505,4},{6037,6},{10560,1},{4407,2}},src="교관",srcEn="Trainer"}
+T[10588]={reag={{10543,1},{9061,4},{3860,4},{10560,1}},src="교관",srcEn="Trainer"}
+T[10592]={reag={{3821,1},{3818,1},{3372,1}},src="교관",srcEn="Trainer"}
+T[10644]={reag={{10648,1},{10647,1}},src="교관",srcEn="Trainer"}
+T[10645]={reag={{10559,2},{10560,1},{12808,1},{7972,4},{9060,1}},src="교관",srcEn="Trainer"}
+T[10646]={reag={{4338,1},{10505,3},{10560,1}},src="교관",srcEn="Trainer"}
+T[10713]={reag={{10648,1},{10647,1}},src="교관",srcEn="Trainer"}
+T[10716]={reag={{10559,1},{10560,1},{3860,4},{8151,4},{1529,2}},src="교관",srcEn="Trainer"}
+T[10719]={reag={{10559,1},{10560,1},{3860,4}},src="",srcEn=""}
+T[10720]={reag={{10559,1},{10285,2},{4337,4},{10505,2},{3860,4}},src="교관",srcEn="Trainer"}
+T[10721]={reag={{7387,1},{3860,4},{6037,2},{10560,1},{7909,2}},src="교관",srcEn="Trainer"}
+T[10723]={reag={{10561,1},{3860,2},{4389,1},{10560,1}},src="",srcEn=""}
+T[10724]={reag={{10026,1},{10559,2},{4234,4},{10505,8},{4389,4}},src="교관",srcEn="Trainer"}
+T[10725]={reag={{10561,1},{6037,6},{3860,6},{9060,2},{10558,1},{1529,2}},src="교관",srcEn="Trainer"}
+T[10726]={reag={{3860,10},{6037,4},{10558,1},{7910,2},{4338,4}},src="교관",srcEn="Trainer"}
+T[10727]={reag={{10559,2},{9061,4},{3860,6},{6037,6},{10560,1}},src="교관",srcEn="Trainer"}
+T[10841]={reag={{3821,1},{159,1}},src="교관",srcEn="Trainer"}
+T[11128]={reag={{3577,1},{3478,2}},src="교관",srcEn="Trainer"}
+T[11130]={reag={{11128,1},{5500,1},{11082,1},{11083,1}},src="교관",srcEn="Trainer"}
+T[11144]={reag={{6037,1},{3486,1}},src="교관",srcEn="Trainer"}
+T[11145]={reag={{11144,1},{7971,1},{11135,1},{11137,1}},src="교관",srcEn="Trainer"}
+T[11287]={reag={{4470,1},{10938,1}},src="교관",srcEn="Trainer"}
+T[11288]={reag={{4470,1},{10938,2}},src="교관",srcEn="Trainer"}
+T[11289]={reag={{11291,1},{11134,1}},src="교관",srcEn="Trainer"}
+T[11371]={reag={{11370,8}},src="",srcEn=""}
+T[11590]={reag={{3860,1},{4338,1},{10505,1}},src="교관",srcEn="Trainer"}
+T[11604]={reag={{11371,20},{7077,8}},src="도면 · 검은바위 나락 드랍",srcEn="Plans · drops in Blackrock Depths"}
+T[11605]={reag={{11371,6},{7077,1}},src="도면 · 대장기술 도면",srcEn="Plans · Blacksmithing Plans"}
+T[11606]={reag={{11371,10},{7077,2}},src="도면 · 대장기술 도면",srcEn="Plans · Blacksmithing Plans"}
+T[11607]={reag={{11371,26},{7077,4}},src="도면 · 검은바위 나락 드랍",srcEn="Plans · drops in Blackrock Depths"}
+T[11608]={reag={{11371,18},{7077,4}},src="도면 · 검은바위 나락 드랍",srcEn="Plans · drops in Blackrock Depths"}
+T[11811]={reag={{11382,1},{7078,1},{14343,3}},src="주문식 · 검은바위 나락 드랍",srcEn="Formula · drops in Blackrock Depths"}
+T[11825]={reag={{4394,1},{7077,1},{7191,1},{3860,6}},src="설계도 · 놈리건 드랍",srcEn="Schematic · drops in Gnomeregan"}
+T[11826]={reag={{7075,1},{4389,2},{7191,1},{3860,2},{6037,1}},src="설계도 · 놈리건 드랍",srcEn="Schematic · drops in Gnomeregan"}
+T[12190]={reag={{8831,3},{8925,1}},src="교관",srcEn="Trainer"}
+T[12209]={reag={{1015,1},{2678,1}},src="조리법 · 슈퍼 판매기 680 (잊혀진 땅 40.6, 79.2) 판매",srcEn="Recipe · sold by Super-Seller 680 (Desolace 40.6, 79.2)"}
+T[12210]={reag={{12184,1},{2692,1}},src="조리법 · 하사관 블루스 (가시덤불 골짜기 38, 3) / 하몬 카른 (아라시 고원 46.5, 47.4) 판매\n조리법 · 네리스트 (가시덤불 골짜기 32.7, 29.2) / 키나 (아라시 고원 74.1, 32.7) 판매",srcEn="Recipe · sold by Corporal Bluth (Stranglethorn Vale 38, 3) / Hammon Karwn (Arathi Highlands 46.5, 47.4)\nRecipe · sold by Nerrist (Stranglethorn Vale 32.7, 29.2) / Keena (Arathi Highlands 74.1, 32.7)"}
+T[12212]={reag={{12202,1},{159,1},{4536,2}},src="조리법 · 하사관 블루스 (가시덤불 골짜기 38, 3) / 자동 판매기 1000 (잊혀진 땅 60.2, 38.2) 판매\n조리법 · 네리스트 (가시덤불 골짜기 32.7, 29.2) / 자동 판매기 1000 (잊혀진 땅 60.2, 38.2) 판매",srcEn="Recipe · sold by Corporal Bluth (Stranglethorn Vale 38, 3) / Vendor-Tron 1000 (Desolace 60.2, 38.2)\nRecipe · sold by Nerrist (Stranglethorn Vale 32.7, 29.2) / Vendor-Tron 1000 (Desolace 60.2, 38.2)"}
+T[12213]={reag={{12037,1},{2692,1}},src="조리법 · 자동 판매기 1000 (잊혀진 땅 60.2, 38.2) 판매\n조리법 · 바나래쉬 (슬픔의 늪 44.8, 56.6) / 오그마르 (먼지진흙 습지대 36.7, 31) 판매",srcEn="Recipe · sold by Vendor-Tron 1000 (Desolace 60.2, 38.2)\nRecipe · sold by Banalash (Swamp of Sorrows 44.8, 56.6) / Ogg'marr (Dustwallow Marsh 36.7, 31)"}
+T[12214]={reag={{12037,1},{2596,1}},src="조리법 · 헬레니아 올든 (먼지진흙 습지대 66.4, 51.5) / 자넷 호머스 (잊혀진 땅 66.2, 6.6) 판매\n조리법 · 슈퍼 판매기 680 (잊혀진 땅 40.6, 79.2) 판매",srcEn="Recipe · sold by Helenia Olden (Dustwallow Marsh 66.4, 51.5) / Janet Hommers (Desolace 66.2, 6.6)\nRecipe · sold by Super-Seller 680 (Desolace 40.6, 79.2)"}
+T[12215]={reag={{12204,2},{3713,1},{159,1}},src="조리법 · 자넷 호머스 (잊혀진 땅 66.2, 6.6) / 자동 판매기 1000 (잊혀진 땅 60.2, 38.2) 판매\n조리법 · 키리나 (잊혀진 땅 51, 53.6) / 자동 판매기 1000 (잊혀진 땅 60.2, 38.2) 판매",srcEn="Recipe · sold by Janet Hommers (Desolace 66.2, 6.6) / Vendor-Tron 1000 (Desolace 60.2, 38.2)\nRecipe · sold by Kireena (Desolace 51, 53.6) / Vendor-Tron 1000 (Desolace 60.2, 38.2)"}
+T[12216]={reag={{12206,1},{2692,2}},src="조리법 · 크리곤 탈손 (서부 몰락지대 36.2, 90.2) 판매\n조리법 · 바나래쉬 (슬픔의 늪 44.8, 56.6) / 우톡 (가시덤불 골짜기 31.6, 28) 판매",srcEn="Recipe · sold by Kriggon Talsone (Westfall 36.2, 90.2)\nRecipe · sold by Banalash (Swamp of Sorrows 44.8, 56.6) / Uthok (Stranglethorn Vale 31.6, 28)"}
+T[12217]={reag={{12037,1},{4402,1},{2692,1}},src="조리법 · 슈퍼 판매기 680 (잊혀진 땅 40.6, 79.2) 판매",srcEn="Recipe · sold by Super-Seller 680 (Desolace 40.6, 79.2)"}
+T[12218]={reag={{12207,1},{3713,2}},src="조리법 · 말리젠 (악령의 숲 62.3, 25.6) / 힘믹 (여명의 설원 61.3, 39.2) 판매\n조리법 · 베일 (악령의 숲 34.8, 53.2) / 힘믹 (여명의 설원 61.3, 39.2) 판매",srcEn="Recipe · sold by Malygen (Felwood 62.3, 25.6) / Himmik (Winterspring 61.3, 39.2)\nRecipe · sold by Bale (Felwood 34.8, 53.2) / Himmik (Winterspring 61.3, 39.2)"}
+T[12224]={reag={{12223,1},{2678,1}},src="조리법 · 애비게일 시엘 (티리스팔 숲 61, 52.4) 판매",srcEn="Recipe · sold by Abigail Shiel (Tirisfal Glades 61, 52.4)"}
+T[12259]={reag={{3859,10},{3466,2},{1206,1},{7067,1},{4234,1}},src="교관",srcEn="Trainer"}
+T[12260]={reag={{3859,10},{3577,4},{7068,2},{4234,2}},src="도면 · 붉은십자군 수도원 · 울다만 · 가시덤불 골짜기 … 드랍",srcEn="Plans · drops in Scarlet Monastery · Uldaman · Stranglethorn Vale …"}
+T[12359]={reag={{10620,1}},src="교관",srcEn="Trainer"}
+T[12360]={reag={{12359,1},{12363,1}},src="조제법 · 연금술사 페슬저그 (타나리스 50.9, 27) 판매",srcEn="Recipe · sold by Alchemist Pestlezugg (Tanaris 50.9, 27)"}
+T[12404]={reag={{12365,1}},src="교관",srcEn="Trainer"}
+T[12405]={reag={{12359,16},{12361,1},{11188,4}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[12406]={reag={{12359,12},{11186,4}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[12408]={reag={{12359,12},{11184,4}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[12409]={reag={{12359,20},{8170,8},{11185,4}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[12410]={reag={{12359,24},{7910,1},{11188,4}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[12414]={reag={{12359,26},{11186,4}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[12415]={reag={{12359,18},{7077,2},{7910,1}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[12416]={reag={{12359,10},{7077,2}},src="도면 · 검은날개 둥지 · 동부 내륙지 · 그늘숲 … 드랍",srcEn="Plans · drops in Blackwing Lair · The Hinterlands · Duskwood …"}
+T[12417]={reag={{12359,18},{7077,4}},src="도면 · 검은날개 둥지 · 아즈샤라 · 폭풍 절벽 … 드랍",srcEn="Plans · drops in Blackwing Lair · Azshara · Storm Cliffs …"}
+T[12418]={reag={{12359,18},{7077,4}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[12419]={reag={{12359,14},{7077,4}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[12420]={reag={{12359,20},{7077,4}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[12422]={reag={{12359,40},{7910,2}},src="도면 · 퀘스트 「황제의 판금 흉갑」",srcEn="Plans · quest “Imperial Plate Chest”"}
+T[12424]={reag={{12359,22},{8170,6},{7909,1}},src="도면 · 퀘스트 「황제의 판금 허리띠」",srcEn="Plans · quest “Imperial Plate Belt”"}
+T[12425]={reag={{12359,20},{7910,1}},src="도면 · 퀘스트 「황제의 판금 팔보호구」",srcEn="Plans · quest “Imperial Plate Bracer”"}
+T[12426]={reag={{12359,34},{7910,1},{7909,1}},src="도면 · 퀘스트 「황제의 판금 장화」",srcEn="Plans · quest “Imperial Plate Boots”"}
+T[12427]={reag={{12359,34},{7910,2}},src="도면 · 퀘스트 「황제의 판금 투구」",srcEn="Plans · quest “Imperial Plate Helm”"}
+T[12428]={reag={{12359,24},{8170,6},{3864,2}},src="도면 · 퀘스트 「황제의 판금 어깨보호구」",srcEn="Plans · quest “Imperial Plate Shoulders”"}
+T[12429]={reag={{12359,44},{7910,2}},src="도면 · 퀘스트 「황제의 판금 다리보호구」",srcEn="Plans · quest “Imperial Plate Leggings”"}
+T[12610]={reag={{12359,20},{12360,2},{3577,6}},src="도면 · 먼지진흙 습지대 드랍",srcEn="Plans · drops in Dustwallow Marsh"}
+T[12611]={reag={{12359,20},{12360,2},{2842,10}},src="도면 · 서부 역병지대 드랍",srcEn="Plans · drops in Western Plaguelands"}
+T[12612]={reag={{12359,30},{12360,2},{6037,2},{12364,1}},src="도면 · 먼지진흙 습지대 드랍",srcEn="Plans · drops in Dustwallow Marsh"}
+T[12613]={reag={{12359,40},{12360,2},{7910,1}},src="도면 · 먼지진흙 습지대 드랍",srcEn="Plans · drops in Dustwallow Marsh"}
+T[12614]={reag={{12359,40},{12360,2},{7910,1}},src="도면 · 붉은십자군 초소 · 서부 역병지대 드랍",srcEn="Plans · drops in Scarlet Enclave · Western Plaguelands"}
+T[12618]={reag={{12360,8},{12655,24},{7076,4},{7080,4},{12364,2},{12800,2}},src="도면 · 퀘스트 「마력깃든 토륨 갑옷 I」",srcEn="Plans · quest “Enchanted Thorium Platemail: Volume I”"}
+T[12619]={reag={{12360,10},{12655,20},{7080,6},{12361,2},{12364,1}},src="도면 · 퀘스트 「마력깃든 토륨 갑옷 II」",srcEn="Plans · quest “Enchanted Thorium Platemail: Volume II”"}
+T[12620]={reag={{12360,6},{12655,16},{7076,6},{12799,2},{12800,1}},src="도면 · 퀘스트 「마력깃든 토륨 갑옷 III」",srcEn="Plans · quest “Enchanted Thorium Platemail: Volume III”"}
+T[12624]={reag={{8170,40},{12810,2},{12803,4},{8153,4},{12364,1},{14341,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[12625]={reag={{12359,20},{12360,4},{12364,2},{7080,2}},src="도면 · 월드 드랍",srcEn="Plans · world drop"}
+T[12628]={reag={{12359,40},{12662,10},{12361,4},{7910,4}},src="도면 · 퀘스트 「악마의 룬」",srcEn="Plans · quest “The Demon Forge”"}
+T[12631]={reag={{12359,20},{12655,6},{7078,2},{7910,4}},src="도면 · 퀘스트 「불꽃의 판금 건틀릿」",srcEn="Plans · quest “Fiery Plate Gauntlets”"}
+T[12632]={reag={{8170,20},{12810,4},{7080,4},{12361,4},{14341,1}},src="도안 · 마그누스 프로스트웨이크 (서부 역병지대 68.1, 77.6) 판매",srcEn="Pattern · sold by Magnus Frostwake (Western Plaguelands 68.1, 77.6)"}
+T[12633]={reag={{12359,20},{12655,4},{6037,6},{3577,6},{12800,2}},src="도면 · 그늘숲 · 동부 내륙지 · 잿빛 골짜기 … 드랍",srcEn="Plans · drops in Duskwood · The Hinterlands · Ashenvale …"}
+T[12636]={reag={{8170,40},{12810,4},{8168,60},{12799,6},{12364,2},{14341,1}},src="도안 · 검은날개 둥지 · 화산 심장부 · 아즈샤라 … 드랍",srcEn="Pattern · drops in Blackwing Lair · Molten Core · Azshara …"}
+T[12639]={reag={{12360,15},{12655,20},{7076,10},{12361,4},{12799,4}},src="도면 · 검은날개 둥지 · 아즈샤라 · 폭풍 절벽 … 드랍",srcEn="Plans · drops in Blackwing Lair · Azshara · Storm Cliffs …"}
+T[12640]={reag={{12359,80},{12360,12},{8146,40},{12361,10},{12800,4}},src="도면 · 검은날개 둥지 · 화산 심장부 · 아즈샤라 … 드랍",srcEn="Plans · drops in Blackwing Lair · Molten Core · Azshara …"}
+T[12641]={reag={{249427,20},{12810,30},{12364,6},{12800,6},{249429,10},{14341,2}},src="도안 · 검은바위 첨탑 · 검은날개 둥지 · 화산 심장부 … 드랍",srcEn="Pattern · drops in Blackrock Spire · Blackwing Lair · Molten Core …"}
+T[12643]={reag={{12365,1}},src="교관",srcEn="Trainer"}
+T[12644]={reag={{12365,4}},src="교관",srcEn="Trainer"}
+T[12645]={reag={{12359,4},{12644,4},{7076,2}},src="도면 · 검은날개 둥지 · 아즈샤라 · 폭풍 절벽 … 드랍",srcEn="Plans · drops in Blackwing Lair · Azshara · Storm Cliffs …"}
+T[12655]={reag={{12359,1},{11176,3}},src="교관",srcEn="Trainer"}
+T[12764]={reag={{12359,16},{12644,2},{8170,4}},src="",srcEn=""}
+T[12769]={reag={{12359,30},{12803,6},{8153,6},{12799,6},{12644,2},{8170,8}},src="",srcEn=""}
+T[12772]={reag={{12359,30},{3577,4},{6037,2},{12361,2},{8170,4}},src="",srcEn=""}
+T[12773]={reag={{12359,20},{12799,2},{12644,2},{8170,4}},src="도면 · 마그누스 프로스트웨이크 (서부 역병지대 68.1, 77.6) 판매",srcEn="Plans · sold by Magnus Frostwake (Western Plaguelands 68.1, 77.6)"}
+T[12774]={reag={{12359,30},{12655,4},{7910,4},{12361,4},{12644,2},{8170,4}},src="도면 · 퀘스트 「어둠사냥꾼의 뱀돌」",srcEn="Plans · quest “Snakestone of the Shadow Huntress”"}
+T[12775]={reag={{12359,40},{12644,6},{8170,6}},src="도면 · 마그누스 프로스트웨이크 (서부 역병지대 68.1, 77.6) 판매",srcEn="Plans · sold by Magnus Frostwake (Western Plaguelands 68.1, 77.6)"}
+T[12776]={reag={{12359,20},{12655,6},{12364,2},{12804,4},{8170,4}},src="도면 · 퀘스트 「진홍십자군 작업복」",srcEn="Plans · quest “Sweet Serenity”"}
+T[12777]={reag={{12655,10},{7078,4},{7077,4},{12800,2},{12644,2}},src="도면 · 퀘스트 「부패의 검」",srcEn="Plans · quest “Corruption”"}
+T[12779]={reag={{12359,30},{12799,2},{12644,2},{8170,4}},src="",srcEn=""}
+T[12781]={reag={{12655,6},{12360,2},{12804,4},{12799,2},{12361,2},{12364,1}},src="도면 · 대장기술 도면",srcEn="Plans · Blacksmithing Plans"}
+T[12782]={reag={{12359,40},{12360,2},{12662,16},{12808,8},{12361,2},{12644,2},{8170,4}},src="도면 · 대장기술 도면",srcEn="Plans · Blacksmithing Plans"}
+T[12783]={reag={{12360,10},{12655,10},{12810,2},{7910,6},{12800,6},{12799,6},{12644,4}},src="도면 · 스트라솔름 드랍",srcEn="Plans · drops in Stratholme"}
+T[12784]={reag={{12360,20},{12810,6},{12644,2}},src="도면 · 검은바위 첨탑 드랍",srcEn="Plans · drops in Blackrock Spire"}
+T[12790]={reag={{12360,15},{12800,8},{12811,1},{12799,4},{12810,8},{12644,2}},src="도면 · 검은바위 첨탑 드랍",srcEn="Plans · drops in Blackrock Spire"}
+T[12792]={reag={{12359,30},{7077,4},{7910,4},{8170,4}},src="도면 · 불타는 평원 · 붉은마루 산맥 드랍",srcEn="Plans · drops in Burning Steppes · Redridge Mountains"}
+T[12794]={reag={{12655,20},{12364,8},{12799,8},{7076,6},{12810,4}},src="도면 · 검은바위 첨탑 드랍",srcEn="Plans · drops in Blackrock Spire"}
+T[12795]={reag={{12655,10},{12360,10},{12662,8},{7910,10},{12644,2}},src="",srcEn=""}
+T[12796]={reag={{12359,50},{12360,15},{12809,4},{12810,6},{7076,10}},src="도면 · 스트라솔름 드랍",srcEn="Plans · drops in Stratholme"}
+T[12797]={reag={{12360,18},{12361,8},{12800,8},{7080,4},{12644,2},{12810,4}},src="도면 · 서부 역병지대 드랍",srcEn="Plans · drops in Western Plaguelands"}
+T[12798]={reag={{12359,40},{12360,12},{12808,10},{12364,8},{12644,2},{12810,4}},src="도면 · 검은바위 첨탑 드랍",srcEn="Plans · drops in Blackrock Spire"}
+T[12802]={reag={{12655,20},{12804,20},{12364,2},{12800,2},{12644,2}},src="",srcEn=""}
+T[12803]={reag={{7076,1}},src="조제법 · 검은날개 둥지 · 그늘숲 · 동부 내륙지 … 드랍",srcEn="Recipe · drops in Blackwing Lair · Duskwood · The Hinterlands …"}
+T[12808]={reag={{7080,1}},src="조제법 · 검은날개 둥지 · 그늘숲 · 동부 내륙지 … 드랍",srcEn="Recipe · drops in Blackwing Lair · Duskwood · The Hinterlands …"}
+T[12810]={reag={{8170,1},{16202,1}},src="교관",srcEn="Trainer"}
+T[13423]={reag={{13422,1},{3372,1}},src="교관",srcEn="Trainer"}
+T[13442]={reag={{8846,2},{8925,1}},src="조제법 · 불타는 평원 드랍",srcEn="Recipe · drops in Burning Steppes"}
+T[13443]={reag={{8838,1},{8839,1},{8925,1}},src="조제법 · 울시르 (다르나서스 55.8, 24.5) 판매\n조제법 · 알게르논 (언더시티 51.7, 74.7) 판매",srcEn="Recipe · sold by Ulthir (Darnassus 55.8, 24.5)\nRecipe · sold by Algernon (Undercity 51.7, 74.7)"}
+T[13444]={reag={{13463,2},{13467,1},{8925,1}},src="조제법 · 마그누스 프로스트웨이크 (서부 역병지대 68.1, 77.6) 판매",srcEn="Recipe · sold by Magnus Frostwake (Western Plaguelands 68.1, 77.6)"}
+T[13445]={reag={{13423,2},{8838,1},{8925,1}},src="조제법 · 술리 베리피즈 (아이언포지 66.2, 54.5) 판매\n조제법 · 코르겔드 (오그리마 56.1, 34.1) 판매",srcEn="Recipe · sold by Soolie Berryfizz (Ironforge 66.2, 54.5)\nRecipe · sold by Kor'geld (Orgrimmar 56.1, 34.1)"}
+T[13446]={reag={{8925,1},{3713,3},{13464,1}},src="설명서 · Pexmit (하이잘 산 59.2, 45.5) 판매",srcEn="Manual · sold by Pexmit (Mount Hyjal 59.2, 45.5)"}
+T[13447]={reag={{13463,1},{13466,2},{8925,1}},src="조제법 · 동부 역병지대 드랍",srcEn="Recipe · drops in Eastern Plaguelands"}
+T[13452]={reag={{13465,2},{13466,2},{8925,1}},src="조제법 · 아즈샤라 · 악령의 숲 드랍",srcEn="Recipe · drops in Azshara · Felwood"}
+T[13453]={reag={{8846,2},{13466,2},{8925,1}},src="조제법 · 포장된 갈색 상자",srcEn="Recipe · Small Brown-wrapped Package"}
+T[13454]={reag={{13463,2},{13465,1},{8925,1}},src="조제법 · 검은날개 둥지 · 그늘숲 · 동부 내륙지 … 드랍",srcEn="Recipe · drops in Blackwing Lair · Duskwood · The Hinterlands …"}
+T[13455]={reag={{13423,3},{10620,1},{8925,1}},src="조제법 · 월드 드랍",srcEn="Recipe · world drop"}
+T[13456]={reag={{7070,1},{13463,1},{8925,1}},src="조제법 · 여명의 설원 드랍",srcEn="Recipe · drops in Winterspring"}
+T[13457]={reag={{7068,1},{13463,1},{8925,1}},src="조제법 · 검은바위 첨탑 드랍",srcEn="Recipe · drops in Blackrock Spire"}
+T[13458]={reag={{7067,1},{13463,1},{8925,1}},src="조제법 · 서부 역병지대 드랍",srcEn="Recipe · drops in Western Plaguelands"}
+T[13459]={reag={{3824,1},{13463,1},{8925,1}},src="조제법 · 동부 역병지대 드랍",srcEn="Recipe · drops in Eastern Plaguelands"}
+T[13460]={reag={{7069,1},{13463,1},{8925,1}},src="조제법 · 붉은십자군 초소 드랍",srcEn="Recipe · drops in Scarlet Enclave"}
+T[13461]={reag={{11176,1},{13463,1},{8925,1}},src="조제법 · 여명의 설원 드랍",srcEn="Recipe · drops in Winterspring"}
+T[13462]={reag={{13467,2},{13466,2},{8925,1}},src="조제법 · 월드 드랍",srcEn="Recipe · world drop"}
+T[13503]={reag={{7078,8},{7076,8},{7082,8},{7080,8},{12803,8},{9262,2},{13468,4}},src="",srcEn=""}
+T[13506]={reag={{13423,30},{13465,10},{13468,1},{8925,1}},src="조제법 · Pix Xizzix (가시덤불 골짜기 28.4, 75.8) 판매 · 빛바랜 언더마인화 50",srcEn="Recipe · sold by Pix Xizzix (Stranglethorn Vale 28.4, 75.8) · Tarnished Undermine Real 50"}
+T[13510]={reag={{8846,20},{13423,6},{13468,1},{8925,1}},src="조제법 · Pix Xizzix (가시덤불 골짜기 28.4, 75.8) 판매 · 빛바랜 언더마인화 50",srcEn="Recipe · sold by Pix Xizzix (Stranglethorn Vale 28.4, 75.8) · Tarnished Undermine Real 50"}
+T[13511]={reag={{13463,20},{13467,6},{13468,1},{8925,1}},src="조제법 · Pix Xizzix (가시덤불 골짜기 28.4, 75.8) 판매 · 빛바랜 언더마인화 50",srcEn="Recipe · sold by Pix Xizzix (Stranglethorn Vale 28.4, 75.8) · Tarnished Undermine Real 50"}
+T[13512]={reag={{13463,20},{13465,6},{13468,1},{8925,1}},src="조제법 · Pix Xizzix (가시덤불 골짜기 28.4, 75.8) 판매 · 빛바랜 언더마인화 50",srcEn="Recipe · sold by Pix Xizzix (Stranglethorn Vale 28.4, 75.8) · Tarnished Undermine Real 50"}
+T[13513]={reag={{13467,20},{13465,6},{13468,1},{8925,1}},src="조제법 · Pix Xizzix (가시덤불 골짜기 28.4, 75.8) 판매 · 빛바랜 언더마인화 50",srcEn="Recipe · sold by Pix Xizzix (Stranglethorn Vale 28.4, 75.8) · Tarnished Undermine Real 50"}
+T[13851]={reag={{12203,1},{2692,1}},src="조리법 · 비비안나 (페랄라스 31.3, 43.5) / 슈퍼 판매기 680 (잊혀진 땅 40.6, 79.2) 판매\n조리법 · 신드라 톨그래스 (페랄라스 74.5, 42.7) / 슈퍼 판매기 680 (잊혀진 땅 40.6, 79.2) 판매",srcEn="Recipe · sold by Vivianna (Feralas 31.3, 43.5) / Super-Seller 680 (Desolace 40.6, 79.2)\nRecipe · sold by Sheendra Tallgrass (Feralas 74.5, 42.7) / Super-Seller 680 (Desolace 40.6, 79.2)"}
+T[13856]={reag={{14048,3},{14341,1}},src="교관",srcEn="Trainer"}
+T[13857]={reag={{14048,5},{14227,1},{14341,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[13858]={reag={{14048,5},{14227,1},{14341,1}},src="도안 · 다르날 (달의 숲 51.5, 33.3) 판매",srcEn="Pattern · sold by Darnall (Moonglade 51.5, 33.3)"}
+T[13860]={reag={{14048,4},{14227,1},{14341,1}},src="도안 · 다르날 (달의 숲 51.5, 33.3) 판매",srcEn="Pattern · sold by Darnall (Moonglade 51.5, 33.3)"}
+T[13863]={reag={{14048,4},{8170,4},{14341,1}},src="도안 · 퀴아 (여명의 설원 61.2, 37.2) 판매",srcEn="Pattern · sold by Qia (Winterspring 61.2, 37.2)"}
+T[13864]={reag={{14048,4},{14227,2},{8170,4},{14341,1}},src="도안 · 다르날 (달의 숲 51.5, 33.3) 판매",srcEn="Pattern · sold by Darnall (Moonglade 51.5, 33.3)"}
+T[13865]={reag={{14048,6},{14227,2},{14341,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[13866]={reag={{14048,4},{14227,2},{14341,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[13867]={reag={{14048,7},{14227,2},{8170,4},{14341,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[13868]={reag={{14048,5},{7079,2},{14341,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[13869]={reag={{14048,5},{7079,2},{14341,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[13870]={reag={{14048,3},{7080,1},{14341,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[13871]={reag={{14048,6},{7080,1},{14341,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[13927]={reag={{13754,1},{3713,1}},src="조리법 · 켈시 얀스 (가시덤불 골짜기 28.2, 74.3) 판매",srcEn="Recipe · sold by Kelsey Yance (Stranglethorn Vale 28.2, 74.3)"}
+T[13928]={reag={{13755,1},{3713,1}},src="조리법 · 긱킥스 (타나리스 66.6, 22.1) 판매",srcEn="Recipe · sold by Gikkix (Tanaris 66.6, 22.1)"}
+T[13929]={reag={{13756,1},{2692,2}},src="조리법 · 켈시 얀스 (가시덤불 골짜기 28.2, 74.3) 판매",srcEn="Recipe · sold by Kelsey Yance (Stranglethorn Vale 28.2, 74.3)"}
+T[13930]={reag={{13758,1}},src="조리법 · 켈시 얀스 (가시덤불 골짜기 28.2, 74.3) 판매",srcEn="Recipe · sold by Kelsey Yance (Stranglethorn Vale 28.2, 74.3)"}
+T[13931]={reag={{13759,1},{159,1}},src="조리법 · 긱킥스 (타나리스 66.6, 22.1) 판매",srcEn="Recipe · sold by Gikkix (Tanaris 66.6, 22.1)"}
+T[13932]={reag={{13760,1}},src="조리법 · 긱킥스 (타나리스 66.6, 22.1) 판매",srcEn="Recipe · sold by Gikkix (Tanaris 66.6, 22.1)"}
+T[13933]={reag={{13888,1},{159,1}},src="조리법 · 비비안나 (페랄라스 31.3, 43.5) 판매\n조리법 · 신드라 톨그래스 (페랄라스 74.5, 42.7) 판매",srcEn="Recipe · sold by Vivianna (Feralas 31.3, 43.5)\nRecipe · sold by Sheendra Tallgrass (Feralas 74.5, 42.7)"}
+T[13934]={reag={{13893,1},{2692,1},{3713,1}},src="조리법 · 비비안나 (페랄라스 31.3, 43.5) 판매\n조리법 · 신드라 톨그래스 (페랄라스 74.5, 42.7) 판매",srcEn="Recipe · sold by Vivianna (Feralas 31.3, 43.5)\nRecipe · sold by Sheendra Tallgrass (Feralas 74.5, 42.7)"}
+T[13935]={reag={{13889,1},{3713,1}},src="조리법 · 비비안나 (페랄라스 31.3, 43.5) 판매\n조리법 · 신드라 톨그래스 (페랄라스 74.5, 42.7) 판매",srcEn="Recipe · sold by Vivianna (Feralas 31.3, 43.5)\nRecipe · sold by Sheendra Tallgrass (Feralas 74.5, 42.7)"}
+T[14042]={reag={{14048,5},{7077,3},{14341,1}},src="도안 · 이글거리는 협곡 드랍",srcEn="Pattern · drops in Searing Gorge"}
+T[14043]={reag={{14048,4},{7077,3},{14341,1}},src="도안 · 이글거리는 협곡 드랍",srcEn="Pattern · drops in Searing Gorge"}
+T[14044]={reag={{14048,5},{7078,1},{14341,1}},src="도안 · 불타는 평원 드랍",srcEn="Pattern · drops in Burning Steppes"}
+T[14045]={reag={{14048,6},{7078,1},{14341,1}},src="도안 · 불타는 평원 드랍",srcEn="Pattern · drops in Burning Steppes"}
+T[14046]={reag={{14048,5},{8170,2},{14341,1},{249430,4},{249409,2}},src="도안 · 퀴아 (여명의 설원 61.2, 37.2) 판매",srcEn="Pattern · sold by Qia (Winterspring 61.2, 37.2)"}
+T[14048]={reag={{14047,5}},src="교관",srcEn="Trainer"}
+T[14100]={reag={{14048,5},{3577,2},{14341,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[14101]={reag={{14048,4},{3577,2},{14341,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[14103]={reag={{14048,4},{3577,2},{14341,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[14104]={reag={{14048,6},{3577,4},{14227,1},{14341,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[14106]={reag={{14048,8},{14256,8},{12662,4},{14341,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[14107]={reag={{14048,5},{14256,4},{14341,1}},src="도안 · 로렐라이 윈터송 (달의 숲 48.2, 40.1) 판매",srcEn="Pattern · sold by Lorelae Wintersong (Moonglade 48.2, 40.1)"}
+T[14108]={reag={{14048,6},{14256,4},{8170,4},{14341,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[14111]={reag={{14048,5},{14256,4},{14341,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[14112]={reag={{14048,7},{14256,6},{12662,4},{8170,4},{14341,2}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[14128]={reag={{14048,8},{11176,2},{14341,1}},src="도안 · 동부 역병지대 드랍",srcEn="Pattern · drops in Eastern Plaguelands"}
+T[14130]={reag={{14048,6},{11176,4},{7910,1},{14341,1}},src="도안 · 동부 역병지대 드랍",srcEn="Pattern · drops in Eastern Plaguelands"}
+T[14132]={reag={{14048,6},{11176,1},{14341,1}},src="도안 · 동부 역병지대 드랍",srcEn="Pattern · drops in Eastern Plaguelands"}
+T[14134]={reag={{14048,6},{7078,4},{7077,4},{7068,4},{14341,1}},src="도안 · 몹 드랍",srcEn="Pattern · mob drop"}
+T[14136]={reag={{14048,10},{14256,12},{12808,4},{7080,4},{14341,1}},src="도안 · 여명의 설원 드랍",srcEn="Pattern · drops in Winterspring"}
+T[14137]={reag={{14048,6},{14342,4},{14341,1}},src="도안 · 검은날개 둥지 · 그늘숲 · 동부 내륙지 … 드랍",srcEn="Pattern · drops in Blackwing Lair · Duskwood · The Hinterlands …"}
+T[14138]={reag={{14048,6},{14342,4},{14341,1}},src="도안 · 검은날개 둥지 · 그늘숲 · 동부 내륙지 … 드랍",srcEn="Pattern · drops in Blackwing Lair · Duskwood · The Hinterlands …"}
+T[14139]={reag={{14048,5},{14342,5},{14341,1}},src="도안 · 검은날개 둥지 · 그늘숲 · 동부 내륙지 … 드랍",srcEn="Pattern · drops in Blackwing Lair · Duskwood · The Hinterlands …"}
+T[14140]={reag={{14048,4},{14342,6},{12800,1},{12810,2},{14341,2}},src="도안 · 검은날개 둥지 · 아즈샤라 · 폭풍 절벽 … 드랍",srcEn="Pattern · drops in Blackwing Lair · Azshara · Storm Cliffs …"}
+T[14141]={reag={{14048,6},{9210,4},{14227,1},{14341,1}},src="도안 · 동부 역병지대 드랍",srcEn="Pattern · drops in Eastern Plaguelands"}
+T[14142]={reag={{14048,4},{9210,2},{14227,1},{14341,1}},src="도안 · 아즈샤라 · 동부 역병지대 드랍",srcEn="Pattern · drops in Azshara · Eastern Plaguelands"}
+T[14143]={reag={{14048,3},{9210,2},{14227,1},{14341,1}},src="도안 · 아즈샤라 드랍",srcEn="Pattern · drops in Azshara"}
+T[14144]={reag={{14048,6},{9210,4},{14341,1}},src="도안 · 스트라솔름 드랍",srcEn="Pattern · drops in Stratholme"}
+T[14146]={reag={{14048,10},{14342,8},{9210,8},{13926,4},{12364,4},{12810,6},{14341,2},{249431,10}},src="도안 · 검은날개 둥지 · 그늘숲 · 동부 내륙지 … 드랍",srcEn="Pattern · drops in Blackwing Lair · Duskwood · The Hinterlands …"}
+T[14152]={reag={{14048,12},{7078,8},{7082,8},{7076,8},{7080,8},{14341,2},{249431,10}},src="도안 · 검은바위 첨탑 드랍",srcEn="Pattern · drops in Blackrock Spire"}
+T[14153]={reag={{14048,12},{12662,20},{14256,40},{7078,8},{12808,8},{14341,2},{249431,10}},src="도안 · 스칼로맨스 드랍",srcEn="Pattern · drops in Scholomance"}
+T[14154]={reag={{14048,12},{14342,8},{12811,2},{13926,2},{9210,8},{14341,2},{249431,10}},src="도안 · 스트라솔름 드랍",srcEn="Pattern · drops in Stratholme"}
+T[14155]={reag={{14048,4},{14342,1},{14341,1},{249431,10},{249430,2},{249409,4}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[14156]={reag={{14048,8},{14342,12},{14344,2},{249429,5},{249428,5},{249431,8},{14341,2}},src="도안 · 검은날개 둥지 · 그늘숲 · 동부 내륙지 … 드랍",srcEn="Pattern · drops in Blackwing Lair · Duskwood · The Hinterlands …"}
+T[14342]={reag={{14256,2}},src="도안 · 퀴아 (여명의 설원 61.2, 37.2) 판매",srcEn="Pattern · sold by Qia (Winterspring 61.2, 37.2)"}
+T[14529]={reag={{14047,1}},src="교관",srcEn="Trainer"}
+T[14530]={reag={{14047,2}},src="교관",srcEn="Trainer"}
+T[15045]={reag={{8170,20},{15412,25},{14341,2}},src="도안 · 마사트 탄드르 (슬픔의 늪 26.5, 31.5) 판매",srcEn="Pattern · sold by Masat T'andr (Swamp of Sorrows 26.5, 31.5)"}
+T[15046]={reag={{8170,20},{15412,25},{14341,1}},src="도안 · 아탈학카르 신전 드랍",srcEn="Pattern · drops in The Temple of Atal'Hakkar"}
+T[15047]={reag={{8170,40},{15414,30},{14341,1}},src="도안 · 검은바위 첨탑 드랍",srcEn="Pattern · drops in Blackrock Spire"}
+T[15048]={reag={{8170,28},{15415,30},{15407,1},{14341,1}},src="도안 · 블리모 가젯스프링 (아즈샤라 45.2, 90.8) 판매",srcEn="Pattern · sold by Blimo Gadgetspring (Azshara 45.2, 90.8)"}
+T[15049]={reag={{8170,28},{15415,30},{12810,2},{15407,1},{14341,1}},src="도안 · 아즈샤라 · 폭풍 절벽 드랍",srcEn="Pattern · drops in Azshara · Storm Cliffs"}
+T[15050]={reag={{8170,40},{15416,60},{15407,1},{14341,2}},src="도안 · 플러거 스파즈링 (검은바위 나락) 판매",srcEn="Pattern · sold by Plugger Spazzring (Blackrock Depths)"}
+T[15051]={reag={{8170,44},{15416,45},{12810,2},{15407,1},{14341,1}},src="도안 · 검은바위 나락 드랍",srcEn="Pattern · drops in Blackrock Depths"}
+T[15052]={reag={{8170,40},{15416,60},{12810,4},{15407,1},{14341,2}},src="도안 · 검은바위 나락 드랍",srcEn="Pattern · drops in Blackrock Depths"}
+T[15053]={reag={{8170,8},{7078,1},{7076,1},{14341,1}},src="도안 · 검은바위 첨탑 드랍",srcEn="Pattern · drops in Blackrock Spire"}
+T[15054]={reag={{8170,6},{7078,1},{7075,1},{14341,1}},src="도안 · 불타는 평원 드랍",srcEn="Pattern · drops in Burning Steppes"}
+T[15055]={reag={{8170,10},{7078,1},{7076,1},{14341,2}},src="도안 · 검은바위 첨탑 드랍",srcEn="Pattern · drops in Blackrock Spire"}
+T[15056]={reag={{8170,16},{7080,3},{7082,3},{15407,1},{14341,1}},src="도안 · 아즈샤라 드랍",srcEn="Pattern · drops in Azshara"}
+T[15057]={reag={{8170,16},{7080,2},{7082,2},{14341,1}},src="도안 · 레오나드 포터 (서부 역병지대 43.1, 84.3) 판매\n도안 · 웨르그 틱블레이드 (티리스팔 숲 83.3, 69.7) 판매",srcEn="Pattern · sold by Leonard Porter (Western Plaguelands 43.1, 84.3)\nPattern · sold by Werg Thickblade (Tirisfal Glades 83.3, 69.7)"}
+T[15058]={reag={{8170,12},{7080,3},{7082,3},{12810,2},{14341,1}},src="도안 · 아즈샤라 드랍",srcEn="Pattern · drops in Azshara"}
+T[15059]={reag={{8170,16},{12803,8},{14342,2},{15407,1},{14341,2}},src="도안 · 서부 역병지대 드랍",srcEn="Pattern · drops in Western Plaguelands"}
+T[15060]={reag={{8170,16},{12803,6},{15407,1},{14341,1}},src="도안 · 악령의 숲 드랍",srcEn="Pattern · drops in Felwood"}
+T[15061]={reag={{8170,12},{12803,4},{14341,1}},src="도안 · 프랫 맥그루벤 (페랄라스 30.6, 42.7) 판매\n도안 · 장도르 스위프트스트라이더 (페랄라스 74.4, 42.9) 판매",srcEn="Pattern · sold by Pratt McGrubben (Feralas 30.6, 42.7)\nPattern · sold by Jangdor Swiftstrider (Feralas 74.4, 42.9)"}
+T[15062]={reag={{8170,30},{15417,14},{15407,1},{14341,1}},src="도안 · 운고로 분화구 드랍",srcEn="Pattern · drops in Un'Goro Crater"}
+T[15063]={reag={{8170,30},{15417,8},{14341,1}},src="도안 · 네르갈 (운고로 분화구 43.3, 7.7) 판매",srcEn="Pattern · sold by Nergal (Un'Goro Crater 43.3, 7.7)"}
+T[15064]={reag={{8170,28},{15419,12},{14341,1}},src="도안 · 검은날개 둥지 · 악령의 숲 · 아즈샤라 … 드랍",srcEn="Pattern · drops in Blackwing Lair · Felwood · Azshara …"}
+T[15065]={reag={{8170,24},{15419,14},{14341,1}},src="도안 · 메일로쉬 (악령의 숲 65.7, 2.8) 판매",srcEn="Pattern · sold by Meilosh (Felwood 65.7, 2.8)"}
+T[15066]={reag={{8170,40},{15420,120},{1529,1},{15407,1},{14341,1}},src="도안 · 동부 내륙지 드랍",srcEn="Pattern · drops in The Hinterlands"}
+T[15067]={reag={{8170,24},{15420,80},{1529,2},{14341,1}},src="도안 · 기젯 집코일 (동부 내륙지 34.5, 38.6) 판매",srcEn="Pattern · sold by Gigget Zipcoil (The Hinterlands 34.5, 38.6)"}
+T[15068]={reag={{8170,12},{15422,12},{15407,1},{14341,2}},src="도안 · 여명의 설원 드랍",srcEn="Pattern · drops in Winterspring"}
+T[15069]={reag={{8170,6},{15422,8},{14341,1}},src="도안 · 여명의 설원 드랍",srcEn="Pattern · drops in Winterspring"}
+T[15070]={reag={{8170,6},{15422,10},{14341,1}},src="도안 · 여명의 설원 드랍",srcEn="Pattern · drops in Winterspring"}
+T[15071]={reag={{8170,4},{15422,6},{14341,1}},src="도안 · 퀴아 (여명의 설원 61.2, 37.2) 판매",srcEn="Pattern · sold by Qia (Winterspring 61.2, 37.2)"}
+T[15072]={reag={{8170,8},{15423,8},{14341,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[15073]={reag={{8170,4},{15423,8},{14341,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[15074]={reag={{8170,6},{15423,6},{14341,1}},src="도안 · 블리모 가젯스프링 (아즈샤라 45.2, 90.8) 판매",srcEn="Pattern · sold by Blimo Gadgetspring (Azshara 45.2, 90.8)"}
+T[15075]={reag={{8170,10},{15423,10},{14341,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[15076]={reag={{8170,6},{15408,6},{14341,1}},src="도안 · 저주받은 땅 드랍",srcEn="Pattern · drops in Blasted Lands"}
+T[15077]={reag={{8170,4},{15408,4},{14341,1}},src="도안 · 잔노크 하이드피어서 (실리더스 82, 17.7) 판매",srcEn="Pattern · sold by Zannok Hidepiercer (Silithus 82, 17.7)"}
+T[15078]={reag={{8170,6},{15408,8},{14341,1}},src="도안 · 불타는 평원 드랍",srcEn="Pattern · drops in Burning Steppes"}
+T[15079]={reag={{8170,8},{15408,12},{14341,1}},src="도안 · 불타는 평원 드랍",srcEn="Pattern · drops in Burning Steppes"}
+T[15080]={reag={{8170,8},{15408,12},{15407,1},{14341,1}},src="도안 · 잔노크 하이드피어서 (실리더스 82, 17.7) 판매",srcEn="Pattern · sold by Zannok Hidepiercer (Silithus 82, 17.7)"}
+T[15081]={reag={{8170,14},{15408,14},{15407,1},{14341,2}},src="도안 · 불타는 평원 드랍",srcEn="Pattern · drops in Burning Steppes"}
+T[15082]={reag={{8170,6},{15408,8},{14341,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[15083]={reag={{8170,8},{2325,1},{14341,1}},src="도안 · 레오나드 포터 (서부 역병지대 43.1, 84.3) 판매\n도안 · 웨르그 틱블레이드 (티리스팔 숲 83.3, 69.7) 판매",srcEn="Pattern · sold by Leonard Porter (Western Plaguelands 43.1, 84.3)\nPattern · sold by Werg Thickblade (Tirisfal Glades 83.3, 69.7)"}
+T[15084]={reag={{8170,8},{2325,1},{14341,1}},src="도안 · 아즈샤라 드랍",srcEn="Pattern · drops in Azshara"}
+T[15085]={reag={{8170,20},{15407,2},{14256,6},{2325,4},{14341,2}},src="도안 · 스칼로맨스 드랍",srcEn="Pattern · drops in Scholomance"}
+T[15086]={reag={{8170,12},{2325,1},{14341,1}},src="도안 · 악령의 숲 드랍",srcEn="Pattern · drops in Felwood"}
+T[15087]={reag={{8170,16},{15407,1},{2325,3},{14341,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[15088]={reag={{8170,14},{2325,2},{14341,2}},src="도안 · 스트라솔름 드랍",srcEn="Pattern · drops in Stratholme"}
+T[15090]={reag={{8170,22},{12810,4},{14047,16},{15407,1},{14341,2}},src="도안 · 스칼로맨스 드랍",srcEn="Pattern · drops in Scholomance"}
+T[15091]={reag={{8170,10},{14047,6},{14341,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[15092]={reag={{8170,6},{7971,1},{14047,6},{14341,1}},src="도안 · 악령의 숲 드랍",srcEn="Pattern · drops in Felwood"}
+T[15093]={reag={{8170,12},{14047,10},{14341,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[15094]={reag={{8170,14},{14047,10},{14341,1}},src="도안 · 제이스 파레인 (동부 역병지대 70.9, 48.1) 판매",srcEn="Pattern · sold by Jase Farlane (Eastern Plaguelands 70.9, 48.1)"}
+T[15095]={reag={{8170,18},{14047,12},{12810,2},{14341,1}},src="도안 · 월드 드랍",srcEn="Pattern · world drop"}
+T[15096]={reag={{8170,16},{12810,4},{14047,18},{15407,1},{14341,2}},src="도안 · 스트라솔름 드랍",srcEn="Pattern · drops in Stratholme"}
+T[15138]={reag={{15410,1},{14044,1},{14341,1}},src="",srcEn=""}
+T[15141]={reag={{8170,40},{15410,12},{15416,60},{14341,2}},src="",srcEn=""}
+T[15407]={reag={{8171,1},{15409,1}},src="교관",srcEn="Trainer"}
+T[15564]={reag={{8170,5}},src="교관",srcEn="Trainer"}
+T[15802]={reag={{14048,6},{14342,4},{7971,2},{14341,1}},src="",srcEn=""}
+T[15846]={reag={{10561,1},{12359,6},{10558,1},{10560,4}},src="교관",srcEn="Trainer"}
+T[15869]={reag={{2842,1},{3470,1}},src="교관",srcEn="Trainer"}
+T[15870]={reag={{3577,1},{3486,1}},src="교관",srcEn="Trainer"}
+T[15871]={reag={{6037,1},{7966,1}},src="교관",srcEn="Trainer"}
+T[15872]={reag={{12360,1},{12644,1}},src="교관",srcEn="Trainer"}
+T[15992]={reag={{12365,2}},src="교관",srcEn="Trainer"}
+T[15993]={reag={{15994,1},{12359,3},{15992,3},{14047,3}},src="교관",srcEn="Trainer"}
+T[15994]={reag={{12359,3},{14047,1}},src="교관",srcEn="Trainer"}
+T[15995]={reag={{10559,2},{10561,2},{15994,2},{12359,4},{10546,1}},src="설계도 · 월드 드랍",srcEn="Schematic · world drop"}
+T[15996]={reag={{12803,1},{15994,4},{10558,1},{8170,1}},src="설계도 · 검은날개 둥지 · 그늘숲 · 동부 내륙지 … 드랍",srcEn="Schematic · drops in Blackwing Lair · Duskwood · The Hinterlands …"}
+T[15997]={reag={{12359,2},{15992,1}},src="설계도 · 월드 드랍",srcEn="Schematic · world drop"}
+T[15999]={reag={{10502,1},{7910,4},{12810,2},{14047,8}},src="설계도 · 아즈샤라 드랍",srcEn="Schematic · drops in Azshara"}
+T[16000]={reag={{12359,6}},src="설계도 · 시저 피즈볼트 (여명의 설원 60.8, 38.6) / Kor'gar (강물터 77.6, 50.8) 판매",srcEn="Schematic · sold by Xizzer Fizzbolt (Winterspring 60.8, 38.6) / Kor'gar (Riverglades 77.6, 50.8)"}
+T[16004]={reag={{16000,2},{11371,6},{10546,2},{12361,2},{12799,2},{8170,4}},src="설계도 · 검은바위 나락 드랍",srcEn="Schematic · drops in Blackrock Depths"}
+T[16005]={reag={{15994,2},{11371,1},{15992,3},{14047,3}},src="설계도 · 검은바위 나락 드랍",srcEn="Schematic · drops in Blackrock Depths"}
+T[16006]={reag={{12360,1},{14227,1}},src="설계도 · 시저 피즈볼트 (여명의 설원 60.8, 38.6) 판매",srcEn="Schematic · sold by Xizzer Fizzbolt (Winterspring 60.8, 38.6)"}
+T[16007]={reag={{12360,10},{16000,2},{7078,2},{7076,2},{12800,2},{12810,2}},src="설계도 · 동부 역병지대 드랍",srcEn="Schematic · drops in Eastern Plaguelands"}
+T[16008]={reag={{10500,1},{12364,2},{12810,4}},src="설계도 · 검은바위 나락 드랍",srcEn="Schematic · drops in Blackrock Depths"}
+T[16009]={reag={{16006,2},{10558,1},{15994,1},{12799,1}},src="설계도 · 스트라솔름 드랍",srcEn="Schematic · drops in Stratholme"}
+T[16022]={reag={{10576,1},{16006,8},{12655,10},{15994,6},{10558,4},{12810,6}},src="설계도 · 여명의 설원 드랍",srcEn="Schematic · drops in Winterspring"}
+T[16023]={reag={{10561,1},{16000,1},{15994,2},{6037,1},{8170,2},{14047,4}},src="설계도 · 시저 피즈볼트 (여명의 설원 60.8, 38.6) / Kor'gar (강물터 77.6, 50.8) 판매",srcEn="Schematic · sold by Xizzer Fizzbolt (Winterspring 60.8, 38.6) / Kor'gar (Riverglades 77.6, 50.8)"}
+T[16040]={reag={{16006,1},{12359,3},{14047,1}},src="설계도 · 검은날개 둥지 · 아즈샤라 · 폭풍 절벽 … 드랍",srcEn="Schematic · drops in Blackwing Lair · Azshara · Storm Cliffs …"}
+T[16206]={reag={{12360,3},{12644,1}},src="교관",srcEn="Trainer"}
+T[16207]={reag={{16206,1},{13926,1},{16204,10},{16203,4},{14343,4},{14344,2}},src="주문식 · 로렐라이 윈터송 (달의 숲 48.2, 40.1) 판매",srcEn="Formula · sold by Lorelae Wintersong (Moonglade 48.2, 40.1)"}
+T[16766]={reag={{7974,2},{2692,1},{1179,1}},src="조리법 · 재비 (타나리스 67, 22) / 그리젝 (강물터 76.6, 53.2) 판매",srcEn="Recipe · sold by Jabbey (Tanaris 67, 22) / Grizzek (Riverglades 76.6, 53.2)"}
+T[16979]={reag={{14048,8},{17010,6},{7078,4},{12810,2},{14341,2}},src="도안 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Pattern · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[16980]={reag={{14048,12},{17010,4},{17011,4},{12810,6},{14341,2}},src="도안 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Pattern · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[16982]={reag={{17012,20},{17010,6},{17011,2},{14341,2}},src="도안 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Pattern · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[16983]={reag={{17012,15},{17010,3},{17011,6},{14341,2}},src="도안 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Pattern · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[16984]={reag={{12810,6},{15416,30},{17010,4},{17011,3},{14341,2}},src="도안 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Pattern · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[16988]={reag={{11371,16},{17010,4},{17011,5}},src="도면 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Plans · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[16989]={reag={{11371,6},{17010,3},{17011,3}},src="도면 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Plans · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[17013]={reag={{11371,16},{17010,4},{17011,6}},src="도면 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Plans · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[17014]={reag={{11371,4},{17010,2},{17011,2}},src="도면 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Plans · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[17015]={reag={{11371,16},{17010,12},{11382,2},{12810,2}},src="도면 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Plans · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[17016]={reag={{11371,18},{17011,12},{11382,2},{12810,2}},src="도면 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Plans · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[17193]={reag={{17203,8},{11371,20},{12360,50},{7078,25},{11382,10},{17011,10},{17010,10}},src="도면 · 퀘스트 「대장조합 계약서」",srcEn="Plans · quest “A Binding Contract”"}
+T[17197]={reag={{6889,1},{17194,1}},src="조리법 · 훌몰트 징글포켓 (아이언포지 33.7, 67.2) / 크홀 징글포켓 (스톰윈드 62.2, 70.3) 판매\n조리법 · 펜니 코퍼핀치 (오그리마 53.2, 65.9) / 날드스트럼 코퍼핀치 (언더시티 68.2, 38.9) 판매",srcEn="Recipe · sold by Wulmort Jinglepocket (Ironforge 33.7, 67.2) / Khole Jinglepocket (Stormwind City 62.2, 70.3)\nRecipe · sold by Penney Copperpinch (Orgrimmar 53.2, 65.9) / Nardstrum Copperpinch (Undercity 68.2, 38.9)"}
+T[17198]={reag={{6889,1},{1179,1},{17196,1},{17194,1}},src="조리법 · 훌몰트 징글포켓 (아이언포지 33.7, 67.2) / 크홀 징글포켓 (스톰윈드 62.2, 70.3) 판매\n조리법 · 펜니 코퍼핀치 (오그리마 53.2, 65.9) / 날드스트럼 코퍼핀치 (언더시티 68.2, 38.9) 판매",srcEn="Recipe · sold by Wulmort Jinglepocket (Ironforge 33.7, 67.2) / Khole Jinglepocket (Stormwind City 62.2, 70.3)\nRecipe · sold by Penney Copperpinch (Orgrimmar 53.2, 65.9) / Nardstrum Copperpinch (Undercity 68.2, 38.9)"}
+T[17222]={reag={{12205,2}},src="교관",srcEn="Trainer"}
+T[17704]={reag={{3859,10},{3829,1},{7070,2},{7069,2},{4234,2}},src="도면 · 붉은마루 산맥 드랍\n도면 · 굴뚝나무 목장조합 특별선물",srcEn="Plans · drops in Redridge Mountains\nPlans · Smokywood Pastures Special Gift"}
+T[17708]={reag={{3819,2},{3358,1},{3372,1}},src="조제법 · 동부 역병지대 · 서부 역병지대 드랍\n조제법 · 굴뚝나무 목장조합 특별선물",srcEn="Recipe · drops in Eastern Plaguelands · Western Plaguelands\nRecipe · Smokywood Pastures Special Gift"}
+T[17716]={reag={{3860,8},{4389,4},{17202,4},{3829,1}},src="설계도 · 굴뚝나무 목장조합 특별선물",srcEn="Schematic · Smokywood Pastures Special Gift"}
+T[17721]={reag={{4234,8},{7067,4},{4291,1}},src="도안 · 타나리스 드랍\n도안 · 굴뚝나무 목장조합 특별선물",srcEn="Pattern · drops in Tanaris\nPattern · Smokywood Pastures Special Gift"}
+T[17723]={reag={{4305,5},{2605,4},{4291,1}},src="도안 · 굴뚝나무 목장조합 특별선물",srcEn="Pattern · Smokywood Pastures Special Gift"}
+T[17771]={reag={{18562,1},{12360,10},{17010,1},{18567,3}},src="",srcEn=""}
+T[17967]={reag={{15410,1}},src="",srcEn=""}
+T[18045]={reag={{12208,1},{3713,1}},src="조리법 · 트루크 와일드비어드 (동부 내륙지 14.4, 42.3) / 여관주인 피즈그림블 (타나리스 52.5, 27.9) 판매\n조리법 · 여관주인 피즈그림블 (타나리스 52.5, 27.9) / 더지 퀵클레이브 (타나리스 52.6, 28.1) 판매",srcEn="Recipe · sold by Truk Wildbeard (The Hinterlands 14.4, 42.3) / Innkeeper Fizzgrimble (Tanaris 52.5, 27.9)\nRecipe · sold by Innkeeper Fizzgrimble (Tanaris 52.5, 27.9) / Dirge Quikcleave (Tanaris 52.6, 28.1)"}
+T[18168]={reag={{12360,6},{16006,2},{7082,8},{12803,12},{7076,8}},src="설계도 · 화산 심장부 · 페랄라스 · 잿빛 골짜기 … 드랍",srcEn="Schematic · drops in Molten Core · Feralas · Ashenvale …"}
+T[18232]={reag={{12359,12},{8170,4},{7191,1},{7067,2},{7068,1}},src="",srcEn=""}
+T[18238]={reag={{4304,6},{7428,8},{7971,2},{4236,2},{1210,4},{8343,1}},src="도안 · 릭키즈 (가시덤불 골짜기 28.5, 76) 판매",srcEn="Pattern · sold by Rikqiz (Stranglethorn Vale 28.5, 76)"}
+T[18251]={reag={{17012,3},{14341,2}},src="도안 · 화산 심장부 · 동부 내륙지 · 그늘숲 … 드랍",srcEn="Pattern · drops in Molten Core · The Hinterlands · Duskwood …"}
+T[18253]={reag={{10286,1},{13464,4},{13463,4},{18256,1}},src="조제법 · 화산 심장부 드랍",srcEn="Recipe · drops in Molten Core"}
+T[18254]={reag={{18255,1},{3713,1}},src="조리법 · 혈투의 전장 드랍",srcEn="Recipe · drops in Dire Maul"}
+T[18258]={reag={{8170,4},{14048,2},{18240,1},{14341,1}},src="",srcEn=""}
+T[18262]={reag={{7067,2},{12365,3}},src="도면 · 화산 심장부 · 잿빛 골짜기 · 페랄라스 … 드랍",srcEn="Plans · drops in Molten Core · Ashenvale · Feralas …"}
+T[18263]={reag={{14342,6},{17010,8},{7078,2},{12810,6},{14341,4}},src="도안 · 화산 심장부 드랍",srcEn="Pattern · drops in Molten Core"}
+T[18282]={reag={{17010,4},{17011,2},{12360,6},{16006,2},{16000,2}},src="설계도 · 화산 심장부 · 그늘숲 · 페랄라스 … 드랍",srcEn="Schematic · drops in Molten Core · Duskwood · Feralas …"}
+T[18283]={reag={{17011,2},{7076,2},{16006,4},{11371,6},{16000,1}},src="설계도 · 화산 심장부 드랍",srcEn="Schematic · drops in Molten Core"}
+T[18294]={reag={{7972,1},{8831,2},{8925,1}},src="교관",srcEn="Trainer"}
+T[18405]={reag={{14048,16},{9210,8},{14342,8},{7080,10},{7078,10},{14344,4},{14341,6},{249431,10}},src="도안 · 노트 팀블잭의 은닉품",srcEn="Pattern · Knot Thimblejack's Cache"}
+T[18407]={reag={{14048,12},{14256,20},{12662,6},{12808,8},{14341,2}},src="도안 · 노트 팀블잭의 은닉품",srcEn="Pattern · Knot Thimblejack's Cache"}
+T[18408]={reag={{14048,12},{7078,10},{7910,2},{14341,2}},src="도안 · 노트 팀블잭의 은닉품",srcEn="Pattern · Knot Thimblejack's Cache"}
+T[18409]={reag={{14048,12},{14342,6},{13926,2},{14341,2}},src="도안 · 노트 팀블잭의 은닉품",srcEn="Pattern · Knot Thimblejack's Cache"}
+T[18413]={reag={{14048,12},{12809,4},{12360,1},{14341,2}},src="도안 · 노트 팀블잭의 은닉품",srcEn="Pattern · Knot Thimblejack's Cache"}
+T[18486]={reag={{14048,6},{14342,4},{13926,2},{14341,2}},src="도안 · 셴드랄라 배급원 (혈투의 전장) 판매",srcEn="Pattern · sold by Shen'dralar Provisioner (Dire Maul)"}
+T[18504]={reag={{8170,12},{12804,12},{15407,2},{14341,4}},src="도안 · 노트 팀블잭의 은닉품",srcEn="Pattern · Knot Thimblejack's Cache"}
+T[18506]={reag={{8170,12},{7082,6},{11754,4},{15407,2},{14341,4}},src="도안 · 노트 팀블잭의 은닉품",srcEn="Pattern · Knot Thimblejack's Cache"}
+T[18508]={reag={{8170,12},{18512,8},{15420,60},{15407,4},{14341,4}},src="도안 · 노트 팀블잭의 은닉품",srcEn="Pattern · Knot Thimblejack's Cache"}
+T[18509]={reag={{8170,30},{12607,12},{15416,30},{15414,30},{15407,5},{14341,8}},src="도안 · 노트 팀블잭의 은닉품",srcEn="Pattern · Knot Thimblejack's Cache"}
+T[18510]={reag={{8170,30},{12803,12},{7080,10},{18512,8},{15407,3},{14341,8}},src="도안 · 노트 팀블잭의 은닉품",srcEn="Pattern · Knot Thimblejack's Cache"}
+T[18511]={reag={{8170,30},{7082,12},{12753,4},{12809,8},{15407,4},{14341,8}},src="도안 · 노트 팀블잭의 은닉품",srcEn="Pattern · Knot Thimblejack's Cache"}
+T[18587]={reag={{15994,2},{18631,2},{7191,2},{14227,2},{7910,2}},src="설계도 · 검은바위 나락 드랍",srcEn="Schematic · drops in Blackrock Depths"}
+T[18588]={reag={{10505,1},{4306,1},{260801,1}},src="설계도 · 브리즈릭 벅샷 (타나리스 50.7, 27.5) / Fizzix Boomshot (강물터 78.5, 53.5) 판매",srcEn="Schematic · sold by Blizrik Buckshot (Tanaris 50.7, 27.5) / Fizzix Boomshot (Riverglades 78.5, 53.5)"}
+T[18594]={reag={{15994,2},{15992,3},{8170,2},{159,1}},src="설계도 · 시저 피즈볼트 (여명의 설원 60.8, 38.6) 판매",srcEn="Schematic · sold by Xizzer Fizzbolt (Winterspring 60.8, 38.6)"}
+T[18631]={reag={{6037,2},{7067,2},{7069,1}},src="설계도 · 마즈크 스나이프샷 (가시덤불 골짜기 28.5, 75.1) 판매",srcEn="Schematic · sold by Mazk Snipeshot (Stranglethorn Vale 28.5, 75.1)"}
+T[18634]={reag={{15994,6},{18631,2},{12361,2},{7078,4},{3829,2},{13467,4}},src="설계도 · 시저 피즈볼트 (여명의 설원 60.8, 38.6) 판매",srcEn="Schematic · sold by Xizzer Fizzbolt (Winterspring 60.8, 38.6)"}
+T[18637]={reag={{16000,2},{18631,1},{14047,2}},src="설계도 · 고르독 공물",srcEn="Schematic · Gordok Tribute"}
+T[18638]={reag={{11371,4},{18631,3},{7080,6},{7910,4},{12800,2}},src="설계도 · 검은바위 첨탑 드랍",srcEn="Schematic · drops in Blackrock Spire"}
+T[18639]={reag={{11371,8},{18631,4},{12803,6},{12808,4},{12800,2},{12799,2}},src="설계도 · 스트라솔름 드랍",srcEn="Schematic · drops in Stratholme"}
+T[18641]={reag={{15992,2},{14047,3}},src="교관",srcEn="Trainer"}
+T[18645]={reag={{12359,4},{15994,2},{8170,4},{7910,1},{7191,1}},src="설계도 · 검은바위 나락 드랍",srcEn="Schematic · drops in Blackrock Depths"}
+T[18660]={reag={{10561,1},{15994,2},{10558,1},{10560,1},{3864,1}},src="설계도 · 검은바위 나락 드랍",srcEn="Schematic · drops in Blackrock Depths"}
+T[18662]={reag={{4234,2},{2321,1}},src="도안 · 봄부스 파인스핀들 (아이언포지 39.6, 34.5) 판매\n도안 · 타마르 (오그리마 63, 45.5) 판매",srcEn="Pattern · sold by Bombus Finespindle (Ironforge 39.6, 34.5)\nPattern · sold by Tamar (Orgrimmar 63, 45.5)"}
+T[18948]={reag={{4234,8},{4236,2},{5498,4},{4461,1},{5637,4}},src="도안 · 새노리온 (다르나서스 63.7, 22.3) 판매\n도안 · 조셉 무어 (언더시티 70.1, 58.4) 판매",srcEn="Pattern · sold by Saenorion (Darnassus 63.7, 22.3)\nPattern · sold by Joseph Moore (Undercity 70.1, 58.4)"}
+T[18984]={reag={{3860,10},{18631,1},{7077,4},{7910,2},{10586,1}},src="",srcEn=""}
+T[18986]={reag={{3860,12},{18631,2},{7075,4},{7079,2},{7909,4},{9060,1}},src="",srcEn=""}
+T[19026]={reag={{15992,2},{14047,2},{8150,1}},src="설계도 · 조브린 팬대즐 (페랄라스 44.8, 43.4) 판매",srcEn="Schematic · sold by Zorbin Fandazzle (Feralas 44.8, 43.4)"}
+T[19043]={reag={{8170,12},{7076,3},{12803,3},{14341,1}},src="도안 · 메일로쉬 (악령의 숲 65.7, 2.8) 판매",srcEn="Pattern · sold by Meilosh (Felwood 65.7, 2.8)"}
+T[19044]={reag={{8170,30},{12804,2},{12803,4},{15407,2},{14341,2}},src="도안 · 메일로쉬 (악령의 숲 65.7, 2.8) 판매",srcEn="Pattern · sold by Meilosh (Felwood 65.7, 2.8)"}
+T[19047]={reag={{14048,8},{7076,3},{12803,3},{14227,2}},src="도안 · 메일로쉬 (악령의 숲 65.7, 2.8) 판매",srcEn="Pattern · sold by Meilosh (Felwood 65.7, 2.8)"}
+T[19048]={reag={{8170,20},{7076,6},{12803,6},{14341,1}},src="도안 · 메일로쉬 (악령의 숲 65.7, 2.8) 판매",srcEn="Pattern · sold by Meilosh (Felwood 65.7, 2.8)"}
+T[19049]={reag={{12810,8},{12804,6},{12803,6},{15407,2},{14227,2}},src="도안 · 메일로쉬 (악령의 숲 65.7, 2.8) 판매",srcEn="Pattern · sold by Meilosh (Felwood 65.7, 2.8)"}
+T[19050]={reag={{14342,5},{7076,5},{12803,5},{14227,2}},src="도안 · 메일로쉬 (악령의 숲 65.7, 2.8) 판매",srcEn="Pattern · sold by Meilosh (Felwood 65.7, 2.8)"}
+T[19051]={reag={{12359,8},{6037,6},{12811,1}},src="도면 · 은빛병참장교 하사나 (티리스팔 숲 83.3, 68.1) / 은빛병참장교 라이트스파크 (서부 역병지대 42.8, 83.7) 판매",srcEn="Plans · sold by Argent Quartermaster Hasana (Tirisfal Glades 83.3, 68.1) / Argent Quartermaster Lightspark (Western Plaguelands 42.8, 83.7)"}
+T[19052]={reag={{8170,30},{12809,2},{7080,4},{15407,2},{14341,2}},src="도안 · 은빛병참장교 하사나 (티리스팔 숲 83.3, 68.1) / 은빛병참장교 라이트스파크 (서부 역병지대 42.8, 83.7) 판매",srcEn="Pattern · sold by Argent Quartermaster Hasana (Tirisfal Glades 83.3, 68.1) / Argent Quartermaster Lightspark (Western Plaguelands 42.8, 83.7)"}
+T[19056]={reag={{14048,6},{12810,4},{13926,2},{12809,2},{14227,2}},src="도안 · 은빛병참장교 하사나 (티리스팔 숲 83.3, 68.1) / 은빛병참장교 라이트스파크 (서부 역병지대 42.8, 83.7) 판매",srcEn="Pattern · sold by Argent Quartermaster Hasana (Tirisfal Glades 83.3, 68.1) / Argent Quartermaster Lightspark (Western Plaguelands 42.8, 83.7)"}
+T[19057]={reag={{12360,2},{6037,10},{12811,1}},src="도면 · 은빛병참장교 하사나 (티리스팔 숲 83.3, 68.1) / 은빛병참장교 라이트스파크 (서부 역병지대 42.8, 83.7) 판매",srcEn="Plans · sold by Argent Quartermaster Hasana (Tirisfal Glades 83.3, 68.1) / Argent Quartermaster Lightspark (Western Plaguelands 42.8, 83.7)"}
+T[19058]={reag={{12810,8},{12803,4},{12809,4},{15407,2},{14341,2}},src="도안 · 은빛병참장교 하사나 (티리스팔 숲 83.3, 68.1) / 은빛병참장교 라이트스파크 (서부 역병지대 42.8, 83.7) 판매",srcEn="Pattern · sold by Argent Quartermaster Hasana (Tirisfal Glades 83.3, 68.1) / Argent Quartermaster Lightspark (Western Plaguelands 42.8, 83.7)"}
+T[19059]={reag={{14342,5},{12809,2},{14227,2}},src="도안 · 은빛병참장교 하사나 (티리스팔 숲 83.3, 68.1) / 은빛병참장교 라이트스파크 (서부 역병지대 42.8, 83.7) 판매",srcEn="Pattern · sold by Argent Quartermaster Hasana (Tirisfal Glades 83.3, 68.1) / Argent Quartermaster Lightspark (Western Plaguelands 42.8, 83.7)"}
+T[19148]={reag={{17011,4},{17010,2},{11371,4}},src="도면 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Plans · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[19149]={reag={{17011,5},{15407,4},{14227,4}},src="도안 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Pattern · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[19156]={reag={{14342,10},{17010,2},{17011,3},{7078,6},{14227,4}},src="도안 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Pattern · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[19157]={reag={{17010,5},{17011,2},{17012,4},{12607,4},{15407,4},{14227,4}},src="도안 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Pattern · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[19162]={reag={{17010,8},{17012,12},{12810,10},{15407,4},{14227,4}},src="도안 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Pattern · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[19163]={reag={{17010,2},{17011,7},{7076,6},{15407,4},{14227,4}},src="도안 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Pattern · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[19164]={reag={{17011,3},{17010,5},{17012,4},{11371,4},{11382,2}},src="도면 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Plans · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[19165]={reag={{14342,8},{17010,5},{17011,3},{7078,10},{14227,4}},src="도안 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Pattern · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[19166]={reag={{17011,3},{17010,6},{12360,12},{11382,1},{11371,4}},src="도면 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Plans · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[19167]={reag={{17011,5},{17010,2},{12360,16},{11371,6}},src="도면 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Plans · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[19168]={reag={{17011,6},{17010,6},{12360,10},{11371,6},{12809,12}},src="도면 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Plans · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[19169]={reag={{17011,8},{17010,5},{12360,10},{11371,12},{12364,4}},src="도면 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Plans · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[19170]={reag={{17011,4},{17010,7},{12360,12},{11371,8},{12800,4}},src="도면 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Plans · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[19440]={reag={{19441,1}},src="처방전 · 은빛병참장교 하사나 (티리스팔 숲 83.3, 68.1) / 은빛병참장교 라이트스파크 (서부 역병지대 42.8, 83.7) 판매",srcEn="Formula · sold by Argent Quartermaster Hasana (Tirisfal Glades 83.3, 68.1) / Argent Quartermaster Lightspark (Western Plaguelands 42.8, 83.7)"}
+T[19682]={reag={{14342,3},{19726,5},{12804,4},{14048,4},{14227,2}},src="도안 · 상인 린워쇼 (가시덤불 골짜기 15.1, 16) 판매",srcEn="Pattern · sold by Rin'wosho the Trader (Stranglethorn Vale 15.1, 16)"}
+T[19683]={reag={{14342,4},{19726,4},{12804,4},{14048,4},{14227,2}},src="도안 · 상인 린워쇼 (가시덤불 골짜기 15.1, 16) 판매",srcEn="Pattern · sold by Rin'wosho the Trader (Stranglethorn Vale 15.1, 16)"}
+T[19684]={reag={{14342,3},{19726,3},{12810,4},{14048,4},{14227,4}},src="도안 · 상인 린워쇼 (가시덤불 골짜기 15.1, 16) 판매",srcEn="Pattern · sold by Rin'wosho the Trader (Stranglethorn Vale 15.1, 16)"}
+T[19685]={reag={{19767,14},{15407,5},{12803,4},{14341,4}},src="도안 · 상인 린워쇼 (가시덤불 골짜기 15.1, 16) 판매",srcEn="Pattern · sold by Rin'wosho the Trader (Stranglethorn Vale 15.1, 16)"}
+T[19686]={reag={{19767,10},{15407,4},{12803,4},{14341,3}},src="도안 · 상인 린워쇼 (가시덤불 골짜기 15.1, 16) 판매",srcEn="Pattern · sold by Rin'wosho the Trader (Stranglethorn Vale 15.1, 16)"}
+T[19687]={reag={{19767,8},{15407,3},{12803,4},{14341,3}},src="도안 · 상인 린워쇼 (가시덤불 골짜기 15.1, 16) 판매",srcEn="Pattern · sold by Rin'wosho the Trader (Stranglethorn Vale 15.1, 16)"}
+T[19688]={reag={{19768,35},{19726,2},{15407,3},{14341,3}},src="도안 · 상인 린워쇼 (가시덤불 골짜기 15.1, 16) 판매",srcEn="Pattern · sold by Rin'wosho the Trader (Stranglethorn Vale 15.1, 16)"}
+T[19689]={reag={{19768,25},{19726,2},{15407,3},{14341,3}},src="도안 · 상인 린워쇼 (가시덤불 골짜기 15.1, 16) 판매",srcEn="Pattern · sold by Rin'wosho the Trader (Stranglethorn Vale 15.1, 16)"}
+T[19690]={reag={{12359,20},{19774,10},{19726,2},{7910,2}},src="도면 · 상인 린워쇼 (가시덤불 골짜기 15.1, 16) 판매",srcEn="Plans · sold by Rin'wosho the Trader (Stranglethorn Vale 15.1, 16)"}
+T[19691]={reag={{12359,16},{19774,8},{19726,2},{7910,1}},src="도면 · 상인 린워쇼 (가시덤불 골짜기 15.1, 16) 판매",srcEn="Plans · sold by Rin'wosho the Trader (Stranglethorn Vale 15.1, 16)"}
+T[19692]={reag={{12359,12},{19774,6},{19726,2},{12810,4}},src="도면 · 상인 린워쇼 (가시덤불 골짜기 15.1, 16) 판매",srcEn="Plans · sold by Rin'wosho the Trader (Stranglethorn Vale 15.1, 16)"}
+T[19693]={reag={{12359,20},{19774,14},{12799,2}},src="도면 · 상인 린워쇼 (가시덤불 골짜기 15.1, 16) 판매",srcEn="Plans · sold by Rin'wosho the Trader (Stranglethorn Vale 15.1, 16)"}
+T[19694]={reag={{12359,18},{19774,12},{12799,2}},src="도면 · 상인 린워쇼 (가시덤불 골짜기 15.1, 16) 판매",srcEn="Plans · sold by Rin'wosho the Trader (Stranglethorn Vale 15.1, 16)"}
+T[19695]={reag={{12359,16},{19774,10},{12799,1}},src="도면 · 상인 린워쇼 (가시덤불 골짜기 15.1, 16) 판매",srcEn="Plans · sold by Rin'wosho the Trader (Stranglethorn Vale 15.1, 16)"}
+T[19931]={reag={{12938,1},{19943,1},{12804,6},{13468,1}},src="",srcEn=""}
+T[19998]={reag={{19726,5},{19774,5},{16006,1},{12804,8},{12810,4}},src="설계도 · 상인 린워쇼 (가시덤불 골짜기 15.1, 16) 판매",srcEn="Schematic · sold by Rin'wosho the Trader (Stranglethorn Vale 15.1, 16)"}
+T[19999]={reag={{19726,4},{19774,5},{16006,2},{12804,8},{12810,4}},src="설계도 · 상인 린워쇼 (가시덤불 골짜기 15.1, 16) 판매",srcEn="Schematic · sold by Rin'wosho the Trader (Stranglethorn Vale 15.1, 16)"}
+T[20002]={reag={{13463,2},{13464,1},{8925,1}},src="조제법 · 상인 린워쇼 (가시덤불 골짜기 15.1, 16) 판매",srcEn="Recipe · sold by Rin'wosho the Trader (Stranglethorn Vale 15.1, 16)"}
+T[20004]={reag={{8846,1},{13466,2},{8925,1}},src="조제법 · 상인 린워쇼 (가시덤불 골짜기 15.1, 16) 판매",srcEn="Recipe · sold by Rin'wosho the Trader (Stranglethorn Vale 15.1, 16)"}
+T[20007]={reag={{13463,1},{13466,2},{8925,1}},src="조제법 · 상인 린워쇼 (가시덤불 골짜기 15.1, 16) 판매",srcEn="Recipe · sold by Rin'wosho the Trader (Stranglethorn Vale 15.1, 16)"}
+T[20008]={reag={{13467,2},{13465,2},{10286,2},{8925,1}},src="조제법 · 상인 린워쇼 (가시덤불 골짜기 15.1, 16) 판매",srcEn="Recipe · sold by Rin'wosho the Trader (Stranglethorn Vale 15.1, 16)"}
+T[20039]={reag={{17011,3},{17010,3},{17012,4},{11371,6}},src="도면 · 로크토스 다크바게이너 (검은바위 나락) 판매",srcEn="Plans · sold by Lokhtos Darkbargainer (Blackrock Depths)"}
+T[20074]={reag={{3667,2},{3713,1}},src="조리법 · 오그마르 (먼지진흙 습지대 36.7, 31) 판매",srcEn="Recipe · sold by Ogg'marr (Dustwallow Marsh 36.7, 31)"}
+T[20295]={reag={{8170,28},{15415,36},{15407,2},{14341,2}},src="교관",srcEn="Trainer"}
+T[20296]={reag={{8170,20},{15412,30},{15407,1},{14341,2}},src="교관",srcEn="Trainer"}
+T[20380]={reag={{12810,12},{20381,6},{12803,4},{15407,4},{14227,6}},src="",srcEn=""}
+T[20452]={reag={{20424,1},{3713,1}},src="",srcEn=""}
+T[20476]={reag={{20501,1},{20498,20},{18512,2}},src="",srcEn=""}
+T[20477]={reag={{20501,2},{20498,30},{18512,2},{15407,1}},src="",srcEn=""}
+T[20478]={reag={{20501,3},{20498,40},{18512,2},{15407,2}},src="",srcEn=""}
+T[20479]={reag={{20500,3},{20498,40},{7078,2},{15407,2}},src="",srcEn=""}
+T[20480]={reag={{20500,2},{20498,30},{7078,2},{15407,1}},src="",srcEn=""}
+T[20481]={reag={{20500,1},{20498,20},{7078,2}},src="",srcEn=""}
+T[20537]={reag={{14048,4},{20520,6},{14256,4},{12810,2},{14227,2}},src="도안 · 해독된 \"진정한 신봉자\" 문서 모음",srcEn="Pattern · Decoded True Believer Clippings"}
+T[20538]={reag={{14048,6},{20520,8},{14256,6},{14227,2}},src="도안 · 실리더스 드랍\n도안 · 해독된 \"진정한 신봉자\" 문서 모음",srcEn="Pattern · drops in Silithus\nPattern · Decoded True Believer Clippings"}
+T[20539]={reag={{14048,2},{20520,6},{14256,2},{12810,2},{14227,2}},src="도안 · 해독된 \"진정한 신봉자\" 문서 모음",srcEn="Pattern · Decoded True Believer Clippings"}
+T[20549]={reag={{12359,12},{20520,6},{6037,6},{12810,2}},src="도면 · 해독된 \"진정한 신봉자\" 문서 모음",srcEn="Plans · Decoded True Believer Clippings"}
+T[20550]={reag={{12359,20},{20520,10},{6037,10}},src="도면 · 해독된 \"진정한 신봉자\" 문서 모음",srcEn="Plans · Decoded True Believer Clippings"}
+T[20551]={reag={{12359,16},{20520,8},{6037,8},{11754,1}},src="도면 · 실리더스 드랍",srcEn="Plans · drops in Silithus"}
+T[20575]={reag={{2319,8},{7286,8},{4231,1},{2321,2}},src="도안 · 에이미 데이븐포트 (붉은마루 산맥 24, 47.3) 판매\n도안 · 붉은마루 산맥 드랍",srcEn="Pattern · sold by Amy Davenport (Redridge Mountains 24, 47.3)\nPattern · drops in Redridge Mountains"}
+T[20744]={reag={{10940,1},{17034,1},{3371,1}},src="주문식 · 예사라 코르델 (스톰윈드 52.8, 74.3) / 바이안 (다르나서스 58.6, 14.7) 판매\n주문식 · 나타 던스트라이더 (썬더 블러프 45, 38.8) / 키타스 (오그리마 53.9, 38) 판매",srcEn="Formula · sold by Jessara Cordell (Stormwind City 52.8, 74.3) / Vaean (Darnassus 58.6, 14.7)\nFormula · sold by Nata Dawnstrider (Thunder Bluff 45, 38.8) / Kithas (Orgrimmar 53.9, 38)"}
+T[20745]={reag={{11083,1},{17034,2},{3372,1}},src="주문식 · 예사라 코르델 (스톰윈드 52.8, 74.3) / 바이안 (다르나서스 58.6, 14.7) 판매\n주문식 · 나타 던스트라이더 (썬더 블러프 45, 38.8) / 키타스 (오그리마 53.9, 38) 판매",srcEn="Formula · sold by Jessara Cordell (Stormwind City 52.8, 74.3) / Vaean (Darnassus 58.6, 14.7)\nFormula · sold by Nata Dawnstrider (Thunder Bluff 45, 38.8) / Kithas (Orgrimmar 53.9, 38)"}
+T[20746]={reag={{11137,1},{17035,2},{3372,1}},src="주문식 · 예사라 코르델 (스톰윈드 52.8, 74.3) / 바이안 (다르나서스 58.6, 14.7) 판매\n주문식 · 나타 던스트라이더 (썬더 블러프 45, 38.8) / 키타스 (오그리마 53.9, 38) 판매",srcEn="Formula · sold by Jessara Cordell (Stormwind City 52.8, 74.3) / Vaean (Darnassus 58.6, 14.7)\nFormula · sold by Nata Dawnstrider (Thunder Bluff 45, 38.8) / Kithas (Orgrimmar 53.9, 38)"}
+T[20747]={reag={{11176,1},{8831,1},{8925,1}},src="주문식 · 로크토스 다크바게이너 (검은바위 나락) / 케니아 (실리더스 52, 39.7) 판매",srcEn="Formula · sold by Lokhtos Darkbargainer (Blackrock Depths) / Kania (Silithus 52, 39.7)"}
+T[20748]={reag={{14344,2},{8831,3},{18256,1}},src="주문식 · 상인 린워쇼 (가시덤불 골짜기 15.1, 16) 판매",srcEn="Formula · sold by Rin'wosho the Trader (Stranglethorn Vale 15.1, 16)"}
+T[20749]={reag={{14344,2},{4625,3},{18256,1}},src="주문식 · 상인 린워쇼 (가시덤불 골짜기 15.1, 16) 판매",srcEn="Formula · sold by Rin'wosho the Trader (Stranglethorn Vale 15.1, 16)"}
+T[20750]={reag={{16204,3},{4625,2},{8925,1}},src="주문식 · 로크토스 다크바게이너 (검은바위 나락) / 케니아 (실리더스 52, 39.7) 판매",srcEn="Formula · sold by Lokhtos Darkbargainer (Blackrock Depths) / Kania (Silithus 52, 39.7)"}
+T[21023]={reag={{2692,1},{9061,1},{8150,1},{21024,1}},src="조리법 · 퀘스트 「더지의 기똥찬 키메로크 찹스테이크」",srcEn="Recipe · quest “Dirge's Kickin' Chimaerok Chops”"}
+T[21072]={reag={{21071,1},{2678,1}},src="조리법 · 미카 얀스 (힐스브래드 구릉지 48.9, 55) / 켈시 얀스 (가시덤불 골짜기 28.2, 74.3) 판매\n조리법 · 데락 나이트폴 (힐스브래드 구릉지 63.1, 19.4) / 켈시 얀스 (가시덤불 골짜기 28.2, 74.3) 판매",srcEn="Recipe · sold by Micha Yance (Hillsbrad Foothills 48.9, 55) / Kelsey Yance (Stranglethorn Vale 28.2, 74.3)\nRecipe · sold by Derak Nightfall (Hillsbrad Foothills 63.1, 19.4) / Kelsey Yance (Stranglethorn Vale 28.2, 74.3)"}
+T[21154]={reag={{14048,4},{4625,2},{2604,2},{14341,1}},src="도안 · 퀘스트 「축제 의복 도안」",srcEn="Pattern · quest “Festive Recipes”"}
+T[21217]={reag={{21153,1},{2692,1}},src="조리법 · 미카 얀스 (힐스브래드 구릉지 48.9, 55) / 켈시 얀스 (가시덤불 골짜기 28.2, 74.3) 판매\n조리법 · 데락 나이트폴 (힐스브래드 구릉지 63.1, 19.4) / 켈시 얀스 (가시덤불 골짜기 28.2, 74.3) 판매",srcEn="Recipe · sold by Micha Yance (Hillsbrad Foothills 48.9, 55) / Kelsey Yance (Stranglethorn Vale 28.2, 74.3)\nRecipe · sold by Derak Nightfall (Hillsbrad Foothills 63.1, 19.4) / Kelsey Yance (Stranglethorn Vale 28.2, 74.3)"}
+T[21277]={reag={{15407,1},{15994,4},{7079,2},{18631,2},{10558,1}},src="",srcEn=""}
+T[21278]={reag={{12810,6},{7080,4},{7082,4},{15407,2},{14227,2}},src="도안 · 실리더스 · 여명의 설원 드랍",srcEn="Pattern · drops in Silithus · Winterspring"}
+T[21340]={reag={{14048,6},{8170,4},{7972,2},{14341,1}},src="도안 · 비즈클릭 (타나리스 51, 27.4) / 스티치 핀위즐 (강물터 77.2, 51.5) 판매",srcEn="Pattern · sold by Vizzklick (Tanaris 51, 27.4) / Stitch Pinwizzle (Riverglades 77.2, 51.5)"}
+T[21341]={reag={{14256,12},{12810,6},{20520,2},{14227,4}},src="",srcEn=""}
+T[21342]={reag={{14256,20},{17012,16},{19726,8},{7078,4},{14227,4}},src="도안 · 화산 심장부 · 저주받은 땅 · 타락의 흉터 드랍",srcEn="Pattern · drops in Molten Core · Blasted Lands · The Tainted Scar"}
+T[21542]={reag={{14048,4},{4625,2},{2604,2},{14341,1}},src="도안 · 퀘스트 「축제 의복 도안」",srcEn="Pattern · quest “Festive Recipes”"}
+T[21546]={reag={{6371,3},{4625,3},{8925,1}},src="조제법 · 이글거리는 협곡 드랍",srcEn="Recipe · drops in Searing Gorge"}
+T[21557]={reag={{4364,1},{2319,1}},src="",srcEn=""}
+T[21558]={reag={{4364,1},{2319,1}},src="",srcEn=""}
+T[21559]={reag={{4364,1},{2319,1}},src="",srcEn=""}
+T[21560]={reag={{4364,1},{2319,1}},src="",srcEn=""}
+T[21561]={reag={{4364,1},{2319,1}},src="",srcEn=""}
+T[21562]={reag={{4364,1},{2319,1}},src="",srcEn=""}
+T[21569]={reag={{9060,2},{9061,2},{10560,2},{10561,1}},src="설계도 · 퀘스트 「폭죽 발사대」",srcEn="Schematic · quest “Firework Launcher”"}
+T[21570]={reag={{9060,3},{9061,3},{18631,1},{10561,1}},src="설계도 · 퀘스트 「연발탄 발사대」",srcEn="Schematic · quest “Cluster Launcher”"}
+T[21571]={reag={{10505,1},{4304,1}},src="",srcEn=""}
+T[21574]={reag={{10505,1},{4304,1}},src="",srcEn=""}
+T[21575]={reag={{10505,1},{4304,1}},src="",srcEn=""}
+T[21576]={reag={{10505,1},{4304,1}},src="",srcEn=""}
+T[21577]={reag={{10505,1},{4304,1}},src="",srcEn=""}
+T[21578]={reag={{10505,1},{4304,1}},src="",srcEn=""}
+T[21589]={reag={{4377,1},{4234,1}},src="",srcEn=""}
+T[21590]={reag={{4377,1},{4234,1}},src="",srcEn=""}
+T[21591]={reag={{4377,1},{4234,1}},src="",srcEn=""}
+T[21592]={reag={{4377,1},{4234,1}},src="",srcEn=""}
+T[21593]={reag={{4377,1},{4234,1}},src="",srcEn=""}
+T[21595]={reag={{4377,1},{4234,1}},src="",srcEn=""}
+T[21714]={reag={{15992,1},{8170,1}},src="",srcEn=""}
+T[21716]={reag={{15992,1},{8170,1}},src="",srcEn=""}
+T[21717]={reag={{15992,1},{8170,1}},src="",srcEn=""}
+T[21718]={reag={{15992,1},{8170,1}},src="",srcEn=""}
+T[21719]={reag={{15992,1},{8170,1}},src="",srcEn=""}
+T[21720]={reag={{15992,1},{8170,1}},src="",srcEn=""}
+T[22191]={reag={{22203,15},{22202,36},{12810,12},{12809,10},{12800,4}},src="도면 · 사령관 안도로브 (안퀴라즈 폐허) 판매",srcEn="Plans · sold by Lieutenant General Andorov (Ruins of Ahn'Qiraj)"}
+T[22194]={reag={{22203,8},{22202,24},{12810,8},{13512,1}},src="도면 · 안퀴라즈 폐허 드랍",srcEn="Plans · drops in Ruins of Ahn'Qiraj"}
+T[22195]={reag={{22202,14},{12810,4}},src="",srcEn=""}
+T[22196]={reag={{22203,18},{22202,40},{12655,12},{7076,10},{12364,4}},src="도면 · 안퀴라즈 드랍",srcEn="Plans · drops in Ahn'Qiraj"}
+T[22197]={reag={{22202,14},{12655,4},{7076,2}},src="",srcEn=""}
+T[22198]={reag={{22203,8},{22202,24},{12655,8},{7076,4}},src="도면 · 사령관 안도로브 (안퀴라즈 폐허) 판매",srcEn="Plans · sold by Lieutenant General Andorov (Ruins of Ahn'Qiraj)"}
+T[22246]={reag={{4339,4},{11137,4},{8343,2}},src="도안 · 예사라 코르델 (스톰윈드 52.8, 74.3) / 바이안 (다르나서스 58.6, 14.7) 판매\n도안 · 나타 던스트라이더 (썬더 블러프 45, 38.8) / 키타스 (오그리마 53.9, 38) 판매",srcEn="Pattern · sold by Jessara Cordell (Stormwind City 52.8, 74.3) / Vaean (Darnassus 58.6, 14.7)\nPattern · sold by Nata Dawnstrider (Thunder Bluff 45, 38.8) / Kithas (Orgrimmar 53.9, 38)"}
+T[22248]={reag={{14048,5},{16203,2},{14341,2}},src="도안 · 로크토스 다크바게이너 (검은바위 나락) / 케니아 (실리더스 52, 39.7) 판매",srcEn="Pattern · sold by Lokhtos Darkbargainer (Blackrock Depths) / Kania (Silithus 52, 39.7)"}
+T[22249]={reag={{14048,6},{14344,4},{12810,4},{14227,4}},src="도안 · 혈투의 전장 드랍",srcEn="Pattern · drops in Dire Maul"}
+T[22251]={reag={{14048,5},{8831,10},{11040,8},{14341,2}},src="",srcEn=""}
+T[22252]={reag={{14048,6},{14342,2},{13468,1},{14227,4}},src="도안 · 미쉬타 (실리더스 49.9, 36.3) 판매",srcEn="Pattern · sold by Mishta (Silithus 49.9, 36.3)"}
+T[22383]={reag={{12360,12},{20725,2},{13512,2},{12810,4}},src="도면 · 그늘숲 · 동부 내륙지 · 잿빛 골짜기 … 드랍",srcEn="Plans · drops in Duskwood · The Hinterlands · Ashenvale …"}
+T[22384]={reag={{12360,15},{11371,10},{12808,20},{20520,20},{15417,10},{12753,2}},src="도면 · 검은날개 둥지 · 그늘숲 · 동부 내륙지 … 드랍",srcEn="Plans · drops in Blackwing Lair · Duskwood · The Hinterlands …"}
+T[22385]={reag={{12360,12},{12655,20},{7076,10},{13510,2}},src="도면 · 그늘숲 · 동부 내륙지 · 잿빛 골짜기 … 드랍",srcEn="Plans · drops in Duskwood · The Hinterlands · Ashenvale …"}
+T[22652]={reag={{22682,7},{14048,8},{7080,6},{14227,8}},src="",srcEn=""}
+T[22654]={reag={{22682,5},{14048,4},{7080,4},{14227,4}},src="",srcEn=""}
+T[22655]={reag={{22682,4},{14048,2},{7080,2},{14227,4}},src="",srcEn=""}
+T[22658]={reag={{22682,5},{14048,4},{7080,2},{14227,4}},src="",srcEn=""}
+T[22660]={reag={{19726,1},{14342,2},{12803,4},{14227,4}},src="도안 · 미쉬타 (실리더스 49.9, 36.3) 판매",srcEn="Pattern · sold by Mishta (Silithus 49.9, 36.3)"}
+T[22661]={reag={{22682,7},{12810,16},{7080,2},{15407,4},{14227,4}},src="",srcEn=""}
+T[22662]={reag={{22682,5},{12810,12},{7080,2},{15407,3},{14227,4}},src="",srcEn=""}
+T[22663]={reag={{22682,4},{12810,12},{7080,2},{15407,2},{14227,4}},src="",srcEn=""}
+T[22664]={reag={{22682,7},{15408,24},{7080,2},{15407,4},{14227,4}},src="",srcEn=""}
+T[22665]={reag={{22682,4},{15408,16},{7080,2},{15407,2},{14227,4}},src="",srcEn=""}
+T[22666]={reag={{22682,5},{15408,16},{7080,2},{15407,3},{14227,4}},src="",srcEn=""}
+T[22669]={reag={{22682,7},{12359,16},{12360,2},{7080,4}},src="",srcEn=""}
+T[22670]={reag={{22682,5},{12359,12},{12360,2},{7080,2}},src="",srcEn=""}
+T[22671]={reag={{22682,4},{12359,12},{12360,2},{7080,2}},src="",srcEn=""}
+T[22728]={reag={{15994,2},{10561,1},{10558,1}},src="설계도 · 퀘스트 「상품권 40매 - 설계도: 통통 전차 조종기」",srcEn="Schematic · quest “40 Tickets - Schematic: Steam Tonk Controller”"}
+T[22756]={reag={{14048,4},{19726,2},{12803,2},{14227,2}},src="도안 · 미쉬타 (실리더스 49.9, 36.3) 판매",srcEn="Pattern · sold by Mishta (Silithus 49.9, 36.3)"}
+T[22757]={reag={{14048,4},{14342,2},{12803,2},{14227,2}},src="",srcEn=""}
+T[22758]={reag={{14048,2},{12803,4},{14227,2}},src="",srcEn=""}
+T[22759]={reag={{12810,12},{19726,2},{12803,2},{15407,2}},src="",srcEn=""}
+T[22760]={reag={{12810,6},{18512,2},{12803,2},{15407,2}},src="",srcEn=""}
+T[22761]={reag={{12810,4},{12803,2},{15407,1}},src="",srcEn=""}
+T[22762]={reag={{12655,12},{19726,2},{12360,2},{12803,2}},src="",srcEn=""}
+T[22763]={reag={{12655,8},{19726,1},{12803,2}},src="",srcEn=""}
+T[22764]={reag={{12655,6},{12803,2}},src="",srcEn=""}
+T[23684]={reag={{23567,1},{14047,10}},src="",srcEn=""}
+T[34085]={reag={{14048,4},{2997,1},{2604,2},{14341,1}},src="",srcEn=""}
+T[34086]={reag={{2840,1},{2997,1},{8170,4},{14341,1}},src="",srcEn=""}
+T[34087]={reag={{14048,4},{2997,1},{2605,2},{14341,1}},src="",srcEn=""}
+T[210147]={reag={{4382,1},{4375,2},{4234,1}},src="설계도 · 죽음의 폐광 드랍",srcEn="Schematic · drops in The Deadmines"}
+T[210781]={reag={{2997,6},{814,2},{2321,2}},src="도안 · Elaine Compton (스톰윈드 54.6, 60.8) / Tamelyn Aldridge (아이언포지 24.6, 67.6) 판매\n도안 · Jornah (오그리마 51.6, 64.6) / Dokimi (썬더 블러프 39.6, 53.6) 판매",srcEn="Pattern · sold by Elaine Compton (Stormwind City 54.6, 60.8) / Tamelyn Aldridge (Ironforge 24.6, 67.6)\nPattern · sold by Jornah (Orgrimmar 51.6, 64.6) / Dokimi (Thunder Bluff 39.6, 53.6)"}
+T[215365]={reag={{4305,4},{4340,4},{2321,1},{6260,4}},src="",srcEn=""}
+T[215366]={reag={{4305,3},{1210,1},{2321,1},{4340,1}},src="",srcEn=""}
+T[217287]={reag={{11291,1},{11134,1},{11137,1}},src="교관",srcEn="Trainer"}
+T[220606]={reag={{14344,2},{16203,4},{16204,6},{249431,8},{249430,4},{249409,2},{11291,4}},src="주문식 · 알린시아 (붉은마루 산맥 11.2, 71.5) 판매 · 상인의 호의 240, 우호적\n주문식 · 베네리스 (불모의 땅 49.6, 29.8) 판매 · 상인의 호의 240, 우호적",srcEn="Formula · sold by Alynsia (Redridge Mountains 11.2, 71.5) · Merchant's Favor 240, Honored\nFormula · sold by Beneris (The Barrens 49.6, 29.8) · Merchant's Favor 240, Honored"}
+T[228175]={reag={{14344,4},{16203,3},{16204,4},{249431,8},{249430,4},{249409,2},{10308,4}},src="주문식 · 알린시아 (붉은마루 산맥 11.2, 71.5) 판매 · 상인의 호의 240, 우호적\n주문식 · 베네리스 (불모의 땅 49.6, 29.8) 판매 · 상인의 호의 240, 우호적",srcEn="Formula · sold by Alynsia (Redridge Mountains 11.2, 71.5) · Merchant's Favor 240, Honored\nFormula · sold by Beneris (The Barrens 49.6, 29.8) · Merchant's Favor 240, Honored"}
+T[228176]={reag={{14344,1},{16203,8},{16204,10},{249431,8},{249430,4},{249409,2},{11291,4}},src="주문식 · 알린시아 (붉은마루 산맥 11.2, 71.5) 판매 · 상인의 호의 240, 우호적\n주문식 · 베네리스 (불모의 땅 49.6, 29.8) 판매 · 상인의 호의 240, 우호적",srcEn="Formula · sold by Alynsia (Redridge Mountains 11.2, 71.5) · Merchant's Favor 240, Honored\nFormula · sold by Beneris (The Barrens 49.6, 29.8) · Merchant's Favor 240, Honored"}
+T[232433]={reag={{14530,2}},src="처방전 · 원정대 보급 최고책임자 엔클스 (실리더스 33.3, 51.1) 판매\n처방전 · 연금술사 퀴나드 (실리더스 50.7, 69.7) 판매",srcEn="Manual · sold by Chief Expeditionary Requisitioner Enkles (Silithus 33.3, 51.1)\nManual · sold by Apothecary Quinard (Silithus 50.7, 69.7)"}
+T[234003]={reag={{12655,2},{22203,2}},src="",srcEn=""}
+T[241650]={reag={{8925,1},{13466,1},{730,1}},src="",srcEn=""}
+T[246948]={reag={{3819,4},{8846,1},{3372,1}},src="",srcEn=""}
+T[247239]={reag={{3371,1},{2450,1},{730,1}},src="",srcEn=""}
+T[247240]={reag={{3372,1},{2453,1},{730,1}},src="",srcEn=""}
+T[247241]={reag={{3372,1},{3356,1},{730,1}},src="",srcEn=""}
+T[247242]={reag={{8925,1},{8838,1},{730,1}},src="",srcEn=""}
+T[247754]={reag={{2447,1},{3371,1}},src="기본 제조법",srcEn="Known from the start"}
+T[247755]={reag={{765,1},{3371,1}},src="기본 제조법",srcEn="Known from the start"}
+T[247786]={reag={{10940,1}},src="기본 제조법",srcEn="Known from the start"}
+T[247789]={reag={{4470,1},{247786,1}},src="기본 제조법",srcEn="Known from the start"}
+T[249144]={reag={{11174,1},{11176,1},{11291,1}},src="",srcEn=""}
+T[249232]={reag={{16202,1},{11176,1},{11291,1}},src="",srcEn=""}
+T[249234]={reag={{11174,2},{11137,1},{11291,1}},src="",srcEn=""}
+T[249237]={reag={{16203,2},{16204,1},{11291,1}},src="",srcEn=""}
+T[249385]={reag={{16203,1},{16204,3},{14344,2},{11291,1}},src="주문식 · 알린시아 (붉은마루 산맥 11.2, 71.5) 판매 · 상인의 호의 180, 우호적\n주문식 · 베네리스 (불모의 땅 49.6, 29.8) 판매 · 상인의 호의 180, 우호적",srcEn="Formula · sold by Alynsia (Redridge Mountains 11.2, 71.5) · Merchant's Favor 180, Honored\nFormula · sold by Beneris (The Barrens 49.6, 29.8) · Merchant's Favor 180, Honored"}
+T[249392]={reag={{11084,4},{10978,2},{11291,4},{11082,1},{10940,5},{249391,3}},src="주문식 · 알린시아 (붉은마루 산맥 11.2, 71.5) 판매 · 상인의 호의 45\n주문식 · 베네리스 (불모의 땅 49.6, 29.8) 판매 · 상인의 호의 45",srcEn="Formula · sold by Alynsia (Redridge Mountains 11.2, 71.5) · Merchant's Favor 45\nFormula · sold by Beneris (The Barrens 49.6, 29.8) · Merchant's Favor 45"}
+T[249393]={reag={{11084,2},{10978,1},{11291,4},{11082,1},{11083,6},{1210,2}},src="주문식 · 알린시아 (붉은마루 산맥 11.2, 71.5) 판매 · 상인의 호의 45\n주문식 · 베네리스 (불모의 땅 49.6, 29.8) 판매 · 상인의 호의 45",srcEn="Formula · sold by Alynsia (Redridge Mountains 11.2, 71.5) · Merchant's Favor 45\nFormula · sold by Beneris (The Barrens 49.6, 29.8) · Merchant's Favor 45"}
+T[249394]={reag={{10978,2},{11082,2},{10940,5}},src="주문식 · 알린시아 (붉은마루 산맥 11.2, 71.5) 판매 · 상인의 호의 45\n주문식 · 베네리스 (불모의 땅 49.6, 29.8) 판매 · 상인의 호의 45",srcEn="Formula · sold by Alynsia (Redridge Mountains 11.2, 71.5) · Merchant's Favor 45\nFormula · sold by Beneris (The Barrens 49.6, 29.8) · Merchant's Favor 45"}
+T[249395]={reag={{10978,2},{11082,2},{11083,2}},src="주문식 · 알린시아 (붉은마루 산맥 11.2, 71.5) 판매 · 상인의 호의 45\n주문식 · 베네리스 (불모의 땅 49.6, 29.8) 판매 · 상인의 호의 45",srcEn="Formula · sold by Alynsia (Redridge Mountains 11.2, 71.5) · Merchant's Favor 45\nFormula · sold by Beneris (The Barrens 49.6, 29.8) · Merchant's Favor 45"}
+T[249396]={reag={{10978,1},{10939,2},{10940,5},{4605,1}},src="주문식 · 알린시아 (붉은마루 산맥 11.2, 71.5) 판매 · 상인의 호의 45\n주문식 · 베네리스 (불모의 땅 49.6, 29.8) 판매 · 상인의 호의 45",srcEn="Formula · sold by Alynsia (Redridge Mountains 11.2, 71.5) · Merchant's Favor 45\nFormula · sold by Beneris (The Barrens 49.6, 29.8) · Merchant's Favor 45"}
+T[249397]={reag={{11084,1},{10939,1},{10940,2},{3013,5}},src="주문식 · 알린시아 (붉은마루 산맥 11.2, 71.5) 판매 · 상인의 호의 45\n주문식 · 베네리스 (불모의 땅 49.6, 29.8) 판매 · 상인의 호의 45",srcEn="Formula · sold by Alynsia (Redridge Mountains 11.2, 71.5) · Merchant's Favor 45\nFormula · sold by Beneris (The Barrens 49.6, 29.8) · Merchant's Favor 45"}
+T[249398]={reag={{11084,1},{10939,2},{10940,3},{4470,1}},src="주문식 · 알린시아 (붉은마루 산맥 11.2, 71.5) 판매 · 상인의 호의 45\n주문식 · 베네리스 (불모의 땅 49.6, 29.8) 판매 · 상인의 호의 45",srcEn="Formula · sold by Alynsia (Redridge Mountains 11.2, 71.5) · Merchant's Favor 45\nFormula · sold by Beneris (The Barrens 49.6, 29.8) · Merchant's Favor 45"}
+T[249409]={reag={{249399,2},{3371,1}},src="",srcEn=""}
+T[249410]={reag={{249391,2},{3371,1}},src="",srcEn=""}
+T[249430]={reag={{249424,2},{3372,1}},src="",srcEn=""}
+T[249431]={reag={{249274,2},{8925,1}},src="",srcEn=""}
+T[249432]={reag={{249425,2},{2996,1}},src="",srcEn=""}
+T[249441]={reag={{11178,2},{11175,4},{11176,6},{249430,2},{249409,1},{11291,1}},src="주문식 · 알린시아 (붉은마루 산맥 11.2, 71.5) 판매 · 상인의 호의 120, 약간 우호적\n주문식 · 베네리스 (불모의 땅 49.6, 29.8) 판매 · 상인의 호의 120, 약간 우호적",srcEn="Formula · sold by Alynsia (Redridge Mountains 11.2, 71.5) · Merchant's Favor 120, Friendly\nFormula · sold by Beneris (The Barrens 49.6, 29.8) · Merchant's Favor 120, Friendly"}
+T[249442]={reag={{11178,3},{11175,3},{11176,4},{249430,2},{249409,1},{2289,4}},src="주문식 · 알린시아 (붉은마루 산맥 11.2, 71.5) 판매 · 상인의 호의 120, 약간 우호적\n주문식 · 베네리스 (불모의 땅 49.6, 29.8) 판매 · 상인의 호의 120, 약간 우호적",srcEn="Formula · sold by Alynsia (Redridge Mountains 11.2, 71.5) · Merchant's Favor 120, Friendly\nFormula · sold by Beneris (The Barrens 49.6, 29.8) · Merchant's Favor 120, Friendly"}
+T[249443]={reag={{11178,4},{11175,2},{11176,2},{249432,4},{249410,2},{11291,2}},src="주문식 · 알린시아 (붉은마루 산맥 11.2, 71.5) 판매 · 상인의 호의 120, 약간 우호적\n주문식 · 베네리스 (불모의 땅 49.6, 29.8) 판매 · 상인의 호의 120, 약간 우호적",srcEn="Formula · sold by Alynsia (Redridge Mountains 11.2, 71.5) · Merchant's Favor 120, Friendly\nFormula · sold by Beneris (The Barrens 49.6, 29.8) · Merchant's Favor 120, Friendly"}
+T[249453]={reag={{11178,6},{11177,2},{11291,4},{11175,4},{11176,6},{249409,2},{249430,4}},src="주문식 · 알린시아 (붉은마루 산맥 11.2, 71.5) 판매 · 상인의 호의 120, 약간 우호적\n주문식 · 베네리스 (불모의 땅 49.6, 29.8) 판매 · 상인의 호의 120, 약간 우호적",srcEn="Formula · sold by Alynsia (Redridge Mountains 11.2, 71.5) · Merchant's Favor 120, Friendly\nFormula · sold by Beneris (The Barrens 49.6, 29.8) · Merchant's Favor 120, Friendly"}
+T[249454]={reag={{11178,4},{11177,4},{11291,4},{11175,6},{11176,8},{249409,2},{249430,4}},src="주문식 · 알린시아 (붉은마루 산맥 11.2, 71.5) 판매 · 상인의 호의 120, 약간 우호적\n주문식 · 베네리스 (불모의 땅 49.6, 29.8) 판매 · 상인의 호의 120, 약간 우호적",srcEn="Formula · sold by Alynsia (Redridge Mountains 11.2, 71.5) · Merchant's Favor 120, Friendly\nFormula · sold by Beneris (The Barrens 49.6, 29.8) · Merchant's Favor 120, Friendly"}
+T[249455]={reag={{11178,3},{11177,1},{11291,2},{11175,2},{11176,3},{249409,1},{249430,2}},src="주문식 · 알린시아 (붉은마루 산맥 11.2, 71.5) 판매 · 상인의 호의 120, 약간 우호적\n주문식 · 베네리스 (불모의 땅 49.6, 29.8) 판매 · 상인의 호의 120, 약간 우호적",srcEn="Formula · sold by Alynsia (Redridge Mountains 11.2, 71.5) · Merchant's Favor 120, Friendly\nFormula · sold by Beneris (The Barrens 49.6, 29.8) · Merchant's Favor 120, Friendly"}
+T[249456]={reag={{6037,4},{11175,12},{11135,12},{249409,1},{249430,2}},src="주문식 · 알린시아 (붉은마루 산맥 11.2, 71.5) 판매 · 상인의 호의 120, 약간 우호적\n주문식 · 베네리스 (불모의 땅 49.6, 29.8) 판매 · 상인의 호의 120, 약간 우호적",srcEn="Formula · sold by Alynsia (Redridge Mountains 11.2, 71.5) · Merchant's Favor 120, Friendly\nFormula · sold by Beneris (The Barrens 49.6, 29.8) · Merchant's Favor 120, Friendly"}
+T[249469]={reag={{11382,1},{12808,1},{14343,3}},src="",srcEn=""}
+T[249470]={reag={{11382,1},{7076,1},{14343,3}},src="",srcEn=""}
+T[249473]={reag={{11382,1},{7080,1},{14343,3}},src="",srcEn=""}
+T[249726]={reag={{249426,2},{3857,1}},src="",srcEn=""}
+T[249865]={reag={{159,1},{2447,2}},src="조리법 · 던 모로 드랍",srcEn="Recipe · drops in Dun Morogh"}
+T[249866]={reag={{1179,1},{785,2}},src="조리법 · 돌발톱 산맥 드랍",srcEn="Recipe · drops in Stonetalon Mountains"}
+T[249867]={reag={{1205,1},{3357,2}},src="조리법 · 힐스브래드 구릉지 드랍",srcEn="Recipe · drops in Hillsbrad Foothills"}
+T[249868]={reag={{1708,1},{3818,2}},src="",srcEn=""}
+T[249869]={reag={{1645,1},{8838,2}},src="",srcEn=""}
+T[249870]={reag={{8766,1},{13465,2}},src="",srcEn=""}
+T[249871]={reag={{159,1},{2678,1},{1475,1}},src="조리법 · 칼시 샌든 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 30\n조리법 · 아자베크 (불모의 땅 49.6, 29.2) 판매 · 상인의 호의 30",srcEn="Recipe · sold by Kalsey Sanden (Redridge Mountains 10.8, 72.5) · Merchant's Favor 30\nRecipe · sold by Aza'bek (The Barrens 49.6, 29.2) · Merchant's Favor 30"}
+T[249872]={reag={{1179,1},{2678,2},{3174,1}},src="조리법 · 칼시 샌든 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 30\n조리법 · 아자베크 (불모의 땅 49.6, 29.2) 판매 · 상인의 호의 30",srcEn="Recipe · sold by Kalsey Sanden (Redridge Mountains 10.8, 72.5) · Merchant's Favor 30\nRecipe · sold by Aza'bek (The Barrens 49.6, 29.2) · Merchant's Favor 30"}
+T[249873]={reag={{1205,1},{2692,2},{1468,1}},src="조리법 · 칼시 샌든 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 30\n조리법 · 아자베크 (불모의 땅 49.6, 29.2) 판매 · 상인의 호의 30",srcEn="Recipe · sold by Kalsey Sanden (Redridge Mountains 10.8, 72.5) · Merchant's Favor 30\nRecipe · sold by Aza'bek (The Barrens 49.6, 29.2) · Merchant's Favor 30"}
+T[249874]={reag={{1708,1},{2692,3},{5637,1}},src="조리법 · 칼시 샌든 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n조리법 · 아자베크 (불모의 땅 49.6, 29.2) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Recipe · sold by Kalsey Sanden (Redridge Mountains 10.8, 72.5) · Merchant's Favor 60, Friendly\nRecipe · sold by Aza'bek (The Barrens 49.6, 29.2) · Merchant's Favor 60, Friendly"}
+T[249875]={reag={{1645,1},{3713,3},{4402,1}},src="조리법 · 칼시 샌든 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n조리법 · 아자베크 (불모의 땅 49.6, 29.2) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Recipe · sold by Kalsey Sanden (Redridge Mountains 10.8, 72.5) · Merchant's Favor 60, Friendly\nRecipe · sold by Aza'bek (The Barrens 49.6, 29.2) · Merchant's Favor 60, Friendly"}
+T[249876]={reag={{8766,1},{3713,4},{8146,1}},src="조리법 · 칼시 샌든 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 90, 우호적\n조리법 · 아자베크 (불모의 땅 49.6, 29.2) 판매 · 상인의 호의 90, 우호적",srcEn="Recipe · sold by Kalsey Sanden (Redridge Mountains 10.8, 72.5) · Merchant's Favor 90, Honored\nRecipe · sold by Aza'bek (The Barrens 49.6, 29.2) · Merchant's Favor 90, Honored"}
+T[250065]={reag={{5471,2},{2692,3}},src="조리법 · 퀴아 (여명의 설원 61.2, 37.2) 판매",srcEn="Recipe · sold by Qia (Winterspring 61.2, 37.2)"}
+T[250066]={reag={{3404,3},{3713,3}},src="",srcEn=""}
+T[250067]={reag={{12223,3},{3713,2}},src="",srcEn=""}
+T[250068]={reag={{3712,3},{3713,3}},src="",srcEn=""}
+T[250069]={reag={{12203,3},{3713,3}},src="",srcEn=""}
+T[250070]={reag={{3730,3},{3713,3}},src="",srcEn=""}
+T[250071]={reag={{5471,3},{3713,4}},src="",srcEn=""}
+T[250072]={reag={{12202,3},{3713,2}},src="",srcEn=""}
+T[250073]={reag={{12184,2},{2692,3}},src="",srcEn=""}
+T[250074]={reag={{3730,2},{2692,3}},src="조리법 · 잿빛 골짜기 · 돌발톱 산맥 드랍",srcEn="Recipe · drops in Ashenvale · Stonetalon Mountains"}
+T[250075]={reag={{12184,3},{3713,4}},src="",srcEn=""}
+T[250076]={reag={{12184,2},{2692,4}},src="",srcEn=""}
+T[250077]={reag={{12184,1},{2678,2}},src="조리법 · 퀘스트 「알 수 없음」",srcEn="Recipe · quest “Changing Tastes”"}
+T[250078]={reag={{12207,2},{2692,4}},src="",srcEn=""}
+T[250079]={reag={{3685,1},{2678,4}},src="조리법 · 불모의 땅 · 저습지 드랍",srcEn="Recipe · drops in The Barrens · Wetlands"}
+T[250080]={reag={{6889,1},{2678,4}},src="조리법 · 붉은마루 산맥 드랍",srcEn="Recipe · drops in Redridge Mountains"}
+T[250081]={reag={{7974,3},{3713,4}},src="",srcEn=""}
+T[250326]={reag={{3818,3},{3358,1},{3372,1}},src="",srcEn=""}
+T[250327]={reag={{3818,2},{3821,2},{3372,1}},src="",srcEn=""}
+T[250328]={reag={{13463,3},{8846,1},{8925,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 180, 우호적\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 180, 우호적",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 180, Honored\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 180, Honored"}
+T[250329]={reag={{13464,2},{8838,2},{8925,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 180, 우호적\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 180, 우호적",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 180, Honored\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 180, Honored"}
+T[250330]={reag={{785,2},{2453,1},{3371,1}},src="조제법 · 엘윈 숲 · 그늘숲 · 티리스팔 숲 드랍",srcEn="Recipe · drops in Elwynn Forest · Duskwood · Tirisfal Glades"}
+T[250331]={reag={{3356,2},{3357,2},{3372,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 45\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 45",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 45\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 45"}
+T[250332]={reag={{3819,2},{4625,2},{3372,1}},src="조제법 · 잿빛 골짜기 드랍",srcEn="Recipe · drops in Ashenvale"}
+T[250333]={reag={{8836,2},{8831,1},{8925,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 120, 약간 우호적\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 120, 약간 우호적",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 120, Friendly\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 120, Friendly"}
+T[250334]={reag={{3821,4},{3372,1}},src="",srcEn=""}
+T[250335]={reag={{8838,3},{8925,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 120, 약간 우호적\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 120, 약간 우호적",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 120, Friendly\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 120, Friendly"}
+T[250336]={reag={{13464,3},{13463,1},{8925,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 180, 우호적\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 180, 우호적",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 180, Honored\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 180, Honored"}
+T[250337]={reag={{13463,3},{13465,2},{8925,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 180, 우호적\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 180, 우호적",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 180, Honored\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 180, Honored"}
+T[250338]={reag={{13463,3},{13464,2},{8925,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 180, 우호적\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 180, 우호적",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 180, Honored\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 180, Honored"}
+T[250339]={reag={{785,2},{3371,1}},src="조제법 · 던 모로 · 멀고어 드랍",srcEn="Recipe · drops in Dun Morogh · Mulgore"}
+T[250340]={reag={{3356,3},{3371,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 45\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 45",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 45\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 45"}
+T[250341]={reag={{8839,2},{8836,1},{8925,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 120, 약간 우호적\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 120, 약간 우호적",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 120, Friendly\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 120, Friendly"}
+T[250342]={reag={{3356,4},{3372,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 45\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 45",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 45\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 45"}
+T[250343]={reag={{13464,3},{8838,1},{8925,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 180, 우호적\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 180, 우호적",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 180, Honored\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 180, Honored"}
+T[250344]={reag={{2449,2},{2447,1},{3371,1}},src="조제법 · 듀로타 · 텔드랏실 드랍",srcEn="Recipe · drops in Durotar · Teldrassil"}
+T[250345]={reag={{3355,2},{785,1},{3371,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 45\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 45",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 45\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 45"}
+T[250346]={reag={{3358,3},{3356,1},{3372,1}},src="조제법 · 돌발톱 산맥 드랍",srcEn="Recipe · drops in Stonetalon Mountains"}
+T[250347]={reag={{8836,2},{8831,2},{8925,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 120, 약간 우호적\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 120, 약간 우호적",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 120, Friendly\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 120, Friendly"}
+T[250348]={reag={{13463,2},{8846,1},{8925,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 180, 우호적\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 180, 우호적",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 180, Honored\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 180, Honored"}
+T[250349]={reag={{3355,3},{3821,1},{3372,1}},src="",srcEn=""}
+T[250350]={reag={{8846,2},{8845,1},{8925,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 180, 우호적\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 180, 우호적",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 180, Honored\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 180, Honored"}
+T[250351]={reag={{8846,2},{8839,1},{8925,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 240, 우호적\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 240, 우호적",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 240, Honored\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 240, Honored"}
+T[250353]={reag={{3356,3},{3372,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 45\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 45",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 45\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 45"}
+T[250354]={reag={{3358,3},{3372,1}},src="조제법 · 버섯구름 봉우리 드랍",srcEn="Recipe · drops in Thousand Needles"}
+T[250482]={reag={{2840,2},{10938,4},{2318,2}},src="",srcEn=""}
+T[250483]={reag={{2842,6},{2840,2},{3478,2},{2319,2}},src="도면 · 힐스브래드 구릉지 드랍",srcEn="Plans · drops in Hillsbrad Foothills"}
+T[250484]={reag={{2842,10},{2840,3},{3478,3}},src="도면 · 그늘숲 드랍",srcEn="Plans · drops in Duskwood"}
+T[250485]={reag={{2842,6},{2840,2},{3478,2}},src="도면 · 잿빛 골짜기 드랍",srcEn="Plans · drops in Ashenvale"}
+T[250486]={reag={{2842,6},{2840,2},{3478,2}},src="도면 · 붉은마루 산맥 드랍",srcEn="Plans · drops in Redridge Mountains"}
+T[250487]={reag={{2842,12},{2840,4},{3478,3}},src="",srcEn=""}
+T[250488]={reag={{2841,4},{3470,2},{5498,2}},src="",srcEn=""}
+T[250489]={reag={{2841,4},{3470,2},{1210,2}},src="도면 · 그림자송곳니 성채 · 죽음의 폐광 · 성난불길 협곡 드랍",srcEn="Plans · drops in Shadowfang Keep · The Deadmines · Ragefire Chasm"}
+T[250490]={reag={{2841,4},{3470,2},{818,2}},src="",srcEn=""}
+T[250491]={reag={{2841,4},{3470,2},{10940,2}},src="",srcEn=""}
+T[250492]={reag={{2841,4},{3470,2},{10938,2}},src="",srcEn=""}
+T[250493]={reag={{2841,6},{3478,2},{5498,4}},src="",srcEn=""}
+T[250494]={reag={{2841,6},{3478,2},{1210,4}},src="",srcEn=""}
+T[250495]={reag={{2841,6},{3478,2},{818,4}},src="",srcEn=""}
+T[250496]={reag={{2841,6},{3478,2},{10940,4}},src="",srcEn=""}
+T[250497]={reag={{2841,6},{3478,2},{10938,4}},src="",srcEn=""}
+T[250498]={reag={{2841,8},{3478,2},{5498,6}},src="",srcEn=""}
+T[250499]={reag={{2841,8},{3478,2},{1210,6}},src="",srcEn=""}
+T[250500]={reag={{2841,8},{3478,2},{818,6}},src="",srcEn=""}
+T[250501]={reag={{2841,8},{3478,2},{10940,6}},src="",srcEn=""}
+T[250502]={reag={{2841,8},{3478,2},{10938,6}},src="",srcEn=""}
+T[250503]={reag={{2841,12},{3478,2},{249427,4},{5498,5}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250504]={reag={{2841,12},{3478,2},{249427,4},{1210,5}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250505]={reag={{2841,12},{3478,2},{249427,4},{818,5}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250506]={reag={{2841,12},{3478,2},{249427,4},{10940,5}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250507]={reag={{2841,12},{3478,2},{249427,4},{10938,5}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250508]={reag={{2841,10},{3470,4},{249410,2},{5498,3}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250509]={reag={{2841,10},{3470,4},{249410,2},{1210,3}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250510]={reag={{2841,10},{3470,4},{249410,2},{818,3}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250511]={reag={{2841,10},{3470,4},{249410,2},{10940,3}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250512]={reag={{2841,10},{3470,4},{249410,2},{10938,3}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250513]={reag={{2840,12},{3470,4},{249427,2},{5498,2}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250514]={reag={{2840,12},{3470,4},{249427,2},{1210,2}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250515]={reag={{2840,12},{3470,4},{249427,2},{818,2}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250516]={reag={{2840,12},{3470,4},{249427,2},{10940,2}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250517]={reag={{2840,12},{3470,4},{249427,2},{10938,2}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250518]={reag={{2841,20},{3478,6},{2842,5},{249427,6},{5498,8}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250519]={reag={{2841,20},{3478,6},{2842,5},{249427,6},{1210,8}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250520]={reag={{2841,20},{3478,6},{2842,5},{249427,6},{818,8}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250521]={reag={{2841,20},{3478,6},{2842,5},{249427,6},{10940,8}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250522]={reag={{2841,20},{3478,6},{2842,5},{249427,6},{10938,8}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250523]={reag={{2841,20},{3478,8},{2842,6},{249427,6},{5498,8}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250524]={reag={{2841,20},{3478,8},{2842,6},{249427,6},{1210,8}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250525]={reag={{2841,20},{3478,8},{2842,6},{249427,6},{818,8}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250526]={reag={{2841,20},{3478,8},{2842,6},{249427,6},{10940,8}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250527]={reag={{2841,20},{3478,8},{2842,6},{249427,6},{10938,8}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250528]={reag={{2841,15},{3478,6},{2842,4},{249427,4},{5498,6}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250529]={reag={{2841,15},{3478,6},{2842,4},{249427,4},{1210,6}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250530]={reag={{2841,15},{3478,6},{2842,4},{249427,4},{818,6}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250531]={reag={{2841,15},{3478,6},{2842,4},{249427,4},{10940,6}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250532]={reag={{2841,15},{3478,6},{2842,4},{249427,4},{10938,6}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 30\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 30",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 30\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 30"}
+T[250533]={reag={{3577,12},{3859,3},{3486,2}},src="도면 · 버섯구름 봉우리 드랍",srcEn="Plans · drops in Thousand Needles"}
+T[250534]={reag={{3577,6},{3859,2},{3486,2},{4234,2}},src="",srcEn=""}
+T[250535]={reag={{3577,6},{3859,1},{3486,2}},src="",srcEn=""}
+T[250536]={reag={{3577,10},{3859,2},{3486,2}},src="",srcEn=""}
+T[250537]={reag={{3577,10},{3859,2},{3486,2}},src="",srcEn=""}
+T[250538]={reag={{3577,8},{3859,2},{3486,2}},src="도면 · Gorhak (잊혀진 땅 66.2, 79.4) / Molkar (잊혀진 땅 35.6, 92) 판매 · 조각한 켄타우로스 토템 ×15",srcEn="Plans · sold by Gorhak (Desolace 66.2, 79.4) / Molkar (Desolace 35.6, 92) · Carved Centaur Totem ×15"}
+T[250539]={reag={{3577,8},{3859,2},{3486,2}},src="",srcEn=""}
+T[250540]={reag={{3860,8},{6037,9},{3486,2},{7971,2}},src="",srcEn=""}
+T[250541]={reag={{3860,6},{6037,3},{3486,2},{4304,2}},src="",srcEn=""}
+T[250542]={reag={{3860,4},{6037,3},{3486,2},{4304,4}},src="",srcEn=""}
+T[250543]={reag={{3860,8},{6037,9},{3486,2},{7075,1}},src="",srcEn=""}
+T[250544]={reag={{3860,6},{6037,9},{3486,2},{7075,1}},src="",srcEn=""}
+T[250545]={reag={{3860,5},{6037,6},{3486,2},{7909,2}},src="",srcEn=""}
+T[250546]={reag={{3859,4},{3486,4},{1529,4}},src="",srcEn=""}
+T[250547]={reag={{3859,4},{3486,4},{8831,4}},src="",srcEn=""}
+T[250548]={reag={{3859,4},{3486,4},{7971,4}},src="",srcEn=""}
+T[250549]={reag={{3859,4},{3486,4},{13926,4}},src="",srcEn=""}
+T[250550]={reag={{3859,4},{3486,4},{7079,4}},src="",srcEn=""}
+T[250551]={reag={{12359,8},{7966,4},{1529,4}},src="",srcEn=""}
+T[250552]={reag={{12359,8},{7966,4},{8831,4}},src="",srcEn=""}
+T[250553]={reag={{12359,8},{7966,4},{7971,4}},src="",srcEn=""}
+T[250554]={reag={{12359,8},{7966,4},{13926,4}},src="",srcEn=""}
+T[250555]={reag={{12359,8},{7966,4},{7079,4}},src="",srcEn=""}
+T[250556]={reag={{3575,6},{3486,2},{1529,2}},src="",srcEn=""}
+T[250557]={reag={{3575,6},{3486,2},{8831,2}},src="",srcEn=""}
+T[250558]={reag={{3575,6},{3486,2},{7971,2}},src="",srcEn=""}
+T[250559]={reag={{3575,6},{3486,2},{13926,2}},src="",srcEn=""}
+T[250560]={reag={{3575,6},{3486,2},{7079,2}},src="",srcEn=""}
+T[250561]={reag={{12359,20},{7966,3},{249432,4},{249410,4},{1529,6},{249427,4}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 90, 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 90, Honored\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 90, Honored"}
+T[250562]={reag={{12359,20},{7966,3},{249432,4},{249410,4},{8831,6},{249427,4}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 90, 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 90, Honored\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 90, Honored"}
+T[250563]={reag={{12359,20},{7966,3},{249432,4},{249410,4},{7971,6},{249427,4}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 90, 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 90, Honored\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 90, Honored"}
+T[250564]={reag={{12359,20},{7966,3},{249432,4},{249410,4},{13926,6},{249427,4}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 90, 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 90, Honored\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 90, Honored"}
+T[250565]={reag={{12359,20},{7966,3},{249432,4},{249410,4},{7079,6},{249427,4}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 90, 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 90, Honored\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 90, Honored"}
+T[250566]={reag={{3859,10},{3486,4},{249432,4},{249410,2},{1529,4}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 60, 약간 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 60, Friendly\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 60, Friendly"}
+T[250567]={reag={{3859,10},{3486,4},{249432,4},{249410,2},{8831,4}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 60, 약간 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 60, Friendly\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 60, Friendly"}
+T[250568]={reag={{3859,10},{3486,4},{249432,4},{249410,2},{7971,4}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 60, 약간 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 60, Friendly\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 60, Friendly"}
+T[250569]={reag={{3859,10},{3486,4},{249432,4},{249410,2},{13926,4}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 60, 약간 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 60, Friendly\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 60, Friendly"}
+T[250570]={reag={{3859,10},{3486,4},{249432,4},{249410,2},{7079,4}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 60, 약간 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 60, Friendly\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 60, Friendly"}
+T[250571]={reag={{12359,24},{7966,4},{249432,6},{249410,6},{1529,10}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 90, 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 90, Honored\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 90, Honored"}
+T[250572]={reag={{12359,24},{7966,4},{249432,6},{249410,6},{8831,10}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 90, 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 90, Honored\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 90, Honored"}
+T[250573]={reag={{12359,24},{7966,4},{249432,6},{249410,6},{7971,10}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 90, 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 90, Honored\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 90, Honored"}
+T[250574]={reag={{12359,24},{7966,4},{249432,6},{249410,6},{13926,10}},src="",srcEn=""}
+T[250575]={reag={{12359,24},{7966,4},{249432,6},{249410,6},{7079,10}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 90, 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 90, Honored\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 90, Honored"}
+T[250576]={reag={{3860,20},{7966,2},{249432,6},{249410,4},{1529,8},{11139,1}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 60, 약간 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 60, Friendly\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 60, Friendly"}
+T[250577]={reag={{3860,20},{7966,2},{249432,6},{249410,4},{8831,8},{11139,1}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 60, 약간 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 60, Friendly\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 60, Friendly"}
+T[250578]={reag={{3860,20},{7966,2},{249432,6},{249410,4},{7971,8},{11139,1}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 60, 약간 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 60, Friendly\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 60, Friendly"}
+T[250579]={reag={{3860,20},{7966,2},{249432,6},{249410,4},{13926,8},{11139,1}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 60, 약간 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 60, Friendly\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 60, Friendly"}
+T[250580]={reag={{3860,20},{7966,2},{249432,6},{249410,4},{7079,8},{11139,1}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 60, 약간 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 60, Friendly\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 60, Friendly"}
+T[250581]={reag={{12359,16},{7966,2},{249432,6},{249410,4},{1529,6},{11139,1}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 90, 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 90, Honored\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 90, Honored"}
+T[250582]={reag={{12359,16},{7966,2},{249432,6},{249410,4},{8831,6},{11139,1}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 90, 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 90, Honored\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 90, Honored"}
+T[250583]={reag={{12359,16},{7966,2},{249432,6},{249410,4},{7971,6},{11139,1}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 90, 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 90, Honored\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 90, Honored"}
+T[250584]={reag={{12359,16},{7966,2},{249432,6},{249410,4},{13926,6},{11139,1}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 90, 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 90, Honored\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 90, Honored"}
+T[250585]={reag={{12359,16},{7966,2},{249432,6},{249410,4},{7079,6},{11139,1}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 90, 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 90, Honored\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 90, Honored"}
+T[250586]={reag={{12359,20},{12361,1},{8170,6}},src="",srcEn=""}
+T[250587]={reag={{12359,24},{12361,1},{8170,6}},src="",srcEn=""}
+T[250588]={reag={{12359,20},{12361,2}},src="",srcEn=""}
+T[250589]={reag={{12359,24},{7910,1}},src="",srcEn=""}
+T[250590]={reag={{12359,16},{12361,1}},src="",srcEn=""}
+T[250591]={reag={{12359,40},{12361,2}},src="",srcEn=""}
+T[250592]={reag={{12359,18},{12361,1},{7071,1},{8170,6}},src="",srcEn=""}
+T[250593]={reag={{12359,30},{12361,2}},src="",srcEn=""}
+T[250594]={reag={{12359,36},{12361,2}},src="",srcEn=""}
+T[250595]={reag={{251290,8},{251291,24},{7082,4},{7078,4},{249726,4}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 120, 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 120, 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 120, Honored\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 120, Honored"}
+T[250596]={reag={{251290,10},{251291,20},{7082,6},{249726,3}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 120, 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 120, 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 120, Honored\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 120, Honored"}
+T[250597]={reag={{251290,6},{251291,16},{7078,6},{249726,3}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 120, 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 120, 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 120, Honored\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 120, Honored"}
+T[250598]={reag={{251290,12},{251291,20},{7082,10},{13512,2}},src="",srcEn=""}
+T[250599]={reag={{251290,12},{12359,80},{7910,10},{12800,4},{7971,20}},src="",srcEn=""}
+T[250600]={reag={{251290,12},{251291,20},{7078,10},{13511,2}},src="",srcEn=""}
+T[250601]={reag={{251290,12},{12359,80},{12361,10},{12800,4},{12662,20}},src="",srcEn=""}
+T[250602]={reag={{2841,6},{2880,4},{3470,2},{1210,2},{2319,1}},src="도면 · 돌발톱 산맥 드랍",srcEn="Plans · drops in Stonetalon Mountains"}
+T[250603]={reag={{2841,8},{2880,4},{2319,1}},src="도면 · 잿빛 골짜기 드랍",srcEn="Plans · drops in Ashenvale"}
+T[250604]={reag={{3575,6},{3466,2},{3486,1},{2842,2},{4234,2}},src="도면 · 잿빛 골짜기 드랍",srcEn="Plans · drops in Ashenvale"}
+T[250605]={reag={{3859,10},{3466,2},{7069,1},{3486,4},{4234,1}},src="도면 · 버섯구름 봉우리 드랍",srcEn="Plans · drops in Thousand Needles"}
+T[250606]={reag={{3575,14},{3466,2},{3486,2},{3864,4},{4234,2}},src="도면 · Gorhak (잊혀진 땅 66.2, 79.4) / Molkar (잊혀진 땅 35.6, 92) 판매 · 조각한 켄타우로스 토템 ×15",srcEn="Plans · sold by Gorhak (Desolace 66.2, 79.4) / Molkar (Desolace 35.6, 92) · Carved Centaur Totem ×15"}
+T[250607]={reag={{3860,8},{3466,2},{3486,2},{1705,4},{4234,2}},src="",srcEn=""}
+T[250608]={reag={{3860,12},{3864,2},{7966,1},{4234,4}},src="도면 · Martha Wellsworth (강물터 64.2, 84) 판매",srcEn="Plans · sold by Martha Wellsworth (Riverglades 64.2, 84)"}
+T[250609]={reag={{3860,8},{1529,1},{7966,1},{4234,2}},src="도면 · 황야의 땅 드랍",srcEn="Plans · drops in Badlands"}
+T[250610]={reag={{3860,16},{3577,6},{7966,2},{4234,4}},src="",srcEn=""}
+T[250611]={reag={{3860,16},{1210,6},{3577,2},{7966,1}},src="",srcEn=""}
+T[250612]={reag={{3860,20},{7082,6},{7966,4},{4234,4}},src="",srcEn=""}
+T[250613]={reag={{12359,30},{251291,4},{7076,4},{249726,10},{12644,2}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 90, 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 90, Honored\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 90, Honored"}
+T[250614]={reag={{12359,20},{251291,8},{7082,4},{249726,10},{12644,1}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 90, 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 90, Honored\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 90, Honored"}
+T[250615]={reag={{12359,20},{251291,6},{249726,10},{12803,4},{8170,4}},src="",srcEn=""}
+T[250616]={reag={{12359,30},{7082,4},{249726,10},{8170,4}},src="도면 · Pexmit (하이잘 산 59.2, 45.5) 판매",srcEn="Plans · sold by Pexmit (Mount Hyjal 59.2, 45.5)"}
+T[250617]={reag={{251290,20},{249726,10},{12644,2}},src="도면 · 메일로쉬 (악령의 숲 65.7, 2.8) 판매",srcEn="Plans · sold by Meilosh (Felwood 65.7, 2.8)"}
+T[250618]={reag={{251290,10},{251291,10},{249726,10},{7910,4},{12361,4}},src="도면 · 메일로쉬 (악령의 숲 65.7, 2.8) 판매",srcEn="Plans · sold by Meilosh (Felwood 65.7, 2.8)"}
+T[250619]={reag={{251290,15},{251291,8},{249726,10},{248820,4},{248822,1}},src="도면 · 스톤드리 다크해머 (붉은마루 산맥 10.4, 74.5) 판매 · 상인의 호의 120, 우호적\n도면 · 고르마크 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 120, 우호적",srcEn="Plans · sold by Stondry Darkhammer (Redridge Mountains 10.4, 74.5) · Merchant's Favor 120, Honored\nPlans · sold by Gor'mak (The Barrens 49.8, 29.6) · Merchant's Favor 120, Honored"}
+T[250620]={reag={{2840,2},{818,2},{774,2},{2318,4}},src="",srcEn=""}
+T[250621]={reag={{2840,2},{10940,4},{2318,2}},src="",srcEn=""}
+T[250932]={reag={{765,1},{2447,1},{3371,1}},src="조제법 · 엘윈 숲 · 듀로타 드랍",srcEn="Recipe · drops in Elwynn Forest · Durotar"}
+T[250933]={reag={{785,1},{765,2},{3371,1}},src="조제법 · 불모의 땅 · 어둠의 해안 드랍",srcEn="Recipe · drops in The Barrens · Darkshore"}
+T[250934]={reag={{3355,1},{3369,1},{3371,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 45\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 45",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 45\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 45"}
+T[250935]={reag={{3356,2},{3818,1},{3372,1}},src="조제법 · Gorhak (잊혀진 땅 66.2, 79.4) / Molkar (잊혀진 땅 35.6, 92) 판매 · 조각한 켄타우로스 토템 ×15",srcEn="Recipe · sold by Gorhak (Desolace 66.2, 79.4) / Molkar (Desolace 35.6, 92) · Carved Centaur Totem ×15"}
+T[250936]={reag={{3819,2},{3358,2},{3372,1}},src="",srcEn=""}
+T[250937]={reag={{13463,2},{13465,1},{8925,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 180, 우호적\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 180, 우호적",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 180, Honored\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 180, Honored"}
+T[250938]={reag={{2449,1},{765,1},{3371,1}},src="조제법 · 멀고어 · 텔드랏실 드랍",srcEn="Recipe · drops in Mulgore · Teldrassil"}
+T[250939]={reag={{2450,1},{2449,2},{3371,1}},src="조제법 · 은빛소나무 숲 드랍",srcEn="Recipe · drops in Silverpine Forest"}
+T[250940]={reag={{3818,2},{2450,2},{3372,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 45\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 45",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 45\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 45"}
+T[250941]={reag={{4625,3},{3818,2},{3372,1}},src="조제법 · Gorhak (잊혀진 땅 66.2, 79.4) / Molkar (잊혀진 땅 35.6, 92) 판매 · 조각한 켄타우로스 토템 ×15",srcEn="Recipe · sold by Gorhak (Desolace 66.2, 79.4) / Molkar (Desolace 35.6, 92) · Carved Centaur Totem ×15"}
+T[250942]={reag={{8839,3},{4625,2},{8925,1}},src="",srcEn=""}
+T[250943]={reag={{13466,2},{8839,2},{8925,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 240, 우호적\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 240, 우호적",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 240, Honored\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 240, Honored"}
+T[250944]={reag={{785,2},{2453,1},{3371,1}},src="조제법 · 텔드랏실 · 티리스팔 숲 드랍",srcEn="Recipe · drops in Teldrassil · Tirisfal Glades"}
+T[250945]={reag={{3356,2},{3357,2},{3372,1}},src="조제법 · 불모의 땅 · 어둠의 해안 드랍",srcEn="Recipe · drops in The Barrens · Darkshore"}
+T[250946]={reag={{3819,2},{4625,2},{3372,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 45\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 45",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 45\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 45"}
+T[250947]={reag={{8836,2},{8831,1},{8925,1}},src="",srcEn=""}
+T[250948]={reag={{8838,2},{8836,1},{8925,1}},src="",srcEn=""}
+T[250949]={reag={{13463,2},{8838,1},{8925,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 180, 우호적\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 180, 우호적",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 180, Honored\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 180, Honored"}
+T[250950]={reag={{8846,3},{13466,2},{8925,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 180, 우호적\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 180, 우호적",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 180, Honored\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 180, Honored"}
+T[250951]={reag={{8845,2},{3369,2},{8925,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 180, 우호적\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 180, 우호적",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 180, Honored\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 180, Honored"}
+T[250953]={reag={{13465,2},{4625,2},{8925,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 120, 약간 우호적\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 120, 약간 우호적",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 120, Friendly\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 120, Friendly"}
+T[250954]={reag={{4625,2},{3819,2},{8925,1}},src="조제법 · 니나 슈어파이어 (붉은마루 산맥 10.8, 72.5) 판매 · 상인의 호의 180, 우호적\n조제법 · 연금술사 두렐 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 180, 우호적",srcEn="Recipe · sold by Nina Surefire (Redridge Mountains 10.8, 72.5) · Merchant's Favor 180, Honored\nRecipe · sold by Apothecary Durelle (The Barrens 49.8, 29.6) · Merchant's Favor 180, Honored"}
+T[250955]={reag={{8846,2},{13466,2},{18256,1}},src="",srcEn=""}
+T[251290]={reag={{251291,1},{248819,1}},src="",srcEn=""}
+T[251291]={reag={{248815,1}},src="",srcEn=""}
+T[251525]={reag={{251524,1},{2678,1}},src="조리법 · 붉은마루 산맥 · 서부 몰락지대 · 엘윈 숲 드랍",srcEn="Recipe · drops in Redridge Mountains · Westfall · Elwynn Forest"}
+T[252424]={reag={{2318,12},{4231,2},{7286,2}},src="도안 · 할머니 파인스핀들 (아이언포지 39.5, 33.4) 판매",srcEn="Pattern · sold by Granny Finespindle (Ironforge 39.5, 33.4)"}
+T[252425]={reag={{2318,24},{4231,2},{4340,1}},src="도안 · 할머니 파인스핀들 (아이언포지 39.5, 33.4) 판매",srcEn="Pattern · sold by Granny Finespindle (Ironforge 39.5, 33.4)"}
+T[252426]={reag={{2318,12},{4231,2},{5784,4}},src="도안 · 할머니 파인스핀들 (아이언포지 39.5, 33.4) 판매",srcEn="Pattern · sold by Granny Finespindle (Ironforge 39.5, 33.4)"}
+T[252427]={reag={{2318,12},{4231,2},{5498,1}},src="도안 · 할머니 파인스핀들 (아이언포지 39.5, 33.4) 판매",srcEn="Pattern · sold by Granny Finespindle (Ironforge 39.5, 33.4)"}
+T[252428]={reag={{2318,10},{4231,2},{249427,2},{2320,1},{1210,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252429]={reag={{2318,10},{4231,2},{249427,2},{2320,1},{6470,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252430]={reag={{2318,10},{4231,2},{249427,2},{2320,1},{2458,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252431]={reag={{2318,10},{4231,2},{249427,2},{2320,1},{249410,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252432]={reag={{2318,10},{4231,2},{249427,2},{2320,1},{249409,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252433]={reag={{2318,10},{4231,2},{249427,2},{2320,1},{5498,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252434]={reag={{2318,16},{4231,2},{2458,1}},src="",srcEn=""}
+T[252435]={reag={{2318,16},{4231,2},{249410,1}},src="",srcEn=""}
+T[252436]={reag={{2313,1},{10940,2},{2455,2}},src="도안 · 새노리온 (다르나서스 63.7, 22.3) / 봄부스 파인스핀들 (아이언포지 39.6, 34.5) 판매\n도안 · 마후 (썬더 블러프 43.8, 45.1) / 타마르 (오그리마 63, 45.5) 판매",srcEn="Pattern · sold by Saenorion (Darnassus 63.7, 22.3) / Bombus Finespindle (Ironforge 39.6, 34.5)\nPattern · sold by Mahu (Thunder Bluff 43.8, 45.1) / Tamar (Orgrimmar 63, 45.5)"}
+T[252437]={reag={{2313,1},{10940,2},{2454,2}},src="도안 · 새노리온 (다르나서스 63.7, 22.3) / 봄부스 파인스핀들 (아이언포지 39.6, 34.5) 판매\n도안 · 마후 (썬더 블러프 43.8, 45.1) / 타마르 (오그리마 63, 45.5) 판매",srcEn="Pattern · sold by Saenorion (Darnassus 63.7, 22.3) / Bombus Finespindle (Ironforge 39.6, 34.5)\nPattern · sold by Mahu (Thunder Bluff 43.8, 45.1) / Tamar (Orgrimmar 63, 45.5)"}
+T[252439]={reag={{2318,14},{4231,4},{249427,3},{2321,1},{1210,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252440]={reag={{2318,14},{4231,4},{249427,3},{2321,1},{6470,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252441]={reag={{2318,14},{4231,4},{249427,3},{2321,1},{2458,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252442]={reag={{2318,14},{4231,4},{249427,3},{2321,1},{249410,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252443]={reag={{2318,14},{4231,4},{249427,3},{2321,1},{249409,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252444]={reag={{2318,14},{4231,4},{249427,3},{2321,1},{5498,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252445]={reag={{2319,8},{4231,4},{2458,2}},src="",srcEn=""}
+T[252446]={reag={{2319,8},{4231,4},{249410,2}},src="",srcEn=""}
+T[252447]={reag={{2319,8},{4233,2},{249427,4},{2321,2},{2458,4}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252448]={reag={{2319,8},{4233,2},{249427,4},{2321,2},{249410,4}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252449]={reag={{4233,1},{2319,6},{2321,1}},src="도안 · 잿빛 골짜기 드랍",srcEn="Pattern · drops in Ashenvale"}
+T[252450]={reag={{2319,10},{4233,3},{249427,6},{2321,3},{2458,6}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252451]={reag={{2319,10},{4233,3},{249427,6},{2321,3},{249410,6}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252452]={reag={{4265,1},{11083,2},{3385,2}},src="도안 · 새노리온 (다르나서스 63.7, 22.3) / 니오마 (동부 내륙지 13.3, 43.4) 판매\n도안 · 마후 (썬더 블러프 43.8, 45.1) / 장도르 스위프트스트라이더 (페랄라스 74.4, 42.9) 판매",srcEn="Pattern · sold by Saenorion (Darnassus 63.7, 22.3) / Nioma (The Hinterlands 13.3, 43.4)\nPattern · sold by Mahu (Thunder Bluff 43.8, 45.1) / Jangdor Swiftstrider (Feralas 74.4, 42.9)"}
+T[252453]={reag={{4265,1},{11083,2},{6662,2}},src="도안 · 새노리온 (다르나서스 63.7, 22.3) / 니오마 (동부 내륙지 13.3, 43.4) 판매\n도안 · 마후 (썬더 블러프 43.8, 45.1) / 장도르 스위프트스트라이더 (페랄라스 74.4, 42.9) 판매",srcEn="Pattern · sold by Saenorion (Darnassus 63.7, 22.3) / Nioma (The Hinterlands 13.3, 43.4)\nPattern · sold by Mahu (Thunder Bluff 43.8, 45.1) / Jangdor Swiftstrider (Feralas 74.4, 42.9)"}
+T[252455]={reag={{2319,12},{4233,2},{2458,3}},src="던전 드랍: 검은심연의 나락, 스톰윈드 지하감옥, 가시덩굴 우리, 붉은십자군 수도원 묘지",srcEn="Dungeon drop: Blackfathom Deeps, The Stockade, Razorfen Kraul, Scarlet Monastery Graveyard"}
+T[252456]={reag={{2319,12},{4233,2},{249410,3}},src="던전 드랍: 검은심연의 나락, 스톰윈드 지하감옥, 가시덩굴 우리, 붉은십자군 수도원 묘지",srcEn="Dungeon drop: Blackfathom Deeps, The Stockade, Razorfen Kraul, Scarlet Monastery Graveyard"}
+T[252457]={reag={{2319,12},{4233,4},{249427,8},{2321,3},{2458,8}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252458]={reag={{2319,12},{4233,4},{249427,8},{2321,3},{249410,8}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252459]={reag={{4234,8},{4233,2},{1529,1}},src="도안 · 할머니 파인스핀들 (아이언포지 39.5, 33.4) 판매",srcEn="Pattern · sold by Granny Finespindle (Ironforge 39.5, 33.4)"}
+T[252460]={reag={{4234,8},{4233,2},{7067,1}},src="도안 · 할머니 파인스핀들 (아이언포지 39.5, 33.4) 판매",srcEn="Pattern · sold by Granny Finespindle (Ironforge 39.5, 33.4)"}
+T[252461]={reag={{4234,8},{4233,2},{3864,1}},src="도안 · 할머니 파인스핀들 (아이언포지 39.5, 33.4) 판매",srcEn="Pattern · sold by Granny Finespindle (Ironforge 39.5, 33.4)"}
+T[252462]={reag={{8173,1},{11137,2},{3827,2}},src="도안 · Molkar (잊혀진 땅 35.6, 92) / Gorhak (잊혀진 땅 66.2, 79.4) 판매 · 조각한 켄타우로스 토템 ×15",srcEn="Pattern · sold by Molkar (Desolace 35.6, 92) / Gorhak (Desolace 66.2, 79.4) · Carved Centaur Totem ×15"}
+T[252463]={reag={{8173,1},{11137,2},{3391,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252465]={reag={{4234,8},{4233,2},{1529,2}},src="",srcEn=""}
+T[252466]={reag={{4234,8},{4233,2},{7067,2}},src="",srcEn=""}
+T[252467]={reag={{8170,8},{14341,1},{6260,1}},src="",srcEn=""}
+T[252468]={reag={{4304,16},{8172,2},{249428,8},{8343,2},{1529,6},{249427,4}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252469]={reag={{4304,16},{8172,2},{249428,8},{8343,2},{3182,6},{249427,4}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252470]={reag={{4304,16},{8172,2},{249428,8},{8343,2},{7067,6},{249427,4}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252471]={reag={{4304,16},{8172,2},{249428,8},{8343,2},{7070,6},{249427,4}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252472]={reag={{4304,16},{8172,2},{249428,8},{8343,2},{5500,6},{249427,4}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252473]={reag={{8170,12},{8172,4},{249428,10},{8343,2},{1529,8},{249427,5}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252474]={reag={{8170,12},{8172,4},{249428,10},{8343,2},{3182,8},{249427,5}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252475]={reag={{8170,12},{8172,4},{249428,10},{8343,2},{7067,8},{249427,5}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252476]={reag={{8170,12},{8172,4},{249428,10},{8343,2},{7070,8},{249427,5}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252477]={reag={{8170,12},{8172,4},{249428,10},{8343,2},{5500,8},{249427,5}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252478]={reag={{8170,14},{14341,1},{6260,3},{15407,1}},src="",srcEn=""}
+T[252479]={reag={{8170,10},{14341,1},{2325,1}},src="",srcEn=""}
+T[252480]={reag={{8170,14},{15407,2},{14341,2},{6260,4},{15415,6}},src="도안 · 퀘스트 「알 수 없음」",srcEn="Pattern · quest “Leather Technique”"}
+T[252481]={reag={{8170,14},{14341,1},{6260,2}},src="",srcEn=""}
+T[252482]={reag={{8170,16},{14341,1},{6260,4}},src="",srcEn=""}
+T[252483]={reag={{12810,6},{12809,10},{7080,20},{249429,10},{15407,4},{14341,10},{248825,20}},src="",srcEn=""}
+T[252484]={reag={{12810,6},{12804,20},{12803,20},{249429,10},{15407,4},{14341,10},{248825,20}},src="",srcEn=""}
+T[252485]={reag={{8170,20},{15419,20},{14341,4},{15407,2},{249429,10},{248825,20}},src="",srcEn=""}
+T[252486]={reag={{8170,20},{15420,120},{1529,4},{15407,2},{14341,4},{249429,10},{248825,20}},src="",srcEn=""}
+T[252487]={reag={{15564,1},{11176,2},{13444,2},{249429,1},{248824,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252488]={reag={{15564,1},{11176,2},{9206,2},{249429,1},{248824,1}},src="도안 · 니오마 (동부 내륙지 13.3, 43.4) 판매\n도안 · 장도르 스위프트스트라이더 (페랄라스 74.4, 42.9) 판매",srcEn="Pattern · sold by Nioma (The Hinterlands 13.3, 43.4)\nPattern · sold by Jangdor Swiftstrider (Feralas 74.4, 42.9)"}
+T[252490]={reag={{2318,16},{4231,2},{1210,1}},src="",srcEn=""}
+T[252491]={reag={{2318,16},{4231,2},{6470,1}},src="",srcEn=""}
+T[252492]={reag={{2318,16},{4231,2},{249409,1}},src="",srcEn=""}
+T[252493]={reag={{2318,16},{4231,2},{5498,1}},src="",srcEn=""}
+T[252494]={reag={{2318,12},{4231,3},{249427,2},{2321,1},{1210,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252495]={reag={{2318,12},{4231,3},{249427,2},{2321,1},{6470,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252496]={reag={{2318,12},{4231,3},{249427,2},{2321,1},{2458,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252497]={reag={{2318,12},{4231,3},{249427,2},{2321,1},{249410,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252498]={reag={{2318,12},{4231,3},{249427,2},{2321,1},{249409,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252499]={reag={{2318,12},{4231,3},{249427,2},{2321,1},{5498,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252500]={reag={{2319,8},{4231,4},{1210,2}},src="",srcEn=""}
+T[252501]={reag={{2319,8},{4231,4},{6470,2}},src="",srcEn=""}
+T[252502]={reag={{2319,8},{4231,4},{249409,2}},src="",srcEn=""}
+T[252503]={reag={{2319,8},{4231,4},{5498,2}},src="",srcEn=""}
+T[252504]={reag={{2319,8},{4233,2},{249427,4},{2321,2},{1210,4}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252505]={reag={{2319,8},{4233,2},{249427,4},{2321,2},{6470,4}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252506]={reag={{2319,8},{4233,2},{249427,4},{2321,2},{249409,4}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252507]={reag={{2319,8},{4233,2},{249427,4},{2321,2},{5498,4}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252508]={reag={{2319,10},{4233,3},{249427,6},{2321,3},{1210,6}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252509]={reag={{2319,10},{4233,3},{249427,6},{2321,3},{6470,6}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252510]={reag={{2319,10},{4233,3},{249427,6},{2321,3},{249409,6}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252511]={reag={{2319,10},{4233,3},{249427,6},{2321,3},{5498,6}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252512]={reag={{2319,12},{4233,2},{1210,3}},src="던전 드랍: 검은심연의 나락, 가시덩굴 우리, 스톰윈드 지하감옥",srcEn="Dungeon drop: Blackfathom Deeps, Razorfen Kraul, The Stockade"}
+T[252513]={reag={{2319,12},{4233,2},{6470,3}},src="던전 드랍: 스톰윈드 지하감옥, 검은심연의 나락, 가시덩굴 우리, 붉은십자군 수도원 묘지",srcEn="Dungeon drop: The Stockade, Blackfathom Deeps, Razorfen Kraul, Scarlet Monastery Graveyard"}
+T[252514]={reag={{2319,12},{4233,2},{249409,3}},src="던전 드랍: 검은심연의 나락, 스톰윈드 지하감옥",srcEn="Dungeon drop: Blackfathom Deeps, The Stockade"}
+T[252515]={reag={{2319,12},{4233,2},{5498,3}},src="던전 드랍: 스톰윈드 지하감옥, 가시덩굴 우리, 검은심연의 나락",srcEn="Dungeon drop: The Stockade, Razorfen Kraul, Blackfathom Deeps"}
+T[252516]={reag={{2319,12},{4233,4},{249427,8},{2321,3},{1210,8}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252517]={reag={{2319,12},{4233,4},{249427,8},{2321,3},{6470,8}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252518]={reag={{2319,12},{4233,4},{249427,8},{2321,3},{249409,8}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252519]={reag={{2319,12},{4233,4},{249427,8},{2321,3},{5498,8}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252520]={reag={{4234,8},{4233,2},{3182,1}},src="도안 · 할머니 파인스핀들 (아이언포지 39.5, 33.4) 판매",srcEn="Pattern · sold by Granny Finespindle (Ironforge 39.5, 33.4)"}
+T[252521]={reag={{4234,8},{4233,2},{7069,1}},src="도안 · 할머니 파인스핀들 (아이언포지 39.5, 33.4) 판매",srcEn="Pattern · sold by Granny Finespindle (Ironforge 39.5, 33.4)"}
+T[252522]={reag={{4234,8},{4233,2},{7070,1}},src="도안 · 할머니 파인스핀들 (아이언포지 39.5, 33.4) 판매",srcEn="Pattern · sold by Granny Finespindle (Ironforge 39.5, 33.4)"}
+T[252523]={reag={{4234,8},{4233,2},{5500,1}},src="도안 · 할머니 파인스핀들 (아이언포지 39.5, 33.4) 판매",srcEn="Pattern · sold by Granny Finespindle (Ironforge 39.5, 33.4)"}
+T[252524]={reag={{4234,16},{4236,2},{249428,2},{4291,2},{1529,2},{249427,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252525]={reag={{4234,16},{4236,2},{249428,2},{4291,2},{3182,2},{249427,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252526]={reag={{4234,16},{4236,2},{249428,2},{4291,2},{7069,2},{249427,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252527]={reag={{4234,16},{4236,2},{249428,2},{4291,2},{7067,2},{249427,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252528]={reag={{4234,16},{4236,2},{249428,2},{4291,2},{3864,2},{249427,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252529]={reag={{4234,16},{4236,2},{249428,2},{4291,2},{7070,2},{249427,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252530]={reag={{4234,16},{4236,2},{249428,2},{4291,2},{5500,2},{249427,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252531]={reag={{4234,8},{4233,2},{3182,2}},src="",srcEn=""}
+T[252532]={reag={{4234,8},{4233,2},{7070,2}},src="",srcEn=""}
+T[252533]={reag={{4234,8},{4233,2},{5500,2}},src="",srcEn=""}
+T[252534]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{1529,3},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252535]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{3182,3},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252536]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{7067,3},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252537]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{7070,3},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252538]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{5500,3},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252539]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{1529,4},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252540]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{3182,4},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252541]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{7067,4},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252542]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{7070,4},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252543]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{5500,4},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252544]={reag={{8170,8},{14341,1},{6261,1}},src="",srcEn=""}
+T[252545]={reag={{8170,8},{14341,1},{6261,1}},src="",srcEn=""}
+T[252546]={reag={{8170,8},{14341,1},{6260,1}},src="",srcEn=""}
+T[252547]={reag={{4304,16},{8172,2},{1529,4}},src="",srcEn=""}
+T[252548]={reag={{4304,16},{8172,2},{3182,4}},src="",srcEn=""}
+T[252549]={reag={{4304,16},{8172,2},{7067,4}},src="",srcEn=""}
+T[252550]={reag={{4304,16},{8172,2},{7070,4}},src="",srcEn=""}
+T[252551]={reag={{4304,16},{8172,2},{5500,4}},src="",srcEn=""}
+T[252552]={reag={{8170,16},{14341,1},{6261,3},{15407,2},{13423,6}},src="도안 · Pexmit (하이잘 산 59.2, 45.5) 판매",srcEn="Pattern · sold by Pexmit (Mount Hyjal 59.2, 45.5)"}
+T[252553]={reag={{8170,10},{14341,1},{6261,1}},src="",srcEn=""}
+T[252554]={reag={{8170,10},{14341,1},{6260,2}},src="",srcEn=""}
+T[252555]={reag={{8170,14},{14341,1},{6261,1}},src="",srcEn=""}
+T[252556]={reag={{8170,12},{14341,1},{2325,1},{15407,1}},src="",srcEn=""}
+T[252557]={reag={{8170,10},{14341,1},{6261,1}},src="",srcEn=""}
+T[252558]={reag={{8170,12},{14341,1},{6261,1},{15407,1}},src="",srcEn=""}
+T[252559]={reag={{8170,10},{14341,1},{6260,1}},src="",srcEn=""}
+T[252560]={reag={{8170,18},{14341,1},{6261,1},{15407,1}},src="",srcEn=""}
+T[252561]={reag={{8170,20},{12803,20},{7080,20},{249429,10},{15407,4},{14341,10},{248825,20}},src="",srcEn=""}
+T[252562]={reag={{4234,8},{4233,2},{7069,2}},src="",srcEn=""}
+T[252563]={reag={{4234,8},{4233,2},{7070,2}},src="",srcEn=""}
+T[252564]={reag={{4234,8},{4233,2},{3864,2}},src="",srcEn=""}
+T[252565]={reag={{4234,8},{4233,2},{5500,2}},src="",srcEn=""}
+T[252566]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{7069,3},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252567]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{7070,3},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252568]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{3864,3},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252569]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{5500,3},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252570]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{7069,4},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+end)

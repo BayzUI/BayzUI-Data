@@ -1,0 +1,131 @@
+## Interface: 16001
+## Title: BayzUI - Data
+## Notes: Shared game data for the BayzUI addons (items, drops, dungeons, recipes, quests, NPC spots).
+## Notes-koKR: BayzUI 애드온들이 함께 쓰는 게임 자료 (아이템, 드롭, 던전, 제조법, 퀘스트, NPC 위치)
+## Author: BayzUI
+## Version: 1.0.0
+## Category: BayzUI
+## X-Donate: https://buymeacoffee.com/qqhrqqhr2
+## IconTexture: Interface\AddOns\BayzUI-Data\Media\Icon
+## AddonCompartmentFunc: BayzUI_Data_OnAddonCompartmentClick
+## X-Curse-Project-ID: 1797865
+## X-License: GPL-3.0
+## X-Credits: Classic-DB (CMaNGOS, GPL-3.0)
+## X-Website: https://github.com/BayzUI/BayzUI-Data
+
+## SavedVariables: BayzUIDataAccountV1
+
+Libs\BayzUISettings\Settings.lua
+Core\Runtime.lua
+Core\Account.lua
+Catalog\Pack.lua
+Catalog\Items.lua
+Core\Data.lua
+Core\Instances.lua
+Core\Current.lua
+Core\CurrentIndex.lua
+Core\Lookup.lua
+Core\Facts.lua
+Core\Bridge.lua
+Core\Status.lua
+
+Catalog\Pages\LocalGear_AA.lua
+Catalog\Pages\LocalGear_AB.lua
+Catalog\Pages\LocalGear_AC.lua
+Catalog\Pages\LocalGear_AD.lua
+Catalog\Pages\LocalGear_AE.lua
+Catalog\Pages\LocalItems_AA.lua
+Catalog\Pages\LocalItems_AB.lua
+Catalog\Pages\LocalItems_AC.lua
+Catalog\Pages\LocalItems_AD.lua
+Catalog\Pages\LocalItems_AE.lua
+Catalog\Pages\LocalItems_AF.lua
+Catalog\Pages\LocalItems_AG.lua
+Catalog\Pages\LocalItems_AH.lua
+Catalog\Pages\LocalItems_AI.lua
+Catalog\Pages\LocalItems_AJ.lua
+Catalog\Pages\LocalItems_AK.lua
+Catalog\Pages\LocalItems_AL.lua
+Catalog\Pages\LocalItems_AM.lua
+Catalog\Pages\LocalItems_AN.lua
+Catalog\Pages\LocalItems_AO.lua
+Catalog\Pages\LocalItems_AP.lua
+Catalog\Pages\LocalRecipes_AA.lua
+Catalog\Pages\LocalRecipes_AB.lua
+Modules\Crafting\Crafting_001.lua
+Modules\Crafting\Crafting_002.lua
+Modules\Crafting\Crafting_003.lua
+Modules\Dungeons\Dungeons_001.lua
+Modules\Dungeons\Dungeons_002.lua
+Modules\Dungeons\Dungeons_003.lua
+Modules\Gear\Gear_001.lua
+Modules\Gear\Gear_002.lua
+Modules\Gear\Gear_003.lua
+Modules\Gear\Gear_004.lua
+Modules\Gear\Gear_005.lua
+Modules\Gear\Gear_006.lua
+Modules\Gear\Gear_007.lua
+Modules\Gear\Gear_008.lua
+Modules\Gear\Gear_009.lua
+Modules\Gear\Gear_010.lua
+Modules\ItemSources\ItemSources_001.lua
+Modules\ItemSources\ItemSources_002.lua
+Modules\ItemSources\ItemSources_003.lua
+Modules\NameExtras\NameExtras_001.lua
+Modules\Names-deDE\Names_001.lua
+Modules\Names-deDE\Names_002.lua
+Modules\Names-deDE\Names_003.lua
+Modules\Names-enUS\Names_001.lua
+Modules\Names-enUS\Names_002.lua
+Modules\Names-enUS\Names_003.lua
+Modules\Names-enUS\Names_004.lua
+Modules\Names-esES\Names_001.lua
+Modules\Names-esES\Names_002.lua
+Modules\Names-esES\Names_003.lua
+Modules\Names-frFR\Names_001.lua
+Modules\Names-frFR\Names_002.lua
+Modules\Names-frFR\Names_003.lua
+Modules\Names-koKR\Names_001.lua
+Modules\Names-koKR\Names_002.lua
+Modules\Names-koKR\Names_003.lua
+Modules\Names-koKR\Names_004.lua
+Modules\Names-koKR\Names_005.lua
+Modules\Names-ruRU\Names_001.lua
+Modules\Names-ruRU\Names_002.lua
+Modules\Names-ruRU\Names_003.lua
+Modules\Names-ruRU\Names_004.lua
+Modules\Names-ruRU\Names_005.lua
+Modules\Names-zhCN\Names_001.lua
+Modules\Names-zhCN\Names_002.lua
+Modules\Names-zhCN\Names_003.lua
+Modules\Names-zhTW\Names_001.lua
+Modules\Names-zhTW\Names_002.lua
+Modules\Names-zhTW\Names_003.lua
+Modules\NpcInfo\NpcInfo_001.lua
+Modules\NpcInfo\NpcInfo_002.lua
+Modules\QuestLevels\QuestLevels_001.lua
+Modules\QuestMap\QuestMap_001.lua
+Modules\QuestMap\QuestMap_002.lua
+Modules\QuestMap\QuestMap_003.lua
+Modules\Rares\Rares_001.lua
+Modules\Recipes\Recipes_001.lua
+Modules\Recipes\Recipes_002.lua
+Modules\Recipes\Recipes_003.lua
+Modules\ShareSeed\ShareSeed_001.lua
+Modules\ShareSeed\ShareSeed_002.lua
+Modules\ShareSeed\ShareSeed_003.lua
+Modules\ShareSeed\ShareSeed_004.lua
+Modules\Spawns\Spawns_001.lua
+Modules\Spawns\Spawns_002.lua
+Modules\Spawns\Spawns_003.lua
+Modules\Spawns\Spawns_004.lua
+Modules\Spawns\Spawns_005.lua
+Modules\Spawns\Spawns_006.lua
+Modules\Spawns\Spawns_007.lua
+Modules\Spawns\Spawns_008.lua
+Modules\Spawns\Spawns_009.lua
+Modules\Spawns\Spawns_010.lua
+Modules\Spawns\Spawns_011.lua
+Modules\Spawns\Spawns_012.lua
+Modules\Spawns\Spawns_013.lua
+Modules\Spawns\Spawns_014.lua
