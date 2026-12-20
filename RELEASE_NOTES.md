@@ -1,13 +1,9 @@
-# v1.0.0
+# v1.0.1
 
 ### 한국어
-- **BayzUI - Data** 정식 첫 출시 (WoW Forever 1.60.1 대응).
-- BayzUI 19종 애드온이 공용으로 쓰는 45개 모듈형 온디맨드 오프라인 데이터베이스.
-- WoW Forever(1.60.1) 아이템·드롭·던전·레이드·제조법·퀘스트·NPC 좌표 및 희귀 몬스터 자료 내장.
-- 안전한 채팅 링크 생성과 저메모리 지연 로딩 지원.
+- 공유 데이터 메모리 사용량과 조회·색인 속도를 최적화하고 중복 테이블을 정리했습니다.
+- 아이템·장비·제작·던전·퀘스트·획득처 공용 데이터를 최신 내용으로 갱신했습니다.
 
 ### English
-- Initial release of **BayzUI - Data** for WoW Forever 1.60.1.
-- Shared on-demand offline database powering all 19 BayzUI addons with 45 modular data packs.
-- Items, drops, dungeons, raids, crafting recipes, quests, NPC coordinates & rare spawns for WoW Forever (1.60.1).
-- Safe chat-link resolution and low-memory on-demand loading.
+- Optimized shared data memory footprint and lookup/indexing speed by deduplicating tables.
+- Updated shared item, gear, crafting, dungeon, quest, and source datasets to the latest records.
