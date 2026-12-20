@@ -1,9016 +1,6164 @@
-if not (BayzUI_Data and BayzUI_Data._RegisterChunk) then return end
-BayzUI_Data._RegisterChunk("Names-deDE", function()
-BayzUI_Data._Begin("Names-deDE", 2, 2)
-local T
-T = BayzUI_Data._Table("Names-deDE", "item")
-T[85]="Schmutzige Lederweste"
-T[117]="Zähes Stockfleisch"
-T[118]="Schwacher Heiltrank"
-T[159]="Erfrischendes Quellwasser"
-T[182]="Garricks Kopf"
-T[193]="Zerlumpte Stoffweste"
-T[194]="Zerlumpte Stoffhose"
-T[195]="Zerlumpte Stoffstiefel"
-T[200]="Dicke Stoffweste"
-T[201]="Dicke Stoffhose"
-T[202]="Dicke Stoffschuhe"
-T[203]="Dicke Stoffhandschuhe"
-T[209]="Schmutzige Lederhose"
-T[210]="Schmutzige Lederstiefel"
-T[236]="Geschmeidige Lederrüstung"
-T[237]="Geschmeidige Lederhose"
-T[238]="Geschmeidige Lederstiefel"
-T[239]="Geschmeidige Lederhandschuhe"
-T[285]="Schuppenpanzerweste"
-T[286]="Schuppenpanzerhose"
-T[287]="Schuppenpanzerstiefel"
-T[414]="Pikanter Dalarankäse"
-T[422]="Zwergenmild"
-T[537]="Glanzlose Frenzyschuppe"
-T[555]="Raue Geierfedern"
-T[556]="Bussardschnabel"
-T[711]="Zerlumpte Stoffhandschuhe"
-T[714]="Schmutzige Lederhandschuhe"
-T[718]="Schuppenpanzerhandschuhe"
-T[723]="Geiferzahnleber"
-T[724]="Pastete aus Geiferzahnleber"
-T[725]="Gnolltatze"
-T[728]="Rezept: Westfall-Eintopf"
-T[729]="Sehniges Geierfleisch"
-T[730]="Murlocauge"
-T[731]="Geiferzahnschnauze"
-T[732]="Okraschote"
-T[733]="Westfall-Eintopf"
-T[735]="Medaillons von Rolf und Malakai"
-T[737]="Wasser der Heiligen Quelle"
-T[738]="Sack Gerste"
-T[739]="Sack Korn"
-T[740]="Sack Roggen"
-T[742]="Ast eines Bergahorns"
-T[743]="Verkohltes Eichenbündel"
-T[750]="Zähes Wolfsfleisch"
-T[752]="Rotes Sackleinenkopftuch"
-T[755]="Geschmolzene Kerze"
-T[763]="Eisbedeckte Armschienen"
-T[765]="Silberblatt"
-T[769]="Brocken Eberfleisch"
-T[770]="Spitzer Krokiliskenzahn"
-T[771]="Gesplitterter Eberhauer"
-T[772]="Große Kerze"
-T[773]="Goldstaub"
-T[774]="Malachit"
-T[777]="Streunerzähne"
-T[778]="Ausgrabungshacke eines Kobolds"
-T[779]="Glänzende Seemuschelschale"
-T[780]="Zerrissene Murlocflosse"
-T[781]="Steingnollhammer"
-T[782]="Bemalte Gnollarmbinde"
-T[783]="Leichter Balg"
-T[785]="Maguskönigskraut"
-T[787]="Glitschhautmakrele"
-T[792]="Gestrickte Sandalen"
-T[793]="Gestrickte Handschuhe"
-T[794]="Gestrickte Hose"
-T[795]="Gestrickte Tunika"
-T[796]="Raue Lederstiefel"
-T[797]="Raue Lederhandschuhe"
-T[798]="Raue Lederhose"
-T[799]="Raue Lederweste"
-T[814]="Fläschchen Öl"
-T[818]="Tigerauge"
-T[829]="Rotes Lederkopftuch"
-T[837]="Schwere Stoffrüstung"
-T[838]="Schwere Stoffhose"
-T[839]="Schwere Stoffhandschuhe"
-T[840]="Schwere Stoffschuhe"
-T[841]="Furlbrows Taschenuhr"
-T[843]="Gegerbte Lederstiefel"
-T[844]="Gegerbte Lederhandschuhe"
-T[845]="Gegerbte Lederhose"
-T[846]="Gegerbtes Lederwams"
-T[847]="Kettenpanzerrüstung"
-T[848]="Kettenpanzerhose"
-T[849]="Kettenpanzerstiefel"
-T[850]="Kettenpanzerhandschuhe"
-T[851]="Entersäbel"
-T[852]="Streitkolben"
-T[853]="Kriegsbeil"
-T[854]="Hirtenstab"
-T[858]="Geringer Heiltrank"
-T[878]="Faustgroße Spinndrüse"
-T[884]="Ghulrippe"
-T[887]="Pfund Fleisch"
-T[893]="Terrorwolf-Fangzahn"
-T[910]="Ein niemals zugestellter Brief"
-T[915]="Rotes Seidenkopftuch"
-T[921]="Eine verblasste Tagebuchseite"
-T[922]="Dakische Sichel"
-T[923]="Langschwert"
-T[924]="Schlägel"
-T[925]="Dreschflegel"
-T[926]="Streitaxt"
-T[927]="Doppelaxt"
-T[928]="Langstab"
-T[929]="Heiltrank"
-T[933]="Großer Rucksack"
-T[935]="Kurzschwert der Nachtwache"
-T[954]="Rolle der Stärke"
-T[955]="Rolle der Intelligenz"
-T[981]="Bernices Halskette"
-T[1006]="Messinghalsband"
-T[1013]="Eisenniete"
-T[1015]="Magere Wolfflanke"
-T[1017]="Gewürzter Wolfskebab"
-T[1019]="Rotes Leinenkopftuch"
-T[1075]="Schattenfellanhänger"
-T[1080]="Zähes Kondorfleisch"
-T[1081]="Knuspriges Spinnenfleisch"
-T[1082]="Rotkammgulasch"
-T[1129]="Ghulfangzahn"
-T[1130]="Phiole mit Spinnengift"
-T[1132]="Horn des Waldwolfs"
-T[1175]="Ein Goldzahn"
-T[1177]="Oil of Olaf"
-T[1179]="Eiskalte Milch"
-T[1180]="Rolle der Ausdauer"
-T[1181]="Rolle der Willenskraft"
-T[1187]="Stachelhalsband"
-T[1194]="Bastardschwert"
-T[1195]="Bergbauschaufel eines Kobolds"
-T[1196]="Tabar"
-T[1197]="Riesiger Streitkolben"
-T[1198]="Claymore"
-T[1200]="Großer Holzschild"
-T[1201]="Glanzloser Langschild"
-T[1202]="Wallschild"
-T[1205]="Melonensaft"
-T[1206]="Moosachat"
-T[1210]="Schattenedelstein"
-T[1212]="Gnollspeichel"
-T[1221]="Welpenbauchschuppe"
-T[1251]="Leinenverband"
-T[1256]="Kristalltangwedel"
-T[1260]="Tharil'zuns Kopf"
-T[1261]="Mitternachtskugel"
-T[1274]="Hopfen"
-T[1288]="Großer Giftbeutel"
-T[1307]="Goldabholplan"
-T[1309]="Oslows Werkzeugkasten"
-T[1349]="Calvinius' Kiste"
-T[1364]="Struppige Lederweste"
-T[1366]="Struppige Lederhose"
-T[1367]="Struppige Lederstiefel"
-T[1368]="Struppige Lederhandschuhe"
-T[1369]="Struppiger Ledergürtel"
-T[1370]="Struppige Lederarmschienen"
-T[1372]="Struppiger Umhang"
-T[1374]="Ausgefranste Schuhe"
-T[1376]="Ausgefranster Umhang"
-T[1377]="Ausgefranste Handschuhe"
-T[1378]="Ausgefranste Hose"
-T[1380]="Ausgefranste Robe"
-T[1381]="Eine mysteriöse Nachricht"
-T[1384]="Glanzlose Klinge"
-T[1389]="Bergbauschlaghammer eines Kobolds"
-T[1399]="Magische Kerze"
-T[1401]="Grünteeblatt"
-T[1411]="Verwitterter Stab"
-T[1412]="Kunstloses Bastardschwert"
-T[1413]="Schwächliches Schwert"
-T[1414]="Gesprungener Vorschlaghammer"
-T[1415]="Zimmermanns Schlaghammer"
-T[1416]="Rostiges Kriegsbeil"
-T[1417]="Gehämmerte Streitaxt"
-T[1418]="Abgenutzter Ledergürtel"
-T[1419]="Abgenutzte Lederstiefel"
-T[1420]="Abgenutzte Lederarmschienen"
-T[1421]="Abgenutzter Balgumhang"
-T[1422]="Abgenutzte Lederhandschuhe"
-T[1423]="Abgenutzte Lederhose"
-T[1425]="Abgenutzte Lederweste"
-T[1427]="Flickwerkschuhe"
-T[1429]="Flickwerkumhang"
-T[1430]="Flickwerkhandschuhe"
-T[1431]="Flickwerkhose"
-T[1433]="Flickwerkrüstung"
-T[1445]="Blackrockschulterstücke"
-T[1464]="Bussardkralle"
-T[1467]="Gefleckter Sonnenfisch"
-T[1468]="Murlocflosse"
-T[1470]="Tasche aus Murlochaut"
-T[1475]="Kleiner Giftbeutel"
-T[1476]="Abgeknicktes Spinnengliedmaß"
-T[1477]="Rolle der Beweglichkeit II"
-T[1478]="Rolle des Schutzes II"
-T[1485]="Heugabel"
-T[1519]="Ohr der Bloodscalp"
-T[1524]="Hauer der Skullsplitter"
-T[1528]="Hand voll Hafer"
-T[1529]="Jade"
-T[1532]="Schrumpfkopf"
-T[1598]="Faulblüte"
-T[1630]="Zerbrochene Elektrolaterne"
-T[1645]="Mondbeerensaft"
-T[1686]="Gesträubtes Schnurrbarthaar"
-T[1687]="Einziehbare Klaue"
-T[1688]="Langer weicher Schwanz"
-T[1696]="Geschwungene Raptorkralle"
-T[1697]="Beißender Raptorzahn"
-T[1701]="Geschwungene Basiliskenklaue"
-T[1702]="Intaktes Basiliskenrückgrat"
-T[1703]="Kristallenes Basiliskenrückgrat"
-T[1705]="Geringer Mondstein"
-T[1706]="Azuredeep-Splitter"
-T[1707]="Brie aus Stormwind"
-T[1708]="Süßer Nektar"
-T[1710]="Großer Heiltrank"
-T[1711]="Rolle der Ausdauer II"
-T[1712]="Rolle der Willenskraft II"
-T[1725]="Große Reisetasche"
-T[1738]="Geschnürter Panzergürtel"
-T[1739]="Geschnürte Panzerstiefel"
-T[1740]="Geschnürte Panzerarmschienen"
-T[1741]="Geschnürter Umhang"
-T[1742]="Geschnürte Panzerhandschuhe"
-T[1743]="Geschnürte Panzerhose"
-T[1744]="Geschnürte Panzerschulterpolster"
-T[1745]="Geschnürte Panzerweste"
-T[1754]="Verstärkter Kettengürtel"
-T[1755]="Verstärkte Kettenstiefel"
-T[1756]="Verstärkte Kettenarmschienen"
-T[1757]="Verstärkter Kettenumhang"
-T[1758]="Verstärkte Kettenhandschuhe"
-T[1759]="Verstärkte Kettenhose"
-T[1760]="Verstärkte Kettenschulterpolster"
-T[1761]="Verstärkte Kettenweste"
-T[1764]="Segeltuchschuhe"
-T[1766]="Segeltuchumhang"
-T[1767]="Segeltuchhandschuhe"
-T[1768]="Segeltuchhose"
-T[1769]="Segeltuchschulterpolster"
-T[1770]="Segeltuchweste"
-T[1780]="Kreuznahtsandalen"
-T[1782]="Kreuznahtumhang"
-T[1783]="Kreuznahthandschuhe"
-T[1784]="Kreuznahthose"
-T[1785]="Kreuznahtschulterpolster"
-T[1786]="Kreuznahtweste"
-T[1787]="Geflickter Ledergürtel"
-T[1788]="Geflickte Lederstiefel"
-T[1789]="Geflickte Lederarmschienen"
-T[1790]="Geflickter Umhang"
-T[1791]="Geflickte Lederhandschuhe"
-T[1792]="Geflickte Lederhose"
-T[1793]="Geflickte Lederschulterstücke"
-T[1794]="Geflicktes Lederwams"
-T[1803]="Fester Ledergürtel"
-T[1804]="Feste Lederstiefel"
-T[1805]="Feste Lederarmschienen"
-T[1806]="Fester Umhang"
-T[1807]="Feste Lederhandschuhe"
-T[1808]="Feste Lederhose"
-T[1809]="Feste Lederschulterpolster"
-T[1810]="Feste Lederrüstung"
-T[1811]="Stumpfes Claymore"
-T[1812]="Kurzstielige Streitaxt"
-T[1813]="Gesplitterter Bauernstecken"
-T[1814]="Ramponierter Schlaghammer"
-T[1815]="Ornamentstreitkolben"
-T[1816]="Unausgewuchtete Axt"
-T[1817]="Stämmiges Kurzschwert"
-T[1825]="Unförmiger Knüttel"
-T[1826]="Steinschlägel"
-T[1827]="Fleischerbeil"
-T[1828]="Steinkriegsaxt"
-T[1829]="Kurzer Entersäbel"
-T[1830]="Langes Bastardschwert"
-T[1831]="Eichener Kriegsstab"
-T[1835]="Schmutziger Ledergürtel"
-T[1836]="Schmutzige Lederarmschienen"
-T[1839]="Rauer Ledergürtel"
-T[1840]="Raue Lederarmschienen"
-T[1843]="Gegerbter Ledergürtel"
-T[1844]="Gegerbte Lederarmschienen"
-T[1845]="Kettenpanzergürtel"
-T[1846]="Kettenpanzerarmschienen"
-T[1849]="Geschmeidiger Ledergürtel"
-T[1850]="Geschmeidige Lederarmschienen"
-T[1852]="Schuppenpanzerarmschienen"
-T[1853]="Schuppenpanzergürtel"
-T[1875]="Thistlenettles Abzeichen"
-T[1894]="Gewerkschaftsausweis eines Minenarbeiters"
-T[1913]="Beschlagener Totschläger"
-T[1923]="Ranzen des Botschafters"
-T[1931]="Gewaltige Gnollklaue"
-T[1939]="Schlauch mit süßem Rum"
-T[1941]="Fässlein mit Merlot"
-T[1942]="Flasche mit Fusel"
-T[1946]="Marys Handspiegel"
-T[1962]="Leuchtender Schattenfellanhänger"
-T[1968]="Ogermonokel"
-T[1972]="Westfall-Urkunde"
-T[1993]="Ogergeistring"
-T[2004]="Grelin Whitebeards Tagebuch"
-T[2005]="Die erste Troll-Legende"
-T[2006]="Die zweite Troll-Legende"
-T[2007]="Die dritte Troll-Legende"
-T[2008]="Die vierte Troll-Legende"
-T[2024]="Espandon"
-T[2025]="Hakenaxt"
-T[2026]="Steinhammer"
-T[2027]="Krummsäbel"
-T[2028]="Hammer"
-T[2029]="Spaltbeil"
-T[2030]="Knorriger Stab"
-T[2054]="Trogg-Handaxt"
-T[2055]="Kleiner Holzhammer"
-T[2064]="Trogg-Keule"
-T[2065]="Klinge der Felsenkiefer"
-T[2066]="Schädelkriegsbeil"
-T[2067]="Frostbiss-Stab"
-T[2070]="Darnassischer Blauschimmelkäse"
-T[2085]="Fleischbrocken"
-T[2091]="Magischer Staub"
-T[2101]="Leichter Köcher"
-T[2102]="Kleiner Munitionsbeutel"
-T[2112]="Holzfällerwams"
-T[2114]="Schneebedeckte Robe"
-T[2117]="Dünne Stoffschuhe"
-T[2119]="Dünne Stoffhandschuhe"
-T[2120]="Dünne Stoffhose"
-T[2121]="Dünne Stoffrüstung"
-T[2122]="Gesprungener Ledergürtel"
-T[2123]="Gesprungene Lederstiefel"
-T[2124]="Gesprungene Lederarmschienen"
-T[2125]="Gesprungene Lederhandschuhe"
-T[2126]="Gesprungene Lederhose"
-T[2127]="Gesprungene Lederweste"
-T[2129]="Großer runder Schild"
-T[2130]="Keule"
-T[2131]="Kurzschwert"
-T[2132]="Kurzstab"
-T[2134]="Handaxt"
-T[2138]="Geschärfter Brieföffner"
-T[2139]="Langdolch"
-T[2141]="Weichlederweste"
-T[2142]="Weichledergürtel"
-T[2143]="Weichlederstiefel"
-T[2144]="Weichlederarmschienen"
-T[2145]="Weichlederhandschuhe"
-T[2146]="Weichlederhose"
-T[2148]="Polierter Schuppengürtel"
-T[2149]="Polierte Schuppenstiefel"
-T[2150]="Polierte Schuppenarmschienen"
-T[2151]="Polierte Schuppenhandschuhe"
-T[2152]="Polierte Schuppengamaschen"
-T[2153]="Polierte Schuppenweste"
-T[2156]="Gefütterte Stiefel"
-T[2158]="Gefütterte Handschuhe"
-T[2159]="Gefütterte Hose"
-T[2160]="Gefütterte Rüstung"
-T[2207]="Jambiya"
-T[2208]="Poignard"
-T[2209]="Kris"
-T[2210]="Ramponierter Rundschild"
-T[2211]="Gebogener großer Schild"
-T[2212]="Gesprungener Rundschild"
-T[2213]="Abgenutzter großer Schild"
-T[2216]="Einfacher Rundschild"
-T[2217]="Rechteckiger Schild"
-T[2221]="Tartschenschild"
-T[2222]="Turmschild"
-T[2239]="Der Ring des Sammlers"
-T[2251]="Klebriges Spinnenbein"
-T[2257]="Stab der Frostmane"
-T[2258]="Kurzschwert der Frostmane"
-T[2259]="Keule der Frostmane"
-T[2260]="Handaxt der Frostmane"
-T[2268]="Splittersteinklinge"
-T[2282]="Rodentia-Kurzschwert"
-T[2287]="Fleischschenkel"
-T[2289]="Rolle der Stärke II"
-T[2290]="Rolle der Intelligenz II"
-T[2295]="Großer Eberhauer"
-T[2296]="Große Geiferzahnschnauze"
-T[2300]="Geprägte Lederweste"
-T[2302]="Handgenähte Lederstiefel"
-T[2303]="Handgenähte Lederhose"
-T[2304]="Leichtes Rüstungsset"
-T[2307]="Feine Lederstiefel"
-T[2308]="Feiner Lederumhang"
-T[2309]="Geprägte Lederstiefel"
-T[2310]="Geprägter Lederumhang"
-T[2311]="Weißes Lederwams"
-T[2312]="Feine Lederhandschuhe"
-T[2313]="Mittleres Rüstungsset"
-T[2314]="Gekräftigte Lederrüstung"
-T[2315]="Graue Lederstiefel"
-T[2316]="Dunkler Lederumhang"
-T[2317]="Dunkle Ledertunika"
-T[2318]="Leichtes Leder"
-T[2319]="Mittleres Leder"
-T[2320]="Grober Faden"
-T[2321]="Feiner Faden"
-T[2324]="Bleiche"
-T[2325]="Schwarzer Farbstoff"
-T[2327]="Stabile Lederarmschienen"
-T[2364]="Gewebte Weste"
-T[2366]="Gewebte Hose"
-T[2367]="Gewebte Stiefel"
-T[2369]="Gewebte Handschuhe"
-T[2370]="Ramponierter Lederharnisch"
-T[2371]="Ramponierter Ledergürtel"
-T[2372]="Ramponierte Lederhose"
-T[2373]="Ramponierte Lederstiefel"
-T[2374]="Ramponierte Lederarmschienen"
-T[2375]="Ramponierte Lederhandschuhe"
-T[2376]="Abgenutzter Langschild"
-T[2378]="Skelettfinger"
-T[2379]="Befleckte Kettenweste"
-T[2380]="Befleckter Kettengürtel"
-T[2381]="Befleckte Kettengamaschen"
-T[2383]="Befleckte Kettenstiefel"
-T[2384]="Befleckte Kettenarmschienen"
-T[2385]="Befleckte Kettenhandschuhe"
-T[2386]="Verrostete Kettenweste"
-T[2387]="Verrosteter Kettengürtel"
-T[2388]="Verrostete Kettengamaschen"
-T[2389]="Verrostete Kettenstiefel"
-T[2390]="Verrostete Kettenarmschienen"
-T[2391]="Verrostete Kettenhandschuhe"
-T[2392]="Leichte Panzerrüstung"
-T[2393]="Leichter Panzergürtel"
-T[2394]="Leichte Panzergamaschen"
-T[2395]="Leichte Panzerstiefel"
-T[2396]="Leichte Panzerarmschienen"
-T[2397]="Leichte Panzerhandschuhe"
-T[2398]="Leichte Kettenrüstung"
-T[2399]="Leichter Kettengürtel"
-T[2400]="Leichte Kettengamaschen"
-T[2401]="Leichte Kettenstiefel"
-T[2402]="Leichte Kettenarmschienen"
-T[2403]="Leichte Kettenhandschuhe"
-T[2411]="Rappenzaumzeug"
-T[2414]="Schecke"
-T[2417]="Aufgebesserte Kettenweste"
-T[2418]="Aufgebesserte Kettengamaschen"
-T[2419]="Aufgebesserter Kettengürtel"
-T[2420]="Aufgebesserte Kettenstiefel"
-T[2421]="Aufgebesserte Kettenarmschienen"
-T[2422]="Aufgebesserte Kettenhandschuhe"
-T[2423]="Brigantinenweste"
-T[2424]="Brigantinengürtel"
-T[2425]="Brigantinengamaschen"
-T[2426]="Brigantinenstiefel"
-T[2427]="Brigantinenarmschienen"
-T[2428]="Brigantinenhandschuhe"
-T[2429]="Rotbraune Weste"
-T[2431]="Rotbraune Hose"
-T[2432]="Rotbraune Stiefel"
-T[2434]="Rotbraune Handschuhe"
-T[2435]="Bestickte Rüstung"
-T[2437]="Bestickte Hose"
-T[2438]="Bestickte Stiefel"
-T[2440]="Bestickte Handschuhe"
-T[2445]="Großer Metallschild"
-T[2446]="Viereckschild"
-T[2447]="Friedensblume"
-T[2448]="Schwere Pavese"
-T[2449]="Erdwurzel"
-T[2450]="Wilddornrose"
-T[2451]="Wappenlangschild"
-T[2452]="Flitzdistel"
-T[2453]="Beulengras"
-T[2454]="Elixier der schwachen Stärke"
-T[2455]="Schwacher Manatrank"
-T[2456]="Schwacher Verjüngungstrank"
-T[2457]="Elixier der schwachen Beweglichkeit"
-T[2458]="Elixier der schwachen Seelenstärke"
-T[2459]="Hurtigkeitstrank"
-T[2463]="Beschlagenes Doublet"
-T[2464]="Beschlagener Gürtel"
-T[2465]="Beschlagene Hose"
-T[2466]="Fetisch der Skullsplitter"
-T[2467]="Beschlagene Stiefel"
-T[2468]="Beschlagene Armschienen"
-T[2469]="Beschlagene Handschuhe"
-T[2470]="Verstärkte Lederweste"
-T[2471]="Verstärkter Ledergürtel"
-T[2472]="Verstärkte Lederhose"
-T[2473]="Verstärkte Lederstiefel"
-T[2474]="Verstärkte Lederarmschienen"
-T[2475]="Verstärkte Lederhandschuhe"
-T[2476]="Gekühlter Basiliskenschenkel"
-T[2479]="Breitaxt"
-T[2480]="Große Keule"
-T[2488]="Gladius"
-T[2489]="Zweihandschwert"
-T[2490]="Tomahawk"
-T[2491]="Große Axt"
-T[2492]="Knüppel"
-T[2493]="Hölzerner Schlaghammer"
-T[2494]="Stilett"
-T[2495]="Wanderstecken"
-T[2504]="Abgenutzter Kurzbogen"
-T[2505]="Polierter Kurzbogen"
-T[2506]="Hornholz-Doppelbogen"
-T[2507]="Laminierter Doppelbogen"
-T[2508]="Alte Donnerbüchse"
-T[2509]="Verschnörkelte Donnerbüchse"
-T[2510]="Robuste Donnerbüchse"
-T[2511]="Jägerschießeisen"
-T[2512]="Rauer Pfeil"
-T[2515]="Scharfer Pfeil"
-T[2516]="Leichtes Geschoss"
-T[2519]="Schweres Geschoss"
-T[2520]="Breitschwert"
-T[2521]="Flamberg"
-T[2522]="Sichelaxt"
-T[2523]="Bullova"
-T[2524]="Schlagstock"
-T[2525]="Kriegshammer"
-T[2526]="Parierdolch"
-T[2527]="Kampfstab"
-T[2528]="Krummschwert"
-T[2529]="Bidenhänder"
-T[2530]="Franziska"
-T[2531]="Großaxt"
-T[2532]="Morgenstern"
-T[2533]="Kriegsschlägel"
-T[2534]="Rondel"
-T[2535]="Kriegsstab"
-T[2536]="Trogg-Steinzahn"
-T[2546]="Königlicher Gurt der Frostmane"
-T[2561]="Chok'suls Kopf"
-T[2568]="Braune Leinenweste"
-T[2569]="Leinenstiefel"
-T[2570]="Leinenumhang"
-T[2572]="Rote Leinenrobe"
-T[2575]="Rotes Leinenhemd"
-T[2576]="Weißes Leinenhemd"
-T[2577]="Blaues Leinenhemd"
-T[2578]="Barbarische Leinenweste"
-T[2579]="Grünes Leinenhemd"
-T[2580]="Verstärktes Leinencape"
-T[2581]="Schwerer Leinenverband"
-T[2582]="Grüne Wollweste"
-T[2583]="Wollstiefel"
-T[2584]="Wollcape"
-T[2585]="Graue Wollrobe"
-T[2587]="Graues Wollhemd"
-T[2589]="Leinenstoff"
-T[2590]="Waldspinnennetz"
-T[2591]="Schmutziger Trogg-Stoff"
-T[2592]="Wollstoff"
-T[2593]="Fläschchen Stormwinder Goldtropfen"
-T[2594]="Krug Zwergenhonigmet"
-T[2595]="Henkelkrug Ödlandbourbon"
-T[2596]="Schlauch mit zwergischem Starkbier"
-T[2604]="Roter Farbstoff"
-T[2605]="Grüner Farbstoff"
-T[2606]="Lauerergift"
-T[2607]="Kristall der Mo'grosh"
-T[2608]="Dreschadonambra"
-T[2611]="Kunstloser Feuerstein"
-T[2612]="Schlichte Robe"
-T[2613]="Doppelt genähte Roben"
-T[2614]="Robe der Lehrlingszeit"
-T[2615]="Chromatische Robe"
-T[2616]="Schimmernde Seidenroben"
-T[2617]="Brennende Roben"
-T[2618]="Silberne Ausgehroben"
-T[2629]="Geldkassettenschlüssel der INTREPID"
-T[2633]="Dschungelarznei"
-T[2634]="Giftfarnextrakt"
-T[2635]="Lockerer Kettengürtel"
-T[2636]="Verzierter Steingötze"
-T[2640]="Minenarbeiterausstattung"
-T[2642]="Lockere Kettenstiefel"
-T[2643]="Lockere Kettenarmschienen"
-T[2644]="Lockerer Kettenumhang"
-T[2645]="Lockere Kettenhandschuhe"
-T[2646]="Lockere Kettenhose"
-T[2648]="Lockere Kettenweste"
-T[2649]="Sehr leichter Kettengürtel"
-T[2650]="Sehr leichte Kettenstiefel"
-T[2651]="Sehr leichte Kettenarmschienen"
-T[2652]="Sehr leichter Kettenumhang"
-T[2653]="Sehr leichte Kettenhandschuhe"
-T[2654]="Sehr leichte Kettenhose"
-T[2656]="Sehr leichte Kettenweste"
-T[2658]="Ados-Fragment"
-T[2659]="Modr-Fragment"
-T[2660]="Golm-Fragment"
-T[2661]="Neru-Fragment"
-T[2665]="Würzkräuter aus Sturmwind"
-T[2667]="MacGranns Trockenfleisch"
-T[2671]="Wendigomähne"
-T[2672]="Sehniges Wolfsfleisch"
-T[2673]="Kojotenfleisch"
-T[2674]="Kriecherfleisch"
-T[2675]="Kriecherklaue"
-T[2676]="Schimmerkraut"
-T[2677]="Eberrippchen"
-T[2678]="Milde Gewürze"
-T[2679]="Verkohltes Wolfsfleisch"
-T[2680]="Gewürztes Wolfsfleisch"
-T[2681]="Geröstetes Eberfleisch"
-T[2682]="Gekochte Krebsschere"
-T[2683]="Krebsküchlein"
-T[2684]="Kojotensteak"
-T[2685]="Saftige Schweinerippchen"
-T[2686]="Donnerbier"
-T[2687]="Trockene Schweinerippchen"
-T[2692]="Scharfe Gewürze"
-T[2697]="Rezept: Pastete aus Geiferzahnleber"
-T[2698]="Rezept: Gekochte Krebsschere"
-T[2699]="Rezept: Rotkammgulasch"
-T[2700]="Rezept: Saftige Schweinerippchen"
-T[2701]="Rezept: Gewürzter Wolfskebab"
-T[2702]="Lichtschmiedeblock"
-T[2713]="Old Sootys Kopf"
-T[2723]="Flasche Dalaran Noir"
-T[2764]="Kleiner Dolch"
-T[2766]="Flinkes Stilett"
-T[2770]="Kupfererz"
-T[2771]="Zinnerz"
-T[2772]="Eisenerz"
-T[2773]="Gesprungener Kurzbogen"
-T[2774]="Rostbedeckte Donnerbüchse"
-T[2775]="Silbererz"
-T[2776]="Golderz"
-T[2779]="Tilloaträne"
-T[2780]="Leichter Jagdbogen"
-T[2781]="Schmutzige Donnerbüchse"
-T[2783]="Schäbige Donnerbüchse"
-T[2784]="Bisamwurzel"
-T[2785]="Steifer Doppelbogen"
-T[2786]="Geölte Donnerbüchse"
-T[2797]="Herz von Mokk"
-T[2798]="Rethbanerz"
-T[2799]="Gorillafangzahn"
-T[2828]="Nissas sterbliche Überreste"
-T[2829]="Gregors sterbliche Überreste"
-T[2830]="Thurmans sterbliche Überreste"
-T[2831]="Devlins sterbliche Überreste"
-T[2833]="Das Zauberbuch des Lichs"
-T[2834]="Einbalsamierungssekret"
-T[2835]="Rauer Stein"
-T[2836]="Grober Stein"
-T[2838]="Schwerer Stein"
-T[2839]="Ein Brief an Yvette"
-T[2840]="Kupferbarren"
-T[2841]="Bronzebarren"
-T[2842]="Silberbarren"
-T[2843]="Schmutzige Knöchelknochen"
-T[2844]="Kupferstreitkolben"
-T[2845]="Kupferaxt"
-T[2846]="Tirisfalkürbis"
-T[2847]="Kupferkurzschwert"
-T[2848]="Bronzener Streitkolben"
-T[2849]="Bronzene Axt"
-T[2850]="Bronzenes Kurzschwert"
-T[2851]="Kupferner Kettengürtel"
-T[2852]="Kupferne Kettenhose"
-T[2853]="Kupferarmschienen"
-T[2854]="Runenverzierte Kupferarmschienen"
-T[2855]="Eitrige Klaue"
-T[2856]="Eisenspitze"
-T[2857]="Runenverzierter Kupfergürtel"
-T[2858]="Schattenhundblut"
-T[2859]="Finsterflossenschuppe"
-T[2862]="Rauer Wetzstein"
-T[2863]="Grober Wetzstein"
-T[2864]="Runenverzierte Kupferbrustplatte"
-T[2865]="Raue bronzene Gamaschen"
-T[2866]="Rauer bronzener Kürass"
-T[2867]="Raue bronzene Armschienen"
-T[2868]="Gemusterte bronzene Armschienen"
-T[2869]="Bronzene Brustplatte mit Versilberung"
-T[2870]="Leuchtende silberne Brustplatte"
-T[2871]="Schwerer Wetzstein"
-T[2872]="Heimtückisches Nachtweberspinnengift"
-T[2874]="Ein nie abgeschickter Brief"
-T[2875]="Scharlachroter Insignienring"
-T[2876]="Nachtsaugerpelz"
-T[2880]="Schwacher Fluxus"
-T[2885]="Dokumente des Scharlachroten Kreuzzugs"
-T[2886]="Klippeneberrippchen"
-T[2888]="Eberrippchen in Biersauce"
-T[2889]="Rezept: Eberrippchen in Biersauce"
-T[2892]="Tödliches Gift"
-T[2893]="Tödliches Gift II"
-T[2894]="Rhapsody-Malzbier"
-T[2898]="Gebirgsjägerbrustharnisch"
-T[2901]="Spitzhacke"
-T[2909]="Rotes Wollkopftuch"
-T[2924]="Krokiliskenfleisch"
-T[2925]="Krokiliskenhaut"
-T[2926]="Kopf von Bazil Thredd"
-T[2928]="Staub des Verfalls"
-T[2930]="Essenz des Schmerzes"
-T[2934]="Verdorbene Lederfetzen"
-T[2939]="Krokiliskenträne"
-T[2940]="Blutige Bärentatze"
-T[2946]="Ausbalancierter Wurfdolch"
-T[2947]="Kleines Wurfmesser"
-T[2996]="Leinenstoffballen"
-T[2997]="Wollstoffballen"
-T[2998]="Ein einfacher Kompass"
-T[3008]="Wendigofellumhang"
-T[3010]="Feiner Sand"
-T[3012]="Rolle der Beweglichkeit"
-T[3013]="Rolle des Schutzes"
-T[3014]="Kampferprobte Axt"
-T[3023]="Großkalibrige Donnerbüchse"
-T[3024]="BKP 2700 \"Vollstrecker\""
-T[3025]="BKP 42 \"Ultra\""
-T[3026]="Verstärkter Bogen"
-T[3027]="Schwerer Doppelbogen"
-T[3030]="Schneidenpfeil"
-T[3033]="Robustes Geschoss"
-T[3080]="Kerze des Heranlockens"
-T[3082]="Dargols Schädel"
-T[3083]="Restabilisationszahnrad"
-T[3084]="Gyromechanische Getriebeteile"
-T[3107]="Beißendes Wurfmesser"
-T[3108]="Schwerer Wurfdolch"
-T[3110]="Tunnelrattenohr"
-T[3111]="Kunstlose Wurfaxt"
-T[3131]="Beschwerte Wurfaxt"
-T[3135]="Scharfe Wurfaxt"
-T[3137]="Tödliche Wurfaxt"
-T[3155]="Arznei des Arugal"
-T[3156]="Nimmersattfessel"
-T[3157]="Dunkelseelenfessel"
-T[3162]="Schartige Rippe"
-T[3163]="Geschwärzter Schädel"
-T[3164]="Verfärbtes Worgherz"
-T[3167]="Dickes Spinnenhaar"
-T[3169]="Gesplitterter Bärenzahn"
-T[3170]="Großer Bärenzahn"
-T[3171]="Zerbrochener Eberhauer"
-T[3172]="Ebergedärme"
-T[3173]="Bärenfleisch"
-T[3174]="Spinnensekret"
-T[3175]="Verdorbener Drachenbalg"
-T[3176]="Kleine Klaue"
-T[3177]="Winziger Fangzahn"
-T[3179]="Rissige Drachenhaut"
-T[3180]="Gesprenkelte Raptorschuppe"
-T[3181]="Teilweise verdautes Fleisch"
-T[3182]="Spinnenseide"
-T[3183]="Räudige Klaue"
-T[3218]="Pyrewood-Fessel"
-T[3220]="Blutwurst"
-T[3224]="Silbergefütterte Armschienen"
-T[3225]="Blutbeflecktes Messer"
-T[3233]="Gnollbalgsack"
-T[3236]="Moderfellsekret"
-T[3239]="Rauer Gewichtsstein"
-T[3240]="Grober Gewichtsstein"
-T[3241]="Schwerer Gewichtsstein"
-T[3253]="Herz eines ergrauten Bären"
-T[3254]="Huschendes Blut"
-T[3255]="Berards Tagebuch"
-T[3256]="Seeschleichermoos"
-T[3257]="Seekrabblermoos"
-T[3258]="Verhärteter Tumor"
-T[3261]="Eingesponnener Umhang"
-T[3264]="Nachtsaugerflügel"
-T[3265]="Aasfressertatze"
-T[3266]="Scharlachrote Armbinde"
-T[3277]="Stab des Exekutors"
-T[3295]="Totmannsklinge"
-T[3297]="Teufelsmoos"
-T[3299]="Gerissener Eckzahn"
-T[3300]="Hasenpfote"
-T[3301]="Scharfer Eckzahn"
-T[3311]="Zeremonieller Lederknöchelschutz"
-T[3317]="Ein sprechender Kopf"
-T[3319]="Kurzer Säbel"
-T[3321]="Graue Fellstiefeletten"
-T[3322]="Hauchdünner Umhang"
-T[3323]="Geisterhafte Armschienen"
-T[3325]="Streitaxt der Finsterflossen"
-T[3327]="Orakelstab der Finsterflossen"
-T[3328]="Spinnennetzrobe"
-T[3329]="Stachelholzbohle"
-T[3331]="Melraches Cape"
-T[3332]="Perrines Stiefel"
-T[3335]="Bauernbesen"
-T[3337]="Kriegsflagge der Dragonmaw"
-T[3339]="Zwergenzunder"
-T[3340]="Pyrophorerz"
-T[3348]="Riesige Krokiliskenhaut"
-T[3349]="Sidas Tasche"
-T[3354]="Anhänger aus Dalaran"
-T[3355]="Wildstahlblume"
-T[3356]="Königsblut"
-T[3357]="Lebenswurz"
-T[3358]="Khadgars Schnurrbart"
-T[3363]="Ausgefranster Gürtel"
-T[3365]="Ausgefranste Armschienen"
-T[3369]="Grabmoos"
-T[3370]="Flickwerkgürtel"
-T[3371]="Leere Phiole"
-T[3372]="Verbleite Phiole"
-T[3373]="Flickwerkarmschienen"
-T[3376]="Segeltuchgürtel"
-T[3377]="Segeltucharmschienen"
-T[3380]="Kreuznahtgürtel"
-T[3381]="Kreuznahtarmschienen"
-T[3382]="Schwaches Trollblutelixier"
-T[3383]="Elixier der Weisheit"
-T[3384]="Schwacher Magiewiderstandstrank"
-T[3385]="Geringer Manatrank"
-T[3386]="Trank der Giftreinigung"
-T[3387]="Begrenzter Unverwundbarkeitstrank"
-T[3388]="Geringes Trollblutelixier"
-T[3389]="Elixier der geringen Verteidigung"
-T[3390]="Elixier der geringen Beweglichkeit"
-T[3391]="Elixier der Ogerstärke"
-T[3397]="Haut eines jungen Krokilisken"
-T[3399]="Geierkralle"
-T[3401]="Raue Krokiliskenschuppe"
-T[3402]="Weicher Fellflicken"
-T[3403]="Elfenbeineberhauer"
-T[3404]="Bussardflügel"
-T[3405]="Rabenkrallentalisman"
-T[3406]="Schwarzer Federkiel"
-T[3407]="Saphir des Himmels"
-T[3408]="Rune des Nistens"
-T[3409]="Nachtsäbler-Fangzahn"
-T[3411]="Strigideulenfeder"
-T[3412]="Waldweberspinnenseide"
-T[3418]="Teufelszapfen"
-T[3419]="Rote Rose"
-T[3420]="Schwarze Rose"
-T[3421]="Einfache Wildblumen"
-T[3422]="Schöne Wildblumen"
-T[3423]="Weißer Rosenstrauß"
-T[3424]="Schwarzer Rosenstrauß"
-T[3426]="Knallgelbes Hemd"
-T[3427]="Modisches schwarzes Hemd"
-T[3428]="Gewöhnliches graues Hemd"
-T[3466]="Starker Fluxus"
-T[3467]="Glanzloser Eisenschlüssel"
-T[3469]="Kupferne Kettenstiefel"
-T[3470]="Rauer Schleifstein"
-T[3471]="Kupferne Kettenweste"
-T[3472]="Runenverzierte Kupferstulpen"
-T[3473]="Runenverzierte Kupferhose"
-T[3474]="Edelsteinbesetzte Kupferstulpen"
-T[3476]="Graubärenzunge"
-T[3477]="Krabblersekret"
-T[3478]="Grober Schleifstein"
-T[3480]="Raue bronzene Schultern"
-T[3481]="Bronzene Schultern mit Versilberung"
-T[3482]="Bronzene Stiefel mit Versilberung"
-T[3483]="Bronzene Stulpen mit Versilberung"
-T[3484]="Grüne Eisenstiefel"
-T[3485]="Grüne Eisenstulpen"
-T[3486]="Schwerer Schleifstein"
-T[3487]="Schweres Kupferbreitschwert"
-T[3488]="Kupferstreitaxt"
-T[3489]="Dicke Kriegsaxt"
-T[3490]="Tödlicher Bronzepoignard"
-T[3491]="Schwerer bronzener Streitkolben"
-T[3492]="Mächtiger Eisenhammer"
-T[3496]="Berglöwenblut"
-T[3499]="Polierter goldener Schlüssel"
-T[3502]="Morastschnauzenkappen"
-T[3505]="Alteracsiegelring"
-T[3509]="Säbelflossenschuppe"
-T[3510]="Fetzenflossenauge"
-T[3514]="Mor'Ladims Schädel"
-T[3515]="Ataerics Stab"
-T[3517]="Fässchen Shindigger-Starkbier"
-T[3530]="Wollverband"
-T[3531]="Schwerer Wollverband"
-T[3550]="Targs Kopf"
-T[3551]="Muckrakes Kopf"
-T[3552]="Glommus' Kopf"
-T[3553]="Mug'Thols Kopf"
-T[3554]="Krone des Willens"
-T[3564]="Eisenlieferung"
-T[3575]="Eisenbarren"
-T[3576]="Zinnbarren"
-T[3577]="Goldbarren"
-T[3587]="Bestickter Gürtel"
-T[3588]="Bestickte Armschienen"
-T[3589]="Schwerer Stoffgürtel"
-T[3590]="Schwere Stoffarmschienen"
-T[3591]="Gefütterter Gürtel"
-T[3592]="Gefütterte Armschienen"
-T[3593]="Rotbrauner Gürtel"
-T[3594]="Rotbraune Armschienen"
-T[3595]="Zerlumpter Stoffgürtel"
-T[3596]="Zerlumpte Stoffarmschienen"
-T[3597]="Dicker Stoffgürtel"
-T[3598]="Dicke Stoffarmschienen"
-T[3599]="Dünner Stoffgürtel"
-T[3600]="Dünne Stoffarmschienen"
-T[3601]="Schreiben des Syndikats"
-T[3602]="Gestrickter Gürtel"
-T[3603]="Gestrickte Armschienen"
-T[3606]="Gewebter Gürtel"
-T[3607]="Gewebte Armschienen"
-T[3613]="Valdreds Hände"
-T[3614]="Jaulers Tatze"
-T[3615]="Kurzens Kopf"
-T[3616]="Gedankenauge"
-T[3617]="Schattenanhänger"
-T[3618]="Gobblers Kopf"
-T[3619]="Snelligs Schnupftabakdose"
-T[3621]="Ivars Kopf"
-T[3623]="Thules Kopf"
-T[3625]="Nek'roshs Kopf"
-T[3626]="Kopf von Baron Vardus"
-T[3627]="Fangzahn von Vagash"
-T[3628]="Hand von Dextren Ward"
-T[3629]="Ring der Familie Mistmantle"
-T[3630]="Targorrs Kopf"
-T[3631]="Stopfwansts Hauer"
-T[3632]="Fangors Tatze"
-T[3633]="Garth'Ilzoggs Kopf"
-T[3634]="Grimsons Kopf"
-T[3635]="Madenauges Tatze"
-T[3636]="Schuppe von Old Murk-Eye"
-T[3637]="Van Cleefs Kopf"
-T[3638]="Sarlatans Kralle"
-T[3639]="Balgaras' Ohr"
-T[3640]="Deepfurys Kopf"
-T[3657]="Stadtverzeichnis von Hillsbrad"
-T[3658]="Zurückgeholter Foliant"
-T[3659]="Abgenutztes Lederbuch"
-T[3662]="Krokiliskensteak"
-T[3663]="Murlocflossensuppe"
-T[3664]="Krokiliskengumbo"
-T[3665]="Seltsam schmeckendes Omelett"
-T[3666]="Klebriger Spinnenkuchen"
-T[3667]="Zartes Krokiliskenfleisch"
-T[3669]="Gelatineartige Schmiere"
-T[3672]="Nagaz' Kopf"
-T[3676]="Schleimiges Sekret"
-T[3678]="Rezept: Krokiliskensteak"
-T[3679]="Rezept: Blutwurst"
-T[3680]="Rezept: Murlocflossensuppe"
-T[3681]="Rezept: Krokiliskengumbo"
-T[3682]="Rezept: Seltsam schmeckendes Omelett"
-T[3683]="Rezept: Klebriger Spinnenkuchen"
-T[3684]="Perenolde-Tiara"
-T[3685]="Raptorei"
-T[3688]="Blutsteinoval"
-T[3689]="Blutsteinmarmor"
-T[3690]="Blutsteinsplitter"
-T[3691]="Blutsteinkeil"
-T[3693]="Humberts Schwert"
-T[3702]="Bärengallenblase"
-T[3703]="Southshore-Starkbier"
-T[3704]="Verrosteter Eisenschlüssel"
-T[3706]="Verhextes Pergament"
-T[3708]="Helculars Rute"
-T[3711]="Belamoores Forschungstagebuch"
-T[3712]="Schildkrötenfleisch"
-T[3713]="Feine Gewürze"
-T[3714]="Abgenutzte Steinmarke"
-T[3715]="Armschienen der Erdbindung"
-T[3716]="Kopf eines Murloc"
-T[3719]="Umhang des Hügelwächters"
-T[3720]="Yetifell"
-T[3722]="Familiarbalg"
-T[3723]="Familiarfangzahn"
-T[3724]="Familiarklaue"
-T[3725]="Familiarhorn"
-T[3726]="Großes Bärensteak"
-T[3727]="Scharfe Löwenkoteletts"
-T[3728]="Schmackhaftes Löwensteak"
-T[3729]="Milde Schildkrötensuppe"
-T[3730]="Großbärenfleisch"
-T[3731]="Löwenfleisch"
-T[3734]="Rezept: Großes Bärensteak"
-T[3735]="Rezept: Scharfe Löwenkoteletts"
-T[3745]="Rune des Öffnens"
-T[3766]="Greifenfederkiel"
-T[3767]="Feines Pergament"
-T[3769]="Zerbrochener Zauberstab"
-T[3770]="Hammelkoteletts"
-T[3771]="Wildschweinschenkel"
-T[3775]="Verkrüppelndes Gift"
-T[3777]="Lethargiewurzel"
-T[3778]="Gespannter Kompaktbogen"
-T[3779]="Kräftige Kriegsaxt"
-T[3780]="Langläufige Muskete"
-T[3781]="Breites Claymore"
-T[3782]="Große Kriegskeule"
-T[3818]="Blassblatt"
-T[3819]="Winterbiss"
-T[3820]="Würgetang"
-T[3821]="Golddorn"
-T[3823]="Geringer Unsichtbarkeitstrank"
-T[3824]="Schattenöl"
-T[3825]="Elixier der geringen Seelenstärke"
-T[3826]="Trollblutelixier"
-T[3827]="Manatrank"
-T[3828]="Trunk der Entdeckung geringer Unsichtbarkeit"
-T[3829]="Frostöl"
-T[3835]="Grüne Eisenarmschienen"
-T[3836]="Grüner Eisenhelm"
-T[3837]="Goldene Schuppenhelmkappe"
-T[3838]="Schattentatzenklaue"
-T[3839]="Makelloser Tigerinnen-Fangzahn"
-T[3840]="Grüne Eisenschultern"
-T[3841]="Goldene Schuppenschultern"
-T[3842]="Grüne Eisengamaschen"
-T[3843]="Goldene Schuppengamaschen"
-T[3844]="Grüne Eisenhalsberge"
-T[3845]="Goldener Schuppenkürass"
-T[3846]="Polierte Stahlstiefel"
-T[3847]="Goldene Schuppenstiefel"
-T[3848]="Großes bronzenes Messer"
-T[3849]="Gehärtetes Eisenkurzschwert"
-T[3850]="Jadeschlangenklinge"
-T[3851]="Robuster Eisenschlägel"
-T[3852]="Goldener Eisenzerstörer"
-T[3853]="Mondstahlbreitschwert"
-T[3854]="Frosttigerklinge"
-T[3855]="Massive Eisenaxt"
-T[3856]="Schattensichelaxt"
-T[3857]="Kohle"
-T[3858]="Mithrilerz"
-T[3859]="Stahlbarren"
-T[3860]="Mithrilbarren"
-T[3862]="Sehne eines alten Gorillas"
-T[3863]="Dschungelpirscherfeder"
-T[3864]="Citrin"
-T[3876]="Fangzahn von Bhag'thera"
-T[3877]="Kralle von Tethis"
-T[3879]="Tatze von Sin'Dall"
-T[3880]="Bangalashs Kopf"
-T[3882]="Bussardfeder"
-T[3889]="Rotbrauner Hut"
-T[3890]="Beschlagener Hut"
-T[3891]="Aufgebesserter Kettenhelm"
-T[3892]="Bestickter Hut"
-T[3893]="Verstärkte Lederkappe"
-T[3894]="Brigantinenhelm"
-T[3897]="Dizzys Auge"
-T[3900]="Pupellyverbos-Portwein"
-T[3901]="Hauer der Bloodscalp"
-T[3904]="Gan'zulahs Kopf"
-T[3905]="Nezzlioks Kopf"
-T[3906]="Balia'mah-Trophäe"
-T[3907]="Ziata'jai-Trophäe"
-T[3908]="Zul'Mamwe-Trophäe"
-T[3909]="Zerbrochene Rüstung von Ana'thek"
-T[3910]="Schnupftabak"
-T[3911]="Pulsierender blauer Splitter"
-T[3914]="Gesellenrucksack"
-T[3915]="Blutige Knochenhalskette"
-T[3916]="Spaltknochenhalskette"
-T[3917]="Singender blauer Kristall"
-T[3918]="Singender Kristallsplitter"
-T[3919]="Nebeltalinnereien"
-T[3920]="Blutsegelkarten"
-T[3921]="Blutsegelbefehle"
-T[3923]="Armschienen eines Wasserelementars"
-T[3924]="Maurys Klumpfuß"
-T[3925]="Jon-Jons goldenes Handfernrohr"
-T[3926]="Chuckys gewaltiger Ring"
-T[3927]="Feiner alter Cheddar"
-T[3928]="Überragender Heiltrank"
-T[3930]="Maurys Schlüssel"
-T[3931]="Vergifteter Spinnenfangzahn"
-T[3932]="Smotts' Truhe"
-T[3944]="Köpergürtel"
-T[3945]="Köperstiefel"
-T[3946]="Köperarmschienen"
-T[3947]="Köperumhang"
-T[3948]="Köperhandschuhe"
-T[3949]="Köperhose"
-T[3950]="Köperschulterpolster"
-T[3951]="Köperweste"
-T[3969]="Glatter Ledergürtel"
-T[3970]="Glatte Lederstiefel"
-T[3971]="Glatte Lederarmschienen"
-T[3972]="Glatter Umhang"
-T[3973]="Glatte Lederhandschuhe"
-T[3974]="Glatte Lederhose"
-T[3975]="Glatte Lederschulterpolster"
-T[3976]="Glatte Lederrüstung"
-T[3987]="Abwehrturm"
-T[3990]="Wappen-Rundschild"
-T[3992]="Laminierter Schuppengürtel"
-T[3993]="Laminierte Schuppenstiefel"
-T[3994]="Laminierte Schuppenarmschienen"
-T[3995]="Laminierter Schuppenumhang"
-T[3996]="Laminierte Schuppenhandschuhe"
-T[3997]="Laminierte Schuppenhose"
-T[3998]="Laminierte Schuppenschulterstücke"
-T[3999]="Laminierte Schuppenrüstung"
-T[4016]="Zanzils Mixtur"
-T[4022]="Schmetterschlägel"
-T[4027]="Catelyns Klinge"
-T[4029]="Akirisschilfrohr"
-T[4034]="Stein der Gezeiten"
-T[4053]="Große Flusskrokiliskenhaut"
-T[4056]="Cortellos Rätsel"
-T[4092]="Prismabasiliskenschuppe"
-T[4093]="Großer Basiliskenschwanz"
-T[4094]="Schrifttafelsplitter"
-T[4096]="Grobes Gorillahaar"
-T[4097]="Gesplitterter Gorillazahn"
-T[4098]="Sorgfältig gefaltete Notiz"
-T[4099]="Büschel Gorillahaare"
-T[4100]="Zusammengeknüllte Notiz"
-T[4101]="Zerfetzte Notiz"
-T[4102]="Zerrissene Notiz"
-T[4103]="Fesselschlüssel"
-T[4104]="Schnappkieferkrokiliskenhaut"
-T[4105]="Haut eines alten Krokilisken"
-T[4106]="Gerommelter Kristall"
-T[4213]="Zauberfoliant der Verdammnis"
-T[4231]="Geschmeidiger leichter Balg"
-T[4232]="Mittlerer Balg"
-T[4233]="Geschmeidiger mittlerer Balg"
-T[4234]="Schweres Leder"
-T[4235]="Schwerer Balg"
-T[4236]="Geschmeidiger schwerer Balg"
-T[4237]="Handgenähter Ledergürtel"
-T[4238]="Leinentasche"
-T[4239]="Geprägte Lederhandschuhe"
-T[4240]="Wolltasche"
-T[4241]="Grüne Wolltasche"
-T[4242]="Geprägte Lederhose"
-T[4243]="Feine Ledertunika"
-T[4244]="Lederweste des Hügelwächters"
-T[4245]="Kleines Seidenpack"
-T[4246]="Feiner Ledergürtel"
-T[4247]="Lederhandschuhe des Hügelwächters"
-T[4248]="Dunkle Lederhandschuhe"
-T[4249]="Dunkler Ledergürtel"
-T[4250]="Gürtel des Hügelwächters"
-T[4251]="Schultern des Hügelwächters"
-T[4252]="Dunkle Lederschultern"
-T[4253]="Gekräftigte Lederhandschuhe"
-T[4254]="Barbarische Handschuhe"
-T[4255]="Grüne Lederrüstung"
-T[4256]="Wächterrüstung"
-T[4257]="Grüner Ledergürtel"
-T[4258]="Wächtergürtel"
-T[4259]="Grüne Lederarmschienen"
-T[4260]="Wächterlederarmschienen"
-T[4261]="Sollidens Beinkleider"
-T[4262]="Edelsteinbesetzter Ledergürtel"
-T[4263]="Standardausrüstungsschild"
-T[4264]="Barbarischer Gürtel"
-T[4265]="Schweres Rüstungsset"
-T[4278]="Geringes Blutsteinerz"
-T[4289]="Salz"
-T[4291]="Seidenfaden"
-T[4302]="Kleiner grüner Dolch"
-T[4304]="Dickes Leder"
-T[4305]="Seidenstoffballen"
-T[4306]="Seidenstoff"
-T[4307]="Schwere Leinenhandschuhe"
-T[4308]="Grüne Leinenarmschienen"
-T[4309]="Handgenähte Leinenkniehosen"
-T[4310]="Schwere Wollhandschuhe"
-T[4311]="Schwerer Wollumhang"
-T[4312]="Leinenschuhe mit weichen Sohlen"
-T[4313]="Rote Wollstiefel"
-T[4314]="Doppelt genähte Wollschultern"
-T[4315]="Verstärkte Wollschultern"
-T[4316]="Schwere Wollhose"
-T[4317]="Phönixhose"
-T[4318]="Handschuhe der Meditation"
-T[4319]="Azurblaue Seidenhandschuhe"
-T[4320]="Spinnenseidenstiefel"
-T[4321]="Spinnenseidenslipper"
-T[4322]="Verzaubererkutte"
-T[4323]="Schattenkapuze"
-T[4324]="Azurblaue Seidenweste"
-T[4325]="Stiefel des Verzauberers"
-T[4326]="Langer Seidenumhang"
-T[4327]="Eisiger Umhang"
-T[4328]="Spinnengürtel"
-T[4329]="Sternengürtel"
-T[4330]="Modisches rotes Hemd"
-T[4331]="Phönixhandschuhe"
-T[4332]="Hellgelbes Hemd"
-T[4333]="Dunkles Seidenhemd"
-T[4334]="Formelles weißes Hemd"
-T[4335]="Dunkellilanes Seidenhemd"
-T[4336]="Schwarzes Schwadroneurshemd"
-T[4337]="Dicke Spinnenseide"
-T[4338]="Magiestoff"
-T[4339]="Magiestoffballen"
-T[4340]="Grauer Farbstoff"
-T[4341]="Gelber Farbstoff"
-T[4342]="Lila Farbstoff"
-T[4343]="Braune Leinenhose"
-T[4344]="Braunes Leinenhemd"
-T[4350]="Muster: Spinnenseidenslipper"
-T[4355]="Muster: Eisiger Umhang"
-T[4357]="Raues Sprengpulver"
-T[4358]="Raues Dynamit"
-T[4359]="Eine Hand voll Kupferbolzen"
-T[4360]="Raue Kupferbombe"
-T[4361]="Kupferrohr"
-T[4362]="Raues Schießeisen"
-T[4363]="Kupfermodulator"
-T[4364]="Grobes Sprengpulver"
-T[4365]="Grobes Dynamit"
-T[4366]="Zielattrappe"
-T[4367]="Kleine Zephyriumladung"
-T[4368]="Fliegerbrille"
-T[4369]="Tödliche Donnerbüchse"
-T[4370]="Große Kupferbombe"
-T[4371]="Bronzeröhre"
-T[4372]="Liebevoll hergestelltes Schießeisen"
-T[4373]="Schattenschutzbrille"
-T[4374]="Kleine Bronzebombe"
-T[4375]="Surrendes bronzenes Dingsda"
-T[4376]="Flammendeflektor"
-T[4377]="Schweres Sprengpulver"
-T[4378]="Schweres Dynamit"
-T[4379]="Versilberte Schrotflinte"
-T[4380]="Große Bronzebombe"
-T[4381]="Schwacher Rekombobulator"
-T[4382]="Bronzegerüst"
-T[4383]="Mondsichtgewehr"
-T[4384]="Explodierendes Schaf"
-T[4385]="Schutzbrille mit grünen Gläsern"
-T[4386]="Eisdeflektor"
-T[4387]="Eisenstrebe"
-T[4388]="Diskombobulatorstrahl"
-T[4389]="Gyrochronatom"
-T[4390]="Eisengranate"
-T[4391]="Kompaktes Ernteschnitterset"
-T[4392]="Hochentwickelte Zielattrappe"
-T[4393]="Handwerkermonokel"
-T[4394]="Große Eisenbombe"
-T[4395]="Goblin-Landmine"
-T[4396]="Mechanischer Drachling"
-T[4397]="Gnomisches Verbergungsgerät"
-T[4398]="Große Zephyriumladung"
-T[4399]="Holzgriff"
-T[4400]="Schwerer Griff"
-T[4401]="Kasten mit mechanischem Eichhörnchen"
-T[4402]="Kleiner Flammenbeutel"
-T[4403]="Tragbarer bronzener Mörser"
-T[4404]="Silberkontakt"
-T[4405]="Kunstloses Zielfernrohr"
-T[4406]="Standardzielfernrohr"
-T[4407]="Genaues Zielfernrohr"
-T[4411]="Bauplan: Flammendeflektor"
-T[4413]="Bauplan: Diskombobulatorstrahl"
-T[4415]="Bauplan: Handwerkermonokel"
-T[4419]="Rolle der Intelligenz III"
-T[4421]="Rolle des Schutzes III"
-T[4422]="Rolle der Ausdauer III"
-T[4424]="Rolle der Willenskraft III"
-T[4425]="Rolle der Beweglichkeit III"
-T[4426]="Rolle der Stärke III"
-T[4428]="Spinnentaster"
-T[4433]="Durchnässter Umschlag"
-T[4435]="Korn von Myzrael"
-T[4440]="Siegelzeichen von Strom"
-T[4450]="Siegelzeichenfragment"
-T[4455]="Raptorbalgharnisch"
-T[4456]="Raptorbalggürtel"
-T[4457]="Gegrillter Bussardflügel"
-T[4458]="Siegelzeichen von Arathor"
-T[4459]="Spröder Großdrachenknochen"
-T[4461]="Raptorbalg"
-T[4466]="Siegelzeichen von Trollbane"
-T[4469]="Rute der Ordnung"
-T[4470]="Einfaches Holz"
-T[4471]="Feuerstein und Zunder"
-T[4479]="Brennender Glücksbringer"
-T[4480]="Donnernder Glücksbringer"
-T[4481]="Schäumender Glücksbringer"
-T[4482]="Versiegelter Ordner"
-T[4483]="Brennender Schlüssel"
-T[4484]="Wappenschlüssel"
-T[4485]="Donnernder Schlüssel"
-T[4487]="Karten der TOLLEN MINNA"
-T[4488]="Karten der SILBERGEIST"
-T[4489]="Logbuch der TOLLEN MINNA"
-T[4490]="Logbuch der SILBERGEIST"
-T[4492]="Elfen-Edelstein"
-T[4495]="Blutsteinamulett"
-T[4496]="Kleiner brauner Beutel"
-T[4497]="Schwere braune Tasche"
-T[4498]="Brauner Lederranzen"
-T[4499]="Gewaltiger brauner Sack"
-T[4500]="Reiserucksack"
-T[4503]="Hauer der Witherbark"
-T[4506]="Abzeichen von Stromgarde"
-T[4510]="Beschmutzte Blutsteinkugel"
-T[4512]="Hochlandraptorauge"
-T[4513]="Raptorherz"
-T[4515]="Marez' Kopf"
-T[4516]="Ottos Kopf"
-T[4517]="Falkensteins Kopf"
-T[4518]="Zerrissenes Rollenfragment"
-T[4519]="Zerknülltes Rollenfragment"
-T[4520]="Angesengtes Rollenfragment"
-T[4521]="Alteracgranit"
-T[4522]="Medizinbeutel der Witherbark"
-T[4525]="Trelanes Zauberstab der Herbeirufung"
-T[4527]="Azurblauer Achat"
-T[4530]="Trelanes Phylakterium"
-T[4531]="Trelanes Kugel"
-T[4532]="Trelanes Glutachat"
-T[4536]="Glänzender roter Apfel"
-T[4537]="Tel'Abim-Banane"
-T[4538]="Schnappranken-Wassermelone"
-T[4539]="Goldrindenapfel"
-T[4540]="Zäher Brocken Brot"
-T[4541]="Frisch gebackenes Brot"
-T[4542]="Saftiges Maisbrot"
-T[4544]="Gewürzbrot aus Mulgore"
-T[4551]="Or'Kalars Kopf"
-T[4553]="Gezacktes Steinstück"
-T[4555]="Dicker geschuppter Schwanz"
-T[4556]="Getupftes Muschelschalenfragment"
-T[4558]="Leeres Fass"
-T[4580]="Säblerfangzahn"
-T[4581]="Feiner Fellflicken"
-T[4582]="Weicher buschiger Schweif"
-T[4583]="Dicke fellige Mähne"
-T[4585]="Tropfender Spinnenunterkiefer"
-T[4586]="Glatte Raptorenhaut"
-T[4587]="Stammesraptorfedern"
-T[4588]="Makelloser Raptorschädel"
-T[4589]="Lange elegante Feder"
-T[4590]="Geschwungener gelber Schnabel"
-T[4591]="Adlerauge"
-T[4592]="Langzahniger Matschschnapper"
-T[4593]="Stoppelfühlerwels"
-T[4594]="Steinschuppenkabeljau"
-T[4595]="Dschungelrankenwein"
-T[4596]="Schwacher verfärbter Heiltrank"
-T[4599]="Räucherschinkensteak"
-T[4600]="Kirschgrog"
-T[4601]="Weiches Bananenbrot"
-T[4602]="Monderntekürbis"
-T[4603]="Roher Tüpfelgelbschwanz"
-T[4604]="Waldpilzkappe"
-T[4605]="Rotgetupfter Pilz"
-T[4606]="Schwammerl"
-T[4607]="Köstlicher Höhlenschimmel"
-T[4608]="Roher schwarzer Trüffel"
-T[4609]="Rezept: Gegrillter Bussardflügel"
-T[4610]="Verzierte Steinurne"
-T[4611]="Blaue Perle"
-T[4612]="Schwarzdrachenherz"
-T[4616]="Ryedols Glückshacke"
-T[4621]="Botschafter Infernus' Armschienen"
-T[4623]="Geringer Steinschildtrank"
-T[4625]="Feuerblüte"
-T[4626]="Kleiner Steinsplitter"
-T[4627]="Große Steinplatte"
-T[4628]="Armschienen der Steinbindung"
-T[4629]="Vorratskiste"
-T[4630]="Metallschrott"
-T[4631]="Schrifttafel von Ryun'eh"
-T[4632]="Verschnörkelte bronzene Schließkassette"
-T[4633]="Schwere bronzene Schließkassette"
-T[4635]="Hammertoes Amulett"
-T[4637]="Stahlschließkassette"
-T[4638]="Verstärkte Stahlschließkassette"
-T[4639]="Verzauberter Seetang"
-T[4640]="Zeichen der Erde"
-T[4644]="Das Herz des Vermächtnisses"
-T[4646]="Stern von Xil'yeh"
-T[4655]="Riesenmuschelfleisch"
-T[4656]="Kleiner Kürbis"
-T[4702]="Ausgrabungsleiterhacke"
-T[4739]="Ebenenschreiter-Fleisch"
-T[4740]="Ebenenschreiter-Feder"
-T[4742]="Bergpumapelz"
-T[4751]="Windfurienkralle"
-T[4752]="Azurblaue Feder"
-T[4753]="Bronzene Feder"
-T[4755]="Wasserkanne"
-T[4757]="Gesprungene Eierschalen"
-T[4758]="Präriewolftatze"
-T[4759]="Ebenenschreiterkralle"
-T[4765]="Emailliertes Breitschwert"
-T[4766]="Wildklinge"
-T[4769]="Trophäen-Sturzfliegerkiel"
-T[4770]="Gürtel der Borstennacken"
-T[4777]="Eisenholzschlägel"
-T[4778]="Schwerer Stachelkolben"
-T[4779]="Glanzloser Kodozahn"
-T[4780]="Kodohornfragment"
-T[4781]="Flüsternde Weste"
-T[4782]="Sonnenwend-Robe"
-T[4786]="Weisengürtel"
-T[4787]="Brennendes Pech"
-T[4788]="Bewegliche Stiefel"
-T[4789]="Standfeste Stiefel"
-T[4790]="Inferno-Umhang"
-T[4791]="Verzaubertes Wasser"
-T[4792]="Umhang des Willens"
-T[4793]="Sylvanumhang"
-T[4794]="Wolf-Armschienen"
-T[4795]="Bären-Armschienen"
-T[4796]="Eulenarmschienen"
-T[4797]="Feuriger Umhang"
-T[4798]="Schwerer runenverzierter Umhang"
-T[4799]="Antiquierter Umhang"
-T[4800]="Mächtige Kettenhose"
-T[4801]="Pirscherklauen"
-T[4802]="Pumaklauen"
-T[4803]="Präriealphazahn"
-T[4804]="Herz eines Präriewolfs"
-T[4805]="Knochen eines Flachlandpumas"
-T[4806]="Schuppe eines Ebenenschreiters"
-T[4807]="Muskelmagen eines Sturzfliegers"
-T[4808]="Quellstein"
-T[4809]="Bernsteinkorn"
-T[4813]="Kleiner Lederkragen"
-T[4814]="Verfärbter Fangzahn"
-T[4816]="Legionärs-Gamaschen"
-T[4817]="Gesegnetes Claymore"
-T[4818]="Henkerschwert"
-T[4819]="Fizsprockets Klemmbrett"
-T[4820]="Wächterrundschild"
-T[4821]="Bären-Rundschild"
-T[4822]="Eulenscheibe"
-T[4824]="Verschwommene Axt"
-T[4825]="Gefühllose Axt"
-T[4826]="Marodeursaxt"
-T[4827]="Hexer-Gürtel"
-T[4828]="Nachtwind-Gürtel"
-T[4829]="Träumer-Gürtel"
-T[4830]="Säbel-Gamaschen"
-T[4831]="Pirsch-Hose"
-T[4832]="Mystikersarong"
-T[4833]="Glorreiche Schultern"
-T[4835]="Eliteschultern"
-T[4836]="Feuerfeste Kugel"
-T[4837]="Stärke des Willens"
-T[4838]="Kugel der Macht"
-T[4841]="Horn von Arra'chea"
-T[4843]="Amethystrunenstein"
-T[4844]="Opalrunenstein"
-T[4845]="Diamantrunenstein"
-T[4848]="Kampfeberschnauze"
-T[4849]="Kampfeberflanke"
-T[4851]="Schmutzbefleckte Karte"
-T[4852]="Blitzstrahlbombe"
-T[4854]="Dämonennarben-Umhang"
-T[4859]="Medaillon der Burning Blade"
-T[4860]="Glitzernde Frenzyschuppe"
-T[4862]="Skorpidarbeiterschwanz"
-T[4863]="Gnomen-Werkzeuge"
-T[4864]="Minshinas Schädel"
-T[4865]="Verdorbener Pelz"
-T[4866]="Zalazanes Kopf"
-T[4867]="Gebrochenes Skorpidbein"
-T[4869]="Fizzles Klaue"
-T[4870]="Segeltuchreste"
-T[4871]="Senghalsband"
-T[4872]="Trockenes Skorpidauge"
-T[4873]="Trockener gehärteter Rankenfuß"
-T[4874]="Abgenagte Gräten"
-T[4875]="Schleimiger Knochen"
-T[4876]="Blutiger Lederstiefel"
-T[4877]="Steinpfeilspitze"
-T[4878]="Zerbrochener blutbefleckter Bogen"
-T[4879]="Zerquetschtes Hasengerippe"
-T[4880]="Zerbrochener Speer"
-T[4881]="Vergilbter Umschlag"
-T[4882]="Benedicts Schlüssel"
-T[4886]="Giftbeutel eines Siechstachelskorpiden"
-T[4887]="Intaktes Makruraauge"
-T[4888]="Kriechersekret"
-T[4890]="Schwanzpeitscher-Ei"
-T[4891]="Krons Amulett"
-T[4892]="Durotar-Tigerfell"
-T[4893]="Savannenlöwenhauer"
-T[4894]="Ebenenschreiter-Niere"
-T[4895]="Donnerechsen-Horn"
-T[4896]="Kodoleber"
-T[4897]="Donnerfalken-Speicheldrüse"
-T[4898]="Blitzschlag-Drüse"
-T[4903]="Auge des brennenden Schatten"
-T[4905]="Sarkoths zerstückelte Klaue"
-T[4918]="Sack Vorräte"
-T[4926]="Chens leeres Fässchen"
-T[4951]="Quietschers Gürtel"
-T[5006]="Khazgorms Tagebuch"
-T[5012]="Pilzsporen"
-T[5017]="Nitroglyzerin"
-T[5018]="Holzbrei"
-T[5019]="Natriumnitrat"
-T[5020]="Beuteschlüssel der Kolkar"
-T[5022]="Kodobanns Kopf"
-T[5025]="Hezruls Kopf"
-T[5026]="Feuerteer"
-T[5029]="Talisman des Nagalords"
-T[5030]="Zentaurenarmschienen"
-T[5038]="Träne der Monde"
-T[5040]="Schattenjägermesser"
-T[5042]="Geschenkpapier mit rotem Band"
-T[5048]="Geschenkpapier mit blauem Band"
-T[5050]="Zündschlüssel"
-T[5051]="Grubenratte"
-T[5052]="Bewusstlose Grubenratte"
-T[5055]="Intaktes Raptorhorn"
-T[5056]="Wurzelprobe"
-T[5058]="Silithidenei"
-T[5060]="Diebeswerkzeug"
-T[5061]="Gestohlenes Silber"
-T[5062]="Raptorkopf"
-T[5063]="Kreenig Grantelschnauzes Hauer"
-T[5064]="Kralle der Hexenschwingen"
-T[5065]="Harpyienoffiziersring"
-T[5066]="Felsspaltenpflanze"
-T[5067]="Serenas Kopf"
-T[5072]="Loks Schädel"
-T[5073]="Naks Schädel"
-T[5074]="Kuz' Schädel"
-T[5075]="Blutsplitter"
-T[5076]="Stiefellieferung"
-T[5077]="Teleskoplinse"
-T[5078]="Medaille von Theramore"
-T[5081]="Kodobalgtasche"
-T[5082]="Dünnes Kodoleder"
-T[5084]="Baron Küstenschippers Kopf"
-T[5085]="Stacheleberhauer der Borstennacken"
-T[5086]="Zhevra-Hufe"
-T[5087]="Ebenenschreiter-Schnabel"
-T[5089]="Konsolenschlüssel"
-T[5092]="Verkohlter Grimmhauerzauberstab"
-T[5093]="Grimmhauerrückenstecher"
-T[5094]="Grimmhauerkriegsschild"
-T[5095]="Regenbogenflossenthunfisch"
-T[5096]="Streunerklauen"
-T[5097]="Katzenaugensmaragd"
-T[5098]="Veränderte Schnappkieferschale"
-T[5099]="Huf von Lakota'mani"
-T[5102]="Owatankas Schwanzstachel"
-T[5103]="Washte Pawnes Feder"
-T[5104]="Herz von Isha Awak"
-T[5107]="Deckmatrosenhemd"
-T[5108]="Dunkeleisenleder"
-T[5109]="Splittersteinlumpen"
-T[5110]="Hexerrobe von Dalaran"
-T[5113]="Mal des Syndikats"
-T[5116]="Lange Schwanzfeder"
-T[5117]="Farbenprächtiger Federbusch"
-T[5118]="Großer flacher Zahn"
-T[5119]="Feines loses Haar"
-T[5120]="Langes Schweifhaar"
-T[5121]="Schmutzige Kodoschuppe"
-T[5122]="Dickes Kodohaar"
-T[5123]="Stählerne Pfeilspitze"
-T[5124]="Kleiner Raptorzahn"
-T[5125]="Aufgeladene Schuppe"
-T[5128]="Abgeworfene Echsenhaut"
-T[5133]="Undichter Muskelmagen"
-T[5134]="Kleine pelzige Tatze"
-T[5135]="Dünne schwarze Klaue"
-T[5136]="Zerrissenes pelziges Ohr"
-T[5137]="Heller Augapfel"
-T[5138]="Ernterkopf"
-T[5140]="Blitzstrahlpulver"
-T[5143]="Donnerechsenblut"
-T[5164]="Donnerfalkenflügel"
-T[5165]="Bluthornfeder"
-T[5166]="Waldwebergiftbeutel"
-T[5167]="Waldweberei"
-T[5168]="Bäumlingssamenkorn"
-T[5169]="Bäumlingsspross"
-T[5170]="Moosartiger Tumor"
-T[5173]="Todeskraut"
-T[5179]="Moosumschlungenes Herz"
-T[5203]="Flachlandstreunerklauen"
-T[5204]="Blutfedergürtel"
-T[5208]="Glimmender Zauberstab"
-T[5209]="Düsterniszauberstab"
-T[5210]="Brennender Zauberstab"
-T[5211]="Dämmerungszauberstab"
-T[5221]="Melenas Kopf"
-T[5233]="Stein von Relu"
-T[5234]="Flagonguts Fossil"
-T[5236]="Brennbarer Zauberstab"
-T[5237]="Gedankenbenebelndes Gift"
-T[5238]="Pechholzzauberstab"
-T[5239]="Schwarzknochenzauberstab"
-T[5263]="Fussel"
-T[5268]="Gesprungene Silithidenschale"
-T[5269]="Silithidensekret"
-T[5270]="Todeskappe"
-T[5271]="Schorfstängling"
-T[5273]="Mathystra-Relikt"
-T[5319]="Hieb-Schulterstücke"
-T[5329]="Katzenstatuette"
-T[5334]="99 Jahre alter Portwein"
-T[5336]="Grell-Ohrring"
-T[5338]="Altes Mondstein-Siegel"
-T[5339]="Schlangenflaum"
-T[5347]="Zauberstab der Pestilenz"
-T[5348]="Abgenutztes Pergament"
-T[5352]="Buch: Die Macht in der Tiefe"
-T[5359]="Lorgalis-Manuskript"
-T[5360]="Hochgeborenenrelikt"
-T[5366]="Leuchtender Seelenedelstein"
-T[5373]="Glücksbringer"
-T[5375]="Rückenkratzer"
-T[5376]="Zerbrochener Spiegel"
-T[5382]="Anayas Anhänger"
-T[5383]="Athrikus Narassins Kopf"
-T[5385]="Kriecherbein"
-T[5386]="Feiner Mondpirscherpelz"
-T[5388]="Ran Blutreißers Schädel"
-T[5397]="Schießpulver der Defias"
-T[5412]="Drescherauge"
-T[5413]="Mondpirscher-Fangzahn"
-T[5414]="Ergrauter Skalp"
-T[5424]="Antike Statuette"
-T[5430]="Kompliziertes Schmuckstück"
-T[5432]="Hickory-Pfeife"
-T[5437]="Bathranshaar"
-T[5439]="Kleiner Köcher"
-T[5440]="Krankheitsflasche"
-T[5441]="Kleiner Geschossbeutel"
-T[5442]="Arugals Kopf"
-T[5445]="Ring von Zoram"
-T[5446]="Zerbrochene Elementararmschiene"
-T[5447]="Beschädigte Elementararmschiene"
-T[5448]="Gerissene Elementararmschiene"
-T[5451]="Zerschmetterte Elementararmschiene"
-T[5461]="Zweig des Cenarius"
-T[5463]="Leuchtender Edelstein"
-T[5464]="Eisenschaft"
-T[5465]="Kleines Spinnenbein"
-T[5466]="Skorpidstachel"
-T[5467]="Kodofleisch"
-T[5468]="Weiches Frenzyfleisch"
-T[5469]="Schreiterfleisch"
-T[5470]="Donnerechsenschwanz"
-T[5471]="Hirschfleisch"
-T[5472]="Kaldorei-Spinnenkebab"
-T[5473]="Skorpid Surprise"
-T[5474]="Geröstetes Kodofleisch"
-T[5475]="Holzschlüssel"
-T[5476]="Frenzyfilet"
-T[5477]="Schreitereintopf"
-T[5478]="Grubenratteneintopf"
-T[5479]="Knuspriger Donnerechsenschwanz"
-T[5480]="Mageres Wildbret"
-T[5481]="Satyrhörner"
-T[5483]="Rezept: Skorpid Surprise"
-T[5484]="Rezept: Geröstetes Kodofleisch"
-T[5485]="Rezept: Frenzyfilet"
-T[5486]="Rezept: Schreitereintopf"
-T[5488]="Rezept: Knuspriger Donnerechsenschwanz"
-T[5489]="Rezept: Mageres Wildbret"
-T[5490]="Kopf einer Rächerflosse"
-T[5493]="Elunes Träne"
-T[5494]="Hand voll Sternenstaub"
-T[5498]="Kleine irisierende Perle"
-T[5500]="Schillernde Perle"
-T[5503]="Muschelfleisch"
-T[5504]="Würziges Muschelfleisch"
-T[5505]="Teronis' Tagebuch"
-T[5506]="Knopfaugenstängel"
-T[5507]="Verschnörkeltes Handfernrohr"
-T[5508]="Gefallener Mondstein"
-T[5516]="Dreschadonfangzahn"
-T[5520]="Velindes Tagebuch"
-T[5523]="Kleine rankenfüßige Muschel"
-T[5524]="Dickschalige Muschel"
-T[5525]="Gekochte Muscheln"
-T[5526]="Muschelsuppe"
-T[5527]="Scharfe Muscheln nach Goblin-Art"
-T[5528]="Rezept: Muschelsuppe"
-T[5529]="Grabmalstaub"
-T[5533]="Ilkrud Magthrulls Foliant"
-T[5535]="Kompendium der Gefallenen"
-T[5536]="Mythologie der Titanen"
-T[5537]="Sarilus Foulbornes Kopf"
-T[5538]="Vorrels Ehering"
-T[5540]="Perlengriffdolch"
-T[5541]="Schillernder Hammer"
-T[5542]="Perlenschnallenumhang"
-T[5544]="Dal Blutklaues Schädel"
-T[5565]="Höllenstein"
-T[5566]="Zerbrochenes Geweih"
-T[5567]="Silberhaken"
-T[5568]="Glatter Kiesel"
-T[5569]="Seetang"
-T[5570]="Kluftmoosei"
-T[5582]="Steinkrallen-Saft"
-T[5583]="Siechdrachenschuppe"
-T[5584]="Schnurrhaar eines Mondlichtläufers"
-T[5585]="Rennerauge"
-T[5601]="Ausgebrüteter Eierbeutel"
-T[5602]="Klebriges Spinnennetz"
-T[5620]="Phiole mit unschuldigem Blut"
-T[5631]="Wuttrank"
-T[5633]="Großer Wuttrank"
-T[5634]="Trank der freien Aktion"
-T[5635]="Scharfe Klaue"
-T[5636]="Zierliche Feder"
-T[5637]="Großer Fangzahn"
-T[5640]="Rezept: Wuttrank"
-T[5642]="Rezept: Trank der freien Aktion"
-T[5643]="Rezept: Großer Wuttrank"
-T[5655]="Kastanienbraune Stute"
-T[5656]="Braunes Pferd"
-T[5659]="Glimmende Holzscheite"
-T[5664]="Zerfressenes Schrapnell"
-T[5665]="Horn des Terrorwolfs"
-T[5668]="Horn des braunen Wolfs"
-T[5669]="Staubteufeltrümmer"
-T[5675]="Kristallisierte Schuppen"
-T[5686]="Ordanus' Kopf"
-T[5687]="Torhüterschlüssel"
-T[5689]="Schläfer-Schlüssel"
-T[5690]="Klauen-Schlüssel"
-T[5691]="Grabhügel-Schlüssel"
-T[5717]="Briefe der Venture Co."
-T[5718]="Konstruktionspläne der Venture Co."
-T[5734]="Superschnitter-6000-Blaupause"
-T[5736]="Gerenzos mechanischer Arm"
-T[5739]="Barbarischer Harnisch"
-T[5740]="Rote Feuerwerksrakete"
-T[5741]="Steinbruchstück"
-T[5758]="Mithrilschließkassette"
-T[5759]="Thoriumschließkassette"
-T[5760]="Eterniumschließkassette"
-T[5762]="Rote Leinentasche"
-T[5763]="Rote Wolltasche"
-T[5764]="Grünes Seidenpack"
-T[5765]="Schwarzes Seidenpack"
-T[5766]="Geringe Hexerrobe"
-T[5767]="Violette Roben"
-T[5770]="Roben von Arcana"
-T[5771]="Muster: Rote Leinentasche"
-T[5772]="Muster: Rote Wolltasche"
-T[5775]="Muster: Schwarzes Seidenpack"
-T[5780]="Murlocschuppengürtel"
-T[5781]="Murlocschuppenbrustplatte"
-T[5782]="Dicke Murlocrüstung"
-T[5783]="Murlocschuppenarmschienen"
-T[5784]="Schleimige Murlocschuppe"
-T[5785]="Dicke Murlocschuppe"
-T[5786]="Muster: Murlocschuppengürtel"
-T[5787]="Muster: Murlocschuppenbrustplatte"
-T[5788]="Muster: Dicke Murlocrüstung"
-T[5789]="Muster: Murlocschuppenarmschienen"
-T[5791]="Henrik Lonebrows Tagebuch"
-T[5792]="Razorflanks Medaillon"
-T[5793]="Razorflanks Herz"
-T[5794]="Salziges Skorpidgift"
-T[5795]="Gehärteter Schildkrötenpanzer"
-T[5796]="Verkrustete Schwanzflosse"
-T[5797]="Induriumspäne"
-T[5798]="Raketenwagenteile"
-T[5801]="Kral-Guano"
-T[5803]="Körnchen Traumstaub"
-T[5808]="Prachtschwingengiftbeutel"
-T[5809]="Steilhanggiftbeutel"
-T[5810]="Frisches Gerippe"
-T[5824]="Schrifttafel des Willens"
-T[5830]="Kenatas Kopf"
-T[5831]="Fardels Kopf"
-T[5832]="Marcels Kopf"
-T[5833]="Induriumerz"
-T[5834]="Mok'Morokks Schnupftabak"
-T[5835]="Mok'Morokks Grog"
-T[5836]="Mok'Morokks Geldkassette"
-T[5837]="Stahlbiss' Rippe"
-T[5839]="Tagebuchseite"
-T[5840]="Sengende Zunge"
-T[5841]="Sengendes Herz"
-T[5842]="Unbearbeitete Erzprobe"
-T[5844]="Fragmente von Rok'Alim"
-T[5847]="Schlammflossenkopf"
-T[5848]="Hohler Geierknochen"
-T[5851]="Cozzles Schlüssel"
-T[5852]="Treibstoffreglerblaupausen"
-T[5853]="Intakter Silithidenknochenpanzer"
-T[5854]="Silithidenkralle"
-T[5855]="Silithidenherz"
-T[5860]="Vermächtnis der Aspekte"
-T[5861]="Anfänge der Bedrohung durch die Untoten"
-T[5862]="Zephyriumnachbrenner"
-T[5864]="Grauer Widder"
-T[5867]="Geätzte Phiole"
-T[5869]="Gespaltener Huf"
-T[5871]="Großer Huf"
-T[5872]="Brauner Widder"
-T[5873]="Weißer Widder"
-T[5876]="Blaulaubknolle"
-T[5877]="Gesprungener Silithidenknochenpanzer"
-T[5879]="Twilightanhänger"
-T[5880]="Kiste mit Löchern"
-T[5881]="Kelris Kopf"
-T[5882]="Captain-Dokumente"
-T[5883]="Gespaltene Schlammpanzerzunge"
-T[5884]="Unzerplatztes Graunebelauge"
-T[5897]="Schnüffelnasenbesitzeranleitung"
-T[5938]="Makelloses Kriecherbein"
-T[5942]="Juwelenbesetzter Anhänger"
-T[5945]="Schlammwühlers Zahn"
-T[5947]="Liste der Defias"
-T[5952]="Verderbter Hirnstamm"
-T[5956]="Schmiedehammer"
-T[5957]="Handgenähte Lederweste"
-T[5958]="Feine Lederhose"
-T[5959]="Säuregiftbeutel"
-T[5961]="Dunkle Lederhose"
-T[5962]="Wächterhose"
-T[5963]="Barbarische Gamaschen"
-T[5964]="Barbarische Schultern"
-T[5965]="Wächterumhang"
-T[5966]="Wächterhandschuhe"
-T[5973]="Muster: Barbarische Gamaschen"
-T[5976]="Gildenwappenrock"
-T[5996]="Trunk der Wasseratmung"
-T[5997]="Elixier der schwachen Verteidigung"
-T[6037]="Echtsilberbarren"
-T[6038]="Riesenmuschelrisotto"
-T[6039]="Rezept: Riesenmuschelrisotto"
-T[6040]="Goldene Schuppenarmschienen"
-T[6041]="Stahlwaffenkette"
-T[6042]="Eisenschildstachel"
-T[6043]="Eisengegengewicht"
-T[6047]="Pläne: Goldene Schuppenhelmkappe"
-T[6048]="Schattenschutztrank"
-T[6049]="Feuerschutztrank"
-T[6050]="Frostschutztrank"
-T[6051]="Heiligschutztrank"
-T[6052]="Naturschutztrank"
-T[6053]="Rezept: Heiligschutztrank"
-T[6054]="Rezept: Schattenschutztrank"
-T[6055]="Rezept: Feuerschutztrank"
-T[6056]="Rezept: Frostschutztrank"
-T[6057]="Rezept: Naturschutztrank"
-T[6065]="Khadgars Abhandlungen über dimensionale Konvergenz"
-T[6066]="Khan Dez'hepahs Kopf"
-T[6068]="Rezept: Schattenöl"
-T[6069]="Primitiv getrocknetes Fleisch"
-T[6071]="Draenethystkristall"
-T[6072]="Khan Jehns Kopf"
-T[6073]="Khan Shakas Kopf"
-T[6074]="Kriegshornmundstück"
-T[6079]="Kunstloser Glücksbringer"
-T[6080]="Schattenpantherherz"
-T[6081]="Morastlordfungus"
-T[6082]="Tiefschreitertumor"
-T[6083]="Zerbrochene Tränen"
-T[6146]="Sonnengetrocknetes Treibholz"
-T[6147]="Rattiger alter Gürtel"
-T[6148]="Gespinstbedeckte Stiefel"
-T[6149]="Großer Manatrank"
-T[6166]="Kojotenkieferknochen"
-T[6168]="Sägezahnschnapperklaue"
-T[6169]="Unverarbeitete Sägezahnflanke"
-T[6170]="Hexer-Reagenzien"
-T[6172]="Verlorene Vorräte"
-T[6175]="Artefakt der Atal'ai"
-T[6181]="Fetisch von Hakkar"
-T[6184]="Monströses Kriecherbein"
-T[6190]="Draenethystsplitter"
-T[6196]="Noborus Knüppel"
-T[6201]="Wendige Stiefel"
-T[6202]="Fingerlose Handschuhe"
-T[6203]="Rohlingschild"
-T[6206]="Felsenkratzer"
-T[6211]="Rezept: Elixier der Ogerstärke"
-T[6212]="Jammal'ans Kopf"
-T[6214]="Schwerer Kupferschlägel"
-T[6217]="Kupferrute"
-T[6218]="Runenverzierte Kupferrute"
-T[6219]="Bogenlichtschraubenschlüssel"
-T[6238]="Braune Leinenrobe"
-T[6239]="Rote Leinenweste"
-T[6240]="Blaue Leinenweste"
-T[6241]="Weiße Leinenrobe"
-T[6242]="Blaue Leinenrobe"
-T[6243]="Grüne Wollrobe"
-T[6245]="Karnitols Ranzen"
-T[6246]="Zornsäerklaue"
-T[6247]="Zornsäerhorn"
-T[6248]="Skorpashigift"
-T[6249]="Gealterter Kodobalg"
-T[6250]="Teufelshundgehirn"
-T[6251]="Netherflügel"
-T[6252]="Verdammniswächterblut"
-T[6256]="Angel"
-T[6257]="Muskelmagen eines Roc"
-T[6258]="Eisenfellleber"
-T[6259]="Groddoc-Leber"
-T[6260]="Blauer Farbstoff"
-T[6261]="Oranger Farbstoff"
-T[6263]="Blauer Overall"
-T[6264]="Große Adeptenrobe"
-T[6270]="Muster: Blaue Leinenweste"
-T[6272]="Muster: Blaue Leinenrobe"
-T[6274]="Muster: Blauer Overall"
-T[6275]="Muster: Große Adeptenrobe"
-T[6281]="Schädel eines klappernden Skeletts"
-T[6283]="Das Buch von Ur"
-T[6285]="Egalins Zauberfoliant"
-T[6288]="Schrifttafel der Atal'ai"
-T[6289]="Roher Langzahniger Matschschnapper"
-T[6290]="Glänzender Kleinfisch"
-T[6291]="Roher glänzender Kleinfisch"
-T[6293]="Getrocknetes Fledermausblut"
-T[6296]="Büschel Fledermaushaar"
-T[6298]="Blutiger Fledermaus-Fangzahn"
-T[6302]="Zierlicher Insektenflügel"
-T[6303]="Rohe Glitschhautmakrele"
-T[6308]="Roher Stoppelfühlerwels"
-T[6312]="Dalins Herz"
-T[6313]="Cormas Herz"
-T[6316]="Lochfrenzy Supreme"
-T[6317]="Roher Lochfrenzy"
-T[6325]="Rezept: Glänzender Kleinfisch"
-T[6326]="Rezept: Glitschhautmakrele"
-T[6328]="Rezept: Langzahniger Matschschnapper"
-T[6329]="Rezept: Lochfrenzy Supreme"
-T[6330]="Rezept: Stoppelfühlerwels"
-T[6338]="Silberrute"
-T[6339]="Runenverzierte Silberrute"
-T[6342]="Formel: Brust - Schwache Intelligenz"
-T[6346]="Formel: Brust - Geringe Intelligenz"
-T[6349]="Formel: Zweihandwaffe - Geringe Intelligenz"
-T[6350]="Raue bronzene Stiefel"
-T[6358]="Öliges Schwarzmaul"
-T[6359]="Feuerflossenschnapper"
-T[6361]="Roher Regenbogenflossenthunfisch"
-T[6362]="Roher Steinschuppenkabeljau"
-T[6365]="Starke Angel"
-T[6368]="Rezept: Regenbogenflossenthunfisch"
-T[6369]="Rezept: Steinschuppenkabeljau"
-T[6370]="Schwarzmaulöl"
-T[6371]="Feueröl"
-T[6372]="Schwimmtempotrank"
-T[6373]="Elixier der Feuermacht"
-T[6377]="Formel: Stiefel - Schwache Beweglichkeit"
-T[6384]="Modisches blaues Hemd"
-T[6385]="Modisches grünes Hemd"
-T[6401]="Muster: Dunkles Seidenhemd"
-T[6441]="Schattenpirscherskalp"
-T[6442]="Orakelkristall"
-T[6443]="Deviatbalg"
-T[6444]="Gespaltene Zunge"
-T[6445]="Abgestreifte Schlangenhaut"
-T[6450]="Seidenverband"
-T[6451]="Schwerer Seidenverband"
-T[6452]="Gegengift"
-T[6453]="Starkes Gegengift"
-T[6464]="Klageessenz"
-T[6466]="Deviatschuppenumhang"
-T[6467]="Deviatschuppenhandschuhe"
-T[6468]="Deviatschuppengürtel"
-T[6470]="Deviatschuppe"
-T[6471]="Perfekte Deviatschuppe"
-T[6474]="Muster: Deviatschuppenumhang"
-T[6475]="Muster: Deviatschuppenhandschuhe"
-T[6486]="Angesengte Schuppe"
-T[6487]="Kopf eines schändlichen Familiars"
-T[6508]="Infanterieumhang"
-T[6520]="Pionierumhang"
-T[6522]="Deviatfisch"
-T[6523]="Schnallenharnisch"
-T[6524]="Beschlagener Lederharnisch"
-T[6525]="Grunzerharnisch"
-T[6526]="Kampfharnisch"
-T[6529]="Glänzendes Schmuckstück"
-T[6530]="Nachtkriecher"
-T[6532]="Helle Schmuckstücke"
-T[6533]="Aquadynamischer Fischanlocker"
-T[6534]="Schmiedestahlbarren"
-T[6535]="Schrifttafel der Verga"
-T[6566]="Schimmernde Amicia"
-T[6579]="Verteidigerschiftung"
-T[6634]="Ritualsalbe"
-T[6637]="Wassersapta"
-T[6640]="Teufelspirscherhuf"
-T[6652]="Reagenzienbeutel"
-T[6655]="Leuchtendes Holzscheit"
-T[6657]="Pikantes Deviat-Supreme"
-T[6662]="Elixier des Riesenwuchses"
-T[6684]="Schnüffelnasenleitstecken"
-T[6709]="Mondscheinweste"
-T[6712]="Übungsschloss"
-T[6714]="EZ-Thro-Dynamit"
-T[6730]="Ironforgekette"
-T[6731]="Ironforgebrustplatte"
-T[6733]="Ironforgestulpen"
-T[6753]="Federglücksbringer"
-T[6767]="Tyranis' Anhänger"
-T[6782]="Marshal Haggards Abzeichen"
-T[6783]="Stumpfzahns Schlüssel"
-T[6785]="Macht der Leere"
-T[6786]="Einfaches Kleid"
-T[6787]="Weißes Wollkleid"
-T[6795]="Weißes Schwadroneurshemd"
-T[6796]="Rotes Schwadroneurshemd"
-T[6799]="Vejreks Kopf"
-T[6800]="Umbralerz"
-T[6805]="Horn von Vorlus"
-T[6808]="Eluniterz"
-T[6809]="Eluras Medaillon"
-T[6810]="Surenas Halsschmuck"
-T[6826]="Blitzende Schuppe"
-T[6838]="Versengter Spinnenfangzahn"
-T[6839]="Verkohltes Horn"
-T[6840]="Galvanisiertes Horn"
-T[6841]="Phiole mit Phlogiston"
-T[6844]="Brennendes Blut"
-T[6845]="Brennender Fels"
-T[6846]="Schrift der Defias"
-T[6847]="Dunkeleisenmanuskript"
-T[6848]="Sengkoralle"
-T[6849]="Sonnenverbrannte Schale"
-T[6887]="Tüpfelgelbschwanz"
-T[6888]="Kräutergebackenes Ei"
-T[6889]="Kleines Ei"
-T[6890]="Geräuchertes Bärenfleisch"
-T[6892]="Rezept: Geräuchertes Bärenfleisch"
-T[6893]="Werkstattschlüssel"
-T[6895]="Jordans Schmiedehammer"
-T[6912]="Herzholz"
-T[6914]="Soran'ruk-Fragment"
-T[6915]="Großes Soran'ruk-Fragment"
-T[6930]="Rute des Kanalisierens"
-T[6931]="Schimmliger Foliant"
-T[6947]="Sofort wirkendes Gift"
-T[6949]="Sofort wirkendes Gift II"
-T[6950]="Sofort wirkendes Gift III"
-T[6952]="Dickes Bärenfell"
-T[6986]="Purpurroter Lotus"
-T[6989]="Phiole mit Zornsäerblut"
-T[6990]="Geringer Höllenstein"
-T[6991]="Glimmende Kohle"
-T[6992]="Jordans Erzlieferung"
-T[6994]="Weißsteineichenholz"
-T[6995]="Verderbter Kor-Edelstein"
-T[6997]="Zerlumptes Manuskript"
-T[7005]="Kürschnermesser"
-T[7026]="Leinengürtel"
-T[7027]="Stiefel der Dunkelheit"
-T[7046]="Azurblaue Seidenhose"
-T[7047]="Hände der Dunkelheit"
-T[7048]="Azurblaue Seidenkapuze"
-T[7049]="Handschuhe des wahren Glaubens"
-T[7050]="Seidenes Stirnband"
-T[7051]="Irdene Weste"
-T[7052]="Azurblauer Seidengürtel"
-T[7053]="Azurblauer Seidenumhang"
-T[7054]="Robe der Macht"
-T[7055]="Purpurroter Seidengürtel"
-T[7056]="Purpurroter Seidenumhang"
-T[7057]="Grüne Seidenschultern"
-T[7058]="Purpurrote Seidenweste"
-T[7059]="Purpurrote Seidenschultern"
-T[7060]="Azurblaue Schultern"
-T[7061]="Irdener Seidengürtel"
-T[7062]="Purpurrote Seidenpantalons"
-T[7063]="Purpurrote Seidenrobe"
-T[7064]="Purpurrote Seidenhandschuhe"
-T[7065]="Grüne Seidenrüstung"
-T[7067]="Elementarerde"
-T[7068]="Elementarfeuer"
-T[7069]="Elementarluft"
-T[7070]="Elementarwasser"
-T[7071]="Eiserne Gürtelschnalle"
-T[7072]="Nagaschuppe"
-T[7073]="Zerbrochener Fangzahn"
-T[7074]="Gesplitterte Klaue"
-T[7075]="Erdenkern"
-T[7076]="Essenz der Erde"
-T[7077]="Herz des Feuers"
-T[7078]="Essenz des Feuers"
-T[7079]="Kugel des Wassers"
-T[7080]="Essenz des Wassers"
-T[7081]="Odem des Windes"
-T[7082]="Essenz der Luft"
-T[7087]="Muster: Purpurroter Seidenumhang"
-T[7088]="Muster: Purpurrote Seidenrobe"
-T[7089]="Muster: Azurblauer Seidenumhang"
-T[7090]="Muster: Grüne Seidenrüstung"
-T[7094]="Treibholzast"
-T[7096]="Ausgezupfte Feder"
-T[7097]="Beinfleisch"
-T[7098]="Abgesplitterter Hauer"
-T[7099]="Abgespaltene Zange"
-T[7100]="Klebriges Sekret"
-T[7101]="Käferauge"
-T[7114]="Muster: Azurblaue Seidenhandschuhe"
-T[7119]="Zuckender Fühler"
-T[7126]="Rauchiger Eisenblock"
-T[7127]="Pulverisierter Azurit"
-T[7128]="Ungespaltener Satyrhuf"
-T[7131]="Schienbeinknochen eines Dragonmaw"
-T[7146]="Der scharlachrote Schlüssel"
-T[7148]="Goblin-Überbrückungskabel"
-T[7166]="Kupferdolch"
-T[7189]="Goblin-Raketenstiefel"
-T[7191]="Verschmorte Verkabelung"
-T[7209]="Tazans Ranzen"
-T[7226]="Magitastischer Gizmonitor"
-T[7227]="Balnirlöwenmäulchen"
-T[7228]="Skippis Eiscreme"
-T[7231]="Astors Vorstellungsschreiben"
-T[7247]="Truhe mit Verwahrungskästen"
-T[7249]="Aufgeladener Rissedelstein"
-T[7266]="Urs Abhandlung über Schattenmagie"
-T[7267]="Makellose Spinnenseide"
-T[7270]="Haar der lachenden Schwester"
-T[7273]="Totemstecken der Witherbark"
-T[7274]="Rituale der Macht"
-T[7276]="Handgenähter Lederumhang"
-T[7277]="Handgenähte Armschienen"
-T[7278]="Leichter Lederköcher"
-T[7279]="Kleiner Ledermunitionsbeutel"
-T[7280]="Unverwüstliche Lederhose"
-T[7281]="Leichte Lederarmschienen"
-T[7282]="Leichte Lederhose"
-T[7283]="Schwarzwelpenumhang"
-T[7284]="Rotwelpenhandschuhe"
-T[7285]="Behände Lederhandschuhe"
-T[7286]="Schwarzwelpenschuppe"
-T[7287]="Rotwelpenschuppe"
-T[7289]="Muster: Schwarzwelpenumhang"
-T[7290]="Muster: Rotwelpenhandschuhe"
-T[7291]="Höllenkugel"
-T[7293]="Manaedelstein aus Dalaran"
-T[7294]="Androns Geschäftsbuch"
-T[7306]="Fenwicks Kopf"
-T[7307]="Fleischfressender Wurm"
-T[7308]="Inkantation der Manifestation"
-T[7309]="Statusbericht von Dalaran"
-T[7337]="Der Felsen"
-T[7338]="Stimmungsring"
-T[7339]="Winzigkleiner Diamantring"
-T[7340]="Fehlerloser Diamantsolitär"
-T[7341]="Eckiger Zirkonring"
-T[7342]="Silbernes Piffenyband"
-T[7343]="Bingles Schraubenschlüssel"
-T[7345]="Bingles Schraubendreher"
-T[7346]="Bingles Hammer"
-T[7348]="Pfeilmacher-Handschuhe"
-T[7349]="Kräuterkundigenhandschuhe"
-T[7352]="Irdene Lederschultern"
-T[7358]="Plündererhandschuhe"
-T[7359]="Schwere irdene Handschuhe"
-T[7361]="Muster: Kräuterkundigenhandschuhe"
-T[7362]="Muster: Irdene Lederschultern"
-T[7365]="Gnoam-Sprecklesprocket"
-T[7371]="Schwerer Köcher"
-T[7372]="Schwerer Ledermunitionsbeutel"
-T[7373]="Schwärzliche Ledergamaschen"
-T[7374]="Schwärzliche Lederrüstung"
-T[7375]="Grünwelpenrüstung"
-T[7376]="Bingles Superspreng"
-T[7377]="Frostlederumhang"
-T[7378]="Schwärzliche Armschienen"
-T[7386]="Grünwelpen-Armschienen"
-T[7387]="Schwärzlicher Gürtel"
-T[7389]="Geschäftsbuch der Venture Co."
-T[7390]="Schwärzliche Stiefel"
-T[7391]="Hurtige Stiefel"
-T[7392]="Grünwelpenschuppe"
-T[7428]="Schattenkatzenbalg"
-T[7451]="Muster: Grünwelpen-Armschienen"
-T[7498]="Spitze von Gelkaks Schlüssel"
-T[7499]="Mitte von Gelkaks Schlüssel"
-T[7500]="Unterteil von Gelkaks Schlüssel"
-T[7506]="Gnomen-Universalfernbedienung"
-T[7560]="Bauplan: Gnomen-Universalfernbedienung"
-T[7561]="Bauplan: Goblin-Überbrückungskabel"
-T[7566]="Schwert der Familie Agamand"
-T[7567]="Axt der Familie Agamand"
-T[7568]="Dolch der Familie Agamand"
-T[7569]="Streitkolben der Familie Agamand"
-T[7613]="Muster: Grüne Lederrüstung"
-T[7666]="Zerrissene Halskette"
-T[7669]="Zerrissene Halskette-Rubin"
-T[7670]="Zerrissene Halskette-Saphir"
-T[7671]="Zerrissene Halskette-Topas"
-T[7672]="Zerrissene Halskette-Kraftquelle"
-T[7675]="Lieferzeitplan der Defias"
-T[7676]="Disteltee"
-T[7740]="Gni'kiv-Medaillon"
-T[7741]="Der Schaft von Tsol"
-T[7742]="Bauplan: Gnomisches Verbergungsgerät"
-T[7806]="Lutscher"
-T[7807]="Schokoriegel"
-T[7808]="Schokoladentafel"
-T[7812]="Verderbte Manifestations-Armschienen"
-T[7846]="Klippenkojotenfangzahn"
-T[7847]="Bussardmuskelmagen"
-T[7848]="Felselementarsplitter"
-T[7871]="Marke der Diebeskunst"
-T[7906]="Hörner von Nez'ra"
-T[7908]="Klaven Mortwakes Tagebuch"
-T[7909]="Aquamarin"
-T[7910]="Sternrubin"
-T[7911]="Echtsilbererz"
-T[7912]="Robuster Stein"
-T[7913]="Barbarische Eisenschultern"
-T[7914]="Barbarische Eisenbrustplatte"
-T[7915]="Barbarischer Eisenhelm"
-T[7916]="Barbarische Eisenstiefel"
-T[7917]="Barbarische Eisenhandschuhe"
-T[7918]="Schwere Mithrilschulter"
-T[7919]="Schwere Mithrilstulpen"
-T[7920]="Mithrilplattenhose"
-T[7921]="Schwere Mithrilhose"
-T[7922]="Stahlplattenhelm"
-T[7923]="Turmschlüssel der Defias"
-T[7924]="Mithrilplattenarmschienen"
-T[7925]="Mithrilplattenhandschuhe"
-T[7926]="Verschnörkelte Mithrilhose"
-T[7927]="Verschnörkelte Mithrilhandschuhe"
-T[7928]="Verschnörkelte Mithrilschultern"
-T[7929]="Orc-Kriegsgamaschen"
-T[7930]="Schwere Mithrilbrustplatte"
-T[7931]="Mithrilhelmkappe"
-T[7932]="Mithrilplattenschultern"
-T[7933]="Schwere Mithrilstiefel"
-T[7934]="Schwerer Mithrilhelm"
-T[7935]="Verschnörkelte Mithrilbrustplatte"
-T[7936]="Verschnörkelte Mithrilstiefel"
-T[7937]="Verschnörkelter Mithrilhelm"
-T[7938]="Echtsilberstulpen"
-T[7939]="Echtsilberbrustplatte"
-T[7941]="Schwere Mithrilaxt"
-T[7942]="Blaue glitzernde Axt"
-T[7943]="Tückische Mithrilklinge"
-T[7944]="Funkelndes Mithrilrapier"
-T[7945]="Großer schwarzer Streitkolben"
-T[7946]="Runenverzierter Mithrilhammer"
-T[7947]="Ebenholzmesser"
-T[7954]="Der Zertrümmerer"
-T[7955]="Kupferclaymore"
-T[7956]="Bronzener Kriegshammer"
-T[7957]="Bronzenes Großschwert"
-T[7958]="Bronzene Streitaxt"
-T[7959]="Verseuchung"
-T[7960]="Echtsilberchampion"
-T[7961]="Phantomklinge"
-T[7963]="Stahlbrustplatte"
-T[7964]="Robuster Wetzstein"
-T[7965]="Robuster Gewichtsstein"
-T[7966]="Robuster Schleifstein"
-T[7967]="Mithrilschildstachel"
-T[7969]="Mithrilsporen"
-T[7971]="Schwarze Perle"
-T[7972]="Sekret des Untodes"
-T[7973]="Großmaulmuschel"
-T[7974]="Scharfes Muschelfleisch"
-T[7990]="Pläne: Schwerer Mithrilhelm"
-T[7995]="Pläne: Mithrilplattenarmschienen"
-T[7997]="Rote Maske der Defias"
-T[8009]="Dentrium-Kraftstein"
-T[8026]="Familienschatz der Garretts"
-T[8027]="Krom Stoutarms Schatz"
-T[8030]="Pläne: Ebenholzmesser"
-T[8047]="Magenta Funguskappe"
-T[8048]="Smaragdgrüner Traumfänger"
-T[8049]="Halskette der Knarzklauen"
-T[8052]="An'Alleum-Kraftstein"
-T[8053]="Obsidiankraftquelle"
-T[8067]="Gefertigtes leichtes Geschoss"
-T[8068]="Gefertigtes schweres Geschoss"
-T[8069]="Gefertigtes robustes Geschoss"
-T[8073]="Behälter mit Zanzils veränderter Mixtur"
-T[8074]="Gallywixs Kopf"
-T[8080]="Leichter Plattenbrustharnisch"
-T[8081]="Leichter Plattengürtel"
-T[8082]="Leichte Plattenstiefel"
-T[8083]="Leichte Plattenarmschienen"
-T[8084]="Leichte Plattenhandschuhe"
-T[8085]="Leichte Plattenhose"
-T[8086]="Leichte Plattenschulterpolster"
-T[8088]="Plattenpanzergürtel"
-T[8089]="Plattenpanzerstiefel"
-T[8090]="Plattenpanzerarmschienen"
-T[8091]="Plattenpanzerhandschuhe"
-T[8092]="Plattenpanzerhelm"
-T[8093]="Plattenpanzergamaschen"
-T[8094]="Plattenpanzerrüstung"
-T[8136]="Riesengroßer Tumor"
-T[8146]="Tückische Klaue"
-T[8150]="Tiefsteinsalz"
-T[8151]="Fläschchen Mojo"
-T[8152]="Fläschchen großes Mojo"
-T[8153]="Wildranke"
-T[8154]="Skorpidschuppe"
-T[8165]="Abgenutzte Drachenschuppe"
-T[8167]="Schildkrötenschuppe"
-T[8168]="Pechschwarze Feder"
-T[8169]="Dicker Balg"
-T[8170]="Unverwüstliches Leder"
-T[8171]="Unverwüstlicher Balg"
-T[8172]="Geschmeidiger dicker Balg"
-T[8173]="Dickes Rüstungsset"
-T[8174]="Bequemer Lederhut"
-T[8175]="Tunika des Nachtschleichers"
-T[8176]="Stirnband des Nachtschleichers"
-T[8185]="Schildkrötenschuppengamaschen"
-T[8187]="Schildkrötenschuppenhandschuhe"
-T[8189]="Schildkrötenschuppenbrustplatte"
-T[8191]="Schildkrötenschuppenhelm"
-T[8192]="Schultern des Nachtschleichers"
-T[8193]="Hose des Nachtschleichers"
-T[8195]="Umhang des Nachtschleichers"
-T[8197]="Stiefel des Nachtschleichers"
-T[8198]="Schildkrötenschuppenarmschienen"
-T[8200]="Große Voodoorobe"
-T[8201]="Große Voodoomaske"
-T[8202]="Große Voodoohose"
-T[8203]="Feste Skorpidbrustplatte"
-T[8204]="Feste Skorpidhandschuhe"
-T[8205]="Feste Skorpidarmschienen"
-T[8206]="Feste Skorpidgamaschen"
-T[8207]="Feste Skorpidschulterstücke"
-T[8208]="Fester Skorpidhelm"
-T[8209]="Feste Skorpidstiefel"
-T[8210]="Wildlederschultern"
-T[8211]="Wildlederweste"
-T[8212]="Wildledergamaschen"
-T[8213]="Wildlederstiefel"
-T[8214]="Wildlederhelm"
-T[8215]="Wildlederumhang"
-T[8216]="Großer Voodooumhang"
-T[8217]="Schnellziehköcher"
-T[8218]="Dicker Ledermunitionsbeutel"
-T[8244]="Fehlerlose Draenethystsphäre"
-T[8343]="Schwerer Seidenfaden"
-T[8344]="Silbrige Spinndrüsen"
-T[8345]="Wolfskopfhelm"
-T[8346]="Stulpen des Meeres"
-T[8347]="Drachenschuppenstulpen"
-T[8348]="Helm des Feuers"
-T[8349]="Gefiederte Brustplatte"
-T[8363]="Voodooglücksbringer des Schamanen"
-T[8364]="Mithrilkopfforelle"
-T[8365]="Rohe Mithrilkopfforelle"
-T[8367]="Drachenschuppenbrustplatte"
-T[8368]="Dicker Wolfsbalg"
-T[8385]="Muster: Schildkrötenschuppenhandschuhe"
-T[8390]="Muster: Großer Voodooumhang"
-T[8391]="Kicherfangunterkiefer"
-T[8392]="Feuerverbrannte Eberlunge"
-T[8393]="Skorpokzange"
-T[8394]="Basiliskengehirn"
-T[8395]="Muster: Feste Skorpidbrustplatte"
-T[8396]="Geiermuskelmagen"
-T[8397]="Muster: Feste Skorpidarmschienen"
-T[8398]="Muster: Feste Skorpidhandschuhe"
-T[8399]="Muster: Feste Skorpidstiefel"
-T[8400]="Muster: Feste Skorpidschulterstücke"
-T[8401]="Muster: Feste Skorpidgamaschen"
-T[8402]="Muster: Fester Skorpidhelm"
-T[8409]="Muster: Schultern des Nachtschleichers"
-T[8428]="Gefüllte Taudrüse"
-T[8429]="Durchstochene Taudrüse"
-T[8430]="Leere Taudrüse"
-T[8431]="Spule des Lichts Chartreuse Seidenfaden"
-T[8443]="Gahz'ridian-Ornament"
-T[8444]="Henkerschlüssel"
-T[8463]="Kriegshäuptlingsbefehle"
-T[8483]="Wasserbeutel eines Wüstenläufers"
-T[8485]="Katzentransportkorb (Bombay)"
-T[8486]="Katzentransportkorb (Cornish Rex)"
-T[8487]="Katzentransportkorb (Orangene Tigerkatze)"
-T[8488]="Katzentransportkorb (Silberne Tigerkatze)"
-T[8489]="Katzentransportkorb (Weißes Kätzchen)"
-T[8490]="Katzentransportkorb (Siamkatze)"
-T[8491]="Katzentransportkorb (Schwarze Tigerkatze)"
-T[8492]="Papageienkäfig (Grünflügel-Ara)"
-T[8495]="Papageienkäfig (Senegal)"
-T[8496]="Papageienkäfig (Nymphensittich)"
-T[8497]="Hasenkäfig (Schneehase)"
-T[8500]="Große Ohreule"
-T[8501]="Falkeneule"
-T[8508]="Große Flosse"
-T[8523]="Feldtestset"
-T[8526]="Violetter Tragan"
-T[8529]="Noggenfogger-Elixier"
-T[8544]="Magiestoffverband"
-T[8545]="Schwerer Magiestoffverband"
-T[8548]="Wünschel-mato-Rute"
-T[8563]="Roter Roboschreiter"
-T[8564]="Hippogryphen-Ei"
-T[8587]="Centipaarinsektenteile"
-T[8588]="Pfeife des smaragdfarbenen Raptors"
-T[8591]="Pfeife des türkisfarbenen Raptors"
-T[8592]="Pfeife des violetten Raptors"
-T[8593]="Scrimshanks Feldmesser-Ausstattung"
-T[8595]="Blauer Roboschreiter"
-T[8629]="Zügel des gestreiften Nachtsäblers"
-T[8631]="Zügel des gestreiften Frostsäblers"
-T[8632]="Zügel des gefleckten Frostsäblers"
-T[8683]="Claras frischer Apfel"
-T[8684]="Hinterland-Honigwelle"
-T[8723]="Kalif Skorpidstichs Kopf"
-T[8748]="Doppelpanzerhelmkappe"
-T[8752]="Laminierter Schuppenreif"
-T[8753]="Glatter Lederhelm"
-T[8754]="Köperbedeckung"
-T[8755]="Leichter Plattenhelm"
-T[8766]="Trichterwindentau"
-T[8827]="Trunk des Wasserwandelns"
-T[8831]="Lila Lotus"
-T[8836]="Arthas' Tränen"
-T[8838]="Sonnengras"
-T[8839]="Blindkraut"
-T[8845]="Geisterpilz"
-T[8846]="Gromsblut"
-T[8923]="Essenz der Pein"
-T[8924]="Staub der Verschlechterung"
-T[8925]="Kristallphiole"
-T[8926]="Sofort wirkendes Gift IV"
-T[8927]="Sofort wirkendes Gift V"
-T[8928]="Sofort wirkendes Gift VI"
-T[8932]="Alteraclochkäse"
-T[8948]="Getrockneter Königsboletus"
-T[8949]="Elixier der Beweglichkeit"
-T[8950]="Hausgemachter Kirschkuchen"
-T[8951]="Elixier der Verteidigung"
-T[8952]="Geröstete Wachtel"
-T[8953]="Frittierte Kochbanane"
-T[8956]="Öl des Feuerbrandes"
-T[8957]="Rückenflossenheilbutt"
-T[8959]="Roher Rückenflossenheilbutt"
-T[8973]="Dicker Yetibalg"
-T[8984]="Tödliches Gift III"
-T[8985]="Tödliches Gift IV"
-T[9030]="Regenerationstrank"
-T[9036]="Magiewiderstandstrank"
-T[9060]="Veredelter Mithrilzylinder"
-T[9061]="Goblin-Raketentreibstoff"
-T[9088]="Arthas' Gabe"
-T[9144]="Wildrankentrank"
-T[9149]="Stein der Weisen"
-T[9153]="Maschinenblaupausen"
-T[9154]="Trunk der Untotenentdeckung"
-T[9155]="Arkanes Elixier"
-T[9172]="Unsichtbarkeitstrank"
-T[9179]="Elixier der großen Intelligenz"
-T[9187]="Elixier der großen Beweglichkeit"
-T[9189]="Shays Glocke"
-T[9197]="Trunk der Traumvision"
-T[9206]="Elixier der großen Stärke"
-T[9210]="Geisterfarbstoff"
-T[9214]="Zauberfoliant des Infernos"
-T[9224]="Trank des Dämonentötens"
-T[9233]="Trunk der Dämonenentdeckung"
-T[9234]="Tiara der Tiefen"
-T[9237]="Mähne eines Waldpfotengnolls"
-T[9238]="Unbeschädigte Skarabäusschale"
-T[9241]="Hochheiliger Schlaghammer"
-T[9242]="Uralte Schrifttafel"
-T[9244]="Stoleys Lieferung"
-T[9246]="Feuerbarts Kopf"
-T[9247]="Nagaschuppe der Hasskämme"
-T[9248]="Geheimnisvolles Relikt"
-T[9255]="Lahassa-Essenz"
-T[9256]="Imbel-Essenz"
-T[9257]="Samha-Essenz"
-T[9258]="Byltan-Essenz"
-T[9260]="Flüchtiger Rum"
-T[9262]="Schwarzes Vitriol"
-T[9264]="Elixier der Schattenmacht"
-T[9276]="Piraten-Schließkiste"
-T[9277]="Techbots Speicherkern"
-T[9278]="Grundlegendes Artifix"
-T[9279]="Weiße Lochkarte"
-T[9294]="Rezept: Wildrankentrank"
-T[9299]="Thermapluggs Safekombination"
-T[9300]="Rezept: Trank des Dämonentötens"
-T[9301]="Rezept: Elixier der Schattenmacht"
-T[9302]="Rezept: Geisterfarbstoff"
-T[9303]="Rezept: Stein der Weisen"
-T[9304]="Rezept: Eisen in Gold transmutieren"
-T[9305]="Rezept: Mithril in Echtsilber transmutieren"
-T[9308]="Schmutzverkrustetes Objekt"
-T[9309]="Robomechanische Gedärme"
-T[9312]="Blaues Feuerwerk"
-T[9313]="Grünes Feuerwerk"
-T[9314]="Feuerwerk mit roten Streifen"
-T[9315]="Feuerwerk mit gelben Rosen"
-T[9318]="Rotes Feuerwerk"
-T[9320]="Schädel der Witherbark"
-T[9322]="Unbeschädigter Giftbeutel"
-T[9326]="Schmutzverkrusteter Ring"
-T[9327]="DELTA-Daten-Sicherheitszugangskarte"
-T[9332]="Verkrustete Verbände"
-T[9333]="Befleckte silberne Halskette"
-T[9334]="Gesprungene Töpferwaren"
-T[9335]="Zerbrochene Obsidiankeule"
-T[9336]="Goldüberkronter Troll-Hauer"
-T[9355]="Kreolen-Ohrring"
-T[9356]="Ein Holzbein"
-T[9357]="Ein Papageienskelett"
-T[9358]="Ein Kopftuch"
-T[9366]="Goldene Schuppenstulpen"
-T[9369]="Schillernder Grimmlingflitzerflügel"
-T[9370]="Gordunnischriftrolle"
-T[9371]="Gordunnikugel"
-T[9437]="Ungetestete Basilisken-Probe"
-T[9439]="Ungetestete Hyänenprobe"
-T[9442]="Ungetestete Skorpidprobe"
-T[9444]="Techbot-CPU-Hülle"
-T[9451]="Blubberwasser"
-T[9460]="Grimmtotemhorn"
-T[9472]="Hexxs Schlüssel"
-T[9523]="Trollaushärter"
-T[9530]="Horn von Hasskralle"
-T[9589]="Verkrustete Mineralien"
-T[9590]="Abgesplitterter Baumstamm"
-T[9591]="Widerstandsfähige Sehne"
-T[9592]="Metallische Fragmente"
-T[9719]="Zerbrochene Klinge der Helden"
-T[9738]="Edelstein von Kobrahn"
-T[9739]="Edelstein von Anacondra"
-T[9740]="Edelstein von Pythas"
-T[9741]="Edelstein von Serpentis"
-T[9998]="Schwarze Magiestoffweste"
-T[9999]="Schwarze Magiestoffgamaschen"
-T[10000]="Margols Horn"
-T[10001]="Schwarze Magiestoffrobe"
-T[10002]="Schattenzwirnhose"
-T[10003]="Schwarze Magiestoffhandschuhe"
-T[10004]="Schattenzwirnrobe"
-T[10007]="Rote Magiestoffweste"
-T[10008]="Weiße Banditenmaske"
-T[10009]="Rote Magiestoffhose"
-T[10010]="Sturmstoffhose"
-T[10011]="Sturmstoffhandschuhe"
-T[10018]="Rote Magiestoffhandschuhe"
-T[10019]="Traumzwirnhandschuhe"
-T[10020]="Sturmstoffweste"
-T[10021]="Traumzwirnweste"
-T[10023]="Schattenzwirnhandschuhe"
-T[10024]="Schwarzes Magiestoffstirnband"
-T[10025]="Schattenzwirnmaske"
-T[10026]="Schwarze Magiestoffstiefel"
-T[10027]="Schwarze Magiestoffschultern"
-T[10028]="Schattenzwirnschultern"
-T[10029]="Rote Magiestoffschultern"
-T[10030]="Admiralshut"
-T[10031]="Schattenzwirnstiefel"
-T[10032]="Sturmstoffstirnband"
-T[10033]="Rotes Magiestoffstirnband"
-T[10034]="Smokinghemd"
-T[10035]="Smokinghose"
-T[10036]="Smokingjacke"
-T[10038]="Sturmstoffschultern"
-T[10039]="Sturmstoffstiefel"
-T[10040]="Weißes Hochzeitskleid"
-T[10041]="Traumzwirnreif"
-T[10042]="Aschenstoffrobe"
-T[10044]="Aschenstoffstiefel"
-T[10045]="Einfache Leinenhose"
-T[10046]="Einfache Leinenstiefel"
-T[10047]="Einfacher Kilt"
-T[10048]="Bunter Kilt"
-T[10050]="Magiestofftasche"
-T[10051]="Rote Magiestofftasche"
-T[10052]="Oranges Kampfhemd"
-T[10053]="Einfaches schwarzes Kleid"
-T[10054]="Lavendelfarbenes Magiestoffhemd"
-T[10055]="Rosa Magiestoffhemd"
-T[10056]="Oranges Magiestoffhemd"
-T[10249]="Meisterumhang"
-T[10284]="Herkömmliches Mehl"
-T[10285]="Schattenseide"
-T[10286]="Herz der Wildnis"
-T[10290]="Rosa Farbstoff"
-T[10305]="Rolle des Schutzes IV"
-T[10306]="Rolle der Willenskraft IV"
-T[10307]="Rolle der Ausdauer IV"
-T[10308]="Rolle der Intelligenz IV"
-T[10309]="Rolle der Beweglichkeit IV"
-T[10310]="Rolle der Stärke IV"
-T[10311]="Muster: Oranges Kampfhemd"
-T[10314]="Muster: Lavendelfarbenes Magiestoffhemd"
-T[10317]="Muster: Rosa Magiestoffhemd"
-T[10318]="Muster: Admiralshut"
-T[10321]="Muster: Smokinghemd"
-T[10323]="Muster: Smokinghose"
-T[10325]="Muster: Weißes Hochzeitskleid"
-T[10326]="Muster: Smokingjacke"
-T[10338]="Frischer Zhevra-Kadaver"
-T[10360]="Schwarze Königsnatter"
-T[10361]="Braune Natter"
-T[10392]="Purpurrote Natter"
-T[10393]="Kakerlake"
-T[10394]="Präriehundepfeife"
-T[10420]="Schädel des Kältebringers"
-T[10421]="Raue Kupferweste"
-T[10423]="Bronzene Gamaschen mit Versilberung"
-T[10438]="Felix' Kasten"
-T[10442]="Geheimnisvolles Artefakt"
-T[10446]="Herz von Obsidion"
-T[10450]="Unbeschädigte Hippogryphenfeder"
-T[10458]="Gebet an Elune"
-T[10459]="Häuptling Spitzhauer Dornenmantels Kopf"
-T[10467]="Händlerranzen"
-T[10498]="Gyromatischer Mikroregler"
-T[10499]="Hellaugenschutzbrille"
-T[10500]="Feuerschutzbrille"
-T[10501]="Katzenaugen-Ultraschutzbrille"
-T[10502]="Zaubermachtschutzbrille Xtrem"
-T[10503]="Rosarote Schutzbrille"
-T[10504]="Grüne Linse"
-T[10505]="Robustes Sprengpulver"
-T[10506]="Tiefentaucherhelm"
-T[10507]="Robustes Dynamit"
-T[10508]="Mithrildonnerbüchse"
-T[10509]="Herz der Flamme"
-T[10510]="Schwerkalibriges Mithrilgewehr"
-T[10511]="Golemöl"
-T[10512]="Stark einschlagende Mithrilpatronen"
-T[10513]="Gyro-Mithrilgeschoss"
-T[10514]="Mithrilschrapnellbombe"
-T[10518]="Fallschirmumhang"
-T[10538]="Schrifttafel von Beth'Amara"
-T[10539]="Schrifttafel von Jin'yael"
-T[10540]="Schrifttafel von Markri"
-T[10541]="Schrifttafel von Sael'hai"
-T[10542]="Goblin-Bergbauhelm"
-T[10543]="Goblinscher Schutzhelm"
-T[10545]="Gnomen-Schutzbrille"
-T[10546]="Tödliches Zielfernrohr"
-T[10548]="Heckenschützen-Zielfernrohr"
-T[10551]="Thoriumbeschichteter Dolch"
-T[10552]="Symbol von Ragnaros"
-T[10556]="Steinkreis"
-T[10558]="Goldkraftkern"
-T[10559]="Mithrilrohr"
-T[10560]="Instabiler Auslöser"
-T[10561]="Mithrilgehäuse"
-T[10562]="Hochexplosive Bombe"
-T[10563]="Abpausbild: Rune von Beth'Amara"
-T[10564]="Abpausbild: Rune von Jin'yael"
-T[10565]="Abpausbild: Rune von Markri"
-T[10566]="Abpausbild: Rune von Sael'hai"
-T[10576]="Mechanischer Mithrildrachling"
-T[10577]="Goblinmörser"
-T[10579]="Explosiver Pfeil"
-T[10586]="Der Große"
-T[10587]="Goblinbombenspender"
-T[10588]="Goblin-Raketenhelm"
-T[10592]="Katzenaugentrunk"
-T[10598]="Blutiger Hetärenkopf"
-T[10599]="Geschlagener Hetärenkopf"
-T[10600]="Verwundeter Hetärenkopf"
-T[10601]="Bauplan: Hellaugenschutzbrille"
-T[10602]="Bauplan: Tödliches Zielfernrohr"
-T[10607]="Bauplan: Tiefentaucherhelm"
-T[10609]="Bauplan: Mechanischer Mithrildrachling"
-T[10620]="Thoriumerz"
-T[10621]="Runenverzierte Rolle"
-T[10639]="Hyazinth-Pilz"
-T[10640]="Waldwebersekret"
-T[10641]="Mondblütenlilie"
-T[10644]="Rezept: Goblin-Raketentreibstoff"
-T[10645]="Gnomentodesstrahl"
-T[10646]="Goblinsche Pioniersprengladung"
-T[10647]="Ingenieurstinte"
-T[10648]="Leeres Pergament"
-T[10660]="Erste Mosh'aru-Schrifttafel"
-T[10661]="Zweite Mosh'aru-Schrifttafel"
-T[10684]="Kolossaler Fallschirm"
-T[10713]="Pläne: Veredelter Mithrilzylinder"
-T[10714]="Kristallisierter Azsharit"
-T[10715]="Kim'jaels Zielfernrohr"
-T[10716]="Gnomenschrumpfstrahl"
-T[10717]="Kim'jaels Kompass"
-T[10718]="Kim'jaels Wizzlegoober"
-T[10719]="Mobiler Alarm"
-T[10720]="Gnomen-Net-o-Matik-Projektor"
-T[10721]="Gnomen-Unglücksverhinderungsgürtel"
-T[10722]="Kim'jaels gefülltes Huhn"
-T[10724]="Gnomen-Raketenstiefel"
-T[10725]="Gnomen-Kampfhuhn"
-T[10726]="Gnomen-Gedankenkontrollkappe"
-T[10727]="Goblinscher Drachenwerfer"
-T[10728]="Muster: Schwarzes Schwadroneurshemd"
-T[10752]="Smaragdbesetzte Truhe"
-T[10753]="Amulett von Grol"
-T[10754]="Amulett von Sevine"
-T[10755]="Amulett von Allistarj"
-T[10819]="Wildekinfeder"
-T[10839]="Kristallisierte Notiz"
-T[10840]="Kristallisierte Notiz"
-T[10841]="Golddorntee"
-T[10858]="Pläne: Robuster Eisenschlägel"
-T[10918]="Wundgift"
-T[10920]="Wundgift II"
-T[10921]="Wundgift III"
-T[10922]="Wundgift IV"
-T[10938]="Geringe Magieessenz"
-T[10939]="Große Magieessenz"
-T[10940]="Seltsamer Staub"
-T[10958]="Hilarys Halskette"
-T[10978]="Kleiner gleißender Splitter"
-T[10998]="Geringe Astralessenz"
-T[10999]="Ironfel"
-T[11018]="Un'Goro-Erde"
-T[11020]="Immergrünbeutel"
-T[11022]="Paket mit Tharlendrissamenkörnern"
-T[11023]="Ancona-Huhn"
-T[11026]="Baumfrosch-Kasten"
-T[11027]="Waldfrosch-Kasten"
-T[11039]="Formel: Umhang - Schwache Beweglichkeit"
-T[11040]="Morgenkorn"
-T[11058]="Sha'nis Nasenring"
-T[11078]="Reliktkastenschlüssel"
-T[11080]="Gor'teshs abgehackter Kopf"
-T[11082]="Große Astralessenz"
-T[11083]="Seelenstaub"
-T[11084]="Großer gleißender Splitter"
-T[11101]="Formel: Armschiene - Geringe Stärke"
-T[11108]="Verblasste Fotografie"
-T[11109]="Spezial-Hühnerfutter"
-T[11112]="Forscherausrüstung"
-T[11113]="Kiste mit Lebensmitteln"
-T[11114]="Dinosaurierknochen"
-T[11119]="Millys Ernte"
-T[11126]="Schrifttafel von Kurniya"
-T[11127]="Aufgestöberte Waren"
-T[11128]="Goldrute"
-T[11129]="Essenz der Elemente"
-T[11130]="Runenverzierte Goldrute"
-T[11134]="Geringe Mystikeressenz"
-T[11135]="Große Mystikeressenz"
-T[11137]="Visionenstaub"
-T[11138]="Kleiner leuchtender Splitter"
-T[11139]="Großer leuchtender Splitter"
-T[11140]="Gefängniszellenschlüssel"
-T[11141]="Köder"
-T[11143]="Nugget-Patrone"
-T[11144]="Echtsilberrute"
-T[11145]="Runenverzierte Echtsilberrute"
-T[11147]="Samophlang-Handbuchumschlag"
-T[11148]="Samophlang-Handbuchseite"
-T[11150]="Formel: Handschuhe - Bergbau"
-T[11151]="Formel: Handschuhe - Kräuterkunde"
-T[11152]="Formel: Handschuhe - Angeln"
-T[11163]="Formel: Armschiene - Geringe Abwehr"
-T[11166]="Formel: Handschuhe - Kürschnerei"
-T[11172]="Silbrige Klauen"
-T[11173]="Eisenstammherz"
-T[11174]="Geringe Netheressenz"
-T[11175]="Große Netheressenz"
-T[11176]="Traumstaub"
-T[11177]="Kleiner strahlender Splitter"
-T[11178]="Großer strahlender Splitter"
-T[11179]="Goldene Flamme"
-T[11184]="Blauer Machtkristall"
-T[11185]="Grüner Machtkristall"
-T[11186]="Roter Machtkristall"
-T[11188]="Gelber Machtkristall"
-T[11203]="Formel: Handschuhe - Hochentwickelter Bergbau"
-T[11205]="Formel: Handschuhe - Hochentwickelte Kräuterkunde"
-T[11206]="Formel: Umhang - Geringe Beweglichkeit"
-T[11207]="Formel: Waffe - Feurige Waffe"
-T[11223]="Formel: Armschiene - Abwehr"
-T[11225]="Formel: Armschiene - Große Ausdauer"
-T[11242]="Evowurzel"
-T[11266]="Gerissener Elementarsplitter"
-T[11268]="Argelmachs Kopf"
-T[11269]="Intakter Elementarkern"
-T[11284]="Genaue Patronen"
-T[11285]="Gezackter Pfeil"
-T[11287]="Geringer Magiezauberstab"
-T[11288]="Großer Magiezauberstab"
-T[11289]="Geringer Mystikerzauberstab"
-T[11291]="Sternenholz"
-T[11303]="Feiner Kurzbogen"
-T[11304]="Feiner Langbogen"
-T[11305]="Handfester Kurzbogen"
-T[11306]="Stabiler Doppelbogen"
-T[11307]="Massiver Langbogen"
-T[11308]="Sylvankurzbogen"
-T[11309]="Das Herz des Berges"
-T[11313]="Ribblys Kopf"
-T[11316]="Blutblüte"
-T[11318]="Dunst der Atal'ai"
-T[11325]="Dunkeleisenbierbecher"
-T[11362]="Mittlerer Köcher"
-T[11370]="Dunkeleisenerz"
-T[11371]="Dunkeleisenbarren"
-T[11382]="Blut des Berges"
-T[11384]="Zerbrochene Basiliskenzähne"
-T[11385]="Basiliskenschuppe"
-T[11386]="Matschiges Basiliskenauge"
-T[11387]="Basiliskenherz"
-T[11388]="Basiliskengift"
-T[11389]="Schimmernde Basiliskenhaut"
-T[11390]="Zerbrochener Fledermaus-Fangzahn"
-T[11391]="Stachelfledermausflügel"
-T[11392]="Abgespaltene Fledermausklaue"
-T[11393]="Kleiner Fledermausschädel"
-T[11394]="Fledermausherz"
-T[11395]="Fledermausohr"
-T[11402]="Schicker Fledermauspelz"
-T[11403]="Großer Fledermausfangzahn"
-T[11404]="Böses Fledermausauge"
-T[11405]="Riesensilbervene"
-T[11406]="Faulendes Bärengerippe"
-T[11407]="Zerrissener Bärenpelz"
-T[11408]="Bärenkiefer"
-T[11409]="Bärenflanke"
-T[11410]="Klaue eines wilden Bären"
-T[11411]="Großer Bärenknochen"
-T[11414]="Ergraute Mähne"
-T[11415]="Gemischte Beeren"
-T[11416]="Zierlicher Brustkorb"
-T[11419]="Mysteriöses unausgebrütetes Ei"
-T[11420]="Elegantes Schreibwerkzeug"
-T[11444]="Fleisch aus dem 'Grimmigen Säufer'"
-T[11464]="Marshal Windsors verlorene Informationen"
-T[11465]="Marshal Windsors verlorene Informationen"
-T[11467]="Medaillon der Blackrock"
-T[11468]="Dunkeleisengürteltasche"
-T[11472]="Silbermähnenpirscherflanke"
-T[11476]="U'chas Pelz"
-T[11477]="Weiße Ravasaurusklaue"
-T[11478]="Un'Goro-Gorillapelz"
-T[11479]="Un'Goro-Stampferpelz"
-T[11480]="Un'Goro-Donnererpelz"
-T[11503]="Blutharz"
-T[11504]="Teil eines Dreschadongerippes"
-T[11513]="Besudeltes Vitriol"
-T[11514]="Teufelsunhold"
-T[11583]="Kaktusapfel"
-T[11590]="Mechanisches Reparierset"
-T[11604]="Dunkeleisenplatte"
-T[11605]="Dunkeleisenschultern"
-T[11606]="Dunkeleisenpanzer"
-T[11607]="Dunkeleisenzerreißer"
-T[11608]="Dunkeleisenpulverisierer"
-T[11611]="Pläne: Dunkeleisenzerreißer"
-T[11612]="Pläne: Dunkeleisenplatte"
-T[11614]="Pläne: Dunkeleisenpanzer"
-T[11615]="Pläne: Dunkeleisenschultern"
-T[11668]="Flöte des Xavaric"
-T[11674]="Jadefeuerteufelsbinder"
-T[11723]="Goodsteels ausbalancierter Flamberg"
-T[11724]="Überfälliges Päckchen"
-T[11725]="Robuster Kristallbeinschaft"
-T[11727]="Goodsteel-Geschäftsbuch"
-T[11751]="Brennende Essenz"
-T[11752]="Schwarzes Blut der Gequälten"
-T[11753]="Auge von Kajal"
-T[11754]="Schwarzer Diamant"
-T[11813]="Formel: Rauchendes Herz des Berges"
-T[11818]="Schlüssel für Grimesilt-Nebengebäude"
-T[11825]="Winzige wandelnde Bombe"
-T[11826]="Lil' Smoky"
-T[11827]="Bauplan: Lil' Smoky"
-T[11828]="Bauplan: Winzige wandelnde Bombe"
-T[11829]="Un'Goro-Asche"
-T[11830]="Eingesponnene Dimetrodonschuppe"
-T[11831]="Eingesponnene Pterrordaxschuppe"
-T[11834]="Superklebriger Teer"
-T[11837]="Gorishiduftdrüse"
-T[11840]="Meistererbauerhemd"
-T[11885]="Schattenschmiedefackel"
-T[11937]="Praller Sack Münzen"
-T[11938]="Sack Edelsteine"
-T[11939]="Glänzender Armreif"
-T[11940]="Funkelnde Halskette"
-T[11941]="Falsche Dokumente"
-T[11942]="Rechtsdokumente"
-T[11944]="Dunkeleisenkinderstiefel"
-T[11945]="Dunkeleisenring"
-T[11946]="Feueropalhalskette"
-T[11966]="Kleiner Sack Münzen"
-T[12033]="Juwelen der Familie Thaurissan"
-T[12037]="Eigenartiges Fleisch"
-T[12162]="Pläne: Gehärtetes Eisenkurzschwert"
-T[12163]="Pläne: Mondstahlbreitschwert"
-T[12164]="Pläne: Massive Eisenaxt"
-T[12184]="Raptorfleisch"
-T[12190]="Trank des traumlosen Schlafs"
-T[12191]="Schließkassette der SILBERMORGEN"
-T[12192]="Schließkassette der NEBELSCHLEIER"
-T[12202]="Tigerfleisch"
-T[12203]="Rotes Wolfsfleisch"
-T[12204]="Schweres Kodofleisch"
-T[12205]="Weißes Spinnenfleisch"
-T[12206]="Zartes Krebsfleisch"
-T[12207]="Riesenei"
-T[12208]="Zartes Wolfsfleisch"
-T[12209]="Mageres Wolfsteak"
-T[12210]="Gerösteter Raptor"
-T[12212]="Dschungeleintopf"
-T[12213]="Aas Surprise"
-T[12214]="Eigenartiger Eintopf"
-T[12215]="Schwerer Kodoeintopf"
-T[12216]="Gewürzter Chilikrebs"
-T[12217]="Drachenodemchili"
-T[12218]="Monsteromelett"
-T[12220]="Intakte Elementararmschiene"
-T[12223]="Fleischiger Fledermausflügel"
-T[12224]="Knuspriger Fledermausflügel"
-T[12226]="Rezept: Knuspriger Fledermausflügel"
-T[12228]="Rezept: Gerösteter Raptor"
-T[12229]="Rezept: Scharfe Wolfrippchen"
-T[12230]="Teufelswaldschleimprobe"
-T[12231]="Rezept: Dschungeleintopf"
-T[12232]="Rezept: Aas Surprise"
-T[12233]="Rezept: Eigenartiger Eintopf"
-T[12235]="Un'Goro-Brühschleimer-Probe"
-T[12237]="Feine Krebsbrocken"
-T[12239]="Rezept: Drachenodemchili"
-T[12240]="Rezept: Schwerer Kodoeintopf"
-T[12242]="Meereskreaturknochen"
-T[12247]="Breitklingenmesser"
-T[12248]="Langdolch der Tollkühnheit"
-T[12249]="Gnadenlose Axt"
-T[12250]="Mitternachtsaxt"
-T[12251]="Großer Stecken"
-T[12252]="Stab des Schutzes"
-T[12253]="Blitzendroter Umhang"
-T[12254]="Gut eingeölter Umhang"
-T[12255]="Bleiche Gamaschen"
-T[12256]="Aschenstoffgamaschen"
-T[12257]="Schwerer gekerbter Gürtel"
-T[12259]="Glitzernder Stahldolch"
-T[12260]="Sengende Goldklinge"
-T[12289]="Meeresschildkrötenüberreste"
-T[12334]="Frosthagelsplitter"
-T[12335]="Edelstein der Gluthauer"
-T[12336]="Edelstein der Felsspitzoger"
-T[12337]="Edelstein der Blutäxte"
-T[12341]="Obstprobe der Schwarzfelle"
-T[12342]="Getreideprobe der Schwarzfelle"
-T[12343]="Nussprobe der Schwarzfelle"
-T[12345]="Bijous Habseligkeiten"
-T[12352]="Doomriggers Schnalle"
-T[12356]="Ei eines Steilhangflügeldrachen"
-T[12358]="Darkstone-Schrifttafel"
-T[12359]="Thoriumbarren"
-T[12360]="Arkanitbarren"
-T[12361]="Blauer Saphir"
-T[12363]="Arkankristall"
-T[12364]="Gewaltiger Smaragd"
-T[12365]="Verdichteter Stein"
-T[12366]="Dickes Yetifell"
-T[12367]="Makelloses Yetihorn"
-T[12382]="Schlüssel zur Stadt"
-T[12383]="Mondbestrahlte Feder"
-T[12402]="Uraltes Ei"
-T[12404]="Verdichteter Wetzstein"
-T[12405]="Thoriumrüstung"
-T[12406]="Thoriumgürtel"
-T[12408]="Thoriumarmschienen"
-T[12409]="Thoriumstiefel"
-T[12410]="Thoriumhelm"
-T[12411]="Dritte Mosh'aru-Schrifttafel"
-T[12412]="Vierte Mosh'aru-Schrifttafel"
-T[12414]="Thoriumgamaschen"
-T[12415]="Strahlende Brustplatte"
-T[12416]="Strahlender Gürtel"
-T[12417]="Strahlender Reif"
-T[12418]="Strahlende Handschuhe"
-T[12419]="Strahlende Stiefel"
-T[12420]="Strahlende Gamaschen"
-T[12422]="Imperiale Plattenrüstung"
-T[12424]="Imperialer Plattengürtel"
-T[12425]="Imperiale Plattenarmschienen"
-T[12426]="Imperiale Plattenstiefel"
-T[12427]="Imperialer Plattenhelm"
-T[12428]="Imperiale Plattenschultern"
-T[12429]="Imperiale Plattengamaschen"
-T[12430]="E'ko eines Frostsäblers"
-T[12431]="E'ko der Winterfelle"
-T[12432]="E'ko eines Splitterzahns"
-T[12433]="E'ko eines Wildekins"
-T[12434]="E'ko einer Eiswindschimäre"
-T[12435]="E'ko eines Eisdistelyetis"
-T[12436]="E'ko der Frosthagelriesen"
-T[12444]="Unbeschädigtes Horn einer Eiswindschimäre"
-T[12467]="Fremdartiges Ei"
-T[12524]="Blaugefiedertes Amulett"
-T[12525]="Jarons Laden"
-T[12530]="Spitzenspinnenei"
-T[12533]="Beschlagene Pike"
-T[12534]="Omokks Kopf"
-T[12558]="Blaugefiederte Halskette"
-T[12562]="Wichtige Blackrockdokumente"
-T[12564]="Auftragsmordnotiz"
-T[12584]="Langschwert des Großmarschalls"
-T[12586]="Unreifer Giftbeutel"
-T[12607]="Glänzende chromatische Schuppe"
-T[12610]="Runenverzierte Plattenschultern"
-T[12611]="Runenverzierte Plattenstiefel"
-T[12612]="Runenverzierter Plattenhelm"
-T[12613]="Runenverzierte Brustplatte"
-T[12614]="Runenverzierte Plattengamaschen"
-T[12618]="Verzauberte Thoriumbrustplatte"
-T[12619]="Verzauberte Thoriumgamaschen"
-T[12620]="Verzauberter Thoriumhelm"
-T[12622]="Splitterzahnfleisch"
-T[12623]="Fleisch einer Eiswindschimäre"
-T[12624]="Wilddornpanzerung"
-T[12625]="Schultern der Morgenröte"
-T[12631]="Feurige Plattenstulpen"
-T[12632]="Sturmstulpen"
-T[12633]="Helm der weißen Seele"
-T[12636]="Helm des großen Häuptlings"
-T[12638]="Andorhal-Uhr"
-T[12639]="Festungsstulpen"
-T[12640]="Löwenherzhelm"
-T[12641]="Unverwundbarer Panzer"
-T[12643]="Verdichteter Gewichtsstein"
-T[12644]="Verdichteter Schleifstein"
-T[12645]="Thoriumschildstachel"
-T[12655]="Verzauberter Thoriumbarren"
-T[12662]="Dämonische Rune"
-T[12703]="Muster: Sturmstulpen"
-T[12706]="Pläne: Runenverzierte Plattenschultern"
-T[12707]="Pläne: Runenverzierte Plattenstiefel"
-T[12708]="Crossroads Vorratskisten"
-T[12714]="Pläne: Runenverzierter Plattenhelm"
-T[12718]="Pläne: Runenverzierte Brustplatte"
-T[12719]="Pläne: Runenverzierte Plattengamaschen"
-T[12722]="Andere Glücksbringerhälfte"
-T[12728]="Muster: Unverwundbarer Panzer"
-T[12732]="Brandpulveragave"
-T[12733]="Hochheiliges Frostsäblerfleisch"
-T[12734]="Verzauberter scharlachroter Faden"
-T[12735]="Ausgefranste Monstrositätenstickerei"
-T[12736]="Frostraunens Balsamierungsflüssigkeit"
-T[12737]="Düsterkraut"
-T[12738]="Dalsons Plumpskloschlüssel"
-T[12740]="Fünfte Mosh'aru-Schrifttafel"
-T[12741]="Sechste Mosh'aru-Schrifttafel"
-T[12753]="Schattenhaut"
-T[12764]="Thoriumgroßschwert"
-T[12765]="Geheimnotiz Nr.1"
-T[12766]="Geheimnotiz Nr.2"
-T[12768]="Geheimnotiz Nr.3"
-T[12769]="Kahlholzhacke"
-T[12771]="Leeres Feuerwasserfläschchen"
-T[12772]="Veredelter Thoriumhammer"
-T[12773]="Verschnörkelte Thoriumhandaxt"
-T[12774]="Dämmerungsschneide"
-T[12775]="Gewaltige Thoriumstreitaxt"
-T[12776]="Verzauberter Kampfhammer"
-T[12777]="Loderflammenrapier"
-T[12780]="General Drakkisaths Befehl"
-T[12781]="Beschaulichkeit"
-T[12782]="Verderbnis"
-T[12783]="Herzsucher"
-T[12784]="Arkanitschnitter"
-T[12790]="Arkanitchampion"
-T[12792]="Vulkanischer Hammer"
-T[12794]="Meisterlicher Sturmhammer"
-T[12795]="Blutkralle"
-T[12796]="Hammer der Titanen"
-T[12797]="Frostwache"
-T[12798]="Vernichter"
-T[12799]="Großer Opal"
-T[12800]="Azerothianischer Diamant"
-T[12802]="Dunkelspeer"
-T[12803]="Essenz des Lebens"
-T[12804]="Mächtiges Mojo"
-T[12806]="Ungeschmiedete runenbedeckte Brustplatte"
-T[12808]="Essenz des Untodes"
-T[12809]="Wächterstein"
-T[12810]="Verzaubertes Leder"
-T[12811]="Rechtschaffene Kugel"
-T[12812]="Ungebrannte Plattenstulpen"
-T[12814]="Flaschenflamme"
-T[12819]="Pläne: Verschnörkelte Thoriumhandaxt"
-T[12820]="Feuerwasser der Winterfelle"
-T[12822]="Toxinschrecken-Tröpfchen"
-T[12823]="Pläne: Gewaltige Thoriumstreitaxt"
-T[12827]="Pläne: Beschaulichkeit"
-T[12828]="Pläne: Vulkanischer Hammer"
-T[12829]="Kiste der Winterfelle"
-T[12830]="Pläne: Verderbnis"
-T[12833]="Pläne: Hammer der Titanen"
-T[12834]="Pläne: Arkanitchampion"
-T[12835]="Pläne: Vernichter"
-T[12836]="Pläne: Frostwache"
-T[12837]="Pläne: Meisterlicher Sturmhammer"
-T[12838]="Pläne: Arkanitschnitter"
-T[12839]="Pläne: Herzsucher"
-T[12841]="Geißelstein des Eindringlings"
-T[12842]="Kunstlos geschriebenes Log"
-T[12843]="Geißelstein des Verderbers"
-T[12845]="Medaillon des Glaubens"
-T[12884]="Arnaks Huf"
-T[12886]="Pamelas Puppenkopf"
-T[12887]="Pamelas Puppe, linke Seite"
-T[12888]="Pamelas Puppe, rechte Seite"
-T[12894]="Josephs Ehering"
-T[12896]="Erstes Reliktfragment"
-T[12897]="Zweites Reliktfragment"
-T[12898]="Drittes Reliktfragment"
-T[12899]="Viertes Reliktfragment"
-T[12900]="Annalen von Darrowshire"
-T[12924]="Ritualkerze"
-T[12938]="Blut von Helden"
-T[12946]="Hyperkondensator-Dingsda"
-T[12954]="Davils Buchband"
-T[12955]="Redpaths Schild"
-T[12956]="Schädel von Horgus"
-T[12957]="Zertrümmertes Schwert von Marduk"
-T[12958]="Rezept: Arkanit transmutieren"
-T[12973]="Scharlachrote Kanonenkugel"
-T[12976]="Verzahnte Klinge"
-T[12990]="Messers Schneide"
-T[13086]="Zügel des Winterspringfrostsäblers"
-T[13140]="Blutroter Schlüssel"
-T[13157]="Stinkender Schädel"
-T[13164]="Herz der Schuppe"
-T[13174]="Verseuchte Fleischprobe"
-T[13176]="Geißeldaten"
-T[13180]="Weihwasser von Stratholme"
-T[13207]="Schattenlord Fel'dans Kopf"
-T[13251]="Kopf von Baron Rivendare"
-T[13287]="Muster: Raptorbalgharnisch"
-T[13288]="Muster: Raptorbalggürtel"
-T[13302]="Marktgasse, Briefkastenschlüssel"
-T[13303]="Kreuzzüglerplatz, Briefkastenschlüssel"
-T[13304]="Feststraße, Briefkastenschlüssel"
-T[13305]="Ältestenplatz, Briefkastenschlüssel"
-T[13306]="Königsplatz, Briefkastenschlüssel"
-T[13307]="Ezra Grimms Briefkastenschlüssel"
-T[13308]="Bauplan: Eisdeflektor"
-T[13309]="Bauplan: Liebevoll hergestelltes Schießeisen"
-T[13310]="Bauplan: Genaues Zielfernrohr"
-T[13311]="Bauplan: Mechanischer Drachling"
-T[13313]="Hochheilige Schriften der Hochgeborenen"
-T[13320]="Arkanbeschleuniger"
-T[13321]="Grüner Roboschreiter"
-T[13322]="Unlackierter Roboschreiter"
-T[13331]="Rotes Skelettpferd"
-T[13332]="Blaues Skelettpferd"
-T[13333]="Braunes Skelettpferd"
-T[13334]="Grünes Skelettschlachtross"
-T[13352]="Vosh'gajins Schlangenstein"
-T[13354]="Ektoplasmaresonator"
-T[13356]="Somatischer Verstärker"
-T[13357]="Knöcherner Aufstachler"
-T[13362]="Brief von der Front"
-T[13363]="Gemeinde-Proklamation"
-T[13364]="Ezra Grimms Werbung"
-T[13365]="Stadtversammlungsnotiz"
-T[13366]="Geniales Spielzeug"
-T[13367]="Eingepacktes Geschenk"
-T[13371]="Vater Flamme"
-T[13422]="Steinschuppenaal"
-T[13423]="Steinschuppenöl"
-T[13442]="Mächtiger Wuttrank"
-T[13443]="Überragender Manatrank"
-T[13444]="Erheblicher Manatrank"
-T[13445]="Elixier der großen Verteidigung"
-T[13446]="Erheblicher Heiltrank"
-T[13447]="Elixier der Weisen"
-T[13448]="Die Besitzurkunde für Caer Darrow"
-T[13450]="Die Besitzurkunde für Southshore"
-T[13451]="Die Besitzurkunde für Tarrens Mühle"
-T[13452]="Elixier des Mungos"
-T[13453]="Elixier der rohen Gewalt"
-T[13454]="Großes Arkanelixier"
-T[13455]="Großer Steinschildtrank"
-T[13456]="Großer Frostschutztrank"
-T[13457]="Großer Feuerschutztrank"
-T[13458]="Großer Naturschutztrank"
-T[13459]="Großer Schattenschutztrank"
-T[13460]="Großer Heiligschutztrank"
-T[13461]="Großer Arkanschutztrank"
-T[13462]="Läuterungstrank"
-T[13463]="Traumblatt"
-T[13464]="Goldener Sansam"
-T[13465]="Bergsilberweisling"
-T[13466]="Pestblüte"
-T[13467]="Eiskappe"
-T[13468]="Schwarzer Lotus"
-T[13469]="Kopf von Weldon Barov"
-T[13470]="Kopf von Alexi Barov"
-T[13471]="Die Besitzurkunde für Brill"
-T[13476]="Rezept: Mächtiger Wuttrank"
-T[13477]="Rezept: Überragender Manatrank"
-T[13478]="Rezept: Elixier der überragenden Verteidigung"
-T[13479]="Rezept: Elixier der Weisen"
-T[13480]="Rezept: Erheblicher Heiltrank"
-T[13482]="Rezept: Luft zu Feuer transmutieren"
-T[13483]="Rezept: Feuer zu Erde transmutieren"
-T[13484]="Rezept: Erde zu Wasser transmutieren"
-T[13485]="Rezept: Wasser zu Luft transmutieren"
-T[13491]="Rezept: Elixier des Mungos"
-T[13494]="Rezept: Großer Feuerschutztrank"
-T[13495]="Rezept: Großer Frostschutztrank"
-T[13497]="Rezept: Großer Arkanschutztrank"
-T[13501]="Rezept: Erheblicher Manatrank"
-T[13503]="Alchimistenstein"
-T[13506]="Fläschchen der Versteinerung"
-T[13509]="Klammer der Voraussicht"
-T[13510]="Fläschchen der Titanen"
-T[13511]="Fläschchen mit destillierter Weisheit"
-T[13512]="Fläschchen mit oberster Macht"
-T[13513]="Fläschchen mit chromatischem Widerstand"
-T[13519]="Rezept: Fläschchen der Titanen"
-T[13521]="Rezept: Fläschchen mit oberster Macht"
-T[13523]="Das Blut Unschuldiger"
-T[13536]="Horn der Erweckung"
-T[13545]="Schalentier"
-T[13585]="Andenken der Erinnerung"
-T[13626]="Menschlicher Kopf von Ras Frostraunen"
-T[13702]="Verdammniskraut"
-T[13703]="Kodoknochen"
-T[13724]="Angereicherter Manakeks"
-T[13725]="Krastinovs Tasche der Schrecken"
-T[13754]="Roher glänzender Machtfisch"
-T[13755]="Roher Winterkalmar"
-T[13756]="Roher Sommerbarsch"
-T[13758]="Roher Rotkiemen"
-T[13759]="Roher Nachtflossenschnapper"
-T[13760]="Roher Sonnenschuppenlachs"
-T[13810]="Gesegnete Sonnenfrucht"
-T[13813]="Gesegneter Sonnenfruchtsaft"
-T[13815]="Beliebige Rune"
-T[13816]="Feines Langschwert"
-T[13817]="Schmales Großschwert"
-T[13818]="Gezackte Axt"
-T[13819]="Ausbalancierte Kriegsaxt"
-T[13820]="Schlagkolben"
-T[13821]="Unförmiger Schlägel"
-T[13822]="Stacheldolch"
-T[13823]="Plumper Kriegsstab"
-T[13824]="Doppellangbogen"
-T[13825]="Scharfe Muskete"
-T[13850]="Rumbleshots Munition"
-T[13851]="Scharfe Wolfrippchen"
-T[13853]="Scheibe Aaswurmfleisch"
-T[13856]="Runenstoffgürtel"
-T[13857]="Runenstofftunika"
-T[13858]="Runenstoffrobe"
-T[13860]="Runenstoffumhang"
-T[13863]="Runenstoffhandschuhe"
-T[13864]="Runenstoffstiefel"
-T[13865]="Runenstoffhose"
-T[13866]="Runenstoffstirnband"
-T[13867]="Runenstoffschultern"
-T[13868]="Winterzwirnrobe"
-T[13869]="Winterzwirntunika"
-T[13870]="Winterzwirnhandschuhe"
-T[13871]="Winterzwirnhose"
-T[13872]="Kleinholzbündel"
-T[13873]="Schlüssel zum Vorführraum"
-T[13888]="Dunkelklauenhummer"
-T[13889]="Roher Weißschuppenlachs"
-T[13890]="Roher Panzerfisch"
-T[13893]="Großer roher Machtfisch"
-T[13895]="Formeller Dangui"
-T[13896]="Dunkelgrüner Hochzeitshanbok"
-T[13897]="Weißer traditioneller Hanbok"
-T[13898]="Königlicher Dangui"
-T[13899]="Roter traditioneller Hanbok"
-T[13900]="Grüner Hochzeitshanbok"
-T[13920]="Gesunde Großdrachenschuppe"
-T[13926]="Goldene Perle"
-T[13927]="Gekochter glänzender Machtfisch"
-T[13928]="Gegrillter Kalmar"
-T[13929]="Scharfer geräucherter Barsch"
-T[13930]="Rotkiemenfilet"
-T[13931]="Nachtflossensuppe"
-T[13932]="Gedünsteter Sonnenschuppenlachs"
-T[13933]="Hummereintopf"
-T[13934]="Machtfischsteak"
-T[13935]="Gebackener Lachs"
-T[13939]="Rezept: Tüpfelgelbschwanz"
-T[13940]="Rezept: Gekochter glänzender Machtfisch"
-T[13941]="Rezept: Rotkiemenfilet"
-T[13942]="Rezept: Gegrillter Kalmar"
-T[13943]="Rezept: Scharfer geräucherter Barsch"
-T[13945]="Rezept: Nachtflossensuppe"
-T[13946]="Rezept: Gedünsteter Sonnenschuppenlachs"
-T[13947]="Rezept: Hummereintopf"
-T[13948]="Rezept: Machtfischsteak"
-T[13949]="Rezept: Gebackener Lachs"
-T[14042]="Aschenstoffweste"
-T[14043]="Aschenstoffhandschuhe"
-T[14044]="Aschenstoffumhang"
-T[14045]="Aschenstoffhose"
-T[14046]="Runenstofftasche"
-T[14047]="Runenstoff"
-T[14048]="Runenstoffballen"
-T[14100]="Hellstoffrobe"
-T[14101]="Hellstoffhandschuhe"
-T[14103]="Hellstoffumhang"
-T[14104]="Hellstoffhose"
-T[14106]="Teufelsstoffrobe"
-T[14107]="Teufelsstoffhose"
-T[14108]="Teufelsstoffstiefel"
-T[14111]="Teufelsstoffkapuze"
-T[14112]="Teufelsstoffschultern"
-T[14128]="Hexerzwirnrobe"
-T[14130]="Hexerzwirnturban"
-T[14132]="Hexerzwirngamaschen"
-T[14134]="Umhang des Feuers"
-T[14136]="Robe der Winternacht"
-T[14137]="Mondstoffgamaschen"
-T[14138]="Mondstoffweste"
-T[14139]="Mondstoffschultern"
-T[14140]="Mondstoffreif"
-T[14141]="Geisterzwirnweste"
-T[14142]="Geisterzwirnhandschuhe"
-T[14143]="Geisterzwirngürtel"
-T[14144]="Geisterzwirnhose"
-T[14146]="Handschuhe der Zauberbeherrschung"
-T[14152]="Robe des Erzmagiers"
-T[14153]="Robe der Leere"
-T[14154]="Trachten des wahren Glaubens"
-T[14155]="Mondstofftasche"
-T[14156]="Bodenlose Tasche"
-T[14157]="Heiden-Mantel"
-T[14227]="Eisenweberseide"
-T[14256]="Teufelsstoff"
-T[14341]="Runenfaden"
-T[14342]="Mondstoff"
-T[14343]="Kleiner glänzender Splitter"
-T[14344]="Großer glänzender Splitter"
-T[14395]="Schattenzauber"
-T[14396]="Zauberformeln aus dem Nether"
-T[14468]="Muster: Runenstofftasche"
-T[14469]="Muster: Runenstoffrobe"
-T[14471]="Muster: Aschenstoffweste"
-T[14472]="Muster: Runenstoffumhang"
-T[14476]="Muster: Aschenstoffhandschuhe"
-T[14477]="Muster: Geisterzwirnhandschuhe"
-T[14481]="Muster: Runenstoffhandschuhe"
-T[14483]="Muster: Teufelsstoffhose"
-T[14485]="Muster: Hexerzwirngamaschen"
-T[14486]="Muster: Umhang des Feuers"
-T[14488]="Muster: Runenstoffstiefel"
-T[14493]="Muster: Robe der Winternacht"
-T[14495]="Muster: Geisterzwirnhose"
-T[14500]="Muster: Hexerzwirnrobe"
-T[14505]="Muster: Hexerzwirnturban"
-T[14513]="Muster: Robe des Erzmagiers"
-T[14526]="Muster: Mondstoff"
-T[14529]="Runenstoffverband"
-T[14530]="Schwerer Runenstoffverband"
-T[14540]="Herz von Taragaman dem Hungerleider"
-T[14544]="Insignien des Lieutenants"
-T[14617]="Sägeknochens Hemd"
-T[14619]="Skelettfragmente"
-T[14625]="Symbol der verlorenen Ehre"
-T[14627]="Muster: Hellgelbes Hemd"
-T[14630]="Muster: Verzauberergugel"
-T[14634]="Rezept: Frostöl"
-T[14635]="Muster: Edelsteinbesetzter Ledergürtel"
-T[14639]="Bauplan: Schwacher Rekombobulator"
-T[14679]="Von Liebe und Familie"
-T[15043]="Pestland-Termiten"
-T[15045]="Grüne Drachenschuppenbrustplatte"
-T[15046]="Grüne Drachenschuppengamaschen"
-T[15047]="Rote Drachenschuppenbrustplatte"
-T[15048]="Blaue Drachenschuppenbrustplatte"
-T[15049]="Blaue Drachenschuppenschultern"
-T[15050]="Schwarze Drachenschuppenbrustplatte"
-T[15051]="Schwarze Drachenschuppenschultern"
-T[15052]="Schwarze Drachenschuppengamaschen"
-T[15053]="Vulkanische Brustplatte"
-T[15054]="Vulkanische Gamaschen"
-T[15055]="Vulkanische Schultern"
-T[15056]="Sturmschleierrüstung"
-T[15057]="Sturmschleierhose"
-T[15058]="Sturmschleierschultern"
-T[15059]="Lebendige Brustplatte"
-T[15060]="Lebendige Gamaschen"
-T[15061]="Lebendige Schultern"
-T[15062]="Teufelssauriergamaschen"
-T[15063]="Teufelssaurierstulpen"
-T[15064]="Kriegsbärenharnisch"
-T[15065]="Kriegsbärenwollwäsche"
-T[15066]="Eisenfederbrustplatte"
-T[15067]="Eisenfederschultern"
-T[15068]="Frostsäblertunika"
-T[15069]="Frostsäblergamaschen"
-T[15070]="Frostsäblerhandschuhe"
-T[15071]="Frostsäblerstiefel"
-T[15072]="Schimärengamaschen"
-T[15073]="Schimärenstiefel"
-T[15074]="Schimärenhandschuhe"
-T[15075]="Schimärenweste"
-T[15076]="Schwere Skorpidweste"
-T[15077]="Schwere Skorpidarmschienen"
-T[15078]="Schwere Skorpidstulpen"
-T[15079]="Schwere Skorpidgamaschen"
-T[15080]="Schwerer Skorpidhelm"
-T[15081]="Schwere Skorpidschultern"
-T[15082]="Schwerer Skorpidgürtel"
-T[15083]="Tückische Lederstulpen"
-T[15084]="Tückische Lederarmschienen"
-T[15085]="Tückische Lederrüstung"
-T[15086]="Tückisches Lederstirnband"
-T[15087]="Tückische Lederhose"
-T[15088]="Tückischer Ledergürtel"
-T[15090]="Runenverzierte Lederrüstung"
-T[15091]="Runenverzierte Lederstulpen"
-T[15092]="Runenverzierte Lederarmschienen"
-T[15093]="Runenverzierter Ledergürtel"
-T[15094]="Runenverziertes Lederstirnband"
-T[15095]="Runenverzierte Lederhose"
-T[15096]="Runenverzierte Lederschultern"
-T[15138]="Onyxiaschuppenumhang"
-T[15141]="Onyxiaschuppenbrustplatte"
-T[15196]="Wams des Gefreiten"
-T[15197]="Wams des Spähers"
-T[15198]="Ritterfarben"
-T[15199]="Herold des Steingardisten"
-T[15200]="Abzeichen des Schlachtrufers"
-T[15277]="Grauer Kodo"
-T[15290]="Brauner Kodo"
-T[15313]="Wild-Schulterpolster"
-T[15326]="Gleißende Wurfaxt"
-T[15327]="Tückischer Wurfdolch"
-T[15407]="Geschmeidiger unverwüstlicher Balg"
-T[15408]="Schwere Skorpidschuppe"
-T[15409]="Raffiniertes Tiefsteinsalz"
-T[15410]="Schuppe von Onyxia"
-T[15412]="Grüne Drachenschuppe"
-T[15414]="Rote Drachenschuppe"
-T[15415]="Blaue Drachenschuppe"
-T[15416]="Schwarze Drachenschuppe"
-T[15417]="Teufelssaurierleder"
-T[15419]="Kriegsbärenleder"
-T[15420]="Eisenfeder"
-T[15422]="Frostsäblerleder"
-T[15423]="Schimärenleder"
-T[15447]="Lebendige Fäulnis"
-T[15564]="Unverwüstliches Rüstungsset"
-T[15696]="Verdorbener Foliant"
-T[15724]="Muster: Schwere Skorpidarmschienen"
-T[15725]="Muster: Tückische Lederstulpen"
-T[15726]="Muster: Grüne Drachenschuppenbrustplatte"
-T[15727]="Muster: Schwere Skorpidweste"
-T[15728]="Muster: Tückische Lederarmschienen"
-T[15729]="Muster: Schimärenhandschuhe"
-T[15730]="Muster: Rote Drachenschuppenbrustplatte"
-T[15732]="Muster: Vulkanische Gamaschen"
-T[15733]="Muster: Grüne Drachenschuppengamaschen"
-T[15734]="Muster: Lebendige Schultern"
-T[15735]="Muster: Eisenfederschultern"
-T[15738]="Muster: Schwere Skorpidstulpen"
-T[15739]="Muster: Runenverzierte Lederarmschienen"
-T[15740]="Muster: Frostsäblerstiefel"
-T[15741]="Muster: Sturmschleierhose"
-T[15747]="Muster: Frostsäblergamaschen"
-T[15748]="Muster: Schwere Skorpidgamaschen"
-T[15749]="Muster: Vulkanische Brustplatte"
-T[15750]="Szepter des Lichts"
-T[15751]="Muster: Blaue Drachenschuppenbrustplatte"
-T[15752]="Muster: Lebendige Gamaschen"
-T[15753]="Muster: Sturmschleierrüstung"
-T[15756]="Muster: Runenverziertes Lederstirnband"
-T[15758]="Muster: Teufelssaurierstulpen"
-T[15759]="Muster: Schwarze Drachenschuppenbrustplatte"
-T[15760]="Muster: Eisenfederbrustplatte"
-T[15761]="Muster: Frostsäblerhandschuhe"
-T[15762]="Muster: Schwerer Skorpidhelm"
-T[15763]="Muster: Blaue Drachenschuppenschultern"
-T[15764]="Muster: Sturmschleierschultern"
-T[15767]="Hameyas Schlüssel"
-T[15768]="Muster: Tückischer Ledergürtel"
-T[15770]="Muster: Schwarze Drachenschuppenschultern"
-T[15773]="Muster: Tückische Lederrüstung"
-T[15775]="Muster: Vulkanische Schultern"
-T[15776]="Muster: Runenverzierte Lederrüstung"
-T[15779]="Muster: Frostsäblertunika"
-T[15781]="Muster: Schwarze Drachenschuppengamaschen"
-T[15785]="Zaeldarrs Kopf"
-T[15802]="Mondstoffstiefel"
-T[15807]="Leichte Armbrust"
-T[15808]="Feine leichte Armbrust"
-T[15809]="Schwere Armbrust"
-T[15810]="Kurzer Speer"
-T[15811]="Schwerer Speer"
-T[15846]="Salzstreuer"
-T[15847]="Quel'Thalas-Registratur"
-T[15850]="Fellflicken von Dämmerschwinge"
-T[15851]="Lunarfungus"
-T[15852]="Kodohorn"
-T[15868]="Befehl des obersten Kreuzzüglers"
-T[15869]="Silberdietrich"
-T[15870]="Golddietrich"
-T[15871]="Echtsilberdietrich"
-T[15872]="Arkanitdietrich"
-T[15874]="Weichschalige Muschel"
-T[15877]="Schrein-Schmuckstück"
-T[15878]="Rackmores silberner Schlüssel"
-T[15879]="Klaue von Oberanführer Ror"
-T[15881]="Rackmores goldener Schlüssel"
-T[15882]="Halber Anhänger der Wasser-Belastbarkeit"
-T[15883]="Halber Anhänger der Wasser-Beweglichkeit"
-T[15884]="Augustus' Quittungsbuch"
-T[15902]="Ein Krabbelsack"
-T[15903]="Rechtshändige Klaue"
-T[15904]="Rechtshändige Klingen"
-T[15905]="Rechtshändiger Messingschlagring"
-T[15906]="Linkshändiger Messingschlagring"
-T[15907]="Linkshändige Klaue"
-T[15909]="Linkshändige Klingen"
-T[15924]="Weichschaliges Muschelfleisch"
-T[15992]="Dichtes Sprengpulver"
-T[15993]="Thoriumgranate"
-T[15994]="Thoriumapparat"
-T[15995]="Thoriumgewehr"
-T[15996]="Lebensechte mechanische Kröte"
-T[15997]="Thoriumpatronen"
-T[15999]="Zaubermachtschutzbrille Xtrem Plus"
-T[16000]="Thoriumröhre"
-T[16001]="SI:7-Insignie (Fredo)"
-T[16002]="SI:7-Insignie (Turyen)"
-T[16003]="SI:7-Insignie (Rutger)"
-T[16004]="Dunkeleisengewehr"
-T[16005]="Dunkeleisenbombe"
-T[16006]="Empfindlicher Arkanitwandler"
-T[16007]="Fehlerloses Arkanitgewehr"
-T[16008]="Schutzbrille des Meisteringenieurs"
-T[16009]="Modularer Stimmenverstärker"
-T[16022]="Arkanitdrachling"
-T[16023]="Meisterliche Zielattrappe"
-T[16040]="Arkane Bombe"
-T[16041]="Bauplan: Thoriumgranate"
-T[16042]="Bauplan: Thoriumapparat"
-T[16046]="Bauplan: Meisterliche Zielattrappe"
-T[16047]="Bauplan: Thoriumröhre"
-T[16050]="Bauplan: Empfindlicher Arkanitwandler"
-T[16051]="Bauplan: Thoriumpatronen"
-T[16052]="Bauplan: Modularer Stimmenverstärker"
-T[16059]="Gewöhnliches braunes Hemd"
-T[16060]="Gewöhnliches weißes Hemd"
-T[16072]="Expertenkochbuch"
-T[16083]="Expertenangeln - Der Barsch und du"
-T[16084]="Erste Hilfe für Experten - Verbinden, aber richtig"
-T[16110]="Rezept: Monsteromelett"
-T[16111]="Rezept: Gewürzter Chilikrebs"
-T[16112]="Handbuch: Schwerer Seidenverband"
-T[16113]="Handbuch: Magiestoffverband"
-T[16166]="Bohnensuppe"
-T[16167]="Versifarben-Leckerei"
-T[16168]="Himmlischer Pfirsich"
-T[16169]="Wilder Reiskuchen"
-T[16170]="Gedünsteter Mandu"
-T[16171]="Shinsollo"
-T[16190]="Überreste der Blutfurienzerfetzerin"
-T[16192]="Besseleths Fangzahn"
-T[16202]="Geringe ewige Essenz"
-T[16203]="Große ewige Essenz"
-T[16204]="Illusionsstaub"
-T[16205]="Gaeasamenkorn"
-T[16206]="Arkanitrute"
-T[16207]="Runenverzierte Arkanitrute"
-T[16217]="Formel: Schild - Große Ausdauer"
-T[16220]="Formel: Stiefel - Willenskraft"
-T[16221]="Formel: Brust - Erhebliche Ausdauer"
-T[16224]="Formel: Umhang - Überragende Verteidigung"
-T[16243]="Formel: Runenverzierte Arkanitrute"
-T[16244]="Formel: Handschuhe - Große Stärke"
-T[16247]="Formel: Zweihandwaffe - Überragender Einschlag"
-T[16249]="Formel: Zweihandwaffe - Erhebliche Intelligenz"
-T[16250]="Formel: Waffe - Überragendes Schlagen"
-T[16255]="Formel: Zweihandwaffe - Erhebliche Willenskraft"
-T[16302]="Zauberfoliant des Feuerblitzes (Rang 2)"
-T[16303]="Ursangus' Tatze"
-T[16304]="Schattumbras Kopf"
-T[16305]="Klaue von Scharfkralle"
-T[16312]="Pyrophore"
-T[16313]="Felix' Truhe"
-T[16314]="Felix' Bolzeneimer"
-T[16316]="Zauberfoliant des Feuerblitzes (Rang 3)"
-T[16317]="Zauberfoliant des Feuerblitzes (Rang 4)"
-T[16318]="Zauberfoliant des Feuerblitzes (Rang 5)"
-T[16319]="Zauberfoliant des Feuerblitzes (Rang 6)"
-T[16320]="Zauberfoliant des Feuerblitzes (Rang 7)"
-T[16321]="Zauberfoliant des Blutpakts (Rang 1)"
-T[16322]="Zauberfoliant des Blutpakts (Rang 2)"
-T[16323]="Zauberfoliant des Blutpakts (Rang 3)"
-T[16324]="Zauberfoliant des Blutpakts (Rang 4)"
-T[16325]="Zauberfoliant des Blutpakts (Rang 5)"
-T[16326]="Zauberfoliant des Feuerschilds (Rang 1)"
-T[16327]="Zauberfoliant des Feuerschilds (Rang 2)"
-T[16328]="Zauberfoliant des Feuerschilds (Rang 3)"
-T[16329]="Zauberfoliant des Feuerschilds (Rang 4)"
-T[16330]="Zauberfoliant des Feuerschilds (Rang 5)"
-T[16331]="Zauberfoliant der Phasenverschiebung"
-T[16332]="Thazz'rils Hacke"
-T[16333]="Samuels sterbliche Überreste"
-T[16335]="Abzeichen des Schlachtrufers"
-T[16341]="Umhang des Waffenträgers"
-T[16342]="Cape des Landsknechts"
-T[16345]="Schwert des Obersten Kriegsfürsten"
-T[16346]="Zauberfoliant der Qual (Rang 2)"
-T[16347]="Zauberfoliant der Qual (Rang 3)"
-T[16348]="Zauberfoliant der Qual (Rang 4)"
-T[16349]="Zauberfoliant der Qual (Rang 5)"
-T[16350]="Zauberfoliant der Qual (Rang 6)"
-T[16351]="Zauberfoliant der Opferung (Rang 1)"
-T[16352]="Zauberfoliant der Opferung (Rang 2)"
-T[16353]="Zauberfoliant der Opferung (Rang 3)"
-T[16354]="Zauberfoliant der Opferung (Rang 4)"
-T[16355]="Zauberfoliant der Opferung (Rang 5)"
-T[16356]="Zauberfoliant der Opferung (Rang 6)"
-T[16357]="Zauberfoliant des Schattenverzehrens (Rang 1)"
-T[16358]="Zauberfoliant des Schattenverzehrens (Rang 2)"
-T[16359]="Zauberfoliant des Schattenverzehrens (Rang 3)"
-T[16360]="Zauberfoliant des Schattenverzehrens (Rang 4)"
-T[16361]="Zauberfoliant des Schattenverzehrens (Rang 5)"
-T[16362]="Zauberfoliant des Schattenverzehrens (Rang 6)"
-T[16363]="Zauberfoliant des Leidens (Rang 1)"
-T[16364]="Zauberfoliant des Leidens (Rang 2)"
-T[16365]="Zauberfoliant des Leidens (Rang 3)"
-T[16366]="Zauberfoliant des Leidens (Rang 4)"
-T[16368]="Zauberfoliant der Schmerzenspeitsche (Rang 2)"
-T[16371]="Zauberfoliant der Schmerzenspeitsche (Rang 3)"
-T[16372]="Zauberfoliant der Schmerzenspeitsche (Rang 4)"
-T[16373]="Zauberfoliant der Schmerzenspeitsche (Rang 5)"
-T[16374]="Zauberfoliant der Schmerzenspeitsche (Rang 6)"
-T[16375]="Zauberfoliant des besänftigenden Kusses (Rang 1)"
-T[16376]="Zauberfoliant des besänftigenden Kusses (Rang 2)"
-T[16377]="Zauberfoliant des besänftigenden Kusses (Rang 3)"
-T[16378]="Zauberfoliant des besänftigenden Kusses (Rang 4)"
-T[16379]="Zauberfoliant der Verführung"
-T[16380]="Zauberfoliant der geringen Unsichtbarkeit"
-T[16381]="Zauberfoliant des Magieverschlingens (Rang 2)"
-T[16382]="Zauberfoliant des Magieverschlingens (Rang 3)"
-T[16383]="Zauberfoliant des Magieverschlingens (Rang 4)"
-T[16384]="Zauberfoliant des besudelten Blutes (Rang 1)"
-T[16385]="Zauberfoliant des besudelten Blutes (Rang 2)"
-T[16386]="Zauberfoliant des besudelten Blutes (Rang 3)"
-T[16387]="Zauberfoliant des besudelten Blutes (Rang 4)"
-T[16388]="Zauberfoliant der Zaubersperre (Rang 1)"
-T[16389]="Zauberfoliant der Zaubersperre (Rang 2)"
-T[16390]="Zauberfoliant der Paranoia"
-T[16408]="Beschmutzte Wasserkugel"
-T[16437]="Seidene Fußlappen des Marschalls"
-T[16440]="Seidene Handschuhe des Marschalls"
-T[16441]="Kronenreif des Feldmarschalls"
-T[16442]="Seidene Gamaschen des Marschalls"
-T[16443]="Seidene Tracht des Feldmarschalls"
-T[16444]="Seidene Schiftung des Feldmarschalls"
-T[16446]="Lederne Fußschützer des Marschalls"
-T[16448]="Drachenlederstulpen des Marschalls"
-T[16449]="Drachenlederschiftung des Feldmarschalls"
-T[16450]="Drachenlederbeinschützer des Marschalls"
-T[16451]="Drachenlederhelm des Feldmarschalls"
-T[16452]="Drachenlederbrustplatte des Feldmarschalls"
-T[16453]="Lederner Brustharnisch des Feldmarschalls"
-T[16454]="Lederner Handschutz des Marschalls"
-T[16455]="Lederne Maske des Feldmarschalls"
-T[16456]="Lederne Gamaschen des Marschalls"
-T[16457]="Lederne Schulterklappen des Feldmarschalls"
-T[16459]="Drachenlederstiefel des Marschalls"
-T[16462]="Kettenstiefel des Marschalls"
-T[16463]="Kettenhandschutz des Marschalls"
-T[16465]="Kettenhelm des Feldmarschalls"
-T[16466]="Kettenbrustplatte des Feldmarschalls"
-T[16467]="Kettenbeinschützer des Marschalls"
-T[16468]="Kettenschiftung des Feldmarschalls"
-T[16471]="Lamellenhandschuhe des Marschalls"
-T[16472]="Lamellenstiefel des Marschalls"
-T[16473]="Lamellenbrustharnisch des Feldmarschalls"
-T[16474]="Lamellengesichtsschutz des Feldmarschalls"
-T[16475]="Lamellenbeinplatten des Marschalls"
-T[16476]="Lamellenschulterstücke des Feldmarschalls"
-T[16477]="Plattenrüstung des Feldmarschalls"
-T[16478]="Plattenhelm des Feldmarschalls"
-T[16479]="Plattenbeinschützer des Marschalls"
-T[16480]="Plattenschulterschutz des Feldmarschalls"
-T[16483]="Plattenstiefel des Marschalls"
-T[16484]="Plattenstulpen des Marschalls"
-T[16486]="Seidenmanschetten des Rottenmeisters"
-T[16497]="Lederarmschützer des Rottenmeisters"
-T[16532]="Panzerhandgelenksschützer des Rottenmeisters"
-T[16533]="Seidene Gugel des Kriegsfürsten"
-T[16534]="Seidene Beinkleider des Kriegsherrn"
-T[16535]="Seidene Gewandung des Kriegsfürsten"
-T[16536]="Seidene Amicia des Kriegsfürsten"
-T[16539]="Seidene Stiefel des Kriegsherrn"
-T[16540]="Seidene Handschützer des Kriegsherren"
-T[16541]="Plattenrüstung des Kriegsfürsten"
-T[16542]="Plattenkopfstück des Kriegsfürsten"
-T[16543]="Plattengamaschen des Kriegsherrn"
-T[16544]="Plattenschultern des Kriegsfürsten"
-T[16545]="Plattenstiefel des Kriegsherrn"
-T[16548]="Plattenstulpen des Kriegsherrn"
-T[16549]="Drachenlederhalsberge des Kriegsfürsten"
-T[16550]="Drachenlederhelm des Kriegsfürsten"
-T[16551]="Drachenlederschulterklappen des Kriegsfürsten"
-T[16552]="Drachenledergamaschen des Kriegsherrn"
-T[16554]="Drachenlederstiefel des Kriegsherrn"
-T[16555]="Drachenlederhandschuhe des Kriegsherrn"
-T[16558]="Ledertreter des Kriegsherrn"
-T[16560]="Lederfäustlinge des Kriegsherrn"
-T[16561]="Lederhelm des Kriegsfürsten"
-T[16562]="Lederschiftung des Kriegsfürsten"
-T[16563]="Lederbrustplatte des Kriegsfürsten"
-T[16564]="Lederbeinschützer des Kriegsherrn"
-T[16565]="Kettenbrustharnisch des Kriegsfürsten"
-T[16566]="Kettenhelm des Kriegsfürsten"
-T[16567]="Kettenbeinschützer des Kriegsherrn"
-T[16568]="Kettenschultern des Kriegsfürsten"
-T[16569]="Kettensabatons des Kriegsherrn"
-T[16571]="Kettenhandschuhe des Kriegsherren"
-T[16573]="Panzerstiefel des Kriegsherrn"
-T[16574]="Panzerstulpen des Kriegsherrn"
-T[16577]="Panzerrüstung des Kriegsfürsten"
-T[16578]="Panzerhelm des Kriegsfürsten"
-T[16579]="Panzergamaschen des Kriegsherrn"
-T[16580]="Panzerschiftung des Kriegsfürsten"
-T[16581]="Resonitkristall"
-T[16583]="Dämonenstatuette"
-T[16602]="Troll-Glücksbringer"
-T[16645]="Schredderanleitung - Seite 1"
-T[16646]="Schredderanleitung - Seite 2"
-T[16647]="Schredderanleitung - Seite 3"
-T[16648]="Schredderanleitung - Seite 4"
-T[16649]="Schredderanleitung - Seite 5"
-T[16650]="Schredderanleitung - Seite 6"
-T[16651]="Schredderanleitung - Seite 7"
-T[16652]="Schredderanleitung - Seite 8"
-T[16653]="Schredderanleitung - Seite 9"
-T[16654]="Schredderanleitung - Seite 10"
-T[16655]="Schredderanleitung - Seite 11"
-T[16656]="Schredderanleitung - Seite 12"
-T[16663]="Blut des schwarzen Großdrachen-Helden"
-T[16665]="Foliant des einlullenden Schusses"
-T[16743]="Holzfällerseil"
-T[16744]="Warsongöl"
-T[16745]="Warsongaxtlieferung"
-T[16762]="Tiefenkern"
-T[16766]="Undermine-Muschelsuppe"
-T[16767]="Rezept: Undermine-Muschelsuppe"
-T[16768]="Medizinbeutel der Furbolgs"
-T[16769]="Medizintotem der Furbolgs"
-T[16784]="Saphir von Aku'Mai"
-T[16786]="Schwarzes Drachenbrutauge"
-T[16790]="Feuchte Notiz"
-T[16869]="Der Schädel des Wahrsagers"
-T[16870]="Der Schädel des Somnus"
-T[16871]="Der Schädel des Chronalis"
-T[16872]="Der Schädel des Axtroz"
-T[16885]="Schwere Plunderkiste"
-T[16976]="Murguts Totem"
-T[16979]="Flimmerkernhandschuhe"
-T[16980]="Flimmerkernmantel"
-T[16982]="Kernhundstiefel"
-T[16983]="Schmelzhelm"
-T[16984]="Schwarze Drachenschuppenstiefel"
-T[16988]="Feurige Kettenschultern"
-T[16989]="Feuriger Kettengurt"
-T[17008]="Kleine Rolle"
-T[17009]="Kopf von Botschafter Malcin"
-T[17010]="Feuerkern"
-T[17011]="Lavakern"
-T[17012]="Kernleder"
-T[17013]="Dunkeleisengamaschen"
-T[17014]="Dunkeleisenarmschienen"
-T[17015]="Dunkeleisenhäscher"
-T[17016]="Dunkeleisenzerstörer"
-T[17017]="Muster: Flimmerkernmantel"
-T[17018]="Muster: Flimmerkernhandschuhe"
-T[17020]="Arkanes Pulver"
-T[17021]="Wilde Beeren"
-T[17022]="Muster: Kernhundstiefel"
-T[17023]="Muster: Schmelzhelm"
-T[17025]="Muster: Schwarze Drachenschuppenstiefel"
-T[17026]="Wilder Dornwurz"
-T[17028]="Heilige Kerze"
-T[17029]="Hochheilige Kerze"
-T[17030]="Ankh"
-T[17031]="Rune der Teleportation"
-T[17032]="Rune der Portale"
-T[17033]="Symbol der Offenbarung"
-T[17034]="Ahornsamenkorn"
-T[17035]="Schlingendornsamenkorn"
-T[17036]="Eschenholzsamenkorn"
-T[17037]="Hainbuchensamenkorn"
-T[17038]="Eisenholzsamenkorn"
-T[17049]="Pläne: Feuriger Kettengurt"
-T[17051]="Pläne: Dunkeleisenarmschienen"
-T[17052]="Pläne: Dunkeleisengamaschen"
-T[17053]="Pläne: Feurige Kettenschultern"
-T[17056]="Leichte Feder"
-T[17057]="Glänzende Fischschuppen"
-T[17059]="Pläne: Dunkeleisenhäscher"
-T[17060]="Pläne: Dunkeleisenzerstörer"
-T[17062]="Rezept: Mithrilkopfforelle"
-T[17073]="Erderschütterer"
-T[17111]="Medaillon des lodernden Zorns"
-T[17119]="Untergrundratten-Kebab"
-T[17183]="Zerbeulter Rundschild"
-T[17184]="Kleiner Schild"
-T[17185]="Runder Rundschild"
-T[17186]="Kleine Tartsche"
-T[17187]="Bebänderter Rundschild"
-T[17188]="Beringter Rundschild"
-T[17189]="Metallrundschild"
-T[17190]="Verschnörkelter Rundschild"
-T[17192]="Verstärkte Tartsche"
-T[17193]="Sulfuronhammer"
-T[17194]="Festtagsgewürze"
-T[17195]="Unechter Mistelzweig"
-T[17196]="Festtagsgeister"
-T[17197]="Lebkuchen"
-T[17198]="Eierflip"
-T[17200]="Rezept: Lebkuchen"
-T[17201]="Rezept: Eierflip"
-T[17202]="Schneeball"
-T[17203]="Sulfuronblock"
-T[17222]="Spinnenwurst"
-T[17303]="Geschenkpapier mit blauem Band"
-T[17304]="Geschenkpapier mit grünem Band"
-T[17307]="Geschenkpapier mit lila Band"
-T[17322]="Auge des Glutsehers"
-T[17329]="Hand von Lucifron"
-T[17330]="Hand von Sulfuron"
-T[17331]="Hand von Gehennas"
-T[17332]="Hand von Shazzrah"
-T[17344]="Bonbonstange"
-T[17345]="Silithidenglibber"
-T[17348]="Erhebliches Heilgebräu"
-T[17349]="Überragendes Heilgebräu"
-T[17351]="Erhebliches Managebräu"
-T[17352]="Überragendes Managebräu"
-T[17402]="Altvater Winters Bier"
-T[17403]="Steamwheedle-Prickelschnaps"
-T[17404]="Bohnengebräu"
-T[17405]="Grüner Gartentee"
-T[17406]="Festtagskäserad"
-T[17407]="Graccus hausgemachte Fleischpastete"
-T[17408]="Brachländer Würstchen"
-T[17411]="Dampfsäge"
-T[17522]="Irondeep-Vorräte"
-T[17542]="Coldtooth-Vorräte"
-T[17578]="Koronale des Feldmarschalls"
-T[17579]="Schreckenszwirngamaschen des Marschalls"
-T[17580]="Schreckenszwirnschultern des Feldmarschalls"
-T[17581]="Schreckenszwirnrobe des Feldmarschalls"
-T[17583]="Schreckenszwirnstiefel des Marschalls"
-T[17584]="Schreckenszwirnhandschuhe des Marschalls"
-T[17586]="Schreckenszwirnstiefel des Kriegsherrn"
-T[17588]="Schreckenszwirnhandschuhe des Kriegsherrn"
-T[17590]="Schreckenszwirnmantel des Kriegsfürsten"
-T[17591]="Schreckenszwirnkapuze des Kriegsfürsten"
-T[17592]="Schreckenszwirnrobe des Kriegsfürsten"
-T[17593]="Schreckenszwirnhose des Kriegsherrn"
-T[17602]="Kopfputz des Feldmarschalls"
-T[17603]="Satinhose des Marschalls"
-T[17604]="Satinmantel des Feldmarschalls"
-T[17605]="Satintracht des Feldmarschalls"
-T[17607]="Satinsandalen des Marschalls"
-T[17608]="Satinhandschuhe des Marschalls"
-T[17618]="Satinstiefel des Kriegsherren"
-T[17620]="Satinhandschuhe des Kriegsherren"
-T[17622]="Satinmantel des Kriegsfürsten"
-T[17623]="Satinkutte des Kriegsfürsten"
-T[17624]="Satinroben des Kriegsfürsten"
-T[17625]="Satingamaschen des Kriegsherrn"
-T[17642]="Alteracwidderbalg"
-T[17643]="Frostwolfbalg"
-T[17662]="Gestohlene Leckereien"
-T[17702]="Celebriangriff"
-T[17703]="Celebriandiamant"
-T[17704]="Schneide des Winters"
-T[17708]="Elixier der Frostmacht"
-T[17716]="Schneemeister 9000"
-T[17721]="Handschuhe des Altvaters"
-T[17723]="Grünes Festtagshemd"
-T[17747]="Schlingwurzel"
-T[17756]="Schattensplitter"
-T[17757]="Amulett der Geister"
-T[17771]="Elementiumbarren"
-T[17849]="Banner der Stormpike"
-T[17850]="Banner der Frostwolf"
-T[17962]="Blauer Sack voller Edelsteine"
-T[17963]="Grüner Sack voller Edelsteine"
-T[17964]="Grauer Sack voller Edelsteine"
-T[17965]="Gelber Sack voller Edelsteine"
-T[17966]="Rucksack aus Onyxias Haut"
-T[17967]="Aufbereitete Schuppe von Onyxia"
-T[17969]="Roter Sack voller Edelsteine"
-T[18045]="Zartes Wolfsteak"
-T[18046]="Rezept: Zartes Wolfsteak"
-T[18160]="Rezept: Disteltee"
-T[18168]="Machtreaktive Scheibe"
-T[18169]="Flammenmantel der Dämmerung"
-T[18170]="Frostmantel der Dämmerung"
-T[18171]="Arkaner Mantel der Dämmerung"
-T[18172]="Naturmantel der Dämmerung"
-T[18173]="Schattenmantel der Dämmerung"
-T[18182]="Chromatischer Mantel der Dämmerung"
-T[18222]="Dornenranke"
-T[18223]="Gezackte Blüte"
-T[18224]="Wildschlagwurzel"
-T[18225]="Abgetragene Laufschuhe"
-T[18227]="Abgekauter Schnuller"
-T[18232]="Feldreparaturbot-74A"
-T[18233]="Verweintes Taschentuch"
-T[18234]="Dokument von Schießeisen-Importe"
-T[18236]="Gordoks Beißring"
-T[18237]="Doggenkiefer"
-T[18238]="Schattenhauthandschuhe"
-T[18239]="Muster: Schattenhauthandschuhe"
-T[18240]="Ogergerbemittel"
-T[18241]="Schwarzes Schlachtrosszaumzeug"
-T[18242]="Zügel des schwarzen Kriegstigers"
-T[18243]="Schwarzer Schlachtenschreiter"
-T[18244]="Schwarzer Kriegswidder"
-T[18245]="Horn des schwarzen Kriegswolfs"
-T[18246]="Pfeife des schwarzen Kriegsraptors"
-T[18247]="Schwarzer Kriegskodo"
-T[18248]="Rotes Skelettschlachtross"
-T[18249]="Mondsichelschlüssel"
-T[18250]="Gordokfesselschlüssel"
-T[18251]="Kernrüstungsset"
-T[18253]="Erheblicher Verjüngungstrank"
-T[18254]="Runn Tum Knolle Surprise"
-T[18255]="Runn Tum Knolle"
-T[18256]="Magieerfüllte Phiole"
-T[18258]="Ogeranzug der Gordok"
-T[18261]="Buch der Zauberformeln"
-T[18262]="Elementarwetzstein"
-T[18263]="Flimmerkernwickeltücher"
-T[18266]="Schlüssel für die Gordokhoftür"
-T[18267]="Rezept: Runn Tum Knolle Surprise"
-T[18268]="Schlüssel für die Gordokinnentür"
-T[18269]="Grüner Gordokgrog"
-T[18282]="Kernscharfschützengewehr"
-T[18283]="Biznicks 247x128 treffsicheres Zielfernrohr"
-T[18284]="Kreegs Hauwegstarkbier"
-T[18285]="Kristallisierter Manasplitter"
-T[18286]="Verdichtetes Manafragment"
-T[18287]="Lichteraus"
-T[18288]="Molasses Feuerwasser"
-T[18294]="Trunk der verbesserten Wasseratmung"
-T[18297]="Dornlingsamen"
-T[18299]="Hydrobrutessenz"
-T[18332]="Buchband der Schnelligkeit"
-T[18333]="Buchband des Fokus"
-T[18334]="Buchband des Schutzes"
-T[18335]="Makelloser schwarzer Diamant"
-T[18336]="Stulpen der Gordokmacht"
-T[18356]="Garona: Eine Studie über Heimlichkeit und Verrat"
-T[18357]="Kodex der Verteidigung"
-T[18358]="Das Arkanistenkochbuch"
-T[18359]="Vom Licht und wie man es schwingt"
-T[18360]="Schatten einspannen"
-T[18361]="Das größte Volk von Jägern"
-T[18362]="Heiliger Fleischklops: Was das Licht Dir nicht erzählt"
-T[18363]="Frostschock und Du"
-T[18364]="Der Smaragdgrüne Traum"
-T[18365]="Eine zerlesene Ausgabe von \"Nat Pagles Extremangeln\""
-T[18405]="Gürtel des Erzmagiers"
-T[18407]="Teufelsstoffhandschuhe"
-T[18408]="Infernohandschuhe"
-T[18409]="Mondstoffhandschuhe"
-T[18412]="Kernfragment"
-T[18413]="Schutzumhang der Verteidigung"
-T[18414]="Muster: Gürtel des Erzmagiers"
-T[18415]="Muster: Teufelsstoffhandschuhe"
-T[18416]="Muster: Infernohandschuhe"
-T[18417]="Muster: Mondstoffhandschuhe"
-T[18418]="Muster: Schutzumhang der Verteidigung"
-T[18422]="Onyxias Kopf"
-T[18423]="Onyxias Kopf"
-T[18426]="Lethtendris' Netz"
-T[18427]="Umhang des Waffenträgers"
-T[18428]="Insignien des Schlachtrufers"
-T[18429]="Plattenarmschienen des Rottenmeisters"
-T[18430]="Plattenarmschienen des Rottenmeisters"
-T[18432]="Panzerhandgelenksschutz des Rottenmeisters"
-T[18434]="Drachenlederarmschützer des Rottenmeisters"
-T[18435]="Lederarmschützer des Rottenmeisters"
-T[18436]="Drachenlederarmschützer des Rottenmeisters"
-T[18437]="Seidenmanschetten des Rottenmeisters"
-T[18440]="Cape des Landsknechts"
-T[18441]="Cape des Landsknechts"
-T[18442]="Abzeichen des Feldwebels"
-T[18443]="Abzeichen des Feldwebels"
-T[18444]="Abzeichen des Feldwebels"
-T[18445]="Plattenhandgelenksschützer des Fähnrichs"
-T[18447]="Plattenhandgelenksschutz des Fähnrichs"
-T[18448]="Kettenarmschützer des Fähnrichs"
-T[18449]="Kettenarmschützer des Fähnrichs"
-T[18452]="Lederarmsplinte des Fähnrichs"
-T[18453]="Lederarmsplinte des Fähnrichs"
-T[18454]="Drachenlederarmsplinte des Fähnrichs"
-T[18455]="Drachenlederarmsplinte des Fähnrichs"
-T[18456]="Seidenmanschetten des Fähnrichs"
-T[18457]="Seidenmanschetten des Fähnrichs"
-T[18461]="Umhang des Waffenträgers"
-T[18486]="Mondstoffrobe"
-T[18487]="Muster: Mondstoffrobe"
-T[18501]="Teufelsrankensplitter"
-T[18504]="Gurt der Einsicht"
-T[18506]="Mungostiefel"
-T[18508]="Armschienen der schnellen Flucht"
-T[18509]="Chromatischer Umhang"
-T[18510]="Balg der Wildnis"
-T[18511]="Veränderlicher Umhang"
-T[18512]="Larvensäure"
-T[18514]="Muster: Gurt der Einsicht"
-T[18515]="Muster: Mungostiefel"
-T[18516]="Muster: Armschienen der schnellen Flucht"
-T[18517]="Muster: Chromatischer Umhang"
-T[18518]="Muster: Balg der Wildnis"
-T[18519]="Muster: Veränderlicher Umhang"
-T[18543]="Ring der Entropie"
-T[18562]="Elementiumerz"
-T[18563]="Fesseln des Windsuchers"
-T[18564]="Fesseln des Windsuchers"
-T[18567]="Elementarfluxus"
-T[18587]="Goblin-Überbrückungskabel XL"
-T[18588]="EZ-Thro-Dynamit II"
-T[18590]="Blut tobender Bestien"
-T[18594]="Mächtige Zephyriumladung"
-T[18603]="Satyrblut"
-T[18604]="Träne der Hederine"
-T[18606]="Schlachtstandarte der Allianz"
-T[18607]="Schlachtstandarte der Horde"
-T[18622]="Reine Teufelsessenz (Jaedenar)"
-T[18623]="Reine Teufelsessenz (Dunkles Portal)"
-T[18624]="Reine Teufelsessenz (Azshara)"
-T[18625]="Kroshius' Höllenbestienkern"
-T[18629]="Schwarzer Leitstein"
-T[18631]="Echtsilberumwandler"
-T[18632]="Moonbrook Tumult-Toffee"
-T[18633]="Styleens Sauerlolly"
-T[18634]="Gyrofrosteisreflektor"
-T[18635]="Bellaras Nussriegel"
-T[18637]="Großer Rekombobulator"
-T[18638]="Hyperstrahlender Flammenreflektor"
-T[18639]="Ultrablendender Schattenreflektor"
-T[18640]="Lustiger Spaßstein"
-T[18641]="Dichtes Dynamit"
-T[18645]="Gnomsicher Alarm-O-Bot"
-T[18646]="Das Auge der Offenbarung"
-T[18647]="Bauplan: Rotes Feuerwerk"
-T[18648]="Bauplan: Grünes Feuerwerk"
-T[18649]="Bauplan: Blaues Feuerwerk"
-T[18650]="Bauplan: EZ-Thro-Dynamit II"
-T[18651]="Bauplan: Echtsilberumwandler"
-T[18652]="Bauplan: Gyrofrosteisreflektor"
-T[18653]="Bauplan: Goblin-Überbrückungskabel XL"
-T[18655]="Bauplan: Großer Rekombobulator"
-T[18656]="Bauplan: Mächtige Zephyriumladung"
-T[18658]="Bauplan: Ultrablendender Schattenreflektor"
-T[18660]="Weltvergrößerer"
-T[18662]="Schwerer Lederball"
-T[18663]="J'eevees Glas"
-T[18664]="Eine Abhandlung über die militärischen Ränge"
-T[18665]="Das Auge der Schatten"
-T[18670]="Xorothianische Glyphen"
-T[18675]="Militärische Ränge der Horde & Allianz"
-T[18687]="Xorothianischer Sternenstaub"
-T[18703]="Uraltes versteinertes Blatt"
-T[18704]="Sehne eines ausgewachsenen blauen Drachen"
-T[18705]="Sehne eines ausgewachsenen schwarzen Drachen"
-T[18719]="Das Herz des Verräters"
-T[18731]="Muster: Schwerer Lederball"
-T[18746]="Orakel der Anrufung"
-T[18760]="Nekromantisches Band"
-T[18766]="Zügel des schnellen Frostsäblers"
-T[18767]="Zügel des schnellen Schattensäblers"
-T[18772]="Schneller grüner Roboschreiter"
-T[18773]="Schneller weißer Roboschreiter"
-T[18774]="Schneller gelber Roboschreiter"
-T[18776]="Schnelles Palomino"
-T[18777]="Schneller Brauner"
-T[18778]="Schnelles weißes Ross"
-T[18779]="Untere Hälfte von 'Hochentwickelte Rüstungsschmiedekunst: Band 1'"
-T[18780]="Obere Hälfte von 'Hochentwickelte Rüstungsschmiedekunst: Band 1'"
-T[18782]="Obere Hälfte von 'Hochentwickelte Rüstungsschmiedekunst: Band 2'"
-T[18785]="Schneller weißer Widder"
-T[18786]="Schneller brauner Widder"
-T[18787]="Schneller grauer Widder"
-T[18788]="Schneller blauer Raptor"
-T[18789]="Schneller olivfarbener Raptor"
-T[18790]="Schneller orangener Raptor"
-T[18791]="Purpurnes Skelettschlachtross"
-T[18792]="Gesegnetes Arkanitpferdegeschirr"
-T[18793]="Großer weißer Kodo"
-T[18794]="Großer brauner Kodo"
-T[18795]="Großer grauer Kodo"
-T[18796]="Horn des schnellen braunen Wolfs"
-T[18797]="Horn des schnellen Waldwolfs"
-T[18798]="Horn des schnellen Grauwolfs"
-T[18802]="Schattenhafter Trank"
-T[18820]="Talisman der ephemeren Macht"
-T[18821]="Ring des rasanten Schlags"
-T[18825]="Aegis des Großmarschalls"
-T[18826]="Schildwall des Obersten Kriegsfürsten"
-T[18827]="Handaxt des Großmarschalls"
-T[18828]="Spaltbeil des Obersten Kriegsfürsten"
-T[18830]="Zerreißer des Großmarschalls"
-T[18831]="Streitaxt des Obersten Kriegsfürsten"
-T[18833]="Bullseye des Großmarschalls"
-T[18834]="Insigne der Horde"
-T[18835]="Doppelbogen des Obersten Kriegsfürsten"
-T[18836]="Repetierarmbrust des Großmarschalls"
-T[18837]="Armbrust des Obersten Kriegsfürsten"
-T[18838]="Langdolch des Großmarschalls"
-T[18839]="Gefechtsheiltrank"
-T[18840]="Schneide des Obersten Kriegsfürsten"
-T[18841]="Gefechtsmanatrank"
-T[18843]="Rechte Handklinge des Großmarschalls"
-T[18844]="Rechte Klaue des Obersten Kriegsfürsten"
-T[18845]="Insignien der Horde"
-T[18846]="Insignien der Horde"
-T[18847]="Linke Handklinge des Großmarschalls"
-T[18848]="Linke Klaue des Obersten Kriegsfürsten"
-T[18849]="Insignien der Horde"
-T[18850]="Insignien der Horde"
-T[18851]="Insignien der Horde"
-T[18852]="Insignien der Horde"
-T[18853]="Insignien der Horde"
-T[18854]="Insigne der Allianz"
-T[18855]="Handkanone des Großmarschalls"
-T[18856]="Insignien der Allianz"
-T[18857]="Insignien der Allianz"
-T[18858]="Insignien der Allianz"
-T[18859]="Insignien der Allianz"
-T[18860]="Der Straßenfeger des Obersten Kriegsfürsten"
-T[18862]="Insignien der Allianz"
-T[18863]="Insignien der Allianz"
-T[18864]="Insignien der Allianz"
-T[18865]="Prügler des Großmarschalls"
-T[18866]="Knüttel des Obersten Kriegsfürsten"
-T[18867]="Schlachthammer des Großmarschalls"
-T[18868]="Pulverisierer des Obersten Kriegsfürsten"
-T[18869]="Gleve des Großmarschalls"
-T[18871]="Schweinestecher des Obersten Kriegsfürsten"
-T[18873]="Stab des Großmarschalls"
-T[18874]="Kriegsstab des Obersten Kriegsfürsten"
-T[18876]="Claymore des Großmarschalls"
-T[18877]="Großschwert des Obersten Kriegsfürsten"
-T[18879]="Schwerer Dunkeleisenring"
-T[18902]="Zügel des schnellen Sturmsäblers"
-T[18922]="Geheimpläne: Feuriger Fluxus"
-T[18943]="Dunkeleisenkissen"
-T[18944]="Incendosaurierschuppe"
-T[18946]="Kopf des Aufsehers Maltorius"
-T[18947]="Wutschrammyetibalg"
-T[18948]="Barbarische Armschienen"
-T[18949]="Muster: Barbarische Armschienen"
-T[18958]="Wasserelementarkerne"
-T[18959]="Schmiedewindform"
-T[18960]="Ausguck-Handfernrohr"
-T[18961]="Zukk'ashknochenpanzer"
-T[18962]="Zornstachels Drüsen"
-T[18969]="Makelloser Yetibalg"
-T[18972]="Perfekter Yetibalg"
-T[18984]="Dimensionszerfetzer - Everlook"
-T[18986]="Extrem sicherer Transporter: Gadgetzan"
-T[18987]="Blackhands Befehl"
-T[19023]="Katooms bester Köder"
-T[19025]="Himmelsfürsten-Federbusch"
-T[19026]="Schlangenexplosionsfeuerwerk"
-T[19027]="Bauplan: Schlangenexplosionsfeuerwerk"
-T[19029]="Horn des Frostwolfheulers"
-T[19030]="Streitwidder der Stormpike"
-T[19031]="Wappenrock der Frostwolf"
-T[19032]="Wappenrock der Stormpike"
-T[19033]="Slagtrees verlorene Werkzeuge"
-T[19043]="Schwerer Gürtel der Holzschlundfeste"
-T[19044]="Macht der Holzschlundfeste"
-T[19045]="Schlachtstandarte der Stormpike"
-T[19046]="Schlachtstandarte der Frostwolf"
-T[19047]="Weisheit der Holzschlundfeste"
-T[19048]="Schwere Stiefel der Holzschlundfeste"
-T[19049]="Kampfhandschuhe der Holzschlundfeste"
-T[19050]="Mantel der Holzschlundfeste"
-T[19051]="Gurt der Dämmerung"
-T[19052]="Stiefel der Dämmerung"
-T[19056]="Argentumstiefel"
-T[19057]="Handschuhe der Dämmerung"
-T[19058]="Goldener Mantel der Dämmerung"
-T[19059]="Argentumschultern"
-T[19060]="Angereicherte Ration der Warsongschlucht"
-T[19061]="Eiserne Ration der Warsongschlucht"
-T[19062]="Feldration der Warsongschlucht"
-T[19064]="Fesselschlüssel"
-T[19066]="Runenstoffverband der Warsongschlucht"
-T[19067]="Magiestoffverband der Warsongschlucht"
-T[19068]="Seidenverband der Warsongschlucht"
-T[19069]="Malkors Schädel"
-T[19070]="Malkors Knochen"
-T[19071]="Gefäß mit besudelten Blut"
-T[19083]="Legionärsumhang der Frostwolf"
-T[19084]="Umhang des Stormpike-Soldaten"
-T[19085]="Mentorenumhang der Frostwolf"
-T[19086]="Umhang des Stormpike-Weisen"
-T[19087]="Plattengürtel der Frostwolf"
-T[19088]="Panzergürtel der Frostwolf"
-T[19089]="Ledergürtel der Frostwolf"
-T[19090]="Stoffgürtel der Frostwolf"
-T[19091]="Plattengurt der Stormpike"
-T[19092]="Panzergurt der Stormpike"
-T[19093]="Ledergurt der Stormpike"
-T[19094]="Stoffgurt der Stormpike"
-T[19095]="Legionärsanhänger der Frostwolf"
-T[19096]="Mentorenanhänger der Frostwolf"
-T[19097]="Anhänger des Stormpike-Soldaten"
-T[19098]="Anhänger des Stormpike-Weisen"
-T[19099]="Gletscherklinge"
-T[19100]="Aufgeladener Dolch"
-T[19101]="Blendstab"
-T[19102]="Knisterstab"
-T[19103]="Frostschneide"
-T[19104]="Sturmschlaghammer"
-T[19140]="Band der Ausbrennung"
-T[19147]="Ring der Zaubermacht"
-T[19148]="Dunkeleisenhelm"
-T[19149]="Lavagürtel"
-T[19156]="Flimmerkernrobe"
-T[19157]="Chromatische Stulpen"
-T[19162]="Kernhundgürtel"
-T[19163]="Geschmolzener Gürtel"
-T[19164]="Dunkeleisenstulpen"
-T[19165]="Flimmerkerngamaschen"
-T[19166]="Schwarze Amnestie"
-T[19167]="Schattenzorn"
-T[19168]="Finsterer Streiter"
-T[19169]="Nachtlauer"
-T[19170]="Ebenholzhand"
-T[19183]="Stundenglassand"
-T[19202]="Muster: Schwerer Gürtel der Holzschlundfeste"
-T[19203]="Pläne: Gurt der Dämmerung"
-T[19204]="Muster: Schwere Stiefel der Holzschlundfeste"
-T[19205]="Pläne: Handschuhe der Dämmerung"
-T[19206]="Pläne: Dunkeleisenhelm"
-T[19207]="Pläne: Dunkeleisenstulpen"
-T[19208]="Pläne: Schwarze Amnestie"
-T[19209]="Pläne: Schattenzorn"
-T[19210]="Pläne: Ebenholzhand"
-T[19211]="Pläne: Finsterer Streiter"
-T[19212]="Pläne: Nachtlauer"
-T[19215]="Muster: Weisheit der Holzschlundfeste"
-T[19216]="Muster: Argentumstiefel"
-T[19217]="Muster: Argentumschultern"
-T[19218]="Muster: Mantel der Holzschlundfeste"
-T[19219]="Muster: Flimmerkernrobe"
-T[19220]="Muster: Flimmerkerngamaschen"
-T[19221]="Dunkelmond-Spezialmischung"
-T[19222]="Billiges Bier"
-T[19223]="Dunkelmond-Zipferl"
-T[19224]="Würzige Hähnchenschlegel"
-T[19225]="Frittierter Schokoriegel"
-T[19227]="Bestien Ass"
-T[19258]="Kriegsfürst Ass"
-T[19268]="Elementar Ass"
-T[19299]="Prickelndes Marktgetränk"
-T[19300]="Winterspring-Flaschenwasser"
-T[19301]="Alterac Manakeks"
-T[19302]="Dunkelmond-Ring"
-T[19303]="Dunkelmond-Halskette"
-T[19304]="Gewürztes Rinderstockfleisch"
-T[19305]="Gepökelter Kodofuß"
-T[19306]="Knusperfrosch"
-T[19307]="Alterac Schwerer Runenstoffverband"
-T[19308]="Foliant der arkanen Beherrschung"
-T[19309]="Foliant der Schattengewalt"
-T[19310]="Foliant des Eislords"
-T[19311]="Foliant der feurigen Arkane"
-T[19312]="Kranz des Lebensspenders"
-T[19315]="Therazanes Berührung"
-T[19316]="Eisgewirkter Pfeil"
-T[19317]="Eisgewirkte Kugel"
-T[19318]="Abgefülltes Alteracquellwasser"
-T[19319]="Köcher aus Harpienhaut"
-T[19320]="Schultergürtel aus Gnollhaut"
-T[19321]="Das unbewegliche Objekt"
-T[19323]="Die unaufhaltbare Macht"
-T[19324]="Der Geistesbrecher"
-T[19325]="Don Julios Band"
-T[19326]="Muster: Macht der Holzschlundfeste"
-T[19327]="Muster: Kampfhandschuhe der Holzschlundfeste"
-T[19328]="Muster: Stiefel der Dämmerung"
-T[19329]="Muster: Goldener Mantel der Dämmerung"
-T[19330]="Muster: Lavagürtel"
-T[19331]="Muster: Chromatische Stulpen"
-T[19332]="Muster: Kernhundgürtel"
-T[19333]="Muster: Geschmolzener Gürtel"
-T[19336]="Edelstein der arkanen Kraft"
-T[19337]="Das schwarze Buch"
-T[19339]="Edelstein des Gedankensprungs"
-T[19340]="Rune der Metamorphose"
-T[19341]="Lebensspendender Edelstein"
-T[19342]="Gifttotem"
-T[19343]="Rollen des Blendenden Lichts"
-T[19344]="Kristall der Naturverbundenheit"
-T[19345]="Aegis der Bewahrung"
-T[19371]="Anhänger des gefallenen Drachen"
-T[19395]="Edelstein der Verjüngung"
-T[19397]="Ring des Blackrock"
-T[19403]="Band der erzwungenen Konzentration"
-T[19406]="Drachenzahntalisman"
-T[19431]="Styleens verhindernder Skarabäus"
-T[19432]="Kreis der angewandten Macht"
-T[19434]="Band der dunklen Herrschaft"
-T[19440]="Mächtiges Gegengift"
-T[19441]="Riesiger Giftbeutel"
-T[19442]="Formel: Mächtiges Gegengift"
-T[19444]="Formel: Waffe - Stärke"
-T[19445]="Formel: Waffe - Beweglichkeit"
-T[19446]="Formel: Armschiene - Manaregeneration"
-T[19447]="Formel: Armschiene - Heilung"
-T[19448]="Formel: Waffe - Mächtige Willenskraft"
-T[19449]="Formel: Waffe - Mächtige Intelligenz"
-T[19483]="Schrittweise zum Sieg"
-T[19484]="Frostwölfe abserviert"
-T[19505]="Wappenrock der Warsong"
-T[19506]="Wappenrock der Silverwing"
-T[19510]="Band des Legionärs"
-T[19511]="Band des Legionärs"
-T[19512]="Band des Legionärs"
-T[19513]="Band des Legionärs"
-T[19514]="Band des Beschützers"
-T[19515]="Band des Beschützers"
-T[19516]="Band des Beschützers"
-T[19517]="Band des Beschützers"
-T[19518]="Ring des Beraters"
-T[19519]="Ring des Beraters"
-T[19520]="Ring des Beraters"
-T[19521]="Ring des Beraters"
-T[19522]="Ring des Wissenshüters"
-T[19523]="Ring des Wissenshüters"
-T[19524]="Ring des Wissenshüters"
-T[19525]="Ring des Wissenshüters"
-T[19526]="Umhang des Feldheilers"
-T[19527]="Umhang des Feldheilers"
-T[19528]="Umhang des Feldheilers"
-T[19529]="Umhang des Feldheilers"
-T[19530]="Cape des Verwalters"
-T[19531]="Cape des Verwalters"
-T[19532]="Cape des Verwalters"
-T[19533]="Cape des Verwalters"
-T[19534]="Medaillon des Spähers"
-T[19535]="Medaillon des Spähers"
-T[19536]="Medaillon des Spähers"
-T[19537]="Medaillon des Spähers"
-T[19538]="Medaillon der Schildwache"
-T[19539]="Medallion der Schildwache"
-T[19540]="Medallion der Schildwache"
-T[19541]="Medallion der Schildwache"
-T[19542]="Klinge des Spähers"
-T[19543]="Klinge des Spähers"
-T[19544]="Klinge des Spähers"
-T[19545]="Klinge des Spähers"
-T[19546]="Klinge der Schildwache"
-T[19547]="Klinge der Schildwache"
-T[19548]="Klinge der Schildwache"
-T[19549]="Klinge der Schildwache"
-T[19550]="Schwert des Legionärs"
-T[19551]="Schwert des Legionärs"
-T[19552]="Schwert des Legionärs"
-T[19553]="Schwert des Legionärs"
-T[19554]="Schwert des Beschützers"
-T[19555]="Schwert des Beschützers"
-T[19556]="Schwert des Beschützers"
-T[19557]="Schwert des Beschützers"
-T[19558]="Bogen der Vorhut"
-T[19559]="Bogen der Vorhut"
-T[19560]="Bogen der Vorhut"
-T[19561]="Bogen der Vorhut"
-T[19562]="Bogen des Kundschafters"
-T[19563]="Bogen des Kundschafters"
-T[19564]="Bogen des Kundschafters"
-T[19565]="Bogen des Kundschafters"
-T[19566]="Knorriger Stab des Beraters"
-T[19567]="Knorriger Stab des Beraters"
-T[19568]="Knorriger Stab des Beraters"
-T[19569]="Knorriger Stab des Beraters"
-T[19570]="Stab des Wissenshüters"
-T[19571]="Stab des Wissenshüters"
-T[19572]="Stab des Wissenshüters"
-T[19573]="Stab des Wissenshüters"
-T[19578]="Berserkerarmschienen"
-T[19580]="Berserkerarmschienen"
-T[19581]="Berserkerarmschienen"
-T[19582]="Handgelenksschutz des Windsprechers"
-T[19583]="Handgelenksschutz des Windsprechers"
-T[19584]="Handgelenksschutz des Windsprechers"
-T[19587]="Armschienen des Waldpirschers"
-T[19589]="Armschienen des Waldpirschers"
-T[19590]="Armschienen des Waldpirschers"
-T[19595]="Handgelenksschoner des Dryaden"
-T[19596]="Handgelenksschoner des Dryaden"
-T[19597]="Handgelenksschoner des Dryaden"
-T[19682]="Blutrebenweste"
-T[19683]="Blutrebengamaschen"
-T[19684]="Blutrebenstiefel"
-T[19685]="Urzeitliches Fledermaushautwams"
-T[19686]="Urzeitliche Fledermaushauthandschuhe"
-T[19687]="Urzeitliche Fledermaushautarmschienen"
-T[19688]="Bluttigerbrustplatte"
-T[19689]="Bluttigerschultern"
-T[19690]="Blutseelenbrustplatte"
-T[19691]="Blutseelenschultern"
-T[19692]="Blutseelenstulpen"
-T[19693]="Dunkelseelenbrustplatte"
-T[19694]="Dunkelseelengamaschen"
-T[19695]="Dunkelseelenschultern"
-T[19716]="Urzeitliche Hakkaribindungen"
-T[19717]="Urzeitliche Hakkariarmsplinte"
-T[19718]="Urzeitliche Hakkaristütze"
-T[19719]="Urzeitlicher Hakkarigurt"
-T[19720]="Urzeitliche Hakkarischärpe"
-T[19721]="Urzeitlicher Hakkarischal"
-T[19722]="Urzeitlicher Hakkariwappenrock"
-T[19723]="Urzeitlicher Hakkarikosak"
-T[19724]="Urzeitliche Aegis der Hakkari"
-T[19726]="Blutrebe"
-T[19727]="Blutsense"
-T[19764]="Muster: Blutrebenweste"
-T[19765]="Muster: Blutrebengamaschen"
-T[19766]="Muster: Blutrebenstiefel"
-T[19767]="Urzeitliches Fledermausleder"
-T[19768]="Urzeitliches Tigerleder"
-T[19769]="Muster: Urzeitliches Fledermaushautwams"
-T[19770]="Muster: Urzeitliche Fledermaushauthandschuhe"
-T[19771]="Muster: Urzeitliche Fledermaushautarmschienen"
-T[19772]="Muster: Bluttigerbrustplatte"
-T[19773]="Muster: Bluttigerschultern"
-T[19774]="Soldarit"
-T[19776]="Muster: Blutseelenbrustplatte"
-T[19777]="Muster: Blutseelenschultern"
-T[19778]="Muster: Blutseelenstulpen"
-T[19779]="Muster: Dunkelseelenbrustplatte"
-T[19780]="Muster: Dunkelseelengamaschen"
-T[19781]="Muster: Dunkelseelenschultern"
-T[19802]="Herz von Hakkar"
-T[19807]="Gesprenkelter Leckerfisch"
-T[19813]="Durchstochene Voodoopuppe"
-T[19814]="Durchstochene Voodoopuppe"
-T[19815]="Durchstochene Voodoopuppe"
-T[19816]="Durchstochene Voodoopuppe"
-T[19817]="Durchstochene Voodoopuppe"
-T[19818]="Durchstochene Voodoopuppe"
-T[19819]="Durchstochene Voodoopuppe"
-T[19820]="Durchstochene Voodoopuppe"
-T[19821]="Durchstochene Voodoopuppe"
-T[19872]="Schneller Razzashiraptor"
-T[19881]="Kopf des Kanalisierers"
-T[19884]="Jin'dos Richturteil"
-T[19902]="Schneller zulianischer Tiger"
-T[19911]="Peitschenkrautherz"
-T[19931]="Mojowahnsinn der Gurubashi"
-T[19933]="Leuchtendes Skorpidblut"
-T[19934]="Große Skorpidklaue"
-T[19935]="Leerer Giftbeutel"
-T[19936]="Getrockneter Skorpidknochenpanzer"
-T[19937]="Kleine Skorpidklaue"
-T[19938]="Schweres Skorpidbein"
-T[19943]="Gewaltig viel Mojo"
-T[19974]="Matschstinkerköder"
-T[19975]="Zulianischer Matschstinker"
-T[19994]="Erntedankobst"
-T[19995]="Erntedankeber"
-T[19996]="Erntedankfisch"
-T[19997]="Erntedanknektar"
-T[19998]="Blutrebenlinse"
-T[19999]="Blutrebenschutzbrille"
-T[20000]="Bauplan: Blutrebenschutzbrille"
-T[20001]="Bauplan: Blutrebenlinse"
-T[20002]="Großer Trank des traumlosen Schlafs"
-T[20004]="Erhebliches Trollblutelixier"
-T[20007]="Magierblutelixier"
-T[20008]="Trank der lebhaften Aktion"
-T[20011]="Rezept: Magierblutelixier"
-T[20012]="Rezept: Großer Trank des traumlosen Schlafs"
-T[20013]="Rezept: Trank der lebhaften Aktion"
-T[20014]="Rezept: Erhebliches Trollblutelixier"
-T[20015]="Federn eines alten Raptors"
-T[20016]="Raptorschädeltrophäe"
-T[20017]="Perfektes Rennergeweih"
-T[20019]="Morphaz' Zahn"
-T[20022]="Azurblauer Schlüssel"
-T[20023]="Verschlüsseltes Fragment"
-T[20025]="Morphaz' Blut"
-T[20027]="Gesunde Rennerdrüse"
-T[20028]="Glitzernder Staub"
-T[20029]="Verzauberte Koralle"
-T[20039]="Dunkeleisenstiefel"
-T[20040]="Pläne: Dunkeleisenstiefel"
-T[20041]="Plattengurt des Highlanders"
-T[20042]="Lamellengurt des Highlanders"
-T[20043]="Kettengurt des Highlanders"
-T[20044]="Panzergurt des Highlanders"
-T[20045]="Ledergurt des Highlanders"
-T[20046]="Echsenledergurt des Highlanders"
-T[20047]="Stoffgurt des Highlanders"
-T[20048]="Plattenschienbeinschützer des Highlanders"
-T[20049]="Lamellenschienbeinschützer des Highlanders"
-T[20050]="Kettenschienbeinschützer des Highlanders"
-T[20051]="Panzerschienbeinschützer des Highlanders"
-T[20052]="Lederstiefel des Highlanders"
-T[20053]="Echsenlederstiefel des Highlanders"
-T[20054]="Stoffstiefel des Highlanders"
-T[20055]="Kettenschulterstücke des Highlanders"
-T[20056]="Panzerschulterstücke des Highlanders"
-T[20057]="Plattenschiftung des Highlanders"
-T[20058]="Lamellenschiftung des Highlanders"
-T[20059]="Lederschultern des Highlanders"
-T[20060]="Echsenlederschultern des Highlanders"
-T[20061]="Schulterklappen des Highlanders"
-T[20068]="Todeswachen-Umhang"
-T[20069]="Eisenborkenstab"
-T[20070]="Klaue der Weisheit"
-T[20071]="Talisman von Arathor"
-T[20072]="Talisman der Entweihten"
-T[20073]="Umhang der Ehrenwache"
-T[20074]="Schwerer Krokiliskeneintopf"
-T[20075]="Rezept: Schwerer Krokiliskeneintopf"
-T[20085]="Arkaner Splitter"
-T[20087]="Wellenhauerschuppen"
-T[20088]="Kettengurt des Highlanders"
-T[20089]="Kettengurt des Highlanders"
-T[20090]="Kettengurt des Highlanders"
-T[20091]="Kettenschienbeinschützer des Highlanders"
-T[20092]="Kettenschienbeinschützer des Highlanders"
-T[20093]="Kettenschienbeinschützer des Highlanders"
-T[20094]="Stoffstiefel des Highlanders"
-T[20095]="Stoffstiefel des Highlanders"
-T[20096]="Stoffstiefel des Highlanders"
-T[20097]="Stoffgurt des Highlanders"
-T[20098]="Stoffgurt des Highlanders"
-T[20099]="Stoffgurt des Highlanders"
-T[20100]="Echsenlederstiefel des Highlanders"
-T[20101]="Echsenlederstiefel des Highlanders"
-T[20102]="Echsenlederstiefel des Highlanders"
-T[20103]="Echsenledergurt des Highlanders"
-T[20104]="Echsenledergurt des Highlanders"
-T[20105]="Echsenledergurt des Highlanders"
-T[20106]="Lamellengurt des Highlanders"
-T[20107]="Lamellengurt des Highlanders"
-T[20108]="Lamellengurt des Highlanders"
-T[20109]="Lamellenschienbeinschützer des Highlanders"
-T[20110]="Lamellenschienbeinschützer des Highlanders"
-T[20111]="Lamellenschienbeinschützer des Highlanders"
-T[20112]="Lederstiefel des Highlanders"
-T[20113]="Lederstiefel des Highlanders"
-T[20114]="Lederstiefel des Highlanders"
-T[20115]="Ledergurt des Highlanders"
-T[20116]="Ledergurt des Highlanders"
-T[20117]="Ledergurt des Highlanders"
-T[20118]="Panzergurt des Highlanders"
-T[20119]="Panzergurt des Highlanders"
-T[20120]="Panzergurt des Highlanders"
-T[20121]="Panzerschienbeinschützer des Highlanders"
-T[20122]="Panzerschienbeinschützer des Highlanders"
-T[20123]="Panzerschienbeinschützer des Highlanders"
-T[20124]="Plattengurt des Highlanders"
-T[20125]="Plattengurt des Highlanders"
-T[20126]="Plattengurt des Highlanders"
-T[20127]="Plattenschienbeinschützer des Highlanders"
-T[20128]="Plattenschienbeinschützer des Highlanders"
-T[20129]="Plattenschienbeinschützer des Highlanders"
-T[20150]="Kettengurt der Entweihten"
-T[20151]="Kettengurt der Entweihten"
-T[20152]="Kettengurt der Entweihten"
-T[20153]="Kettengurt der Entweihten"
-T[20154]="Kettenschienbeinschützer der Entweihten"
-T[20155]="Kettenschienbeinschützer der Entweihten"
-T[20156]="Kettenschienbeinschützer der Entweihten"
-T[20157]="Kettenschienbeinschützer der Entweihten"
-T[20158]="Kettenschulterstücke der Entweihten"
-T[20159]="Stoffstiefel der Entweihten"
-T[20160]="Stoffstiefel der Entweihten"
-T[20161]="Stoffstiefel der Entweihten"
-T[20162]="Stoffstiefel der Entweihten"
-T[20163]="Stoffgurt der Entweihten"
-T[20164]="Stoffgurt der Entweihten"
-T[20165]="Stoffgurt der Entweihten"
-T[20166]="Stoffgurt der Entweihten"
-T[20167]="Drachenlederstiefel der Entweihten"
-T[20168]="Drachenlederstiefel der Entweihten"
-T[20169]="Drachenlederstiefel der Entweihten"
-T[20170]="Drachenlederstiefel der Entweihten"
-T[20171]="Drachenledergurt der Entweihten"
-T[20172]="Drachenledergurt der Entweihten"
-T[20173]="Drachenledergurt der Entweihten"
-T[20174]="Drachenledergurt der Entweihten"
-T[20175]="Drachenlederschultern der Entweihten"
-T[20176]="Schulterklappen der Entweihten"
-T[20186]="Lederstiefel der Entweihten"
-T[20187]="Lederstiefel der Entweihten"
-T[20188]="Lederstiefel der Entweihten"
-T[20189]="Lederstiefel der Entweihten"
-T[20190]="Ledergurt der Entweihten"
-T[20191]="Ledergurt der Entweihten"
-T[20192]="Ledergurt der Entweihten"
-T[20193]="Ledergurt der Entweihten"
-T[20194]="Lederschultern der Entweihten"
-T[20195]="Panzergurt der Entweihten"
-T[20196]="Panzergurt der Entweihten"
-T[20197]="Panzergurt der Entweihten"
-T[20198]="Panzergurt der Entweihten"
-T[20199]="Panzerschienbeinschützer der Entweihten"
-T[20200]="Panzerschienbeinschützer der Entweihten"
-T[20201]="Panzerschienbeinschützer der Entweihten"
-T[20202]="Panzerschienbeinschützer der Entweihten"
-T[20203]="Panzerschulterstücke der Entweihten"
-T[20204]="Plattengurt der Entweihten"
-T[20205]="Plattengurt der Entweihten"
-T[20206]="Plattengurt der Entweihten"
-T[20207]="Plattengurt der Entweihten"
-T[20208]="Plattenschienbeinschützer der Entweihten"
-T[20209]="Plattenschienbeinschützer der Entweihten"
-T[20210]="Plattenschienbeinschützer der Entweihten"
-T[20211]="Plattenschienbeinschützer der Entweihten"
-T[20212]="Plattenschiftung der Entweihten"
-T[20214]="Gedankenreißer"
-T[20220]="Eisenborkenstab"
-T[20222]="Angereicherte Ration der Entweihten"
-T[20223]="Feldration der Entweihten"
-T[20224]="Eiserne Ration der Entweihten"
-T[20225]="Angereicherte Ration des Highlanders"
-T[20226]="Feldration des Highlanders"
-T[20227]="Eiserne Ration des Highlanders"
-T[20232]="Magiestoffverband der Entweihten"
-T[20234]="Runenstoffverband der Entweihten"
-T[20235]="Seidenverband der Entweihten"
-T[20237]="Magiestoffverband des Highlanders"
-T[20243]="Runenstoffverband des Highlanders"
-T[20244]="Seidenverband des Highlanders"
-T[20253]="Muster: Kriegsbärenharnisch"
-T[20254]="Muster: Kriegsbärenwollwäsche"
-T[20295]="Blaue Drachenschuppengamaschen"
-T[20296]="Grüne Drachenschuppenstulpen"
-T[20310]="Geschundene Dämonenhaut"
-T[20373]="Steinpanzerskorpidstachel"
-T[20374]="Steinpanzerzangenstachel"
-T[20375]="Steinpanzerschinderstachel"
-T[20376]="Sandhuschergiftzahn"
-T[20377]="Felspirschergiftzahn"
-T[20378]="Schrifttafelfragment der Twilight"
-T[20379]="Noggles Ranzen"
-T[20380]="Traumschuppenbrustplatte"
-T[20381]="Traumschuppe"
-T[20382]="Muster: Traumschuppenbrustplatte"
-T[20383]="Kopf des Brutwächters Dreschbringer"
-T[20384]="Silithidenknochenpanzerfragment"
-T[20385]="Totenstachels Zange"
-T[20387]="Stinkbomben der Verlassenen"
-T[20394]="Lexikon der Twilight - Kapitel 1"
-T[20395]="Lexikon der Twilight - Kapitel 2"
-T[20396]="Lexikon der Twilight - Kapitel 3"
-T[20404]="Verschlüsselter Text der Twilight"
-T[20406]="Twilightkultistenmantel"
-T[20407]="Twilightkultistenrobe"
-T[20408]="Twilightkultistenkutte"
-T[20424]="Sandwurmfleisch"
-T[20425]="Knorriger Stab des Beraters"
-T[20426]="Ring des Beraters"
-T[20427]="Umhang des Feldheilers"
-T[20428]="Cape des Verwalters"
-T[20429]="Band des Legionärs"
-T[20430]="Schwert des Legionärs"
-T[20431]="Ring des Wissenshüters"
-T[20434]="Stab des Wissenshüters"
-T[20437]="Bogen der Vorhut"
-T[20438]="Bogen des Kundschafters"
-T[20439]="Band des Beschützers"
-T[20440]="Schwert des Beschützers"
-T[20441]="Klinge des Spähers"
-T[20442]="Medaillon des Spähers"
-T[20443]="Klinge der Schildwache"
-T[20444]="Medaillon der Schildwache"
-T[20451]="Herrschaftsring eines Twilightkultisten"
-T[20452]="Geräucherte Wüstenknödel"
-T[20457]="Silithidengehirn des Ashischwarms"
-T[20458]="Silithidengehirn des Zoraschwarms"
-T[20459]="Silithidengehirn des Regalschwarms"
-T[20461]="Brann Bronzebeards verlorener Brief"
-T[20466]="Vyrals Siegelring"
-T[20476]="Sandpirscherarmschienen"
-T[20477]="Sandpirscherstulpen"
-T[20478]="Sandpirscherbrustplatte"
-T[20479]="Feuerspuckerbrustplatte"
-T[20480]="Feuerspuckerstulpen"
-T[20481]="Feuerspuckerarmschienen"
-T[20498]="Silithidenchitin"
-T[20499]="Zerbrochenes Silithidenchitin"
-T[20500]="Leichter Silithidenknochenpanzer"
-T[20501]="Schwerer Silithidenknochenpanzer"
-T[20506]="Muster: Feuerspuckerarmschienen"
-T[20507]="Muster: Feuerspuckerstulpen"
-T[20508]="Muster: Feuerspuckerbrustplatte"
-T[20509]="Muster: Sandpirscherarmschienen"
-T[20510]="Muster: Sandpirscherstulpen"
-T[20511]="Muster: Sandpirscherbrustplatte"
-T[20516]="Knalliger Apfel"
-T[20519]="Südmeerpiratenhut"
-T[20520]="Dunkelrune"
-T[20537]="Runenverzierte stygische Stiefel"
-T[20538]="Runenverzierte stygische Gamaschen"
-T[20539]="Runenverzierter stygischer Gürtel"
-T[20549]="Dunkelrunenstulpen"
-T[20550]="Dunkelrunenbrustplatte"
-T[20551]="Dunkelrunenhelm"
-T[20557]="Kürbisdrops der Schlotternächte"
-T[20575]="Schwarzwelpentunika"
-T[20576]="Muster: Schwarzwelpentunika"
-T[20606]="Gelbe Voodoofeder"
-T[20607]="Blaue Voodoofeder"
-T[20608]="Grüne Voodoofeder"
-T[20610]="Blutunterlaufenes Spinnenauge"
-T[20611]="Dicke schwarze Klaue"
-T[20613]="Faules Holz"
-T[20614]="Blutgiftessenz"
-T[20708]="Gut versiegeltes Gehäuse"
-T[20709]="Klarer Rumsey-Rum"
-T[20725]="Nexuskristall"
-T[20726]="Formel: Handschuhe - Bedrohung"
-T[20727]="Formel: Handschuhe - Schattenmacht"
-T[20728]="Formel: Handschuhe - Frostmacht"
-T[20729]="Formel: Handschuhe - Feuermacht"
-T[20730]="Formel: Handschuhe - Heilkraft"
-T[20731]="Formel: Handschuhe - Überragende Beweglichkeit"
-T[20732]="Formel: Umhang - Großer Feuerwiderstand"
-T[20733]="Formel: Umhang - Großer Naturwiderstand"
-T[20734]="Formel: Umhang - Verstohlenheit"
-T[20735]="Formel: Umhang - Feingefühl"
-T[20736]="Formel: Umhang - Ausweichen"
-T[20741]="Ritualtotem der Totenwaldfelle"
-T[20742]="Ritualtotem der Winterfelle"
-T[20744]="Schwaches Zauberöl"
-T[20745]="Schwaches Manaöl"
-T[20746]="Geringes Zauberöl"
-T[20747]="Geringes Manaöl"
-T[20748]="Hervorragendes Manaöl"
-T[20749]="Hervorragendes Zauberöl"
-T[20750]="Zauberöl"
-T[20752]="Formel: Schwaches Manaöl"
-T[20753]="Formel: Geringes Zauberöl"
-T[20754]="Formel: Geringes Manaöl"
-T[20755]="Formel: Zauberöl"
-T[20756]="Formel: Hervorragendes Zauberöl"
-T[20757]="Formel: Hervorragendes Manaöl"
-T[20758]="Formel: Schwaches Zauberöl"
-T[20761]="Rezept: Elementarfeuer transmutieren"
-T[20763]="Beschädigte Waffe"
-T[20766]="Schleimbeutel"
-T[20767]="Schaumbedeckter Beutel"
-T[20768]="Schlammiger Beutel"
-T[20770]="Blubberndes grünes Sekret"
-T[20803]="Schlachtordnungen der Twilight"
-T[20844]="Tödliches Gift V"
-T[20866]="Azurgötze"
-T[20867]="Onyxgötze"
-T[20868]="Züngelnder Götze"
-T[20869]="Bernsteingötze"
-T[20870]="Jaspisgötze"
-T[20871]="Obsidiangötze"
-T[20872]="Zinnobergötze"
-T[20873]="Alabastergötze"
-T[20874]="Götze der Sonne"
-T[20875]="Götze der Nacht"
-T[20876]="Götze des Todes"
-T[20877]="Götze der Weisen"
-T[20878]="Götze der Wiedergeburt"
-T[20879]="Götze des Lebens"
-T[20881]="Götze des Kampfes"
-T[20882]="Götze des Krieges"
-T[20884]="Gebieterring der Qiraji"
-T[20885]="Kampftuch der Qiraji"
-T[20886]="Stachelgriff der Qiraji"
-T[20888]="Zeremonienring der Qiraji"
-T[20889]="Hoheitstuch der Qiraji"
-T[20890]="Verschnörkelter Griff der Qiraji"
-T[20926]="Vek'nilashs Reif"
-T[20928]="Befehlsbindungen der Qiraji"
-T[20929]="Knochenpanzer des alten Gottes"
-T[20930]="Vek'lors Diadem"
-T[20932]="Dominanzbindungen der Qiraji"
-T[20933]="Hülle des alten Gottes"
-T[20944]="Taktischer Einsatz IX"
-T[20951]="Narains Wahrsagebrille"
-T[21023]="Dirges abgefahrene Chimaerokkoteletts"
-T[21024]="Chimaeroklenden"
-T[21027]="Lakmaerans Kadaver"
-T[21030]="Darnassischer Kimchikuchen"
-T[21031]="Weißkohlkimchi"
-T[21033]="Rettichkimchi"
-T[21038]="Festgeformter Schneeball"
-T[21071]="Roher Weisenfisch"
-T[21072]="Geräucherter Weisenfisch"
-T[21099]="Rezept: Geräucherter Weisenfisch"
-T[21103]="Drachisch für Dummies"
-T[21104]="Drachisch für Dummies"
-T[21105]="Drachisch für Dummies"
-T[21108]="Drachisch für Dummies"
-T[21113]="Wasserdichter Koffer"
-T[21114]="Dunkler Rumsey-Rum"
-T[21115]="Talisman der Entweihten"
-T[21116]="Talisman der Entweihten"
-T[21117]="Talisman von Arathor"
-T[21118]="Talisman von Arathor"
-T[21119]="Talisman von Arathor"
-T[21120]="Talisman der Entweihten"
-T[21126]="Stich des Todes"
-T[21130]="Tagebuch von Weavil"
-T[21134]="Dunkle Schneide des Irrsinns"
-T[21146]="Verderbnisfragment des Alptraums"
-T[21147]="Verderbnisfragment des Alptraums"
-T[21148]="Verderbnisfragment des Alptraums"
-T[21150]="Eisenbeschlagener Koffer"
-T[21151]="Schwarzer Rumsey Rum"
-T[21153]="Roher großer Weisenfisch"
-T[21154]="Festtagskleid"
-T[21156]="Skarabäustasche"
-T[21174]="Leerer Festtagskrug"
-T[21177]="Symbol der Könige"
-T[21211]="Beutel mit Rentierstaub"
-T[21214]="Foliant des Frostblitzes XI"
-T[21217]="Weisenfisch Supreme"
-T[21218]="Blauer Qirajiresonanzkristall"
-T[21219]="Rezept: Weisenfisch Supreme"
-T[21220]="Kopf von Ossirian dem Narbenlosen"
-T[21221]="Auge von C'Thun"
-T[21222]="Gepanzertes Chitin"
-T[21223]="Schwarzer Stein"
-T[21224]="Uraltes Rüstungsfragment"
-T[21225]="Schwere Silithidenhülle"
-T[21226]="Runenverzierter Stein"
-T[21227]="Schädel eines uralten Helden"
-T[21228]="Mithrilbeschlagener Koffer"
-T[21229]="Insignien des Qirajilords"
-T[21230]="Uraltes Qirajiartefakt"
-T[21232]="Imperiale Qirajiwaffen"
-T[21237]="Imperiales Qirajiinsigne"
-T[21267]="Trinkbecher"
-T[21277]="Ruhiger mechanischer Yeti"
-T[21278]="Sturmschleierhandschuhe"
-T[21279]="Foliant des Feuerballs XII"
-T[21280]="Foliant der arkanen Geschosse VIII"
-T[21281]="Zauberfoliant des Schattenblitzes X"
-T[21282]="Zauberfoliant des Feuerbrandes VIII"
-T[21283]="Zauberfoliant der Verderbnis VII"
-T[21284]="Kodex der großen Heilung V"
-T[21285]="Kodex der Erneuerung X"
-T[21287]="Kodex des Gebets der Heilung V"
-T[21288]="Buchband: Segen der Weisheit VI"
-T[21289]="Buchband: Segen der Macht VII"
-T[21290]="Buchband: Heiliges Licht IX"
-T[21291]="Schrifttafel der Welle der Heilung X"
-T[21292]="Schrifttafel des Totems der Erdstärke V"
-T[21293]="Schrifttafel des Totems der luftgleichen Anmut III"
-T[21294]="Buch der heilenden Berührung XI"
-T[21295]="Buch des Sternenfeuers VII"
-T[21296]="Buch der Verjüngung XI"
-T[21297]="Handbuch des heldenhaften Stoßes IX"
-T[21298]="Handbuch des Schlachtrufs VII"
-T[21299]="Handbuch der Rache VI"
-T[21300]="Leitfaden des Meuchelns IX"
-T[21302]="Leitfaden des tödlichen Gifts V"
-T[21303]="Leitfaden der Finte V"
-T[21304]="Lehrbuch: Mehrfachschuss V"
-T[21306]="Lehrbuch: Schlangenbiss IX"
-T[21307]="Lehrbuch: Aspekt des Falken VII"
-T[21323]="Grüner Qirajiresonanzkristall"
-T[21324]="Gelber Qirajiresonanzkristall"
-T[21340]="Seelenbeutel"
-T[21341]="Teufelsstofftasche"
-T[21342]="Kernteufelsstofftasche"
-T[21358]="Muster: Seelenbeutel"
-T[21377]="Kopfputzfeder der Totenwaldfelle"
-T[21383]="Geisterperlen der Winterfelle"
-T[21473]="Auge von Moam"
-T[21477]="Ring des Zorns"
-T[21483]="Ring der Wüstenwinde"
-T[21488]="Chitinstachelfetisch"
-T[21542]="Festtagsanzug"
-T[21546]="Elixier der heiligen Kraft"
-T[21548]="Muster: Sturmschleierhandschuhe"
-T[21552]="Streifengelbschwanz"
-T[21557]="Kleine rote Rakete"
-T[21558]="Kleine blaue Rakete"
-T[21559]="Kleine grüne Rakete"
-T[21560]="Kleine lila Rakete"
-T[21561]="Kleine weiße Rakete"
-T[21562]="Kleine gelbe Rakete"
-T[21563]="Don Rodrigos Band"
-T[21565]="Rune der Perfektion"
-T[21566]="Rune der Perfektion"
-T[21567]="Rune der Pflicht"
-T[21568]="Rune der Pflicht"
-T[21569]="Zünder für Feuerwerk"
-T[21570]="Zünder für Raketenbündel"
-T[21571]="Blaues Raketenbündel"
-T[21574]="Grünes Raketenbündel"
-T[21575]="Lila Raketenbündel"
-T[21576]="Rotes Raketenbündel"
-T[21577]="Weißes Raketenbündel"
-T[21578]="Gelbes Raketenbündel"
-T[21579]="Bezwungene Tentakel von C'Thun"
-T[21581]="Stulpen der Vernichtung"
-T[21582]="Griff des alten Gottes"
-T[21583]="Umhang der Klarsicht"
-T[21585]="Stulpen der dunklen Stürme"
-T[21586]="Gürtel der endlosen Pein"
-T[21589]="Große blaue Rakete"
-T[21590]="Große grüne Rakete"
-T[21591]="Große lila Rakete"
-T[21592]="Große rote Rakete"
-T[21593]="Große weiße Rakete"
-T[21595]="Große gelbe Rakete"
-T[21596]="Ring des Göttertöters"
-T[21597]="Königliches Szepter von Vek'lor"
-T[21598]="Königlicher Qirajigürtel"
-T[21600]="Stiefel der göttlichen Erscheinung"
-T[21601]="Ring des Imperators Vek'lor"
-T[21602]="Vollstreckungsarmschienen der Qiraji"
-T[21604]="Armreifen der königlichen Erlösung"
-T[21605]="Handschuhe des verborgenen Tempels"
-T[21606]="Gürtel des gefallenen Imperators"
-T[21607]="Griff des gefallenen Imperators"
-T[21608]="Amulett von Vek'nilash"
-T[21609]="Vek'nilashs Gürtel der Regeneration"
-T[21616]="Huhurans Stachel"
-T[21618]="Handgelenksschutz des Schwarmbauentweihers"
-T[21619]="Handschuhe des Messias"
-T[21620]="Ring des Märtyrers"
-T[21622]="Geschärfter Silithidenknochen"
-T[21623]="Stulpen des rechtschaffenen Champions"
-T[21624]="Stulpen von Kalimdor"
-T[21625]="Skarabäusbrosche"
-T[21645]="Stiefel des Schwarmbaugräbers"
-T[21647]="Fetisch des Sandhäschers"
-T[21648]="Zusammengesetzte Stiefel"
-T[21650]="Uralter Qirajizerfetzer"
-T[21663]="Roben des Schutzheiligen"
-T[21664]="Stachelhalsschmuck"
-T[21665]="Mantel der boshaften Rache"
-T[21667]="Beinplatten des flammenden Lichts"
-T[21669]="Kriecherrankenhelm"
-T[21670]="Abzeichen der Schwarmwache"
-T[21672]="Handschuhe der Vollstreckung"
-T[21674]="Stulpen der festen Entschlossenheit"
-T[21677]="Ring des Qirajizorns"
-T[21678]="Halskette der Reinheit"
-T[21681]="Ring des Verschlungenen"
-T[21685]="Versteinerter Skarabäus"
-T[21687]="Ukkos Ring der Dunkelheit"
-T[21690]="Angelistas Glücksbringer"
-T[21693]="Erscheinung des Verschlingers"
-T[21694]="Dreistoffmantel"
-T[21695]="Angelistas Berührung"
-T[21700]="Anhänger des Qirajiwächters"
-T[21702]="Amulett des faulen Zauberschutzes"
-T[21707]="Ring des wirren Gedankens"
-T[21714]="Großes blaues Raketenbündel"
-T[21716]="Großes grünes Raketenbündel"
-T[21717]="Großes lila Raketenbündel"
-T[21718]="Großes rotes Raketenbündel"
-T[21719]="Großes weißes Raketenbündel"
-T[21720]="Großes gelbes Raketenbündel"
-T[21721]="Mondschein"
-T[21747]="Festtagsknallfrosch"
-T[21761]="Schlüssel für einen Skarabäuskasten"
-T[21762]="Schlüssel für einen großen Skarabäuskasten"
-T[21809]="Zorn des vergessenen Schwarms"
-T[21815]="Zeichen der Liebe"
-T[21829]="Parfümflakon"
-T[21833]="Duftwasserflakon"
-T[21839]="Szepter des falschen Propheten"
-T[21928]="Blutprobe aus Winterspring"
-T[21935]="Stabiles Ektoplasma"
-T[21936]="Gefrorenes Ektoplasma"
-T[21937]="Versengtes Ektoplasma"
-T[21938]="Magmakern"
-T[21939]="Teufelselementarer Brennstab"
-T[21982]="Ogerkriegsperlen"
-T[21987]="Incendius' Pyrophor"
-T[21988]="Glutsehers Glut"
-T[22014]="Geheiligtes Räuchergefäß"
-T[22048]="Lord Valthalaks Amulett"
-T[22052]="Räuchergefäß der Beschwörung"
-T[22094]="Bluttang"
-T[22191]="Obsidianpanzertunika"
-T[22192]="Bluttangelixier des Ausweichens"
-T[22193]="Bluttangelixier des Widerstands"
-T[22194]="Dunkler Griff des Zerstörers"
-T[22195]="Leichter Obsidiangürtel"
-T[22196]="Dicke Obsidianbrustplatte"
-T[22197]="Schwerer Obsidiangürtel"
-T[22198]="Gezackter Obsidianschild"
-T[22201]="Reliquiar der Reinheit"
-T[22202]="Kleiner Obsidiansplitter"
-T[22203]="Großer Obsidiansplitter"
-T[22206]="Roter Rosenstrauß"
-T[22209]="Pläne: Schwerer Obsidiangürtel"
-T[22214]="Pläne: Leichter Obsidiangürtel"
-T[22216]="Venoxis' Giftbeutel"
-T[22217]="Kurinnaxx' Giftbeutel"
-T[22220]="Pläne: Dunkler Griff des Zerstörers"
-T[22222]="Pläne: Dicke Obsidianbrustplatte"
-T[22224]="Essenz eines spöttischen Geisterwesens"
-T[22226]="Druidenüberreste"
-T[22227]="Relikt von Starbreeze"
-T[22228]="Gleißendes Schwert des Zeloten"
-T[22229]="Seelenasche der Verbannten"
-T[22246]="Verzauberter Magiestoffbeutel"
-T[22248]="Verzauberte Runenstofftasche"
-T[22249]="Große Verzauberertasche"
-T[22250]="Kräuterbeutel"
-T[22251]="Cenarische Kräutertasche"
-T[22252]="Cenarischer Ranzen"
-T[22307]="Muster: Verzauberter Magiestoffbeutel"
-T[22308]="Muster: Verzauberte Runenstofftasche"
-T[22309]="Muster: Große Verzauberertasche"
-T[22310]="Muster: Cenarische Kräutertasche"
-T[22312]="Muster: Cenarischer Ranzen"
-T[22324]="Winterkimchi"
-T[22338]="Vulkanasche"
-T[22349]="Entweihte Brustplatte"
-T[22350]="Entweihte Tunika"
-T[22351]="Entweihte Robe"
-T[22352]="Entweihte Beinplatten"
-T[22353]="Entweihter Helm"
-T[22354]="Entweihte Schulterstücke"
-T[22355]="Entweihte Armschienen"
-T[22356]="Entweihter Taillenschutz"
-T[22357]="Entweihte Stulpen"
-T[22358]="Entweihte Sabatons"
-T[22359]="Entweihte Beinschützer"
-T[22360]="Entweihtes Kopfstück"
-T[22361]="Entweihte Schiftung"
-T[22362]="Entweihter Handgelenksschutz"
-T[22363]="Entweihter Gurt"
-T[22364]="Entweihte Handschützer"
-T[22365]="Entweihte Stiefel"
-T[22366]="Entweihte Gamaschen"
-T[22367]="Entweihter Reif"
-T[22368]="Entweihte Schulterpolster"
-T[22369]="Entweihte Bindungen"
-T[22370]="Entweihter Gürtel"
-T[22371]="Entweihte Handschuhe"
-T[22372]="Entweihte Sandalen"
-T[22381]="Giftprobe aus Silithus"
-T[22383]="Weisenklinge"
-T[22384]="Willensbrecher"
-T[22385]="Gamaschen der Titanen"
-T[22392]="Formel: Zweihandwaffe - Beweglichkeit"
-T[22396]="Totem des Lebens"
-T[22399]="Götze der Gesundheit"
-T[22402]="Buchband der Anmut"
-T[22434]="Blutkappenpilz"
-T[22435]="Gorishistachel"
-T[22520]="Kel'Thuzads Phylakterium"
-T[22525]="Teile einer Gruftsatanskreatur"
-T[22526]="Knochenfragmente"
-T[22527]="Kern der Elemente"
-T[22529]="Wildwedel"
-T[22637]="Urzeitlicher Hakkarigötze"
-T[22651]="Plattenbeinschützer der Vorhut"
-T[22652]="Gletscherweste"
-T[22654]="Gletscherhandschuhe"
-T[22655]="Gletscherhandschutz"
-T[22658]="Gletscherumhang"
-T[22660]="Gaeas Umarmung"
-T[22661]="Polartunika"
-T[22662]="Polarhandschuhe"
-T[22663]="Polararmschienen"
-T[22664]="Eisschuppenbrustplatte"
-T[22665]="Eisschuppenarmschienen"
-T[22666]="Eisschuppenstulpen"
-T[22669]="Eisfluchbrustplatte"
-T[22670]="Eisfluchstulpen"
-T[22671]="Eisflucharmschienen"
-T[22672]="Plattenbeinschützer der Schildwache"
-T[22673]="Kettengamaschen der Vorhut"
-T[22676]="Panzergamaschen der Vorhut"
-T[22682]="Gefrorene Rune"
-T[22683]="Muster: Gaeas Umarmung"
-T[22726]="Bruchstück von Atiesh"
-T[22728]="Dampfpanzersteuerung"
-T[22732]="Mal von C'Thun"
-T[22733]="Stabkopf von Atiesh"
-T[22734]="Stabfuß von Atiesh"
-T[22740]="Lederhose der Vorhut"
-T[22741]="Echsenlederhose der Vorhut"
-T[22747]="Seidene Gamaschen der Vorhut"
-T[22748]="Kettengamaschen der Schildwache"
-T[22749]="Lederhose der Schildwache"
-T[22750]="Echsenlederhose der Schildwache"
-T[22752]="Seidene Gamaschen der Schildwache"
-T[22753]="Lamellenbeinschützer der Schildwache"
-T[22756]="Sylvanweste"
-T[22757]="Sylvankrone"
-T[22758]="Sylvanschultern"
-T[22759]="Dornenholzhelm"
-T[22760]="Dornenholzstiefel"
-T[22761]="Dornenholzgürtel"
-T[22766]="Pläne: Eisenrankenbrustplatte"
-T[22767]="Pläne: Eisenrankenhandschuhe"
-T[22768]="Pläne: Eisenrankengürtel"
-T[22769]="Muster: Dornenholzgürtel"
-T[22770]="Muster: Dornenholzstiefel"
-T[22771]="Muster: Dornenholzhelm"
-T[22772]="Muster: Sylvanschultern"
-T[22773]="Muster: Sylvankrone"
-T[22774]="Muster: Sylvanweste"
-T[22843]="Kettenschienbeinschützer des Blutgardisten"
-T[22852]="Drachenledertreter des Blutgardisten"
-T[22855]="Schreckenszwirnlaufschuhe des Blutgardisten"
-T[22856]="Lederlaufschuhe des Blutgardisten"
-T[22857]="Panzerschienbeinschützer des Blutgardisten"
-T[22858]="Plattenschienbeinschützer des Blutgardisten"
-T[22859]="Satinlaufschuhe des Blutgardisten"
-T[22860]="Seidenlaufschuhe des Blutgardisten"
-T[22862]="Kettenklemmen des Blutgardisten"
-T[22863]="Drachenlederhandschutz des Blutgardisten"
-T[22864]="Lederhandschutz des Blutgardisten"
-T[22865]="Schreckenszwirnhandlappen des Blutgardisten"
-T[22867]="Panzerklemmen des Blutgardisten"
-T[22868]="Plattenstulpen des Blutgardisten"
-T[22869]="Satinhandlappen des Blutgardisten"
-T[22870]="Seidenhandlappen des Blutgardisten"
-T[22872]="Plattenhalsberge des Zornbringers"
-T[22873]="Plattengamaschen des Zornbringers"
-T[22874]="Kettenhalsberge des Zornbringers"
-T[22875]="Kettenbeinschützer des Zornbringers"
-T[22876]="Panzerhalsberge des Zornbringers"
-T[22877]="Drachenlederbrustharnisch des Zornbringers"
-T[22878]="Drachenledergamaschen des Zornbringers"
-T[22879]="Lederbrustharnisch des Zornbringers"
-T[22880]="Lederbeinschützer des Zornbringers"
-T[22881]="Schreckenszwirnbeinschützer des Zornbringers"
-T[22882]="Satinbeinschützer des Zornbringers"
-T[22883]="Seidenbeinschützer des Zornbringers"
-T[22884]="Schreckenszwirntunika des Zornbringers"
-T[22885]="Satintunika des Zornbringers"
-T[22886]="Seidentunika des Zornbringers"
-T[22887]="Panzerbeinschützer des Zornbringers"
-T[22890]="Foliant des Frostzauberschutzes V"
-T[22892]="Dunkler nekrotischer Stein"
-T[22897]="Foliant des Essen-Herbeizauberns VII"
-T[22935]="Berührung des Frosts"
-T[22939]="Band der unerhörten Gebete"
-T[22940]="Eisfluchschulterstücke"
-T[22941]="Polarschulterpolster"
-T[22943]="Heimtückischer Steinanhänger"
-T[22947]="Anhänger der vergessenen Namen"
-T[22954]="Kuss der Spinne"
-T[22961]="Band des neuen Lebens"
-T[22967]="Eisschuppenschiftung"
-T[22968]="Gletschermantel"
-T[22981]="Gluths verschollenes Halsband"
-T[23001]="Auge des Schwunds"
-T[23004]="Götze der Langlebigkeit"
-T[23005]="Totem des Wasserlaufs"
-T[23006]="Buchband des Lichts"
-T[23018]="Siegel des gefallenen Verteidigers"
-T[23019]="Eisfluchhelm"
-T[23020]="Polarhelm"
-T[23023]="Sadistenhalsband"
-T[23025]="Siegel der Verdammten"
-T[23027]="Güte der Vergebung"
-T[23028]="Hagelschauerband"
-T[23031]="Band des Unvermeidlichen"
-T[23032]="Gletscherkopfputz"
-T[23033]="Eisschuppenhelmkappe"
-T[23036]="Halskette der Leichenschau"
-T[23037]="Ring des Seeleneifers"
-T[23038]="Band der unnatürlichen Kräfte"
-T[23042]="Loathebs Abglanz"
-T[23053]="Stormrages Talisman des Zorns"
-T[23055]="Wort des Tauens"
-T[23057]="Edelstein der gefangenen Unschuld"
-T[23059]="Ring des Schreckenspanzers"
-T[23060]="Ring der Knochensense"
-T[23061]="Ring des Glaubens"
-T[23062]="Frostfeuerring"
-T[23063]="Ring des verseuchten Herzens"
-T[23064]="Ring des Traumwandlers"
-T[23065]="Ring des Erdspalters"
-T[23066]="Ring der Erlösung"
-T[23067]="Ring des Gruftpirschers"
-T[23125]="Fesseln des Lichs"
-T[23160]="Freundschaftsbrot"
-T[23161]="Frisch gepresste Limonade"
-T[23197]="Götze des Mondes"
-T[23199]="Totem des Sturms"
-T[23203]="Buchband der Inbrunst"
-T[23237]="Ring der ewigen Flamme"
-T[23243]="Plattenschultern des Feldherren"
-T[23244]="Plattenhelm des Feldherren"
-T[23250]="Prismatische Muschel"
-T[23251]="Kettenhelm des Feldherren"
-T[23252]="Kettenschultern des Feldherren"
-T[23253]="Drachenlederkopfschutz des Feldherren"
-T[23254]="Drachenlederschultern des Feldherren"
-T[23255]="Schreckenszwirngugel des Feldherrn"
-T[23256]="Schreckenszwirnschiftung des Feldherren"
-T[23257]="Lederhelm des Feldherren"
-T[23258]="Lederschultern des Feldherren"
-T[23259]="Panzerkopfschutz des Feldherren"
-T[23260]="Panzerschulterstücke des Feldherren"
-T[23261]="Satinkapuze des Feldherren"
-T[23262]="Satinmantel des Feldherren"
-T[23263]="Seidengugel des Feldherrn"
-T[23264]="Seidenmantel des Feldherren"
-T[23272]="Lamellenbrustplatte des Kürassiers"
-T[23273]="Lamellengamaschen des Kürassiers"
-T[23274]="Lamellenstulpen des Hauptmanns"
-T[23275]="Lamellensabatons des Hauptmanns"
-T[23276]="Lamellenkopfschutz des Feldkommandanten"
-T[23277]="Lamellenschultern des Feldkommandanten"
-T[23278]="Kettenschienbeinschützer des Hauptmanns"
-T[23279]="Kettenklemmen des Hauptmanns"
-T[23280]="Drachenlederhandschutz des Hauptmanns"
-T[23281]="Drachenledertreter des Hauptmanns"
-T[23282]="Schreckenszwirnhandlappen des Hauptmanns"
-T[23283]="Schreckenszwirnlaufschuhe des Hauptmanns"
-T[23284]="Lederhandschutz des Hauptmanns"
-T[23285]="Lederlaufschuhe des Hauptmanns"
-T[23286]="Plattenstulpen des Hauptmanns"
-T[23287]="Plattenschienbeinschützer des Hauptmanns"
-T[23288]="Satinhandlappen des Hauptmanns"
-T[23289]="Satinlaufschuhe des Hauptmanns"
-T[23290]="Seidenhandlappen des Hauptmanns"
-T[23291]="Seidenlaufschuhe des Hauptmanns"
-T[23292]="Kettentorso des Kürassiers"
-T[23293]="Kettenbeinschützer des Kürassiers"
-T[23294]="Drachenlederbrustharnisch des Kürassiers"
-T[23295]="Drachenledergamaschen des Kürassiers"
-T[23296]="Schreckenszwirnbeinschützer des Kürassiers"
-T[23297]="Schreckenszwirntunika des Kürassiers"
-T[23298]="Lederner Brustharnisch des Kürassiers"
-T[23299]="Lederbeinschützer des Kürassiers"
-T[23300]="Plattenhalsberge des Kürassiers"
-T[23301]="Plattengamaschen des Kürassiers"
-T[23302]="Satinbeinschützer des Kürassiers"
-T[23303]="Satintunika des Kürassiers"
-T[23304]="Seidenbeinschützer des Kürassiers"
-T[23305]="Seidentunika des Kürassiers"
-T[23306]="Kettenhelm des Feldkommandanten"
-T[23307]="Kettenschultern des Feldkommandanten"
-T[23308]="Drachenlederkopfschutz des Feldkommandanten"
-T[23309]="Drachenlederschultern des Feldkommandanten"
-T[23310]="Schreckenszwirngugel des Feldkommandanten"
-T[23311]="Schreckenszwirnschiftung des Feldkommandanten"
-T[23312]="Lederhelm des Feldkommandanten"
-T[23313]="Lederschultern des Feldkommandanten"
-T[23314]="Plattenhelm des Feldkommandanten"
-T[23315]="Plattenschultern des Feldkommandanten"
-T[23316]="Satinkapuze des Feldkommandanten"
-T[23317]="Satinmantel des Feldkommandanten"
-T[23318]="Seidengugel des Feldkommandanten"
-T[23319]="Seidenmantel des Feldkommandanten"
-T[23320]="Schrifttafel des Flammenschocks VI"
-T[23451]="Magierklinge des Großmarschalls"
-T[23452]="Machtfoliant des Großmarschalls"
-T[23453]="Wiederherstellungsfoliant des Großmarschalls"
-T[23454]="Kriegshammer des Großmarschalls"
-T[23455]="Verwüster des Großmarschalls"
-T[23456]="Schnellklinge des Großmarschalls"
-T[23464]="Streitkolben des Obersten Kriegsfürsten"
-T[23465]="Zerstörer des Obersten Kriegsfürsten"
-T[23466]="Zauberklinge des Obersten Kriegsfürsten"
-T[23467]="Schnellklinge des Obersten Kriegsfürsten"
-T[23468]="Zerstörungsfoliant des Obersten Kriegsfürsten"
-T[23469]="Heilungsfoliant des Obersten Kriegsfürsten"
-T[23567]="DEPRECATED ITEM"
-T[23684]="Kristalldurchdrungener Verband"
-T[24101]="Buch des wilden Bisses V"
-T[24102]="Handbuch des Ausweidens IX"
-T[34085]="Rote Winterkleidung"
-T[34086]="Winterstiefel"
-T[34087]="Grüne Winterkleidung"
-T[210147]="Automatische Bergungseinheit Schredder"
-T[210781]="Phönixbindungen"
-T[215365]="Mantel des Herbeirufers"
-T[215366]="Kordel des Herbeirufers"
-T[217287]="Großer Mystikerzauberstab"
-T[220606]="Götze des Traums"
-T[228175]="Buchband des heiligen Eifers"
-T[228176]="Totem des Donners"
-T[232433]="Dichter Runenstoffverband"
-T[241650]="Erheblicher verfärbter Heiltrank"
-T[246948]="Destilliertes Feuerwasser"
-T[247239]="Geringer verfärbter Heiltrank"
-T[247240]="Verfärbter Heiltrank"
-T[247241]="Großer verfärbter Heiltrank"
-T[247242]="Überragender verfärbter Heiltrank"
-T[247754]="Schwaches Arkanelixier"
-T[247755]="Elixier der schwachen Gewalt"
-T[247786]="Magiepartikel"
-T[247789]="Übungszauberstab des Novizen"
-T[248707]="Abgefangene Kiste: Bauteile des Gesellen"
-T[248815]="Schweres Thoriumerz"
-T[248819]="Teufelskristall"
-T[248820]="Tobernit"
-T[248821]="Dämonensalbei"
-T[248822]="Todeslotus"
-T[248823]="Mahrblatt"
-T[248824]="Teufelsbalg"
-T[248825]="Teufelsleder"
-T[249144]="Verwirbelter Netherzauberstab"
-T[249232]="Kleiner ewiger Zauberstab"
-T[249234]="Traumzweigzauberstab"
-T[249237]="Großer ewiger Zauberstab"
-T[249274]="Würgerebe"
-T[249385]="Hervorragender Zauberstab"
-T[249391]="Pyrit"
-T[249392]="Schimmernder Stab"
-T[249393]="Seelenstab"
-T[249394]="Kugel der mystischen Einsicht"
-T[249395]="Kugel der Seelen"
-T[249396]="Mystischer Pilz"
-T[249397]="Grundsätze der Silbernen Hand"
-T[249398]="Ikone aus poliertem Treibholz"
-T[249399]="Gekräuselte Flechte"
-T[249409]="Himmelblauer Farbstoff"
-T[249410]="Schwefelsäure"
-T[249424]="Rosenkappe"
-T[249425]="Bauxit"
-T[249426]="Pechblende"
-T[249427]="Makelloses Leder"
-T[249428]="Makelloser Balg"
-T[249429]="Makellose Schuppe"
-T[249430]="Magentafarbener Farbstoff"
-T[249431]="Viridiangrüner Farbstoff"
-T[249432]="Sandpapier"
-T[249441]="Klauen des Zorns"
-T[249442]="Buchband der Anrufung"
-T[249443]="Totem des Schutzes der Ahnen"
-T[249453]="Strahlender Stab"
-T[249454]="Traumstab"
-T[249455]="Echtsilbermedium"
-T[249456]="Gefäß der gewundenen Essenz"
-T[249469]="Gefrorenes Herz des Berges"
-T[249470]="Geschmolzenes Herz des Berges"
-T[249473]="Schlafendes Herz des Berges"
-T[249726]="Azerothiumbarren"
-T[249796]="Hyjalbeeren"
-T[249865]="Ruhetee"
-T[249866]="Königlicher Tee"
-T[249867]="Wurzeltee"
-T[249868]="Triagetee"
-T[249869]="Sonniger Tee"
-T[249870]="Tee des Weisen"
-T[249871]="Giftiger Smoothie"
-T[249872]="Schleimiger Smoothie"
-T[249873]="Mrrggl Smrrthle"
-T[249874]="Verkalkter Smoothie"
-T[249875]="Scharfer Smoothie"
-T[249876]="Heftiger Smoothie"
-T[250065]="Pikante Hirschfrikadelle"
-T[250066]="Erhabener Rollbraten"
-T[250067]="Fledermausragout"
-T[250068]="Pikanter Schildkröteneintopf"
-T[250069]="Pfefferflanke"
-T[250070]="Bärengeschnetzeltes"
-T[250071]="Dampfendes Hirschsteak"
-T[250072]="Flinkschlagsteak"
-T[250073]="Rippchen vom tobenden Raptor"
-T[250074]="Bärenbraten"
-T[250075]="Langsam gegarter prähistorischer Raptor"
-T[250076]="Raptorrouladen"
-T[250077]="Zweifach gewürzte Raptorscheibe"
-T[250078]="Riesiges Rührei"
-T[250079]="Schmackhafte Raptorenhappen"
-T[250080]="Frühstücksomelett"
-T[250081]="Muschellinguine"
-T[250327]="Trank der Raubtierinstinkte"
-T[250328]="Elixier der Gerissenheit"
-T[250329]="Elixier der Phalanx"
-T[250330]="Schwaches Klerikerelixier"
-T[250331]="Geringes Klerikerelixier"
-T[250332]="Klerikerelixier"
-T[250333]="Großes Klerikerelixier"
-T[250334]="Elixier der Seelenstärke"
-T[250335]="Elixier der großen Seelenstärke"
-T[250336]="Elixier der bösartigen Regeneration"
-T[250337]="Elixier der Eule"
-T[250338]="Elixier der Weisen"
-T[250339]="Schwaches Magierblutelixier"
-T[250340]="Geringes Magierblutelixier"
-T[250341]="Großes Magierblutelixier"
-T[250342]="Geringes Arkanelixier"
-T[250343]="Elixier der Naturmacht"
-T[250344]="Elixier der schwachen Willenskraft"
-T[250345]="Elixier der geringen Willenskraft"
-T[250346]="Elixier der Willenskraft"
-T[250347]="Elixier der großen Willenskraft"
-T[250348]="Elixier des Wals"
-T[250349]="Elixier der Stärke"
-T[250350]="Elixier der Wildheit"
-T[250351]="Elixier des Grizzlybären"
-T[250353]="Elixier der geringen Intelligenz"
-T[250354]="Elixier der Intelligenz"
-T[250482]="Leuchtende Kupferstiefel"
-T[250483]="Sterlingsilberstiefel"
-T[250484]="Sterlingsilbergamaschen"
-T[250485]="Sterlingsilberstulpen"
-T[250486]="Sterlingsilberschulterstücke"
-T[250487]="Sterlingsilberbrustplatte"
-T[250488]="Kettenhemd des Veteranen"
-T[250489]="Kettenhemd des Gardisten"
-T[250490]="Kettenhemd des Beschützers"
-T[250491]="Kettenhemd des Akolythen"
-T[250492]="Kettenhemd des Kreuzfahrers"
-T[250493]="Kettengamaschen des Veteranen"
-T[250494]="Kettengamaschen des Gardisten"
-T[250495]="Kettengamaschen des Beschützers"
-T[250496]="Kettengamaschen des Akolythen"
-T[250497]="Kettengamaschen des Kreuzfahrers"
-T[250498]="Kettenhelm des Veteranen"
-T[250499]="Kettenhelm des Gardisten"
-T[250500]="Kettenhelm des Beschützers"
-T[250501]="Kettenhelm des Akolythen"
-T[250502]="Kettenhelm des Kreuzfahrers"
-T[250503]="Stiefel des Veteranen"
-T[250504]="Stiefel des Gardisten"
-T[250505]="Stiefel des Beschützers"
-T[250506]="Stiefel des Akolythen"
-T[250507]="Stiefel des Kreuzfahrers"
-T[250508]="Handschuhe des Veteranen"
-T[250509]="Handschuhe des Gardisten"
-T[250510]="Handschuhe des Beschützers"
-T[250511]="Handschuhe des Akolythen"
-T[250512]="Handschuhe des Kreuzfahrers"
-T[250513]="Kettengürtel des Veteranen"
-T[250514]="Kettengürtel des Gardisten"
-T[250515]="Kettengürtel des Beschützers"
-T[250516]="Kettengürtel des Akolythen"
-T[250517]="Kettengürtel des Kreuzfahrers"
-T[250518]="Versilbertes Kettenhemd des Veteranen"
-T[250519]="Versilbertes Kettenhemd des Gardisten"
-T[250520]="Versilbertes Kettenhemd des Beschützers"
-T[250521]="Versilbertes Kettenhemd des Akolythen"
-T[250522]="Versilbertes Kettenhemd des Kreuzfahrers"
-T[250523]="Versilberte Kettengamaschen des Veteranen"
-T[250524]="Versilberte Kettengamaschen des Gardisten"
-T[250525]="Versilberte Kettengamaschen des Beschützers"
-T[250526]="Versilberte Kettengamaschen des Akolythen"
-T[250527]="Versilberte Kettengamaschen des Kreuzfahrers"
-T[250528]="Versilberter Kettenhelm des Veteranen"
-T[250529]="Versilberter Kettenhelm des Gardisten"
-T[250530]="Versilberter Kettenhelm des Beschützers"
-T[250531]="Versilberter Kettenhelm des Akolythen"
-T[250532]="Versilberter Kettenhelm des Kreuzfahrers"
-T[250533]="Hartgoldkürass"
-T[250534]="Hartgoldstiefel"
-T[250535]="Hartgoldarmschienen"
-T[250536]="Hartgoldgamaschen"
-T[250537]="Hartgoldkappe"
-T[250538]="Hartgoldstulpen"
-T[250539]="Hartgoldschulterstücke"
-T[250540]="Glänzende Mithrilbrustplatte"
-T[250541]="Glänzende Mithrilschulterstücke"
-T[250542]="Glänzende Mithrilstiefel"
-T[250543]="Glänzender Mithrilhelm"
-T[250544]="Glänzende Mithrilhose"
-T[250545]="Glänzende Mithrilstulpen"
-T[250546]="Stiefel des Offiziers"
-T[250547]="Stiefel der Schildwache"
-T[250548]="Stiefel der Wacht"
-T[250549]="Stiefel des Präfekten"
-T[250550]="Stiefel des Rechtsprechers"
-T[250551]="Handschuhe des Offiziers"
-T[250552]="Handschuhe der Schildwache"
-T[250553]="Handschuhe der Wacht"
-T[250554]="Handschuhe des Präfekten"
-T[250555]="Handschuhe des Rechtsprechers"
-T[250556]="Gürtel des Offiziers"
-T[250557]="Gürtel der Schildwache"
-T[250558]="Gürtel der Wacht"
-T[250559]="Gürtel des Präfekten"
-T[250560]="Gürtel des Rechtsprechers"
-T[250561]="Sabatons des Offiziers"
-T[250562]="Sabatons der Schildwache"
-T[250563]="Sabatons der Wacht"
-T[250564]="Sabatons des Präfekten"
-T[250565]="Sabatons des Rechtsprechers"
-T[250566]="Stulpen des Offiziers"
-T[250567]="Stulpen der Schildwache"
-T[250568]="Stulpen der Wacht"
-T[250569]="Stulpen des Präfekten"
-T[250570]="Stulpen des Rechtsprechers"
-T[250571]="Taillenschutz des Offiziers"
-T[250572]="Taillenschutz der Schildwache"
-T[250573]="Taillenschutz der Wacht"
-T[250574]="Taillenschutz des Präfekten"
-T[250575]="Taillenschutz des Rechtsprechers"
-T[250576]="Schulterstücke des Offiziers"
-T[250577]="Schulterstücke der Schildwache"
-T[250578]="Schulterstücke der Wacht"
-T[250579]="Schulterstücke des Präfekten"
-T[250580]="Schulterstücke des Rechtsprechers"
-T[250581]="Handgelenksschützer des Offiziers"
-T[250582]="Handgelenksschützer der Schildwache"
-T[250583]="Handgelenksschützer der Wacht"
-T[250584]="Handgelenksschützer des Präfekten"
-T[250585]="Handgelenksschützer des Rechtsprechers"
-T[250586]="Gesegnete Plattenschulterstücke"
-T[250587]="Gesegnete Plattenstiefel"
-T[250588]="Gesegnete Plattenstulpen"
-T[250589]="Imperiale Plattenstulpen"
-T[250590]="Gesegnete Plattenarmschienen"
-T[250591]="Gesegnete Plattengamaschen"
-T[250592]="Gesegneter Plattengürtel"
-T[250593]="Gesegneter Plattenhelm"
-T[250594]="Gesegnete Plattenrüstung"
-T[250595]="Angereicherte Thoriumbrustplatte"
-T[250596]="Angereicherte Thoriumgamaschen"
-T[250597]="Angereicherter Thoriumhelm"
-T[250598]="Beinplatten des Feldherrn"
-T[250599]="Bruchfester Helm"
-T[250600]="Märtyrerbeinplatten"
-T[250601]="Erretterbrustplatte"
-T[250602]="Messingschlagring"
-T[250603]="Bronzenes Dory"
-T[250604]="Eisenfäuste"
-T[250605]="Stahlspeer"
-T[250606]="Eiserner Morgenstern"
-T[250607]="Mithrilkurzschwert"
-T[250608]="Mithrilkriegshammer"
-T[250609]="Mithrilklauen"
-T[250610]="Mithrilclaymore"
-T[250611]="Mithrilstilett"
-T[250612]="Geladene Mithrilstreitaxt"
-T[250613]="Thoriumgroßstreitkolben"
-T[250614]="Thoriumcestus"
-T[250615]="Thoriumstangenaxt"
-T[250616]="Grober Dolch"
-T[250617]="Sturmschnitzer"
-T[250618]="Baghnakh"
-T[250619]="Gleve des Legioniten"
-T[250620]="Edelsteinbesetzte Kupferstiefel"
-T[250621]="Seltsame Bronzestiefel"
-T[250932]="Schwacher Trank des Zauberschlags"
-T[250933]="Geringer Trank des Zauberschlags"
-T[250934]="Trank des Zauberschlags"
-T[250935]="Großer Trank des Zauberschlags"
-T[250936]="Überragender Trank des Zauberschlags"
-T[250937]="Erheblicher Trank des Zauberschlags"
-T[250938]="Schwacher Trank der Raserei"
-T[250939]="Geringer Trank der Raserei"
-T[250940]="Trank der Raserei"
-T[250941]="Großer Trank der Raserei"
-T[250942]="Überragender Trank der Raserei"
-T[250943]="Erheblicher Trank der Raserei"
-T[250944]="Schwacher Trank des Heilers"
-T[250945]="Geringer Trank des Heilers"
-T[250946]="Trank des Heilers"
-T[250947]="Großer Trank des Heilers"
-T[250948]="Überragender Trank des Heilers"
-T[250949]="Erheblicher Trank des Heilers"
-T[250950]="Trank des giftigen Blutes"
-T[250951]="Trank des ätzenden Dunstes"
-T[250953]="Drachenfeuertrank"
-T[250954]="Trank der Elementarbannung"
-T[250955]="Trank des Wildtiertötens"
-T[251290]="Legionitbarren"
-T[251291]="Schwerer Thoriumbarren"
-T[251524]="Schalkflosse"
-T[251525]="Pikantes Schalkflosse Supreme"
-T[252424]="Schwarzwelpenpantoffeln"
-T[252425]="Dunkle Lederstiefel"
-T[252426]="Murlocschuppenschuhe"
-T[252427]="Mondscheinstiefel"
-T[252428]="Ledergürtel des Grubenkämpfers"
-T[252429]="Ledergürtel des Fallenstellers"
-T[252430]="Ledergürtel des Verteidigers"
-T[252431]="Totemikerledergürtel"
-T[252432]="Ledergürtel des Sturmreiters"
-T[252433]="Ledergürtel der Weisheit"
-T[252434]="Lederrüstung des Verteidigers"
-T[252435]="Totemikerlederrüstung"
-T[252436]="Mystisches mittleres Rüstungsset"
-T[252437]="Kraftvolles mittleres Rüstungsset"
-T[252439]="Lederstiefel des Grubenkämpfers"
-T[252440]="Lederstiefel des Fallenstellers"
-T[252441]="Lederstiefel des Verteidigers"
-T[252442]="Totemikerlederstiefel"
-T[252443]="Lederstiefel des Sturmreiters"
-T[252444]="Lederstiefel der Weisheit"
-T[252445]="Lederhose des Verteidigers"
-T[252446]="Totemikerlederhose"
-T[252447]="Lederkapuze des Verteidigers"
-T[252448]="Totemikerlederkapuze"
-T[252449]="Lederstiefel des Hügelwächters"
-T[252450]="Ledertunika des Verteidigers"
-T[252451]="Totemikerledertunika"
-T[252452]="Mystisches schweres Rüstungsset"
-T[252453]="Kraftvolles schweres Rüstungsset"
-T[252455]="Lederhelm des Verteidigers"
-T[252456]="Totemikerlederhelm"
-T[252457]="Lederkilt des Verteidigers"
-T[252458]="Totemikerledergamaschen"
-T[252459]="Ledergürtel des Streuners"
-T[252460]="Ledergürtel des Aufsehers"
-T[252461]="Ledergürtel des Scharmützlers"
-T[252462]="Mystisches dickes Rüstungsset"
-T[252463]="Kraftvolles dickes Rüstungsset"
-T[252465]="Lederschuhe des Streuners"
-T[252466]="Lederschuhe des Aufsehers"
-T[252467]="Blaue Wildlederschuhe"
-T[252468]="Lederstiefel des Streuners"
-T[252469]="Lederstiefel des Schleichers"
-T[252470]="Lederstiefel des Aufsehers"
-T[252471]="Lederstiefel des Himmelsrufers"
-T[252472]="Lederstiefel des Heilers"
-T[252473]="Ledertaillenschutz des Streuners"
-T[252474]="Ledertaillenschutz des Schleichers"
-T[252475]="Ledertaillenschutz des Aufsehers"
-T[252476]="Ledertaillenschutz des Himmelsrufers"
-T[252477]="Ledertaillenschutz des Heilers"
-T[252478]="Blaue Wildlederhose"
-T[252479]="Tückische Lederstiefel"
-T[252480]="Blaue Wildlederrüstung"
-T[252481]="Blauer Wildledergürtel"
-T[252482]="Blauer Wildlederhut"
-T[252483]="Dämmerrüstung"
-T[252484]="Tunika der Holzschlundfeste"
-T[252485]="Kriegsbärenhelm"
-T[252486]="Eisenfedergamaschen"
-T[252487]="Mystisches unverwüstliches Rüstungsset"
-T[252488]="Kraftvolles unverwüstliches Rüstungsset"
-T[252490]="Lederrüstung des Grubenkämpfers"
-T[252491]="Lederrüstung des Fallenstellers"
-T[252492]="Lederrüstung des Sturmreiters"
-T[252493]="Lederrüstung der Weisheit"
-T[252494]="Lederhandschuhe des Grubenkämpfers"
-T[252495]="Lederhandschuhe des Fallenstellers"
-T[252496]="Lederhandschuhe des Verteidigers"
-T[252497]="Totemikerlederhandschuhe"
-T[252498]="Lederhandschuhe des Sturmreiters"
-T[252499]="Lederhandschuhe der Weisheit"
-T[252500]="Lederhose des Grubenkämpfers"
-T[252501]="Lederhose des Fallenstellers"
-T[252502]="Lederhose des Sturmreiters"
-T[252503]="Lederhose der Weisheit"
-T[252504]="Lederkapuze des Grubenkämpfers"
-T[252505]="Lederkapuze des Fallenstellers"
-T[252506]="Lederkapuze des Sturmreiters"
-T[252507]="Lederkapuze der Weisheit"
-T[252508]="Ledertunika des Grubenkämpfers"
-T[252509]="Ledertunika des Fallenstellers"
-T[252510]="Ledertunika des Sturmreiters"
-T[252511]="Ledertunika der Weisheit"
-T[252512]="Lederhelm des Grubenkämpfers"
-T[252513]="Lederhelm des Fallenstellers"
-T[252514]="Lederhelm des Sturmreiters"
-T[252515]="Lederhelm der Weisheit"
-T[252516]="Lederbeinschützer des Grubenkämpfers"
-T[252517]="Lederbeinschützer des Fallenstellers"
-T[252518]="Lederkilt des Sturmreiters"
-T[252519]="Ledergamaschen der Weisheit"
-T[252520]="Ledergürtel des Schleichers"
-T[252521]="Ledergürtel des Pirschers"
-T[252522]="Ledergürtel des Himmelsrufers"
-T[252523]="Ledergürtel des Heilers"
-T[252524]="Lederhandschuhe des Streuners"
-T[252525]="Lederhandschuhe des Schleichers"
-T[252526]="Lederhandschuhe des Pirschers"
-T[252527]="Lederhandschuhe des Aufsehers"
-T[252528]="Lederhandschuhe des Scharmützlers"
-T[252529]="Lederhandschuhe des Himmelsrufers"
-T[252530]="Lederhandschuhe des Heilers"
-T[252531]="Lederschuhe des Schleichers"
-T[252532]="Lederschuhe des Himmelsrufers"
-T[252533]="Lederschuhe des Heilers"
-T[252534]="Lederschultern des Pirschers"
-T[252535]="Lederschulterstücke des Schleichers"
-T[252536]="Lederschultern des Wächters"
-T[252537]="Lederschultern des Himmelsrufers"
-T[252538]="Lederschultern des Heilers"
-T[252539]="Lederarmschienen des Streuners"
-T[252540]="Lederarmschienen des Schleichers"
-T[252541]="Lederarmschienen des Aufsehers"
-T[252542]="Lederarmschienen des Himmelsrufers"
-T[252543]="Lederarmschienen des Heilers"
-T[252544]="Kunstvoll gefertigter Ledergürtel"
-T[252545]="Kunstvoll gefertigte Lederstiefel"
-T[252546]="Blaue Wildlederhandschuhe"
-T[252547]="Lederstulpen des Streuners"
-T[252548]="Lederstulpen des Schleichers"
-T[252549]="Lederstulpen des Aufsehers"
-T[252550]="Lederstulpen des Himmelsrufers"
-T[252551]="Lederstulpen des Heilers"
-T[252552]="Kunstvoll gefertigte Lederrüstung"
-T[252553]="Kunstvoll gefertigte Lederstulpen"
-T[252554]="Blaue Wildlederschultern"
-T[252555]="Kunstvoll gefertigte Lederkrone"
-T[252556]="Tückische Lederschulterstücke"
-T[252557]="Kunstvoll gefertigte Lederarmschienen"
-T[252558]="Kunstvoll gefertigte Lederschulterklappen"
-T[252559]="Blaue Wildlederarmschienen"
-T[252560]="Kunstvoll gefertigte Lederhose"
-T[252561]="Lebendige Krone"
-T[252562]="Panzerstiefel des Pirschers"
-T[252563]="Panzerstiefel des Himmelsrufers"
-T[252564]="Panzerstiefel des Scharmützlers"
-T[252565]="Panzerstiefel des Heilers"
-T[252566]="Panzerschultern des Pirschers"
-T[252567]="Panzerschultern des Himmelsrufers"
-T[252568]="Panzerschultern des Scharmützlers"
-T[252569]="Panzerschultern des Heilers"
-T[252570]="Panzerarmschienen des Pirschers"
-T[252571]="Panzerarmschienen des Himmelsrufers"
-T[252572]="Panzerarmschienen des Scharmützlers"
-T[252573]="Panzerarmschienen des Heilers"
-T[252574]="Weiche Skorpidstiefel"
-T[252575]="Geladener Skorpidgürtel"
-T[252576]="Panzersabatons des Pirschers"
-T[252577]="Panzersabatons des Himmelsrufers"
-T[252578]="Panzersabatons des Scharmützlers"
-T[252579]="Panzersabatons des Heilers"
-T[252580]="Weiche Skorpidgamaschen"
-T[252581]="Geladener Skorpidhelm"
-T[252582]="Weiche Skorpidarmschienen"
-T[252583]="Geladene Skorpidschultern"
-T[252584]="Panzerstulpen des Pirschers"
-T[252585]="Panzerstulpen des Himmelsrufers"
-T[252586]="Panzerstulpen des Scharmützlers"
-T[252587]="Panzerstulpen des Heilers"
-T[252588]="Panzergürtel des Pirschers"
-T[252589]="Panzergürtel des Himmelsrufers"
-T[252590]="Panzergürtel des Scharmützlers"
-T[252591]="Panzergürtel des Heilers"
-T[252592]="Geschmeidige Skorpidschultern"
-T[252593]="Geladene Skorpidarmschienen"
-T[252594]="Schwere Skorpidstiefel"
-T[252595]="Weicher Skorpidgürtel"
-T[252596]="Geladene Skorpidstulpen"
-T[252597]="Weicher Skorpidhelm"
-T[252598]="Geladene Skorpidweste"
-T[252599]="Weiche Skorpidweste"
-T[252600]="Geladene Skorpidgamaschen"
-T[252601]="Weiche Skorpidsabatons"
-T[252602]="Geladene Skorpidstiefel"
-T[252603]="Rote Drachenschuppengamaschen"
-T[252604]="Blauer Drachenschuppenhelm"
-T[252605]="Schwarzer Drachenschuppenhelm"
-T[252606]="Makellose Skorpidgamaschen"
-T[253664]="Leinenreagenzientasche"
-T[253667]="Wollreagenzientasche"
-T[253885]="Schärpe des Novizenarkanisten"
-T[253887]="Schärpe des inbrünstigen Novizen"
-T[253889]="Makellose Stiefel"
-T[253891]="Seidenstiefel"
-T[253893]="Flammenstiefel"
-T[253895]="Schattenstiefel"
-T[253897]="Perlenstiefel"
-T[253899]="Glänzende Stiefel"
-T[253901]="Filigrane makellose Robe"
-T[253903]="Filigrane Seidenrobe"
-T[253905]="Filigrane Flammenrobe"
-T[253907]="Filigrane Schattenrobe"
-T[253909]="Filigrane Perlenrobe"
-T[253911]="Filigrane glänzende Robe"
-T[253913]="Makellose Handschuhe"
-T[253915]="Seidenhandschuhe"
-T[253917]="Flammenhandschuhe"
-T[253919]="Schattenhandschuhe"
-T[253921]="Perlenhandschuhe"
-T[253923]="Glänzende Handschuhe"
-T[253925]="Makellose Schärpe"
-T[253927]="Seidenschärpe"
-T[253929]="Flammenschärpe"
-T[253931]="Schattenschärpe"
-T[253933]="Perlenschärpe"
-T[253935]="Glänzende Schärpe"
-T[253937]="Filigrane makellose Gamaschen"
-T[253939]="Filigrane Seidengamaschen"
-T[253941]="Filigrane Flammengamaschen"
-T[253943]="Filigrane Schattengamaschen"
-T[253945]="Filigrane Perlengamaschen"
-T[253947]="Filigrane glänzende Gamaschen"
-T[253949]="Makelloser Reif"
-T[253951]="Seidenreif"
-T[253953]="Flammenreif"
-T[253955]="Schattenreif"
-T[253957]="Perlenreif"
-T[253959]="Glänzender Reif"
-T[253961]="Makellose Robe"
-T[253963]="Seidenrobe"
-T[253965]="Flammenrobe"
-T[253967]="Schattenrobe"
-T[253969]="Perlenrobe"
-T[253971]="Glänzende Robe"
-T[253973]="Seidenreagenzientasche"
-T[253975]="Filigraner makelloser Reif"
-T[253977]="Filigraner Seidenreif"
-T[253979]="Filigraner Flammenreif"
-T[253981]="Filigraner Schattenreif"
-T[253983]="Filigraner Perlenreif"
-T[253985]="Filigraner glänzender Reif"
-T[253987]="Makellose Gamaschen"
-T[253989]="Seidengamaschen"
-T[253991]="Flammengamaschen"
-T[253993]="Schattengamaschen"
-T[253995]="Perlengamaschen"
-T[253997]="Glänzende Gamaschen"
-T[253999]="Gamaschen der Irdenen"
-T[254001]="Vergoldete Pantoffeln"
-T[254003]="Schäumende Pantoffeln"
-T[254005]="Feurige Pantoffeln"
-T[254007]="Schwarze Pantoffeln"
-T[254009]="Goldene Pantoffeln"
-T[254011]="Strahlende Pantoffeln"
-T[254013]="Irdene Seidenpantoffeln"
-T[254015]="Irdene Seidenkapuze"
-T[254017]="Irdene Seidenhandschuhe"
-T[254019]="Irdene Seidenmanschetten"
-T[254021]="Vergoldete Handwickel"
-T[254023]="Schäumende Handwickel"
-T[254025]="Feurige Handwickel"
-T[254027]="Schwarze Handwickel"
-T[254029]="Goldene Handwickel"
-T[254031]="Strahlende Handwickel"
-T[254033]="Irdene Seidenschulterstücke"
-T[254035]="Magiestoffreagenzientasche"
-T[254037]="Vergoldete Kordel"
-T[254039]="Schäumende Kordel"
-T[254041]="Feurige Kordel"
-T[254043]="Schwarze Kordel"
-T[254045]="Goldene Kordel"
-T[254047]="Strahlende Kordel"
-T[254049]="Nethergeldschulterstücke"
-T[254051]="Netherschaumschulterstücke"
-T[254053]="Netherflammenschulterstücke"
-T[254055]="Netherperlenschulterstücke"
-T[254057]="Netherglanzschulterstücke"
-T[254059]="Netherlichtschulterstücke"
-T[254061]="Nethergeldmanschetten"
-T[254063]="Netherschaummanschetten"
-T[254065]="Netherflammenmanschetten"
-T[254067]="Netherperlenmanschetten"
-T[254069]="Netherglanzmanschetten"
-T[254071]="Netherlichtmanschetten"
-T[254073]="Geisterzwirnkordel"
-T[254075]="Irdene Stoffhandschuhe"
-T[254077]="Irdene Stoffkordel"
-T[254079]="Runenstoffreagenzientasche"
-T[254081]="Vergoldeter Hüftgürtel"
-T[254083]="Schäumender Hüftgürtel"
-T[254085]="Feuriger Hüftgürtel"
-T[254087]="Schwarzer Hüftgürtel"
-T[254089]="Goldener Hüftgürtel"
-T[254091]="Strahlender Hüftgürtel"
-T[254093]="Irdene Stoffstiefel"
-T[254095]="Vergoldete Handschuhe"
-T[254097]="Schäumende Handschuhe"
-T[254099]="Feurige Handschuhe"
-T[254101]="Schwarze Handschuhe"
-T[254103]="Goldene Handschuhe"
-T[254105]="Strahlende Handschuhe"
-T[254107]="Vergoldete Sandalen"
-T[254109]="Schäumende Sandalen"
-T[254111]="Feurige Sandalen"
-T[254113]="Schwarze Sandalen"
-T[254115]="Goldene Sandalen"
-T[254117]="Strahlende Sandalen"
-T[254119]="Irdener Stoffmantel"
-T[254121]="Irdene Stoffweste"
-T[254123]="Runenstoffmanschetten"
-T[254125]="Irdene Stoffgamaschen"
-T[254127]="Geisterzwirnmantel"
-T[254129]="Geisterzwirnstiefel"
-T[254131]="Irdene Stoffmanschetten"
-T[254133]="Mondstoffreagenzientasche"
-T[254135]="Geisterzwirnkapuze"
-T[254137]="Irdene Stoffkrone"
-T[254139]="Bodenlose Reagenzientasche"
-T[255007]="Golemisofeder"
-T[255645]="Geschwollener Giftbeutel"
-T[255715]="Wirksames Gegengift"
-T[255716]="Einfache Schlammpackung"
-T[255717]="Schlaue Schlammpackung"
-T[255718]="Überragende Schlammpackung"
-T[255719]="Starke Schlammpackung"
-T[255720]="Wollabschnürbinde"
-T[255721]="Lederabschnürbinde"
-T[255722]="Chirurgische Abschnürbinde"
-T[260784]="SAF-T-Griffe"
-T[260792]="SAF-T-Dynamit"
-T[260793]="SAF-T-Kupferbombe"
-T[260794]="EZ-Thro-Wickel"
-T[260795]="EZ-Thro-Kupferbombe XL"
-T[260796]="Rutschfeste SAF-T-Polsterung"
-T[260797]="SAF-T-Bronzebombe"
-T[260798]="Riesiges SAF-T-Dynamit"
-T[260799]="SAF-T-Glocke"
-T[260800]="Sicherheitsschafe"
-T[260801]="Feuerfeste EZ-Thro-Lunte"
-T[260802]="EZ-Thro-Bronzemörser"
-T[260803]="EZ-Thro-Granate"
-T[260804]="SAF-T-Hülle"
-T[260805]="SAF-T-Bombe"
-T[260806]="Notfallfeldumhang"
-T[260807]="Kompakter Kleintiertransportkorb"
-T[260808]="EZ-Thro Tru-Trigger"
-T[260809]="Tru-Trigger-Schrapnellbombe"
-T[260810]="SAF-T-Einwegfallschirm"
-T[260811]="Gnomisches Armeemesser"
-T[260812]="Plünderang"
-T[260813]="SAF-T-Röhre"
-T[260814]="Schlaues SAF-T-Dynamit"
-T[260815]="EZ-Thro-Gehäuse"
-T[260816]="EZ-Thro-Thoriumgranate"
-T[260817]="EZ-Thro-Dunkelbombe"
-T[260818]="EZ-Thro-Manabombe"
-T[260819]="EZ-Thro-Feldtransporter: Gadgetzan"
-T[260820]="SAF-T-Notzerfetzer: Everlook"
-T[260821]="EZ- und SAF-Feldtransporter: Hyjalgipfel"
-T[260822]="Ultrasichere wiederaufladbare Batterie"
-T[260823]="Dimensionstransporter: Hyjalgipfel"
-T[260824]="Gnomischer Geflügelisierer"
-T[260825]="Ultraleichter Goblingleiter"
-T[260826]="Gnomish Weather Machine NYI"
-T[260827]="Tarner 52"
-T[260828]="SAF-T-Nitrobooster"
-T[260829]="Magnetischer EZ-Thro-Versetzer"
-T[260830]="SAF-T-Teleporter"
-T[262888]="Versiegelte Verfügung des Gesellen"
-T[262889]="Versiegelte Verfügung des Experten"
-T[262890]="Versiegelte Verfügung des Fachmanns"
-T[263509]="Himmelswallsoufflé"
-T[263512]="Zangenhappen"
-T[267341]="Süßtatzenmarmelade"
-T[269900]="Aufstellvorrichtung für Zentaurenbanner"
-T[269902]="Hufförmiges Pedal"
-T[270866]="Relikt der Titanen"
-T[272403]="Taillenschutz des Recken"
-T[272941]="Dicke Holzscheite"
-T[273125]="Lichs Zeigefinger"
-T[273127]="Golemherz"
-T[273128]="Funke des Schöpfers"
-T[273129]="Essenz der Anarchie"
-T[273130]="Untoter Motor"
-T[273131]="Schreie in Flaschen"
-T[273295]="Fischsteaks der Saison"
-T[274030]="Formbare Essenz der Natur"
-T[274273]="Fläschchen der natürlichen Genauigkeit"
-T[274274]="Fläschchen der natürlichen Aggression"
-T[274275]="Fläschchen der natürlichen Präzision"
-T[274276]="Fläschchen der natürlichen Schnelligkeit"
-T[274387]="Flinkfederpfeil"
-T[274388]="Flinkschlagschuss"
-T[274971]="Salziger Meeresfrüchteeintopf"
-T[274976]="Stinknormaler Bleichhauer"
-T[275604]="Handschuhe des Giftspeiers"
-T[275605]="Kordel des Giftspeiers"
-T[275606]="Fußpolster des Giftspeiers"
-T[275607]="Handschuhe des Schwarmpflegers"
-T[275608]="Kordel des Schwarmpflegers"
-T[275609]="Fußpolster des Schwarmpflegers"
-T[275610]="Gallblasenklauen"
-T[275611]="Gallblasengurt"
-T[275612]="Gallblasenstiefel"
-T[275613]="Klauen des Schwarmschlägers"
-T[275614]="Gurt des Schwarmschlägers"
-T[275615]="Stiefel des Schwarmschlägers"
-T[275616]="Schuppendarmklammerer"
-T[275617]="Schuppendarmgürtel"
-T[275618]="Schuppendarmtreter"
-T[275619]="Klammerer des Brutwächters"
-T[275620]="Gürtel des Brutwächters"
-T[275621]="Treter des Brutwächters"
-T[275622]="Handschutz des Schreckensschlitzers"
-T[275623]="Unterstützung des Schreckensschlitzers"
-T[275624]="Stampfer des Schreckensschlitzers"
-T[275625]="Handschutz des Gelegefürsten"
-T[275626]="Unterstützung des Gelegefürsten"
-T[275627]="Stampfer des Gelegefürsten"
-T[275968]="Initiandensiegel der Wildheit"
-T[275969]="Initiandensiegel der Brillanz"
-T[275970]="Initiandensiegel der Entschlossenheit"
-T[275971]="Initiandensiegel der Wachsamkeit"
-T[276538]="Geistruferkilt"
-T[276539]="Geistruferhandschuhe"
-T[276540]="Geistrufermantelung"
-T[276541]="Geistruferstiefel"
-T[276992]="Wolkenblaues himmelsgeschmiedetes Kettenhemd"
-T[276993]="Wolkenblauer himmelsgeschmiedeter Handgelenksschutz"
-T[276994]="Wolkenblaue himmelsgeschmiedete Stulpen"
-T[276995]="Wolkenblaue himmelsgeschmiedete Kette"
-T[276996]="Wolkenblaue himmelsgeschmiedete Beinschützer"
-T[276997]="Wolkenblaue himmelsgeschmiedete Beinschützer"
-T[276998]="Wolkenblauer böengewobener Harnisch"
-T[276999]="Wolkenblaue böengewobene Armschienen"
-T[277000]="Wolkenblaue böengewobene Handschuhe"
-T[277001]="Wolkenblauer böengewobener Gürtel"
-T[277002]="Wolkenblaue böengewobene Beinkleider"
-T[277003]="Wolkenblaue böengewobene Stiefel"
-T[277004]="Wolkenblaues windgewickeltes Wams"
-T[277005]="Wolkenblaue windgewickelte Armschützer"
-T[277006]="Wolkenblaue windgewickelte Fäustlinge"
-T[277007]="Wolkenblaues windgewickeltes Band"
-T[277008]="Wolkenblaue windgewickelte Hosen"
-T[277009]="Wolkenblaue windgewickelte Fußlappen"
-T[277010]="Wolkenblaue sturmgenähte Weste"
-T[277011]="Wolkenblaue sturmgenähte Manschetten"
-T[277012]="Wolkenblaue sturmgenähte Handwickel"
-T[277013]="Wolkenblaue sturmgenähte Kordel"
-T[277014]="Wolkenblaue sturmgenähte Gamaschen"
-T[277015]="Wolkenblaue sturmgenähte Schuhe"
-T[277016]="Azurblaues himmelsgeschmiedetes Kettenhemd"
-T[277017]="Azurblauer himmelsgeschmiedeter Handgelenksschutz"
-T[277018]="Azurblaue himmelsgeschmiedete Stulpen"
-T[277019]="Azurblaue himmelsgeschmiedete Kette"
-T[277020]="Azurblaue himmelsgeschmiedete Beinschützer"
-T[277021]="Azurblaue himmelsgeschmiedete Beinschützer"
-T[277022]="Azurblauer böengewobener Harnisch"
-T[277023]="Azurblaue böengewobene Armschienen"
-T[277024]="Azurblaue böengewobene Handschuhe"
-T[277025]="Azurblauer böengewobener Gürtel"
-T[277026]="Azurblaue böengewobene Beinkleider"
-T[277027]="Azurblaue böengewobene Stiefel"
-T[277028]="Azurblaues windgewickeltes Wams"
-T[277029]="Azurblaue windgewickelte Armschützer"
-T[277030]="Azurblaue windgewickelte Fäustlinge"
-T[277031]="Azurblaues windgewickeltes Band"
-T[277032]="Azurblaue windgewickelte Hosen"
-T[277033]="Azurblaue windgewickelte Fußlappen"
-T[277034]="Azurblaue sturmgenähte Weste"
-T[277035]="Azurblaue sturmgenähte Manschetten"
-T[277036]="Azurblaue sturmgenähte Handwickel"
-T[277037]="Azurblaue sturmgenähte Kordel"
-T[277038]="Azurblaue sturmgenähte Gamaschen"
-T[277039]="Azurblaue sturmgenähte Schuhe"
-T[277040]="Wolkenblauer himmelsgeschmiedeter Helm"
-T[277041]="Wolkenblaue himmelsgeschmiedete Schulterstücke"
-T[277042]="Wolkenblaue böengewobene Kapuze"
-T[277043]="Wolkenblaue böengewobene Schiftung"
-T[277044]="Wolkenblaue windgewickelte Bedeckung"
-T[277045]="Wolkenblaues windgewickeltes Tuch"
-T[277046]="Wolkenblaue sturmgenähte Gugel"
-T[277047]="Wolkenblaue sturmgenähte Schulterklappen"
-T[277048]="Azurblauer himmelsgeschmiedeter Helm"
-T[277049]="Azurblaue himmelsgeschmiedete Schulterstücke"
-T[277050]="Azurblaue böengewobene Kapuze"
-T[277051]="Azurblaue böengewobene Schiftung"
-T[277052]="Azurblaue windgewickelte Bedeckung"
-T[277053]="Azurblaues windgewickeltes Tuch"
-T[277054]="Azurblaue sturmgenähte Gugel"
-T[277055]="Azurblaue sturmgenähte Schulterklappen"
-T[277132]="Überschreibender Signalwirker für Erntearbeiter"
-T[277672]="Raue kupferne Kettenstiefel"
-T[277715]="Leichte Lederreagenzientasche"
-T[279246]="Fackel des Lichts"
-T[279247]="Standhafter Buchband"
-T[279248]="Buchband der Infusion"
-T[279249]="Totem der Dringlichkeit"
-T[279250]="Götze der Schnelligkeit"
-T[279251]="Götze der Bärenzwillinge"
-T[279252]="Holderwildkordel"
-T[279253]="Halsband des Gesetzlosen"
-T[279254]="Holderwildhosen"
-T[279255]="Ewigkeitsschulterstücke"
-T[279256]="Gelassene Handgelenksschützer"
-T[279257]="Trauernde Handschützer"
-T[279258]="Wildlederrüstungsset"
-T[279259]="Eisenholzklinge"
-T[279260]="Axt des Waldverteidigers"
-T[279261]="Grünhammer"
-T[279262]="Immergrüner Schild"
-T[279263]="Ausgelaugte Thoriumsabatons"
-T[279264]="Schwere Thoriumstulpen"
-T[279265]="Azerothiumbeinplatten"
-T[279266]="Roben der schwelenden Verwüstung"
-T[279267]="Manaerfüllte Kordel"
-T[279268]="Reifverkrustete Stiefel"
-T[279269]="Teufelscape"
-T[279270]="Umhang von Erde und Himmel"
-T[279271]="Teufelsblutseelenbeutel"
-T[279272]="SAF-T-Ultrapräzisionsfernrohr"
-T[279273]="Hyper-Scharfschützengewehr Mk XVII Deluxe"
-T[279938]="Werkbank des Fallenstellers"
-T[279940]="Toxinstudie"
-T[279941]="Gerbrahmen"
-T[279943]="Spinnrad"
-T[279944]="Schleifstein"
-T[279945]="Nähmaschine"
-T[279947]="Saatenkreuzer"
-T[279948]="Felsgarten"
-T[279949]="Reparaturbot"
-T[279950]="Materialbot"
-T[279951]="Labor des Seuchenarztes"
-T[279952]="Geschmolzene Gießerei"
-T[279955]="Meisterschmiede"
-T[279956]="Manabrunnen"
-T[279957]="Krümels Festmahl"
-T[279959]="Webstuhl"
-T[279960]="Leitstein"
-T[279961]="Lagerfeuerset des Gesellen"
-T[279962]="Räucherkerze"
-T[279964]="Gewächshaus"
-T[279965]="Angelständer"
-T[279966]="Angelhütte"
-T[279967]="Fischglas"
-T[279968]="Verbandtasche"
-T[279969]="Leitfaden"
-T[279970]="Gärbehälter"
-T[279972]="Fraktionsbanner"
-T[279973]="Fraktionsbanner"
-T[279974]="Expertenlagerfeuerset"
-T[279976]="Verzauberte Laute"
-T[279978]="Lagerzelt"
-T[279979]="Lagerstuhl"
-T[279981]="Einfaches Lagerfeuerset"
-T[279982]="Eisenofen"
-T[279985]="Arkaner Wiederverwerter"
-T[279987]="Arkane Schmiede"
-T[279988]="Amboss"
-T[279989]="Werkbank des Anarchisten"
-T[279990]="Alchimielaboratorium"
-T[280306]="Launisches Hüfttuch"
-T[280307]="Gerätschaftengurt"
-T[280308]="Klapperkordel"
-T[280310]="Lockere Schutzbrille"
-T[280311]="Verbogene Schutzbrille"
-T[280312]="Klemmknopfschutzbrille"
-T[280313]="Verbeulte Schutzbrille"
-T[284869]="Ungeweihte Granate"
-T[285275]="Säckchen mit Kupferbomben"
-T[285276]="Säckchen mit Bronzebomben"
-T[285277]="Säckchen mit Eisenbomben"
-T[285278]="Säckchen mit Dunkeleisenbomben"
-T[285279]="Rissiger Schmiedehammer"
-T[285280]="Mithrilschmiedehammer"
-T[285281]="Arkanitschmiedehammer"
-T[285872]="Mantel des obersten Kreuzzüglers"
-T[285873]="Zerschmetterte Schulterstücke von Rivendare"
-T[285960]="Immerfrostprobe"
-T[285962]="Gandlings Siegelring"
-T[286152]="Panzerfisch"
-T[291005]="Köder des Lagerers"
-T = BayzUI_Data._Table("Names-deDE", "npc")
-T[3]="Fleischfresser"
-T[6]="Koboldgezücht"
-T[30]="Waldspinne"
-T[36]="Erntegolem"
-T[38]="Schmalspurrohling"
-T[40]="Koboldminenarbeiter"
-T[43]="Minenspinne"
-T[48]="Skelettkrieger"
-T[54]="Corina Stähler"
-T[60]="Ruklar der Fallensteller"
-T[61]="Thuros Flinkfinger"
-T[66]="Tharynn Bouden"
-T[68]="Stadtwache von Sturmwind"
-T[69]="Erkrankter wilder Waldwolf"
-T[74]="Kurran Stähler"
-T[78]="Janos Knöchelhammer"
-T[79]="Narg der Zuchtmeister"
-T[80]="Koboldhilfsarbeiter"
-T[92]="Felselementar"
-T[94]="Taschendieb"
-T[95]="Schmuggler der Defias"
-T[98]="Zuchtmeister der Flusspfoten"
-T[99]="Morgaine die Verschlagene"
-T[100]="Gruff Schnappflink"
-T[103]="Garrick Schleichfuß"
-T[113]="Steinhauereber"
-T[114]="Erntebehüter"
-T[115]="Ernteschnitter"
-T[116]="Bandit"
-T[117]="Gnoll der Flusspfoten"
-T[118]="Streuner"
-T[119]="Langschnauze"
-T[121]="Pfadpirscher der Defias"
-T[122]="Straßenräuber der Defias"
-T[123]="Bastard der Flusspfoten"
-T[124]="Schläger der Flusspfoten"
-T[125]="Vorarbeiter der Flusspfoten"
-T[126]="Murlocküstenläufer"
-T[127]="Murlocgezeitenjäger"
-T[151]="Brog Grobschlacht"
-T[152]="Bruder Danil"
-T[154]="Großer Fleischreißer"
-T[157]="Geiferzahn"
-T[167]="Morhan Kupferzunge"
-T[171]="Murlockrieger"
-T[190]="Dermot Johns"
-T[193]="Blaudrachenbrut"
-T[196]="Eagan Pelzschneider"
-T[197]="Marschall McBride"
-T[198]="Khelden Bremen"
-T[199]="Junger Fleischreißer"
-T[202]="Verrottender Schrecken"
-T[203]="Skelettmagier"
-T[205]="Dunkelläufer der Nachtheuler"
-T[206]="Faulreißer der Nachtheuler"
-T[210]="Knochenkauer"
-T[212]="Krieger der Splitterfäuste"
-T[213]="Ausgehungerter Terrorwolf"
-T[215]="Nachtläufer der Defias"
-T[217]="Giftweberspinne"
-T[218]="Grabräuber"
-T[222]="Nillen Andemar"
-T[223]="Dan Golthas"
-T[225]="Gavin Knarzbaum"
-T[226]="Morg Knarzbaum"
-T[227]="Mabel Solaj"
-T[228]="Avette Teufelswald"
-T[232]="Bauer Ray"
-T[233]="Bauer Saldean"
-T[234]="Marschall Gryan Starkmantel"
-T[235]="Salma Saldean"
-T[237]="Bauer Brauenwirbel"
-T[238]="Verna Brauenwirbel"
-T[239]="Schnapsbart Donnerbräu"
-T[240]="Marschall Dughan"
-T[241]="Remy \"Zweifach\""
-T[244]="Mutter Steinfeld"
-T[246]="Tantchen Bernice Steinfeld"
-T[247]="Billy Maclure"
-T[248]="Oma Steinfeld"
-T[250]="Paps Maclure"
-T[251]="Maybell Maclure"
-T[252]="Tommy Joe Steinfeld"
-T[253]="William Pestle"
-T[255]="Gerard Tiller"
-T[257]="Koboldtagelöhner"
-T[258]="Joshua Maclure"
-T[261]="Wache Thomas"
-T[263]="Lord Ello Schwarzhaupt"
-T[264]="Kommandantin Althea Schwarzhaupt"
-T[265]="Madame Eva"
-T[266]="Wiley der Schwarze"
-T[267]="Amtmann Daltry"
-T[268]="Sirra Von'Indi"
-T[269]="Role Dreuger"
-T[270]="Ratsherr Mühlenstein"
-T[271]="Botschafter Beerhas"
-T[272]="Küchenchef Grual"
-T[273]="Schankwart Smitts"
-T[274]="Barkeeper Hann"
-T[275]="Whit Wantmal"
-T[276]="Viktori Prism'Antras"
-T[277]="Roberto Pupellyverbos"
-T[278]="Sara Roderwald"
-T[279]="Morgan Pestle"
-T[285]="Murloc"
-T[288]="Bibbers"
-T[289]="Calvinius"
-T[294]="Marschall Haggard"
-T[295]="Gastwirt Farley"
-T[297]="Verwalter Folsom"
-T[299]="Junger Wolf"
-T[300]="Zzarc'Vul"
-T[302]="Die blinde Mary"
-T[311]="Sven Yorgen"
-T[313]="Theocritus"
-T[315]="Stalvan Dunstmantel"
-T[325]="Hogan Ference"
-T[327]="Goldzahn"
-T[328]="Zaldimar Wefhellt"
-T[330]="Prinzessin"
-T[331]="Maginor Dumas"
-T[332]="Meister Mathias Shaw"
-T[334]="Gath'Ilzogg"
-T[335]="Singe"
-T[338]="Mazen Mac'Nadir"
-T[340]="Kendor Kabonka"
-T[341]="Großknecht Oslow"
-T[342]="Martie Jainrose"
-T[343]="Küchenchefin Breanna"
-T[344]="Magistrat Solomon"
-T[345]="Stopfwanst"
-T[346]="Barkeeper Daniels"
-T[347]="Grizzle Halbskalp"
-T[348]="Zem Leewacht"
-T[349]="Korporal Keeshan"
-T[352]="Dungar Trinkfest"
-T[372]="Karm Eisenkiel"
-T[374]="Cog Glitzspinner"
-T[375]="Priesterin Anetta"
-T[376]="Hohepriesterin Laurena"
-T[377]="Priesterin Josetta"
-T[379]="Darcy Parker"
-T[381]="Dockmeister Baren"
-T[382]="Marschall Marris"
-T[383]="Jason Mathers"
-T[384]="Katie Weidmann"
-T[385]="Pferd"
-T[390]="Gefolgsschwein"
-T[391]="Trübauge der Alte"
-T[392]="Kapitän Grausohn"
-T[395]="Markus"
-T[397]="Großmagus Doane"
-T[415]="Verner Gutmark"
-T[423]="Bastard der Rotkammgnolle"
-T[424]="Wilderer der Rotkammgnolle"
-T[426]="Schläger der Rotkammgnolle"
-T[428]="Terrorkondor"
-T[429]="Dunkelwirker der Schattenfelle"
-T[430]="Mystiker der Rotkammgnolle"
-T[431]="Töter der Schattenfelle"
-T[432]="Schläger der Schattenfelle"
-T[433]="Gnoll der Schattenfelle"
-T[434]="Tollwütiger Gnoll der Schattenfelle"
-T[435]="Champion des Schwarzfels"
-T[436]="Schattenzauberer des Schwarzfels"
-T[437]="Renegat des Schwarzfels"
-T[440]="Grunzer des Schwarzfels"
-T[441]="Schwarzer Großdrachenwelpe"
-T[442]="Tarantel"
-T[445]="Alpha der Rotkammgnolle"
-T[446]="Berster der Rotkammgnolle"
-T[448]="Hogger"
-T[449]="Knöchelhauer der Defias"
-T[450]="Renegatenmagier der Defias"
-T[452]="Bandit der Flusspfoten"
-T[453]="Mystiker der Flusspfoten"
-T[454]="Junger Geiferzahn"
-T[456]="Schwaches Murlocorakel"
-T[458]="Murlocjäger"
-T[459]="Drusilla La Salle"
-T[460]="Alamar Grimm"
-T[461]="Demisette Cloyce"
-T[462]="Vultros"
-T[464]="Wachhauptmann Parker"
-T[465]="Barkeeper Dobbins"
-T[466]="General Marcus Jonathan"
-T[467]="Der Verräter der Defias"
-T[468]="Stadtausrufer"
-T[469]="Leutnant Doren"
-T[471]="Giftzahnbrutmutter"
-T[472]="Fedfennel"
-T[473]="Morgan der Sammler"
-T[474]="Abtrünniger Hexer"
-T[475]="Koboldtunnelgräber"
-T[476]="Koboldgeomant"
-T[480]="Rostiger Erntegolem"
-T[481]="Schleicher der Defias"
-T[482]="Elling Trias"
-T[483]="Elaine Trias"
-T[485]="Kundschafter des Schwarzfels"
-T[486]="Tharil'zun"
-T[487]="Beschützer Bialon"
-T[488]="Beschützer Weber"
-T[489]="Beschützer Dutfeld"
-T[490]="Beschützerin Gariel"
-T[491]="Rüstmeister Lewis"
-T[494]="Behüterin Bukouris"
-T[495]="Behüterin Kiefer"
-T[499]="Behüterin Paige"
-T[500]="Späher der Flusspfoten"
-T[501]="Kräuterkundiger der Flusspfoten"
-T[502]="Benny Blaanco"
-T[503]="Lord Malathrom"
-T[504]="Fallensteller der Defias"
-T[505]="Große Tarantel"
-T[506]="Unteroffizier Geiferkralle"
-T[507]="Fenros"
-T[511]="Irrsinniger Ghul"
-T[513]="Murlocnetzer"
-T[514]="Schmied Argus"
-T[515]="Murlocräuber"
-T[517]="Murlocorakel"
-T[518]="Jauler"
-T[519]="Slark"
-T[520]="Brack"
-T[521]="Lupos"
-T[522]="Mor'Ladim"
-T[523]="Thor"
-T[524]="Steinhauteber"
-T[525]="Räudiger Wolf"
-T[531]="Skelettscheusal"
-T[533]="Schattenwirker der Nachtheuler"
-T[534]="Nefaru"
-T[539]="Zwerggiftweberspinne"
-T[543]="Nalesette Wildbringer"
-T[544]="Murlocnachtkriecher"
-T[547]="Großer Geiferzahn"
-T[550]="Bote der Defias"
-T[565]="Tollwütiger Terrorwolf"
-T[568]="Krieger der Schattenfelle"
-T[569]="Grüner Eremit"
-T[570]="Hirnfresser"
-T[572]="Leprithus"
-T[573]="Feindschnitter 4000"
-T[574]="Naraxis"
-T[576]="Behüterin Ladimore"
-T[579]="Auftragsmörder der Schattenfelle"
-T[580]="Zwangsarbeiter der Rotkammgnolle"
-T[582]="Graumähne"
-T[584]="Kazon"
-T[587]="Krieger der Blutskalpe"
-T[588]="Späher der Blutskalpe"
-T[589]="Plünderer der Defias"
-T[590]="Ausplünderer der Defias"
-T[594]="Handlanger der Defias"
-T[595]="Jäger der Blutskalpe"
-T[596]="Manipulierter Adliger"
-T[597]="Berserker der Blutskalpe"
-T[598]="Minenarbeiter der Defias"
-T[599]="Marisa du'Paige"
-T[603]="Grimmzahn"
-T[604]="Seuchenverbreiter"
-T[615]="Fährtenleser des Schwarzfels"
-T[616]="Chatter"
-T[619]="Beschwörer der Defias"
-T[620]="Huhn"
-T[622]="Gobliningenieur"
-T[628]="Schwarzer Verheerer"
-T[633]="Elaine Treuwein"
-T[634]="Vorarbeiter der Defias"
-T[636]="Lump der Defias"
-T[639]="Edwin van Cleef"
-T[641]="Goblinholzschnitzer"
-T[642]="Sneeds Schredder"
-T[644]="Rhahk'Zor"
-T[645]="Krümel"
-T[646]="Handlanger Pein"
-T[647]="Kapitän Grünhaut"
-T[656]="Wilder Distelklette"
-T[657]="Pirat der Defias"
-T[658]="Sten Starkarm"
-T[660]="Hexendoktor der Blutskalpe"
-T[661]="Jonathan Treuwein"
-T[663]="Calor"
-T[664]="Benjamin Treuwein"
-T[669]="Jäger der Schädelspalter"
-T[670]="Hexendoktor der Schädelspalter"
-T[671]="Kopfjäger der Blutskalpe"
-T[672]="Geisterjäger der Schädelspalter"
-T[674]="Akkordminenarbeiter der Venture Co."
-T[675]="Großknecht der Venture Co."
-T[676]="Feldmesser der Venture Co."
-T[677]="Tüftler der Venture Co."
-T[678]="Raufer der Mosh'Ogg"
-T[679]="Schamane der Mosh'Ogg"
-T[680]="Lord der Mosh'Ogg"
-T[681]="Junger Schlingendorntiger"
-T[683]="Junger Panther"
-T[685]="Schlingendornraptor"
-T[686]="Schmetterschwanz"
-T[687]="Dschungelpirscher"
-T[688]="Steinmagenbasilisk"
-T[689]="Kristallrückenbasilisk"
-T[690]="Kaltaugenbasilisk"
-T[691]="Niederer Wasserelementar"
-T[694]="Axtwerfer der Blutskalpe"
-T[697]="Schamane der Blutskalpe"
-T[699]="Bestienmeister der Blutskalpe"
-T[701]="Mystiker der Blutskalpe"
-T[702]="Strauchdieb der Blutskalpe"
-T[703]="General Fangor"
-T[704]="Struppiger Waldwolf"
-T[705]="Struppiger junger Wolf"
-T[706]="Trollwelpe der Frostmähnen"
-T[707]="Felsenkiefertrogg"
-T[708]="Kleiner Klippeneber"
-T[709]="Kriegstreiber der Mosh'Ogg"
-T[710]="Zauberkundiger der Mosh'Ogg"
-T[711]="Ardo Schmutzpranke"
-T[712]="Hauer der Rotkammgnolle"
-T[713]="Balir Frosthammer"
-T[714]="Talin Kühnauge"
-T[715]="Hemet Nesingwary Jr."
-T[716]="Barnil Steinkrug"
-T[717]="Ajeck Rouack"
-T[718]="Sire S. J. Erlgadin"
-T[721]="Kaninchen"
-T[723]="Schlächter der Mosh'Ogg"
-T[724]="Bulliger Felsenkiefertrogg"
-T[727]="Gebirgsjäger von Eisenschmiede"
-T[728]="Bhag'thera"
-T[729]="Sin'Dall"
-T[730]="Tethis"
-T[731]="König Bangalash"
-T[733]="Unteroffizierin Yohwa"
-T[734]="Korporal Bluth"
-T[735]="Murlocbachläufer"
-T[737]="Kebok"
-T[738]="Gefreiter Thorsen"
-T[739]="Bruder Nimetz"
-T[740]="Halbwüchsiger Welpe"
-T[741]="Träumender Welpe"
-T[742]="Grüner Wyrmkin"
-T[743]="Traumwandlerwyrmkin"
-T[744]="Grüne Bannschuppe"
-T[745]="Bannschuppenhauptmann"
-T[746]="Alter Drachkin"
-T[747]="Marschenmurloc"
-T[750]="Marschentintenspucker"
-T[751]="Marschenfleischfresser"
-T[752]="Marschenorakel"
-T[754]="Rebellenwachmann"
-T[755]="Matschlauerer der Verirrten"
-T[757]="Angler der Verirrten"
-T[759]="Jäger der Verirrten"
-T[760]="Matschwirbler der Verirrten"
-T[763]="Häuptling der Verirrten"
-T[764]="Sumpfwandler"
-T[765]="Sumpfwandlerältester"
-T[766]="Wuchernder Schrecken"
-T[767]="Sumpfjaguar"
-T[768]="Schattenpanther"
-T[769]="Todesstoßtarantel"
-T[770]="Korporal Kaleb"
-T[771]="Kommandant Felstrom"
-T[773]="Krazek"
-T[777]="Amy Davenport"
-T[781]="Kopfjäger der Schädelspalter"
-T[782]="Späher der Schädelspalter"
-T[783]="Berserker der Schädelspalter"
-T[784]="Bestienmeister der Schädelspalter"
-T[785]="Skelettwärter"
-T[786]="Grelin Weißbart"
-T[787]="Skelettheiler"
-T[789]="Kimberly Hiett"
-T[790]="Karen Schneyder"
-T[791]="Lindsay Aschenlocke"
-T[793]="Kara Adams"
-T[794]="Matt"
-T[795]="Mark"
-T[796]="Joshua"
-T[797]="Bo"
-T[798]="Solomon"
-T[799]="Kevin"
-T[800]="Kyle"
-T[801]="Eric"
-T[802]="Jay"
-T[804]="Dana"
-T[805]="Cameron"
-T[806]="John"
-T[807]="Lisa"
-T[808]="Grik'nir der Kalte"
-T[810]="Aaron"
-T[811]="Jose"
-T[812]="Alma Jainrose"
-T[813]="Colonel Kurzen"
-T[814]="Unteroffizier Malthus"
-T[815]="Buchmacher Herod"
-T[818]="Mai'Zoth"
-T[819]="Diener von Ilgalar"
-T[820]="Späherin Riell"
-T[821]="Hauptmann Danuvin"
-T[822]="Junger Waldbär"
-T[823]="Unteroffizier Willem"
-T[824]="Buddler der Defias"
-T[826]="Behüter Jan"
-T[827]="Behüter Mocarski"
-T[828]="Behüter Petras"
-T[829]="Adlin Stolzmut"
-T[830]="Sandkriecher"
-T[831]="Meereskriecher"
-T[832]="Entfesselter Zyklon"
-T[833]="Kojotenrudelanführer"
-T[834]="Kojote"
-T[836]="Durnan Pelznaht"
-T[837]="Branstock Khalder"
-T[840]="Behüter Backus"
-T[842]="Holzfäller"
-T[843]="Gina MacGregor"
-T[844]="Antonio Perelli"
-T[846]="Verwester Ghul"
-T[847]="Nathan"
-T[848]="Madison"
-T[849]="Rachel"
-T[850]="Erin"
-T[851]="Hannah"
-T[853]="Gebirgsjäger der Eisklamm"
-T[854]="Junger Dschungelpirscher"
-T[855]="Junger Schlingendornraptor"
-T[856]="Junger Schmetterschwanz"
-T[857]="Donal Gutmark"
-T[858]="Trauerspinner"
-T[859]="Wache Berton"
-T[861]="Späher von Steinard"
-T[862]="Forscher von Steinard"
-T[863]="Jäger von Steinard"
-T[864]="Orc von Steinard"
-T[865]="Wegfinder von Steinard"
-T[866]="Grunzer von Steinard"
-T[867]="Kartograf von Steinard"
-T[868]="Schamane von Steinard"
-T[869]="Beschützerin Dorana"
-T[870]="Beschützerin Deni"
-T[871]="Krieger der Salzschuppen"
-T[873]="Orakel der Salzschuppen"
-T[874]="Beschützer Korelor"
-T[875]="Gezeitenlord der Salzschuppen"
-T[876]="Beschützer Leick"
-T[877]="Futterwühler der Salzschuppen"
-T[878]="Späher Galiaan"
-T[879]="Jäger der Salzschuppen"
-T[880]="Erlan Tragmehr"
-T[881]="Surena Caledon"
-T[883]="Reh"
-T[885]="Behüter Keller"
-T[886]="Behüter Hartin"
-T[887]="Behüter Jordan"
-T[888]="Behüter Dodds"
-T[889]="Oger der Splitterfäuste"
-T[890]="Rehkitz"
-T[892]="Zuchtmeister der Splitterfäuste"
-T[893]="Lars"
-T[894]="Homer Steinfeld"
-T[895]="Thorgas Grimson"
-T[896]="Veldan Leichtfuß"
-T[898]="Worgen der Nachtheuler"
-T[900]="Büttel Conacher"
-T[903]="Wache Howe"
-T[905]="Nadelzahnfrenzy"
-T[906]="Maximillian Raab"
-T[907]="Keras Wolfsherz"
-T[908]="Flora Silberwind"
-T[909]="Nachtklinge der Defias"
-T[910]="Verzauberer der Defias"
-T[911]="Llane Beshere"
-T[912]="Thran Khorman"
-T[913]="Lyria Du Lac"
-T[914]="Ander Germaine"
-T[915]="Jorik Kerridan"
-T[916]="Solm Hargrin"
-T[917]="Keryn Sylvius"
-T[918]="Osborne der Nachtmensch"
-T[920]="Besudelter Nachtheuler"
-T[921]="Holzfäller der Venture Co."
-T[922]="Schlickkriecher"
-T[923]="Junger schwarzer Verheerer"
-T[925]="Bruder Sammuel"
-T[926]="Bromos Grummler"
-T[927]="Bruder Wilhelm"
-T[928]="Lord Grayson Schattenbruch"
-T[930]="Junges einer Schwarzen Witwe"
-T[931]="Ariena Sturmfeder"
-T[932]="Wache Aschenlocke"
-T[933]="Wache Hiett"
-T[934]="Wache Clarke"
-T[935]="Wache Pearce"
-T[936]="Wache Adams"
-T[937]="Kurzens Dschungelkämpfer"
-T[938]="Kurzens Kommandosoldat"
-T[939]="Kurzens Elitesoldat"
-T[940]="Kurzens Medizinmann"
-T[941]="Kurzens Kopfschrumpfer"
-T[942]="Kurzens Hexendoktor"
-T[943]="Kurzens Zänker"
-T[944]="Marryk Nurribit"
-T[945]="Rybrad Kaltufer"
-T[946]="Novize der Frostmähnen"
-T[947]="Rohh der Schweigsame"
-T[948]="Verfaulter"
-T[949]="Aaskrabbler"
-T[950]="Sumpfredner"
-T[951]="Bruder Paxton"
-T[952]="Bruder Neals"
-T[954]="Kat Sampson"
-T[955]="Unteroffizier De Vries"
-T[956]="Dorin Klingensänger"
-T[957]="Dane Lindgren"
-T[958]="Dawn Sternenlicht"
-T[959]="Morley Eberlein"
-T[960]="Gunder Dornbusch"
-T[963]="Stellvertreter Rainer"
-T[976]="Kurzens Kriegstiger"
-T[977]="Kurzens Kriegspanther"
-T[978]="Kurzens Stabschef"
-T[979]="Kurzens Schattenjäger"
-T[980]="Grimnal"
-T[981]="Hartash"
-T[982]="Thultash"
-T[983]="Thultazor"
-T[984]="Thralosh"
-T[985]="Malosh"
-T[986]="Haromm"
-T[987]="Ogromm"
-T[988]="Kartosh"
-T[989]="Banalash"
-T[999]="Behüterin Royce"
-T[1007]="Gnoll der Moosfelle"
-T[1008]="Bastard der Moosfelle"
-T[1009]="Nebelwirker der Moosfelle"
-T[1010]="Moorläufer der Moosfelle"
-T[1011]="Fallensteller der Moosfelle"
-T[1012]="Schläger der Moosfelle"
-T[1013]="Mystiker der Moosfelle"
-T[1014]="Alpha der Moosfelle"
-T[1015]="Hochlandraptor"
-T[1016]="Hochlandschmetterschwanz"
-T[1017]="Hochlandsensenklaue"
-T[1018]="Hochlandscharfzahn"
-T[1019]="Alter Scharfzahn"
-T[1020]="Scheckiger Raptor"
-T[1021]="Scheckiger Kreischer"
-T[1022]="Scheckige Sensenklaue"
-T[1023]="Scheckiger Scharfzahn"
-T[1024]="Murloc der Blaukiemen"
-T[1025]="Pfützenspringer der Blaukiemen"
-T[1026]="Futterwühler der Blaukiemen"
-T[1027]="Krieger der Blaukiemen"
-T[1028]="Matschwirbler der Blaukiemen"
-T[1029]="Orakel der Blaukiemen"
-T[1030]="Schwarzer Schleim"
-T[1031]="Purpurroter Schlamm"
-T[1032]="Schwarzer Schlamm"
-T[1033]="Monströser Schlamm"
-T[1034]="Räuber des Drachenmals"
-T[1035]="Sumpfläufer des Drachenmals"
-T[1036]="Zenturio des Drachenmals"
-T[1037]="Kampfmeister des Drachenmals"
-T[1038]="Schattenwärter des Drachenmals"
-T[1039]="Moorbewohner"
-T[1040]="Moorkrabbler"
-T[1041]="Moorlord"
-T[1042]="Roter Welpe"
-T[1043]="Verirrter Welpe"
-T[1044]="Flammenschnaubender Welpe"
-T[1045]="Rotdrachenbrut"
-T[1046]="Roter Wyrmkin"
-T[1047]="Rote Bannschuppe"
-T[1048]="Bannschuppenleutnant"
-T[1049]="Feuerbrandwyrmkin"
-T[1050]="Bannschuppenkönigswache"
-T[1051]="Dunkeleisenzwerg"
-T[1052]="Saboteur der Dunkeleisenzwerge"
-T[1053]="Tunnelgräber der Dunkeleisenzwerge"
-T[1054]="Demolierer der Dunkeleisenzwerge"
-T[1057]="Knochenwärter des Drachenmals"
-T[1059]="Ana'thek der Grausame"
-T[1060]="Mogh der Unsterbliche"
-T[1061]="Gan'zulah"
-T[1062]="Nezzliok der Düstere"
-T[1063]="Jade"
-T[1064]="Grunzer von Grom'gol"
-T[1065]="Schamane der Flusspfoten"
-T[1068]="Gorn"
-T[1069]="Purpurroter Welpe"
-T[1070]="Stellvertreter Feldon"
-T[1071]="Langzopf der Grimmige"
-T[1072]="Roggo Harlborg"
-T[1073]="Ashlan Schmunzelstein"
-T[1074]="Motley Garmason"
-T[1075]="Rhag Garmason"
-T[1076]="Merrin Felsweber"
-T[1077]="Ausgrabungsleiter Whelgar"
-T[1078]="Ormer Eisenzopf"
-T[1081]="Morastlord"
-T[1082]="Sägezahnkrokilisk"
-T[1083]="Murlocküstenschläger"
-T[1084]="Junger Sägezahnkrokilisk"
-T[1085]="Alter Schlingendorntiger"
-T[1087]="Sägezahnschnapper"
-T[1088]="Monströser Kriecher"
-T[1089]="Gebirgsjäger Feuerkiesel"
-T[1090]="Gebirgsjäger Wallbang"
-T[1091]="Gebirgsjäger Kieselwut"
-T[1092]="Hauptmann Rugelfuß"
-T[1093]="Chefingenieur Hinderweir VII."
-T[1094]="Minenarbeiter der Venture Co."
-T[1095]="Arbeitsleiter der Venture Co."
-T[1096]="Geologe der Venture Co."
-T[1097]="Mechaniker der Venture Co."
-T[1103]="Eldrin"
-T[1104]="Grundel Harkin"
-T[1105]="Jern Hornhelm"
-T[1106]="Koch der Verirrten"
-T[1108]="Nebeltalgorilla"
-T[1109]="Fleischreißer"
-T[1110]="Skeletträuber"
-T[1111]="Egelpirscher"
-T[1112]="Egelwitwe"
-T[1114]="Dschungeldonnerer"
-T[1115]="Schädelhauer der Felsenkiefertroggs"
-T[1116]="Wegelagerer der Felsenkiefertroggs"
-T[1117]="Knochenknacker der Felsenkiefertroggs"
-T[1118]="Kreuzbrecher der Felsenkiefertroggs"
-T[1119]="Baumfaust"
-T[1120]="Troll der Frostmähnen"
-T[1121]="Schneeschreiter der Frostmähnen"
-T[1122]="Balgabzieher der Frostmähnen"
-T[1123]="Kopfjäger der Frostmähnen"
-T[1124]="Schattenzauberer der Frostmähnen"
-T[1125]="Klippeneber"
-T[1126]="Großer Klippeneber"
-T[1127]="Alter Klippeneber"
-T[1128]="Junger Schwarzbär"
-T[1129]="Schwarzbär"
-T[1130]="Bjarn"
-T[1131]="Winterwolf"
-T[1132]="Holzkopf"
-T[1133]="Verhungernder Winterwolf"
-T[1134]="Junger Wendigo"
-T[1135]="Wendigo"
-T[1137]="Edan der Heuler"
-T[1138]="Schneefährtenleserwolf"
-T[1139]="Magistrat Stumpfnase"
-T[1140]="Scharfzahnmatriarchin"
-T[1141]="Angus Stern"
-T[1146]="Vharr"
-T[1147]="Hragran"
-T[1148]="Nerrist"
-T[1149]="Uthok"
-T[1150]="Flusskrokilisk"
-T[1151]="Salzwasserkrokilisk"
-T[1152]="Schnappkieferkrokilisk"
-T[1153]="Torren Querkiefer"
-T[1154]="Marek Eisenherz"
-T[1155]="Kelt Thomasin"
-T[1156]="Vyrin Flinkwind"
-T[1157]="Verfluchter Seemann"
-T[1158]="Verfluchter Marinesoldat"
-T[1159]="Erster Maat Snellig"
-T[1160]="Kapitän Halyndor"
-T[1161]="Splittersteintrogg"
-T[1162]="Späher der Splittersteintroggs"
-T[1163]="Schädelhauer der Splittersteintroggs"
-T[1164]="Knochenknacker der Splittersteintroggs"
-T[1165]="Geomant der Splittersteintroggs"
-T[1166]="Seher der Splittersteintroggs"
-T[1167]="Buddler der Splittersteintroggs"
-T[1169]="Aufrührer der Dunkeleisenzwerge"
-T[1172]="Gezücht der Tunnelratten"
-T[1173]="Späher der Tunnelratten"
-T[1176]="Futterwühler der Tunnelratten"
-T[1178]="Oger der Mo'grosh"
-T[1179]="Vollstrecker der Mo'grosh"
-T[1180]="Schläger der Mo'grosh"
-T[1181]="Schamane der Mo'grosh"
-T[1182]="Bruder Anton"
-T[1183]="Mystiker der Mo'grosh"
-T[1184]="Klippenlauerer"
-T[1185]="Holzlauerer"
-T[1186]="Schwarzbär"
-T[1187]="Daryl der Jüngling"
-T[1188]="Ergrauter Schwarzbär"
-T[1189]="Schwarzbärenpatriarch"
-T[1190]="Bergeber"
-T[1191]="Räudiger Bergeber"
-T[1192]="Alter Bergeber"
-T[1193]="Lochfrenzy"
-T[1194]="Bergbussard"
-T[1195]="Waldlauerer"
-T[1196]="Eisklauenbär"
-T[1197]="Schamane der Splittersteintroggs"
-T[1198]="Rallic Finn"
-T[1199]="Halbwüchsiger Schneeleopard"
-T[1200]="Morbent Teufel"
-T[1201]="Schneeleopard"
-T[1202]="Kobold der Tunnelratten"
-T[1205]="Grawmug"
-T[1206]="Knirscher"
-T[1207]="Muskelprotz"
-T[1210]="Chok'sul"
-T[1211]="Lepragnom"
-T[1212]="Bischof Heller"
-T[1213]="Godric Rothgar"
-T[1214]="Aldren Kordon"
-T[1215]="Alchimist Mallory"
-T[1216]="Küstenkriecher"
-T[1217]="Glorin Stahlbraue"
-T[1218]="Kräuterkundige Pomeroy"
-T[1222]="Pionier der Dunkeleisenzwerge"
-T[1224]="Junger Dreschadon"
-T[1225]="Alte Rußtatze"
-T[1226]="Maxan Anvol"
-T[1228]="Magis Funkelmantel"
-T[1229]="Granis Flinkaxt"
-T[1231]="Grif Wildherz"
-T[1232]="Azar Hammerkraft"
-T[1234]="Hogral Bakkan"
-T[1236]="Koboldbuddler"
-T[1237]="Kazan Mogosh"
-T[1238]="Gamili Eisfell"
-T[1239]="Erster Maat Fitzsimmons"
-T[1240]="Boran Eisenklirr"
-T[1241]="Tognus Funkenfeuer"
-T[1242]="Karl Boran"
-T[1243]="Hegnar Schlingerschuss"
-T[1244]="Rethiel der Sumpfhüter"
-T[1245]="Kogan Schmiedestein"
-T[1246]="Vosur Brakthel"
-T[1247]="Gastwirt Belm"
-T[1249]="Rüstmeister Hudson"
-T[1250]="Drake Lindgren"
-T[1251]="Feuertreiber der Splitterfäuste"
-T[1252]="Senir Weißbart"
-T[1253]="Vater Gavin"
-T[1254]="Großknecht Steinbraue"
-T[1255]="Ausgrabungsleiter Gehn"
-T[1256]="Steinbruchmeister Thesten"
-T[1257]="Keldric Boucher"
-T[1258]="Schwarzer Verheerermastiff"
-T[1259]="Gobbler"
-T[1260]="Altvater Arktikus"
-T[1261]="Veron Bernruh"
-T[1263]="Yarlyn Bernruh"
-T[1265]="Rudra Bernruh"
-T[1266]="Tundra MacGrann"
-T[1267]="Ragnar Donnerbräu"
-T[1268]="Ozzie Wechselvolt"
-T[1269]="Razzle Flinkspross"
-T[1270]="Stinkender Leichnam"
-T[1271]="Eisbart der Alte"
-T[1273]="Grawn Thromwyn"
-T[1274]="Senator Barin Rotstein"
-T[1275]="Kyra Boucher"
-T[1276]="Gebirgsjäger Brokk"
-T[1277]="Gebirgsjäger Ganin"
-T[1278]="Gebirgsjäger Stenn"
-T[1279]="Gebirgsjäger Flint"
-T[1280]="Gebirgsjäger Droken"
-T[1281]="Gebirgsjägerin Zaren"
-T[1282]="Gebirgsjäger Veek"
-T[1283]="Gebirgsjägerin Kalmir"
-T[1284]="Erzbischof Benedictus"
-T[1285]="Thurman Mullby"
-T[1286]="Edna Mullby"
-T[1287]="Marda Weller"
-T[1289]="Gunther Weller"
-T[1291]="Carla Granger"
-T[1292]="Maris Granger"
-T[1294]="Aldric Moor"
-T[1295]="Lara Moor"
-T[1296]="Felder Ofner"
-T[1297]="Lina Ofner"
-T[1298]="Frederick Ofner"
-T[1299]="Lisbeth Schneider"
-T[1300]="Lawrence Schneider"
-T[1301]="Julia Gallina"
-T[1302]="Bernard Gump"
-T[1303]="Felicia Gump"
-T[1304]="Darian Singh"
-T[1305]="Jarel Moor"
-T[1307]="Charys Yserian"
-T[1308]="Owen Vaughn"
-T[1309]="Wynne Larson"
-T[1310]="Evan Larson"
-T[1311]="Joachim Brenloh"
-T[1312]="Ardwyn Cailen"
-T[1313]="Maria Lumere"
-T[1314]="Duncan Merzer"
-T[1315]="Allan Hafgan"
-T[1316]="Adair Gilroy"
-T[1317]="Lucan Cordell"
-T[1318]="Jessara Cordell"
-T[1319]="Bryan Kreuz"
-T[1320]="Seoman Griffith"
-T[1321]="Alyssa Griffith"
-T[1322]="Maxton Strang"
-T[1323]="Osric Strang"
-T[1324]="Heinrich Stein"
-T[1325]="Jasper Teufel"
-T[1326]="Sloan McCoy"
-T[1327]="Reese Langstein"
-T[1328]="Elly Langstein"
-T[1329]="Gebirgsjäger Naarh"
-T[1330]="Gebirgsjäger Tyraw"
-T[1331]="Gebirgsjäger Luxst"
-T[1332]="Gebirgsjägerin Morran"
-T[1333]="Gerik Koen"
-T[1334]="Gebirgsjäger Hammerfall"
-T[1335]="Gebirgsjägerin Yuttha"
-T[1336]="Gebirgsjäger Zwarn"
-T[1337]="Gebirgsjägerin Gwarth"
-T[1338]="Gebirgsjäger Dalk"
-T[1339]="Mayda Thane"
-T[1340]="Gebirgsjäger Kadrell"
-T[1341]="Wilhelm Strang"
-T[1342]="Gebirgsjäger Felsgar"
-T[1343]="Gebirgsjäger Sturmlanze"
-T[1344]="Ausgrabungsleiter Eisenband"
-T[1345]="Magmar Todesstreich"
-T[1346]="Georgio Bolero"
-T[1347]="Alexandra Bolero"
-T[1348]="Gregory Ardus"
-T[1349]="Agustus Moulaine"
-T[1350]="Theresa Moulaine"
-T[1351]="Bruder Cassius"
-T[1352]="Flauschie"
-T[1353]="Sarlatan"
-T[1354]="Lehrling Soren"
-T[1355]="Koch Ghilm"
-T[1356]="Ausgrabungsleiter Sturmlanze"
-T[1358]="Minenarbeiter Grothor"
-T[1360]="Minenarbeiter Grumnal"
-T[1362]="Gothor Brumn"
-T[1365]="Goli Krumn"
-T[1366]="Adam"
-T[1367]="Billy"
-T[1368]="Justin"
-T[1370]="Brandon"
-T[1371]="Roman"
-T[1373]="Jarven Donnerbräu"
-T[1374]="Rejold Gerstenbräu"
-T[1375]="Marleth Gerstenbräu"
-T[1376]="Beldin Stahlrost"
-T[1377]="Pilot Steinsegel"
-T[1378]="Pilot Bellfiz"
-T[1379]="Miran"
-T[1380]="Saean"
-T[1381]="Krakk"
-T[1382]="Mudduk"
-T[1383]="Murr"
-T[1385]="Brawn"
-T[1386]="Rogvar"
-T[1387]="Thysta"
-T[1388]="Vagash"
-T[1393]="Berserkertrogg"
-T[1395]="Alter Wiesel"
-T[1397]="Seher der Frostmähnen"
-T[1398]="Boss Galgosh"
-T[1399]="Magosh"
-T[1400]="Sumpflandkrokilisk"
-T[1402]="Topper McNabb"
-T[1404]="Kragg"
-T[1405]="Morris Lawry"
-T[1407]="Sranda"
-T[1411]="Ian Strom"
-T[1412]="Eichhörnchen"
-T[1413]="Janey Amschiff"
-T[1414]="Lisan Pierce"
-T[1415]="Suzanne"
-T[1416]="Grimand Elmore"
-T[1417]="Junger Sumpflandkrokilisk"
-T[1418]="Räuber der Blaukiemen"
-T[1419]="Patzerle"
-T[1420]="Kröte"
-T[1421]="Gefreiter Merle"
-T[1422]="Korporal Sethmann"
-T[1423]="Wache von Sturmwind"
-T[1424]="Meisterbuddler"
-T[1426]="Minenarbeiter der Flusspfoten"
-T[1427]="Harlan Bagley"
-T[1428]="Rema Schneider"
-T[1429]="Thurman Schneider"
-T[1430]="Tomas"
-T[1431]="Suzetta Gallina"
-T[1432]="Renato Gallina"
-T[1434]="Wachposten von Menethil"
-T[1435]="Zardeth der Schwarzen Klaue"
-T[1437]="Thomas Binder"
-T[1439]="Lord Baurles K. Wischock"
-T[1440]="Milton Garbenbund"
-T[1441]="Brak Durnad"
-T[1442]="Helgrum der Hurtige"
-T[1443]="Fel'zerul"
-T[1444]="Bruder Kristoff"
-T[1445]="Jesse Halloran"
-T[1446]="Regina Halloran"
-T[1447]="Gimlok Rumdnul"
-T[1448]="Neal Allen"
-T[1449]="Hexendoktor Unbagwa"
-T[1450]="Brahnmar"
-T[1451]="Camerick Jongleur"
-T[1452]="Gruham Rumdnul"
-T[1453]="Dewin Morgenschimmer"
-T[1454]="Jennabink Starksaum"
-T[1456]="Kersok Prond"
-T[1457]="Samor Festivus"
-T[1458]="Telurinon Mondnacht"
-T[1459]="Naela Trance"
-T[1460]="Unger Stattfort"
-T[1461]="Murndan Derth"
-T[1462]="Edwina Monzor"
-T[1463]="Falkan Armonis"
-T[1464]="Gastwirt Helbrek"
-T[1465]="Drac Grobschnitt"
-T[1466]="Gretta Feinspindel"
-T[1469]="Vrok Büchsenschuss"
-T[1470]="Ghak Heilsegen"
-T[1471]="Jannos Eisenwill"
-T[1472]="Morgg Sturmschuss"
-T[1473]="Kali Heilsegen"
-T[1474]="Rann Flammenweber"
-T[1476]="Hargin Mundar"
-T[1477]="Christoph Faral"
-T[1478]="Aedis Brom"
-T[1479]="Timothy Clark"
-T[1480]="Caitlin Grasmann"
-T[1481]="Bart Tidenwasser"
-T[1482]="Andrea Halloran"
-T[1483]="Murphy West"
-T[1484]="Derina Rumdnul"
-T[1488]="Zombie von Zanzil"
-T[1489]="Jäger von Zanzil"
-T[1490]="Hexendoktor von Zanzil"
-T[1491]="Naga von Zanzil"
-T[1492]="Gorlash"
-T[1493]="Mok'rash der Spalter"
-T[1495]="Todeswache Linnea"
-T[1496]="Todeswache Dillinger"
-T[1497]="Gunther Arkanus"
-T[1498]="Bethor Eismacht"
-T[1499]="Magistrat Sevren"
-T[1500]="Coleman Heller"
-T[1501]="Hirnloser Zombie"
-T[1502]="Elender Ghul"
-T[1504]="Junger Nachtweber"
-T[1505]="Nachtweber"
-T[1508]="Junger Aasfresser"
-T[1509]="Struppiger Aasfresser"
-T[1512]="Nachtsauger"
-T[1513]="Räudiger Nachtsauger"
-T[1515]="Exekutor Zygand"
-T[1518]="Apotheker Johaan"
-T[1519]="Todeswache Simmer"
-T[1520]="Klappernder Skelettsoldat"
-T[1521]="Gretchen Dedmar"
-T[1522]="Dunkler Skelettmagier"
-T[1523]="Trümmerschädelsoldat"
-T[1525]="Faulender Toter"
-T[1526]="Verheerter Leichnam"
-T[1527]="Hungernder Toter"
-T[1528]="Torkelnder Schrecken"
-T[1529]="Blutender Schrecken"
-T[1530]="Faulender Vorfahr"
-T[1531]="Verirrte Seele"
-T[1532]="Wandernder Geist"
-T[1533]="Gepeinigter Geist"
-T[1534]="Klagende Vorfahrin"
-T[1535]="Scharlachroter Krieger"
-T[1536]="Scharlachroter Missionar"
-T[1537]="Scharlachroter Zelot"
-T[1538]="Scharlachrotes Ordensmitglied"
-T[1539]="Scharlachroter Neophyt"
-T[1540]="Scharlachroter Vorposten"
-T[1543]="Pfützenspringer der Finsterflossen"
-T[1544]="Schwaches Orakel der Finsterflossen"
-T[1545]="Matschwirbler der Finsterflossen"
-T[1547]="Altersschwacher Schattenhund"
-T[1548]="Verfluchter Schattenhund"
-T[1549]="Gefräßiger Schattenhund"
-T[1550]="Donnerschwanzbasilisk"
-T[1551]="Eisenkieferbasilisk"
-T[1552]="Schuppenbauch"
-T[1553]="Großer Nachtsauger"
-T[1554]="Vampirnachtsauger"
-T[1555]="Heimtückischer Nachtweber"
-T[1557]="Alter Nebeltalgorilla"
-T[1558]="Silberrückenpatriarch"
-T[1559]="König Mukla"
-T[1560]="Yvette Heller"
-T[1561]="Räuber der Blutsegelbukaniere"
-T[1562]="Magier der Blutsegelbukaniere"
-T[1563]="Schwadroneur der Blutsegelbukaniere"
-T[1564]="Hexenmeister der Blutsegelbukaniere"
-T[1565]="Seebär der Blutsegelbukaniere"
-T[1568]="Totengräber Mordo"
-T[1569]="Schattenpriester Sarvis"
-T[1570]="Exekutor Arren"
-T[1571]="Shellei Brondir"
-T[1572]="Thorgrum Borrelson"
-T[1573]="Gryth Thurden"
-T[1632]="Adele Fädler"
-T[1642]="Wache von Nordhain"
-T[1645]="Rüstmeister Hicks"
-T[1646]="Baros Alexston"
-T[1650]="Terry Palin"
-T[1651]="Lee Braun"
-T[1652]="Todeswache Burgess"
-T[1653]="Hochmagus der Blutsegelbukaniere"
-T[1654]="Gregor Agamand"
-T[1655]="Nissa Agamand"
-T[1656]="Thurman Agamand"
-T[1657]="Devlin Agamand"
-T[1658]="Hauptmann Dargol"
-T[1660]="Scharlachrote Leibwache"
-T[1661]="Novizin Elreth"
-T[1662]="Hauptmann Perrine"
-T[1663]="Dextren Ward"
-T[1664]="Hauptmann Vachon"
-T[1665]="Hauptmann Melrache"
-T[1666]="Kam Tiefenzorn"
-T[1667]="Meven Korgal"
-T[1668]="William MacGregor"
-T[1669]="Schieber der Defias"
-T[1670]="Mike Müller"
-T[1671]="Lamar Veisilli"
-T[1672]="Lohgan Eva"
-T[1673]="Alyssa Eva"
-T[1674]="Gnoll der Moderfelle"
-T[1675]="Bastard der Moderfelle"
-T[1676]="Finbus Ritzelschleifer"
-T[1678]="Vernon Hale"
-T[1679]="Avarus Kharag"
-T[1680]="Matthew Fassbinder"
-T[1681]="Brock Steinsucher"
-T[1682]="Yanni Wagemut"
-T[1683]="Warg Tiefenwasser"
-T[1684]="Khara Tiefenwasser"
-T[1685]="Xandar Gutbart"
-T[1686]="Irene Immertreff"
-T[1687]="Cliff Hadin"
-T[1688]="Nachtwebermatriarchin"
-T[1689]="Vernarbter Klippeneber"
-T[1690]="Thrawn Boltar"
-T[1691]="Kreg Bilmn"
-T[1692]="Golorn Frostbart"
-T[1693]="Lochkrokilisk"
-T[1694]="Loslor Rudge"
-T[1695]="Rendow"
-T[1696]="Targorr der Schreckliche"
-T[1697]="Keeg Gibn"
-T[1698]="Frast Dokner"
-T[1699]="Gremlock Pilsnor"
-T[1700]="Paxton Ganter"
-T[1701]="Dank Feinschliff"
-T[1702]="Bronk Muffenschlinger"
-T[1703]="Uthrar Threx"
-T[1713]="Alter Schattentatzenpanther"
-T[1715]="Aufrührer"
-T[1716]="Bazil Thredd"
-T[1717]="Hamhock"
-T[1718]="Räuber der Felsenkiefertroggs"
-T[1719]="Aufseher Thelwasser"
-T[1720]="Bruegal Eisenfaust"
-T[1721]="Nikova Raskol"
-T[1725]="Wachmann der Defias"
-T[1727]="Tagelöhner der Defias"
-T[1729]="Rufer der Defias"
-T[1731]="Goblinhandwerker"
-T[1732]="Wellenformer der Defias"
-T[1733]="Zggi"
-T[1735]="Todeswache Abraham"
-T[1736]="Todeswache Randolph"
-T[1737]="Todeswache Oliver"
-T[1738]="Todeswache Terrence"
-T[1739]="Todeswache Phillip"
-T[1740]="Todeswache Saltain"
-T[1741]="Todeswache Bartrand"
-T[1742]="Todeswache Bartholomäus"
-T[1743]="Todeswache Lawrence"
-T[1744]="Todeswache Mort"
-T[1745]="Todeswache Morris"
-T[1746]="Todeswache Cyrus"
-T[1747]="Anduin Wrynn"
-T[1748]="Hochlord Bolvar Fordragon"
-T[1749]="Lady Katrana Prestor"
-T[1750]="Großadmiralin Jes-Tereth"
-T[1751]="Mithras Eisenberg"
-T[1752]="Caledra Morgenhauch"
-T[1753]="Madenauge"
-T[1754]="Lord Gregor Lescovar"
-T[1756]="Königswache von Sturmwind"
-T[1763]="Gilnid"
-T[1765]="Worg"
-T[1766]="Tollwütiger Worg"
-T[1767]="Schredder der Finsterflossen"
-T[1768]="Gezeitenjäger der Finsterflossen"
-T[1769]="Weißskalp des Mondzorns"
-T[1770]="Dunkelläufer des Mondzorns"
-T[1772]="Lichtungsläufer der Moderfelle"
-T[1773]="Mystiker der Moderfelle"
-T[1775]="Zun'dartha"
-T[1776]="Magtoor"
-T[1777]="Dakk Büchsenschuss"
-T[1778]="Wilder ergrauter Bär"
-T[1779]="Nimmersatt des Mondzorns"
-T[1780]="Netzhuscherhetzer"
-T[1781]="Netzhuscherlauerer"
-T[1782]="Dunkelseele des Mondzorns"
-T[1783]="Skelettschinder"
-T[1784]="Skelettzauberer"
-T[1785]="Skelettschrecken"
-T[1787]="Skeletthenker"
-T[1788]="Skelettkriegsherr"
-T[1789]="Skelettakolyth"
-T[1791]="Sabbernder Ghul"
-T[1793]="Faulender Ghul"
-T[1794]="Seelenloser Ghul"
-T[1795]="Sengender Ghul"
-T[1796]="Eiskalter Ghul"
-T[1797]="Tollwütiger Riesenbär"
-T[1802]="Hungerndes Gespenst"
-T[1804]="Klagender Tod"
-T[1805]="Fleischgolem"
-T[1806]="Übler Schleim"
-T[1808]="Verschlingender Schlamm"
-T[1809]="Aasgeier"
-T[1812]="Faulendes Ungetüm"
-T[1813]="Verfallender Schrecken"
-T[1815]="Kranker Schwarzbär"
-T[1822]="Giftnebellauerer"
-T[1826]="Scharlachroter Magier"
-T[1827]="Scharlachrote Schildwache"
-T[1831]="Scharlachroter Jäger"
-T[1832]="Scharlachroter Magus"
-T[1833]="Scharlachroter Ritter"
-T[1834]="Scharlachroter Paladin"
-T[1835]="Scharlachroter Herbeirufer"
-T[1836]="Scharlachroter Dragoner"
-T[1837]="Scharlachroter Richter"
-T[1838]="Scharlachroter Befrager"
-T[1839]="Scharlachroter Hochkleriker"
-T[1841]="Scharlachroter Henker"
-T[1842]="Hochlord Taelan Fordring"
-T[1843]="Großknecht Jerris"
-T[1844]="Großknecht Marcrid"
-T[1845]="Hochbeschützer Tarsen"
-T[1846]="Hochbeschützer Lorik"
-T[1847]="Faulmähne"
-T[1848]="Lord Maldazzar"
-T[1850]="Putridius"
-T[1851]="Die Hülse"
-T[1852]="Araj der Beschwörer"
-T[1854]="Hohepriester Thel'danis"
-T[1855]="Tirion Fordring"
-T[1865]="Räuber von Rabenklaue"
-T[1866]="Sklave von Rabenklaue"
-T[1867]="Lehrling von Dalaran"
-T[1868]="Diener von Rabenklaue"
-T[1869]="Held von Rabenklaue"
-T[1870]="Hand von Rabenklaue"
-T[1872]="Tharek Schwarzstein"
-T[1883]="Scharlachroter Tagelöhner"
-T[1884]="Scharlachroter Holzfäller"
-T[1885]="Scharlachroter Schmied"
-T[1888]="Behüter von Mühlenbern"
-T[1889]="Hexer von Mühlenbern"
-T[1890]="Klapperndes Skelett"
-T[1891]="Behüter von Lohenscheit"
-T[1894]="Wachposten von Lohenscheit"
-T[1895]="Ältester von Lohenscheit"
-T[1901]="Kelstrum Steinbrecher"
-T[1907]="Forscher der Naga"
-T[1908]="Orakel der Finsterflossen"
-T[1909]="Seepirscher der Finsterflossen"
-T[1910]="Muad"
-T[1911]="Deeb"
-T[1912]="Beschützer von Mühlenbern"
-T[1913]="Wärter von Mühlenbern"
-T[1914]="Magister von Mühlenbern"
-T[1915]="Herbeizauberer von Mühlenbern"
-T[1916]="Stephen Bhartec"
-T[1917]="Daniel Ulfmann"
-T[1918]="Karrel Grayves"
-T[1919]="Samuel Fipps"
-T[1920]="Zauberschreiber von Mühlenbern"
-T[1922]="Grauer Forstwolf"
-T[1923]="Blutschnauzenworg"
-T[1924]="Blutheuler des Mondzorns"
-T[1931]="Gefangener Scharlachroter Zelot"
-T[1933]="Schaf"
-T[1934]="Bauer von Tirisfal"
-T[1935]="Landarbeiter von Tirisfal"
-T[1936]="Bauer Solliden"
-T[1937]="Apotheker Renferrel"
-T[1938]="Dalar Morgenweber"
-T[1939]="Schläger der Moderfelle"
-T[1940]="Seuchenwirker der Moderfelle"
-T[1941]="Grabräuber der Moderfelle"
-T[1942]="Wilder der Moderfelle"
-T[1943]="Tobendes Moderfell"
-T[1944]="Haudrauf der Moderfelle"
-T[1947]="Thule Rabenklaue"
-T[1948]="Knurrmähne"
-T[1949]="Diener von Azora"
-T[1950]="Rane Yorick"
-T[1951]="Quinn Yorick"
-T[1952]="Hochexekutor Hadrec"
-T[1953]="Seeschleicher"
-T[1954]="Alter Seeschleicher"
-T[1955]="Seekrabbler"
-T[1956]="Alter Seekrabbler"
-T[1957]="Küstenkrabbler der Finsterflossen"
-T[1958]="Gezeitenrufer der Finsterflossen"
-T[1959]="Gebirgsjäger Gerstenbräu"
-T[1960]="Pilot Hammerfuß"
-T[1961]="Marterklaue"
-T[1963]="Vidra Ofenglut"
-T[1965]="Gebirgsjäger Thalos"
-T[1971]="Ivar der Verfaulte"
-T[1972]="Grimson der Blasse"
-T[1973]="Wächter von Rabenklaue"
-T[1974]="Zwangsarbeiter von Rabenklaue"
-T[1975]="Holzfäller des Osttals"
-T[1976]="Stadtpatrolleur von Sturmwind"
-T[1977]="Senator Mehr Steingunst"
-T[1978]="Todespirscher Erland"
-T[1984]="Junger Disteleber"
-T[1985]="Disteleber"
-T[1986]="Waldweberspinne"
-T[1988]="Grell"
-T[1989]="Grellkin"
-T[1992]="Tarindrella"
-T[1993]="Grünpfote"
-T[1994]="Githyiss die Üble"
-T[1995]="Strigideule"
-T[1996]="Strigidkreischer"
-T[1997]="Strigidjäger"
-T[1998]="Waldweberlauerer"
-T[1999]="Waldwebergiftzahn"
-T[2000]="Waldweberseidenspinner"
-T[2001]="Riesige Waldweberspinne"
-T[2002]="Frecher Grimmling"
-T[2003]="Schattengrimmling"
-T[2004]="Dunkler Grimmling"
-T[2005]="Heimtückischer Grell"
-T[2006]="Ursa der Knarzklauen"
-T[2007]="Gärtner der Knarzklauen"
-T[2008]="Krieger der Knarzklauen"
-T[2009]="Schamane der Knarzklauen"
-T[2010]="Verteidiger der Knarzklauen"
-T[2011]="Augur der Knarzklauen"
-T[2012]="Pfadfinder der Knarzklauen"
-T[2013]="Rächer der Knarzklauen"
-T[2014]="Totemiker der Knarzklauen"
-T[2015]="Harpyie der Blutfedern"
-T[2017]="Schurkin der Blutfedern"
-T[2018]="Zauberin der Blutfedern"
-T[2019]="Furie der Blutfedern"
-T[2020]="Windhexe der Blutfedern"
-T[2021]="Matriarchin der Blutfedern"
-T[2022]="Bäumling"
-T[2025]="Bäumlingborkenreißer"
-T[2027]="Bäumlingtrampler"
-T[2029]="Morastbäumling"
-T[2030]="Alter Bäumling"
-T[2031]="Junger Nachtsäbler"
-T[2032]="Räudiger Nachtsäbler"
-T[2033]="Alter Nachtsäbler"
-T[2034]="Wilder Nachtsäbler"
-T[2038]="Lord Melenas"
-T[2039]="Ursal der Raufer"
-T[2041]="Uralter Beschützer"
-T[2042]="Nachtsäbler"
-T[2043]="Pirschender Nachtsäbler"
-T[2046]="Andrew Krighton"
-T[2050]="Raleigh Andrean"
-T[2053]="Hagerer Flüchtling"
-T[2054]="Kränklicher Flüchtling"
-T[2055]="Apothekermeister Faranell"
-T[2057]="Huldar"
-T[2058]="Todespirscherin Faerleia"
-T[2069]="Mondpirscher"
-T[2070]="Mondpirscherwicht"
-T[2071]="Mondpirschermatriarchin"
-T[2077]="Melithar Hirschhaupt"
-T[2078]="Athridas Bärenfell"
-T[2079]="Ilthalaine"
-T[2080]="Denalan"
-T[2081]="Schildwache Kyra Sternensang"
-T[2082]="Gilshalan Windspäher"
-T[2083]="Syral Messerblatt"
-T[2084]="Natheril Regenrufer"
-T[2086]="Valstag Eisenkiefer"
-T[2089]="Riesiger Sumpflandkrokilisk"
-T[2090]="Ma'ruk Wyrmschuppe"
-T[2091]="Häuptling Nek'rosh"
-T[2092]="Pilot Langbart"
-T[2093]="Einar Steingriff"
-T[2094]="James Halloran"
-T[2096]="Tarrel Felsweber"
-T[2097]="Harlo Barnabas"
-T[2098]="Widder"
-T[2099]="Besatzungsmitglied der \"Tugendhaften Maid\""
-T[2102]="Grunzer des Drachenmals"
-T[2103]="Späher des Drachenmals"
-T[2104]="Hauptmann Starkfaust"
-T[2105]="Gebirgsjäger Dokkin"
-T[2106]="Apotheker Berard"
-T[2107]="Gaerolas Talvethren"
-T[2108]="Garneg Brandschädel"
-T[2110]="Schwarze Ratte"
-T[2111]="Sida"
-T[2112]="Farrin Daris"
-T[2113]="Archibald Kava"
-T[2114]="Faruza"
-T[2115]="Joshua Kien"
-T[2116]="Schmied Rand"
-T[2117]="Harold Raims"
-T[2118]="Abigail Shiel"
-T[2119]="Dannal Stern"
-T[2120]="Erzmagier Ataeric"
-T[2121]="Schattenpriester Allister"
-T[2122]="David Trias"
-T[2123]="Dunkler Kleriker Duesten"
-T[2124]="Isabella"
-T[2126]="Maximillion"
-T[2127]="Rupert Boch"
-T[2128]="Cain Feuerlied"
-T[2129]="Dunkler Kleriker Beryll"
-T[2130]="Marion Kall"
-T[2131]="Austil de Mon"
-T[2132]="Carolai Anise"
-T[2134]="Frau Winters"
-T[2135]="Abe Winters"
-T[2136]="Oliver Dwor"
-T[2137]="Eliza Kallen"
-T[2140]="Edwin Harly"
-T[2142]="Behüter Callahan"
-T[2150]="Zenn Faulhuf"
-T[2151]="Mondpriesterin Amara"
-T[2152]="Wegelagerer der Knarzklauen"
-T[2153]="Terl Arakor"
-T[2155]="Schildwache Shayla Nachtluft"
-T[2156]="Gesprungener Golem"
-T[2157]="Steinungetüm"
-T[2162]="Agal"
-T[2163]="Distelbär"
-T[2164]="Tollwütiger Distelbär"
-T[2165]="Ergrauter Distelbär"
-T[2166]="Grimmeiche"
-T[2167]="Pfadfinder der Schwarzfelle"
-T[2168]="Krieger der Schwarzfelle"
-T[2169]="Totemiker der Schwarzfelle"
-T[2170]="Ursa der Schwarzfelle"
-T[2171]="Schamane der Schwarzfelle"
-T[2172]="Schreitergelegemutter"
-T[2173]="Rifffrenzy"
-T[2174]="Küstenfrenzy"
-T[2175]="Schattenklaue"
-T[2176]="Verfluchte Hochgeborene"
-T[2177]="Zuckender Hochgeborener"
-T[2178]="Klagende Hochgeborene"
-T[2179]="Wellenreiter der Sturmschuppen"
-T[2180]="Sirene der Sturmschuppen"
-T[2181]="Myrmidone der Sturmschuppen"
-T[2182]="Zauberin der Sturmschuppen"
-T[2183]="Krieger der Sturmschuppen"
-T[2184]="Lady Mondblick"
-T[2185]="Dunkelküstendrescher"
-T[2186]="Carnivous der Zerstörer"
-T[2187]="Alter Dunkelküstendrescher"
-T[2189]="Übler Grimmling"
-T[2190]="Wilder Grell"
-T[2191]="Licillin"
-T[2192]="Feuerrufer Radison"
-T[2198]="Ausrufer Gutmann"
-T[2201]="Räuber der Grauflossen"
-T[2202]="Küstenläufer der Grauflossen"
-T[2203]="Seher der Grauflossen"
-T[2204]="Netzer der Grauflossen"
-T[2205]="Krieger der Grauflossen"
-T[2206]="Jäger der Grauflossen"
-T[2207]="Orakel der Grauflossen"
-T[2208]="Gezeitenjäger der Grauflossen"
-T[2209]="Todeswache Gavin"
-T[2210]="Todeswache Royann"
-T[2211]="Gefangener Gebirgsjäger"
-T[2212]="Satyr der Deth'ryll"
-T[2214]="Todespirscherin Lesch"
-T[2215]="Hochexekutorin Darthalia"
-T[2216]="Apotheker Lydon"
-T[2225]="Zora Guthrek"
-T[2226]="Karos Razok"
-T[2227]="Sharlindra"
-T[2228]="Leutnant Farren Orinelle"
-T[2229]="Krusk"
-T[2230]="Umpi"
-T[2231]="Zwerggezeitenkriecher"
-T[2232]="Gezeitenkriecher"
-T[2233]="Verkrusteter Gezeitenkriecher"
-T[2234]="Junger Riffkriecher"
-T[2235]="Riffkriecher"
-T[2236]="Tobender Riffkriecher"
-T[2237]="Mondpirscherpatriarch"
-T[2238]="Tog'thar"
-T[2239]="Drull"
-T[2240]="Schleicher des Syndikats"
-T[2241]="Dieb des Syndikats"
-T[2242]="Spion des Syndikats"
-T[2243]="Wachposten des Syndikats"
-T[2244]="Schattenmagier des Syndikats"
-T[2245]="Saboteur des Syndikats"
-T[2246]="Auftragsmörder des Syndikats"
-T[2247]="Vollstrecker des Syndikats"
-T[2248]="Höhlenyeti"
-T[2249]="Wilder Yeti"
-T[2250]="Bergyeti"
-T[2251]="Riesenyeti"
-T[2252]="Trümmergratoger"
-T[2253]="Schläger der Trümmergratoger"
-T[2254]="Raufer der Trümmergratoger"
-T[2255]="Magier der Trümmergratoger"
-T[2256]="Vollstrecker der Trümmergratoger"
-T[2257]="Mug'thol"
-T[2258]="Maggarrak"
-T[2260]="Schurke des Syndikats"
-T[2261]="Wachmann des Syndikats"
-T[2263]="Marschall Rotpfad"
-T[2264]="Schneider des Hügellands"
-T[2265]="Schmiedelehrling des Hügellands"
-T[2266]="Bauer des Hügellands"
-T[2267]="Arbeiter des Hügellands"
-T[2268]="Fußsoldat des Hügellands"
-T[2269]="Minenarbeiter des Hügellands"
-T[2270]="Wachposten des Hügellands"
-T[2271]="Schildwache von Dalaran"
-T[2272]="Theurg von Dalaran"
-T[2274]="Stanley"
-T[2276]="Magistrat Henry Maleb"
-T[2277]="Meister der Lehren Dibbs"
-T[2278]="Melisara"
-T[2283]="Regent von Rabenklaue"
-T[2284]="Gefangener Bauer"
-T[2285]="Graf Remington Kronenbrunn"
-T[2287]="Kriegstreiber der Trümmergratoger"
-T[2299]="Borgus Starkarm"
-T[2302]="Aethalas"
-T[2303]="Lyranne Federklang"
-T[2304]="Hauptmann Eisenberg"
-T[2305]="Großknecht Bonds"
-T[2306]="Baron Vardus"
-T[2307]="Verwalter Caice"
-T[2308]="Andrew Braunell"
-T[2309]="Thomas Arlento"
-T[2310]="Jamie Nore"
-T[2311]="Doreen Beltis"
-T[2314]="Sahvan Schattenblut"
-T[2315]="Maquell Ebenholz"
-T[2316]="Gol'dir"
-T[2317]="Elysa"
-T[2318]="Schattenmagier der Arguswacht"
-T[2319]="Hexer des Syndikats"
-T[2320]="Nagaz"
-T[2321]="Waldschreiterjunges"
-T[2322]="Waldschreiter"
-T[2323]="Riesiger Waldschreiter"
-T[2324]="Windsprecher der Schwarzfelle"
-T[2326]="Thamner Pol"
-T[2327]="Shaina Fuller"
-T[2329]="Michelle Belle"
-T[2330]="Karlee Chaddis"
-T[2331]="Paige Chaddis"
-T[2332]="Valdred Moray"
-T[2333]="Handlanger Valik"
-T[2334]="Ereignisgenerator 001"
-T[2335]="Magistrat Uferbach"
-T[2336]="Fanatikerin des Dunklen Strangs"
-T[2337]="Leerruferin des Dunklen Strangs"
-T[2338]="Zwielichtjünger"
-T[2339]="Zwielichtrohling"
-T[2344]="Gebirgsjäger von Dun Garok"
-T[2345]="Scharfschütze von Dun Garok"
-T[2346]="Priester von Dun Garok"
-T[2347]="Wilder Greif"
-T[2348]="Alter Mooskrabbler"
-T[2349]="Domestizierter Krabbler"
-T[2350]="Waldkrabbler"
-T[2351]="Verseuchter Bär"
-T[2352]="Gastwirt Anderson"
-T[2354]="Heimtückischer Graubär"
-T[2356]="Alter Graubär"
-T[2357]="Merideth Carlson"
-T[2358]="Beschwörer von Dalaran"
-T[2359]="Elementarsklave"
-T[2360]="Landarbeiter des Hügellands"
-T[2361]="Tamara Starkimarm"
-T[2362]="Hemmit Starkimarm"
-T[2363]="Lehrling Honigbrunn"
-T[2364]="Neema"
-T[2365]="Bront Kaltgleve"
-T[2366]="Barkeeper Kelly"
-T[2367]="Donald Rabonne"
-T[2368]="Küstenpirscher der Säbelflossen"
-T[2369]="Küstenjäger der Säbelflossen"
-T[2370]="Kreischer der Säbelflossen"
-T[2371]="Sirene der Säbelflossen"
-T[2372]="Gnoll der Morastschnauzen"
-T[2373]="Schamane der Morastschnauzen"
-T[2374]="Matschwirbler der Fetzenflossen"
-T[2375]="Küstenläufer der Fetzenflossen"
-T[2376]="Orakel der Fetzenflossen"
-T[2377]="Gezeitenjäger der Fetzenflossen"
-T[2378]="Kundric Zanden"
-T[2379]="Verwalter Smithers"
-T[2380]="Nandar Branson"
-T[2381]="Micha Yance"
-T[2382]="Darren Malve"
-T[2383]="Lindea Rabonne"
-T[2384]="Verhungernder Berglöwe"
-T[2385]="Hügellandpirscher"
-T[2386]="Wächter der Allianz"
-T[2387]="Ratsherr des Hügellands"
-T[2388]="Gastwirt Shay"
-T[2389]="Zarise"
-T[2390]="Aranae Giftblut"
-T[2391]="Serge Hinott"
-T[2392]="Delia Verana"
-T[2393]="Christoph Jeffkott"
-T[2394]="Mallen Knab"
-T[2395]="Vinna Wayne"
-T[2396]="Hans Zandin"
-T[2397]="Derak Nachtlauer"
-T[2398]="Tara Kaltblick"
-T[2399]="Daryl Ballen"
-T[2400]="Craig Hewitt"
-T[2401]="Kayren Rußgrub"
-T[2402]="Shara Flamm"
-T[2403]="Bauer Getz"
-T[2404]="Schmied Verringtan"
-T[2405]="Todeswache von Tarrens Mühle"
-T[2406]="Berglöwe"
-T[2407]="Bulliger Berglöwe"
-T[2408]="Schnappkiefer"
-T[2409]="Felicia Maline"
-T[2410]="Magus Wordeen Leermacht"
-T[2411]="Ricter"
-T[2412]="Alina"
-T[2413]="Dermot"
-T[2414]="Kegan Dunkelmar"
-T[2415]="Aufseherin Belamoor"
-T[2416]="Brandschatzer der Trümmergratoger"
-T[2417]="Grel'borg der Horter"
-T[2418]="Todeswache Samsa"
-T[2419]="Todeswache Humbert"
-T[2420]="Targ"
-T[2421]="Muckrake"
-T[2422]="Glommus"
-T[2423]="Lord Aliden Perenolde"
-T[2425]="Varimathras"
-T[2427]="Kerkermeister Eston"
-T[2428]="Kerkermeister Marlgen"
-T[2429]="Novize Thaivand"
-T[2430]="Küchenchef Jessen"
-T[2431]="Kerkermeister Borhuin"
-T[2432]="Darla Harris"
-T[2436]="Bauer Kent"
-T[2437]="Bewahrer Bel'varil"
-T[2438]="Bartolo Ginsetti"
-T[2439]="Major Samuelson"
-T[2440]="Betrunkener Schleicher"
-T[2442]="Kuh"
-T[2447]="Narillasanz"
-T[2448]="Amtmann Horatio Weißross"
-T[2449]="Bürger Wilkes"
-T[2450]="Minenarbeiter Hackett"
-T[2451]="Bäuerin Kalaba"
-T[2452]="Skhowl"
-T[2453]="Lo'Grosh"
-T[2455]="Olivia Uferbach"
-T[2456]="Newton Uferbach"
-T[2457]="John Uferbach"
-T[2458]="Randolph Montague"
-T[2459]="Mortimer Montague"
-T[2460]="Barnum Zasterstein"
-T[2461]="Bailey Zasterstein"
-T[2464]="Kommandant Aggro'gosh"
-T[2465]="Scharfseher Mok'thardin"
-T[2466]="Gebirgsjäger Grugelm"
-T[2468]="Gebirgsjäger Thar"
-T[2469]="Gebirgsjäger Rharen"
-T[2470]="Behüter Fraizer"
-T[2473]="Granistad"
-T[2474]="Kurdros"
-T[2476]="Gosh-Haldir"
-T[2477]="Gradok"
-T[2478]="Haren Flinkhuf"
-T[2480]="Bro'kin"
-T[2481]="Bliztik"
-T[2482]="Zarena Stahlwind"
-T[2483]="Jaquilina Dramet"
-T[2485]="Larimaine Purdue"
-T[2486]="Fin Fizrackett"
-T[2487]="Flottenmeister Seehorn"
-T[2488]="Deeg"
-T[2489]="Milstaff Sturmauge"
-T[2490]="Erster Maat Krazz"
-T[2491]="Klein Whiskey"
-T[2492]="Lexington Mortaim"
-T[2493]="Torkel Einauge"
-T[2494]="Freibeuter Plust"
-T[2495]="Drizzlik"
-T[2496]="Baron Revilgaz"
-T[2497]="Nimboya"
-T[2498]="Crank Zischelbub"
-T[2499]="Markel Schmyd"
-T[2500]="Kapitän Hecklebury Smotts"
-T[2501]="Seewolf MacKinley"
-T[2502]="Zitterhand Phillipe"
-T[2503]="Großknecht des Hügellands"
-T[2504]="Donyal Tovald"
-T[2505]="Salzwasserschnappkiefer"
-T[2506]="Gebirgsjäger Harn"
-T[2507]="Gebirgsjäger Uthan"
-T[2508]="Gebirgsjäger Wuar"
-T[2509]="Gebirgsjäger Felst"
-T[2510]="Gebirgsjäger Ozmok"
-T[2511]="Gebirgsjäger Bludd"
-T[2512]="Gebirgsjäger Roghan"
-T[2513]="Gebirgsjägerin Janha"
-T[2514]="Gebirgsjäger Modax"
-T[2515]="Gebirgsjäger Fazgard"
-T[2516]="Gebirgsjäger Kamdar"
-T[2517]="Gebirgsjäger Langarr"
-T[2518]="Gebirgsjäger Swarth"
-T[2519]="Kin'weelay"
-T[2521]="Himmelsmähnengorilla"
-T[2522]="Jagueropirscher"
-T[2524]="Gebirgsjäger Haggis"
-T[2525]="Gebirgsjäger Tenne"
-T[2526]="Gebirgsjäger Morlic"
-T[2527]="Gebirgsjäger Angst"
-T[2528]="Gebirgsjäger Haggil"
-T[2529]="Sohn des Arugal"
-T[2530]="Yenniku"
-T[2532]="Donna"
-T[2533]="William"
-T[2534]="Zanzil der Ausgestoßene"
-T[2535]="Maury \"Klumpfuß\" Wilkins"
-T[2536]="Jon-Jon die Krähe"
-T[2537]="Chucky \"Zehn Daumen\""
-T[2541]="Lord Sakrasis"
-T[2542]="Catelyn die Klinge"
-T[2543]="Erzmagier Ansirem Runenweber"
-T[2544]="Südlicher Sandkriecher"
-T[2545]="Schönling Duncan"
-T[2546]="Flottenmeister Firallon"
-T[2547]="Stahlauge"
-T[2548]="Käpt'n Kielhol"
-T[2549]="Garr Salzhuf"
-T[2550]="Kapitän Stillwasser"
-T[2551]="Brutus"
-T[2552]="Troll der Bleichborken"
-T[2553]="Schattenzauberer der Bleichborken"
-T[2554]="Axtwerfer der Bleichborken"
-T[2555]="Hexendoktor der Bleichborken"
-T[2556]="Kopfjäger der Bleichborken"
-T[2557]="Schattenjäger der Bleichborken"
-T[2558]="Berserker der Bleichborken"
-T[2559]="Hochlandschreiter"
-T[2560]="Hochlandhauer"
-T[2561]="Hochlandfleischpirscher"
-T[2562]="Oger der Felsfäuste"
-T[2563]="Ebenenkrabbler"
-T[2564]="Vollstrecker der Felsfäuste"
-T[2565]="Riesiger Ebenenkrabbler"
-T[2566]="Schläger der Felsfäuste"
-T[2567]="Magus der Felsfäuste"
-T[2569]="Raufer der Felsfäuste"
-T[2570]="Schamane der Felsfäuste"
-T[2571]="Lord der Felsfäuste"
-T[2572]="Kobold der Trockenstoppel"
-T[2573]="Feldvermesser der Trockenstoppel"
-T[2574]="Buddler der Trockenstoppel"
-T[2575]="Lieferant der Dunkeleisenzwerge"
-T[2577]="Schattenzauberer der Dunkeleisenzwerge"
-T[2578]="Junger Mesabussard"
-T[2579]="Mesabussard"
-T[2580]="Alter Mesabussard"
-T[2581]="Milizsoldat der Dabyries"
-T[2582]="Hilfsarbeiter der Dabyries"
-T[2583]="Trolljäger von Stromgarde"
-T[2584]="Vollstrecker von Stromgarde"
-T[2585]="Soldat von Stromgarde"
-T[2586]="Straßenräuber des Syndikats"
-T[2587]="Pfadpirscher des Syndikats"
-T[2588]="Streuner des Syndikats"
-T[2589]="Söldner des Syndikats"
-T[2590]="Herbeizauberer des Syndikats"
-T[2591]="Magus des Syndikats"
-T[2592]="Rumpelnder Verbannter"
-T[2594]="Knirpsens"
-T[2595]="Räuber der Säbelflossen"
-T[2596]="Zauberin der Säbelflossen"
-T[2597]="Lord Falkenstein"
-T[2598]="Darbel Montrose"
-T[2599]="Otto"
-T[2600]="Sängerin"
-T[2601]="Faulbauch"
-T[2602]="Ruul Zweistein"
-T[2603]="Kovork"
-T[2604]="Molok der Zermalmer"
-T[2605]="Zalas Bleichborke"
-T[2606]="Nimar der Töter"
-T[2607]="Prinz Galen Trollbann"
-T[2608]="Kommandantin Amaren"
-T[2609]="Geomant Flintdolch"
-T[2610]="Wank O'Breen"
-T[2611]="Fozruk"
-T[2612]="Leutnant Heldenruf"
-T[2616]="Freibeuter Groy"
-T[2618]="Peon von Hammerfall"
-T[2619]="Grunzer von Hammerfall"
-T[2620]="Präriehund"
-T[2621]="Wächter von Hammerfall"
-T[2622]="Sly Garrett"
-T[2624]="Gazban"
-T[2625]="Viznik Goldraffer"
-T[2626]="Der alte Mann Heming"
-T[2627]="Grarnik Gutstich"
-T[2628]="Tagelöhner von Dalaran"
-T[2634]="Prinzessin Poobah"
-T[2635]="Alter Schnappkieferkrokilisk"
-T[2636]="Deckmatrose der Schwarzmeerräuber"
-T[2639]="Axtwerfer der Blutfratzen"
-T[2640]="Hexendoktor der Blutfratzen"
-T[2641]="Kopfjäger der Blutfratzen"
-T[2642]="Schattenzauberer der Blutfratzen"
-T[2643]="Berserker der Blutfratzen"
-T[2644]="Balgabzieher der Blutfratzen"
-T[2645]="Schattenjäger der Blutfratzen"
-T[2646]="Bluttrinker der Blutfratzen"
-T[2647]="Seelenfresser der Blutfratzen"
-T[2648]="Aman'zasiwache der Blutfratzen"
-T[2649]="Skalpierer der Bleichborken"
-T[2650]="Zelot der Bleichborken"
-T[2651]="Balgabzieher der Bleichborken"
-T[2652]="Giftmischer der Bleichborken"
-T[2653]="Sadist der Bleichborken"
-T[2654]="Rufer der Bleichborken"
-T[2655]="Grüner Schlick"
-T[2656]="Jadegrüner Schlamm"
-T[2657]="Ausgebildeter Klingenschnabel"
-T[2658]="Klingenschnabelgreif"
-T[2659]="Klingenschnabelhimmelsfürst"
-T[2663]="Narkk"
-T[2664]="Kelsey Yance"
-T[2668]="Danielle Stichelnaht"
-T[2669]="Sheri Stichelnaht"
-T[2670]="Xizk Gutstich"
-T[2672]="Feiger Crosby"
-T[2679]="Wenna Seidenbart"
-T[2680]="Wolfswelpe der Blutfratzen"
-T[2681]="Raubwolf der Blutfratzen"
-T[2682]="Fradd Schnellschalt"
-T[2683]="Namdo Blitzzischel"
-T[2684]="Rizz Wackelbolz"
-T[2685]="Mazk Zielschuss"
-T[2686]="Brutwache der Bleichborken"
-T[2687]="Gnaz Dusselflamm"
-T[2688]="Ruppo Reißspule"
-T[2691]="Hochtalkundschafterin"
-T[2692]="Hochtalspäher"
-T[2693]="Hochtalschütze"
-T[2694]="Hochtalwaldläuferin"
-T[2695]="Sara Balloo"
-T[2696]="Dunst MacKreel"
-T[2697]="Clyde Ranthal"
-T[2698]="George Candarte"
-T[2699]="Rikqiz"
-T[2700]="Hauptmann Nials"
-T[2701]="Oger der Staubspeier"
-T[2703]="Zengu"
-T[2704]="Hanashi"
-T[2705]="Braumeister Bilger"
-T[2706]="Tor'gan"
-T[2708]="Erzmagier Malin"
-T[2711]="Phin Odelic"
-T[2712]="Quae"
-T[2713]="Kinelory"
-T[2714]="Kurier der Verlassenen"
-T[2715]="Schläger der Staubspeier"
-T[2716]="Wyrmjäger der Staubspeier"
-T[2717]="Raufer der Staubspeier"
-T[2718]="Schamane der Staubspeier"
-T[2719]="Lord der Staubspeier"
-T[2720]="Ogermagier der Staubspeier"
-T[2721]="Leibwache der Verlassenen"
-T[2723]="Steingolem"
-T[2725]="Brühender Welpe"
-T[2726]="Versengter Wächter"
-T[2727]="Klippenkojote"
-T[2728]="Wilder Klippenkojote"
-T[2729]="Alter Klippenkojote"
-T[2730]="Tollwütiger Klippenkojote"
-T[2731]="Kammpirscher"
-T[2732]="Kammjägerin"
-T[2733]="Apotheker Jorell"
-T[2734]="Kammpirscherpatriarch"
-T[2735]="Niederer Felselementar"
-T[2736]="Großer Felselementar"
-T[2737]="Durtham Greldon"
-T[2738]="Kavallerist von Stromgarde"
-T[2739]="Tunnelgräber der Schattenschmiede"
-T[2740]="Dunkelwirker der Schattenschmiede"
-T[2742]="Sänger der Schattenschmiede"
-T[2743]="Krieger der Schattenschmiede"
-T[2744]="Kommandant der Schattenschmiede"
-T[2745]="Botschafter Infernus"
-T[2748]="Archaedas"
-T[2749]="Barrikade"
-T[2751]="Kriegsgolem"
-T[2752]="Rumpler"
-T[2753]="Barnabus"
-T[2754]="Anathemus"
-T[2760]="Brennender Verbannter"
-T[2761]="Schäumender Verbannter"
-T[2762]="Donnernder Verbannter"
-T[2764]="Sleeby"
-T[2765]="Znort"
-T[2766]="Lolo der Ausguck"
-T[2767]="Erster Maat Nilzlix"
-T[2768]="Professor Prasseltrop"
-T[2769]="Kapitän Stahlmagen"
-T[2770]="Tallow"
-T[2771]="Drum Teufel"
-T[2772]="Korin Teufel"
-T[2773]="Or'Kalar"
-T[2774]="Doktor Drechselknacks"
-T[2778]="Deckmatrose Moishe"
-T[2779]="Prinz Nazjak"
-T[2780]="Verwalter Nevlin"
-T[2781]="Verwalter Weston"
-T[2782]="Verwalter Alaric"
-T[2783]="Marez Schattenkutte"
-T[2784]="König Magni Bronzebart"
-T[2785]="Theldurin der Verirrte"
-T[2786]="Gerrig Knochengriff"
-T[2787]="Zaruk"
-T[2788]="Lehrling Kryten"
-T[2789]="Skuerto"
-T[2790]="Großsteinmetz Marmorstein"
-T[2791]="Wütender Felselementar"
-T[2792]="Gor'mul"
-T[2793]="Kor'gresh Frostzorn"
-T[2795]="Lenny \"Finger\" McCoy"
-T[2796]="Faelyssa"
-T[2798]="Pand Steinbinder"
-T[2799]="Lucian Fenner"
-T[2802]="Susan Tillinghast"
-T[2803]="Malygen"
-T[2804]="Kurden Blutklaue"
-T[2805]="Deneb Wandler"
-T[2806]="Bale"
-T[2808]="Vikki Lonsav"
-T[2810]="Hammon Karwn"
-T[2812]="Drovnar Starkbräu"
-T[2814]="Narj Schnitzelschnitt"
-T[2816]="Androd Fadran"
-T[2817]="Riggelfuzz"
-T[2818]="Brenn"
-T[2819]="Tunkk"
-T[2820]="Graud"
-T[2821]="Keena"
-T[2829]="Verhungernder Bussard"
-T[2830]="Ausgedörrter Bussard"
-T[2831]="Riesenbussard"
-T[2832]="Nixxrax Ozapft"
-T[2834]="Myizz Glücksfang"
-T[2835]="Cedrik Prosa"
-T[2836]="Brikk Kühnwerk"
-T[2837]="Jaxin Chong"
-T[2838]="Crazk Funks"
-T[2839]="Haren Kanmae"
-T[2840]="Kizz Stumpfschlag"
-T[2842]="Wigcik"
-T[2843]="Jutak"
-T[2844]="Hurklor"
-T[2845]="Fargon Mortalak"
-T[2846]="Blixrez Gutstich"
-T[2847]="Jansen Unterberg"
-T[2848]="Glyx Gutbräu"
-T[2849]="Qixdi Gutstich"
-T[2850]="Zerbrochener Zahn"
-T[2851]="Urda"
-T[2852]="Versklavter Druide der Kralle"
-T[2855]="Snang"
-T[2856]="Angrun"
-T[2857]="Thund"
-T[2858]="Gringer"
-T[2859]="Gyll"
-T[2860]="Sigrun Eisenhieb"
-T[2861]="Gorrik"
-T[2878]="Peria Lamenur"
-T[2879]="Karrina Mekenda"
-T[2888]="Garek"
-T[2892]="Seher der Steingrufttroggs"
-T[2893]="Knochenknacker der Steingrufttroggs"
-T[2894]="Schamane der Steingrufttroggs"
-T[2906]="Krieger der Staubspeier"
-T[2907]="Mystiker der Staubspeier"
-T[2908]="Grawl"
-T[2909]="Hammerzeh Grez"
-T[2910]="Ausgrabungsleiter Roggendol"
-T[2911]="Archäologe Magenbitter"
-T[2912]="Chefarchäologe Grauflaum"
-T[2913]="Archäologin Hollee"
-T[2914]="Natter"
-T[2916]="Historiker Karnik"
-T[2917]="Ausgrabungsleiter Wirrbart"
-T[2918]="Berater Belgrum"
-T[2920]="Lucien Knobelzang"
-T[2921]="Lotwil Veriatus"
-T[2922]="Servo"
-T[2923]="Räudige Silbermähne"
-T[2924]="Silbermähnenwolf"
-T[2925]="Silbermähnenheuler"
-T[2926]="Silbermähnenpirscher"
-T[2927]="Heimtückische Eulenbestie"
-T[2928]="Primitive Eulenbestie"
-T[2929]="Wilde Eulenbestie"
-T[2930]="Schildwache Glynda Nal'Shea"
-T[2931]="Zaricotl"
-T[2932]="Magregan Grubenschatten"
-T[2934]="Bewahrer Bel'dugur"
-T[2941]="Lanie Schilf"
-T[2943]="Ransin Donner"
-T[2944]="Boss Tho'grun"
-T[2945]="Murdaloc"
-T[2947]="Harken Windtotem"
-T[2948]="Mull Donnerhorn"
-T[2949]="Gerber der Bleichmähnen"
-T[2950]="Kürschner der Bleichmähnen"
-T[2951]="Wilderer der Bleichmähnen"
-T[2952]="Eindringling der Borstennacken"
-T[2953]="Schamane der Borstennacken"
-T[2954]="Kampfeber der Borstennacken"
-T[2955]="Ebenenschreiter"
-T[2956]="Ausgewachsener Ebenenschreiter"
-T[2957]="Alter Ebenenschreiter"
-T[2958]="Präriewolf"
-T[2959]="Präriepirscher"
-T[2960]="Präriewolfalpha"
-T[2961]="Bergpuma"
-T[2962]="Harpyie der Windfurien"
-T[2963]="Windhexe der Windfurien"
-T[2964]="Zauberin der Windfurien"
-T[2965]="Matriarchin der Windfurien"
-T[2966]="Junger Kampfeber"
-T[2969]="Drahtiger Sturzflieger"
-T[2970]="Sturzflieger"
-T[2971]="Kralliger Sturzflieger"
-T[2975]="Mietling der Venture Co."
-T[2976]="Hilfsarbeiter der Venture Co."
-T[2977]="Zuchtmeister der Venture Co."
-T[2978]="Tagelöhner der Venture Co."
-T[2979]="Vorsteher der Venture Co."
-T[2980]="Grull Falkenwind"
-T[2981]="Häuptling Falkenwind"
-T[2982]="Seher Grauzunge"
-T[2984]="Seher Weisenpfad"
-T[2985]="Ruul Adlerklaue"
-T[2986]="Dorn Ebenenpirscher"
-T[2987]="Eyahn Adlerklaue"
-T[2988]="Morin Wolkenpirscher"
-T[2989]="Buddler von Bael'dun"
-T[2990]="Gutachter von Bael'dun"
-T[2991]="Großmutter Falkenwind"
-T[2993]="Baine Bluthuf"
-T[2994]="Geist der Ahnen"
-T[2995]="Tal"
-T[2996]="Torn"
-T[2997]="Jyn Steinhuf"
-T[2998]="Karn Steinhuf"
-T[2999]="Taur Steinhuf"
-T[3000]="Gibbert"
-T[3001]="Brek Steinhuf"
-T[3002]="Krum Steinhuf"
-T[3003]="Fyr Nebelläufer"
-T[3004]="Tepa"
-T[3005]="Mahu"
-T[3007]="Una"
-T[3008]="Mak"
-T[3009]="Bena Winterhuf"
-T[3010]="Mani Winterhuf"
-T[3011]="Teg Morgenwandler"
-T[3012]="Nata Morgenwandler"
-T[3013]="Komin Winterhuf"
-T[3014]="Nida Winterhuf"
-T[3015]="Kuna Donnerhorn"
-T[3016]="Tand"
-T[3017]="Nan Nebelläufer"
-T[3018]="Hogor Donnerhuf"
-T[3019]="Delgo Rachtotem"
-T[3020]="Etu Rachtotem"
-T[3021]="Kard Rachtotem"
-T[3022]="Sunn Rachtotem"
-T[3023]="Sura Wildmähne"
-T[3024]="Tah Winterhuf"
-T[3025]="Kaga Nebelläufer"
-T[3026]="Aska Nebelläufer"
-T[3027]="Naal Nebelläufer"
-T[3028]="Kah Nebelläufer"
-T[3029]="Sewa Nebelläufer"
-T[3030]="Siln Himmelsjäger"
-T[3031]="Tigor Himmelsjäger"
-T[3032]="Beram Himmelsjäger"
-T[3033]="Turak Runentotem"
-T[3034]="Sheal Runentotem"
-T[3035]="Flachlandpuma"
-T[3036]="Kym Wildmähne"
-T[3037]="Sheza Wildmähne"
-T[3038]="Kary Donnerhorn"
-T[3039]="Holt Donnerhorn"
-T[3040]="Urek Donnerhorn"
-T[3041]="Torm Rachtotem"
-T[3042]="Sark Rachtotem"
-T[3043]="Ker Rachtotem"
-T[3044]="Miles Welsch"
-T[3045]="Malakai Kreuz"
-T[3046]="Vater Cobb"
-T[3047]="Erzmagier Shymm"
-T[3048]="Ursyn Ghull"
-T[3049]="Thurston Xane"
-T[3050]="Veren Weitschreiter"
-T[3051]="Vorsteher Zischelspross"
-T[3052]="Skorn Wolkenweiß"
-T[3053]="Flämmer"
-T[3054]="Zarlman Zwillingsmond"
-T[3055]="Maur Regenrufer"
-T[3056]="Geistheuler"
-T[3057]="Cairne Bluthuf"
-T[3058]="Arra'chea"
-T[3059]="Harutt Donnerhorn"
-T[3060]="Gart Nebelläufer"
-T[3061]="Lanka Weitschuss"
-T[3062]="Meela Morgenwandler"
-T[3063]="Krang Steinhuf"
-T[3064]="Gennia Runentotem"
-T[3065]="Yaw Scharfmähne"
-T[3066]="Narm Himmelsjäger"
-T[3067]="Pyall Leisetreter"
-T[3068]="Mazzranache"
-T[3069]="Chaw Starkfell"
-T[3072]="Kawnie Sanfthauch"
-T[3073]="Marjak Kühnklinge"
-T[3074]="Varia Hartfell"
-T[3075]="Bronk Stahlgrimm"
-T[3076]="Moorat Langschreiter"
-T[3077]="Mahnott Raunarbe"
-T[3078]="Kennah Falkenauge"
-T[3079]="Varg Windraunen"
-T[3080]="Harant Eisenzweig"
-T[3081]="Wunna Dunkelmähne"
-T[3083]="Ehrenwache"
-T[3084]="Behüter von Donnerfels"
-T[3085]="Gloria Femmel"
-T[3086]="Gretchen Vogel"
-T[3087]="Christa Zweigmann"
-T[3088]="Henry Chapal"
-T[3089]="Sherman Femmel"
-T[3090]="Gerald Crawley"
-T[3091]="Franklin Hamar"
-T[3092]="Tagain"
-T[3093]="Grod"
-T[3094]="Unsichtbarer"
-T[3095]="Fela"
-T[3096]="Gefangener Diener von Azora"
-T[3097]="Bernard Bäckerbräu"
-T[3098]="Scheckiger Eber"
-T[3099]="Scheckiger Terroreber"
-T[3100]="Alter scheckiger Eber"
-T[3101]="Übler Familiar"
-T[3102]="Teufelspirscher"
-T[3103]="Makruraklacker"
-T[3104]="Makruramuschelhaut"
-T[3105]="Makruraschnappklaue"
-T[3106]="Brandungskriecher"
-T[3107]="Ausgewachsener Brandungskriecher"
-T[3108]="Verkrusteter Brandungskriecher"
-T[3110]="Schaudermagenkrokilisk"
-T[3111]="Stacheleber der Klingenmähnen"
-T[3112]="Späher der Klingenmähnen"
-T[3113]="Staubläufer der Klingenmähnen"
-T[3114]="Schlachtwache der Klingenmähnen"
-T[3115]="Harpyie der Staubschwingen"
-T[3116]="Plünderin der Staubschwingen"
-T[3117]="Wilde der Staubschwingen"
-T[3118]="Sturmhexe der Staubschwingen"
-T[3119]="Zwangsarbeiter der Kolkar"
-T[3120]="Kundschafter der Kolkar"
-T[3121]="Durotartiger"
-T[3122]="Blutkrallenschwanzpeitscher"
-T[3123]="Blutkrallensensenschlund"
-T[3124]="Skorpidarbeiter"
-T[3125]="Rasselnder Skorpid"
-T[3126]="Gepanzerter Skorpid"
-T[3127]="Siechstachelskorpid"
-T[3128]="Matrose von Kul Tiras"
-T[3129]="Marinesoldat von Kul Tiras"
-T[3130]="Donnerechse"
-T[3131]="Blitzechse"
-T[3133]="Herble Butzentand"
-T[3134]="Kzixx"
-T[3135]="Malissa"
-T[3136]="Clarise Knarzbaum"
-T[3137]="Matt Johnson"
-T[3138]="Scott Treuwein"
-T[3139]="Gar'Thok"
-T[3140]="Lar Lauerzahn"
-T[3141]="Makruraältester"
-T[3142]="Orgnil Narbenseele"
-T[3143]="Gornek"
-T[3144]="Etrigg"
-T[3145]="Zureetha Fernblick"
-T[3147]="Furl Hohnbraue"
-T[3149]="Nez'raz"
-T[3150]="Hin Denburg"
-T[3153]="Frang"
-T[3154]="Jen'shan"
-T[3155]="Rwag"
-T[3156]="Nartok"
-T[3157]="Shikrik"
-T[3158]="Duokna"
-T[3159]="Kzan Dornenhieb"
-T[3160]="Huklah"
-T[3161]="Rarc"
-T[3162]="Brudrak Harglhelm"
-T[3163]="Uhgar"
-T[3164]="Jark"
-T[3165]="Ghrawt"
-T[3166]="Cutac"
-T[3167]="Wuark"
-T[3168]="Flakk"
-T[3169]="Tarshaw Raunarbe"
-T[3170]="Kaplak"
-T[3171]="Thotar"
-T[3172]="Dhugru Blutgier"
-T[3173]="Swart"
-T[3174]="Dwukk"
-T[3175]="Krunn"
-T[3177]="Turuk Bernruh"
-T[3178]="Stuart Fleming"
-T[3179]="Harold Riggs"
-T[3180]="Unternehmer der Dunkeleisenzwerge"
-T[3181]="Fremal Salbenquack"
-T[3182]="Junder Brokk"
-T[3183]="Yarrog Schattenbann"
-T[3184]="Miao'zan"
-T[3185]="Mishiki"
-T[3186]="K'waii"
-T[3187]="Tai'tasi"
-T[3188]="Meister Gadrin"
-T[3189]="Kor'ghan"
-T[3190]="Rhinag"
-T[3191]="Koch Torka"
-T[3192]="Leutnant Benedict"
-T[3193]="Misha Tor'kren"
-T[3194]="Vel'rin Fang"
-T[3195]="Rohling der Brennenden Klinge"
-T[3196]="Neophyt der Brennenden Klinge"
-T[3197]="Fanatiker der Brennenden Klinge"
-T[3198]="Lehrling der Brennenden Klinge"
-T[3199]="Kultist der Brennenden Klinge"
-T[3203]="Zischel Dunkelklaue"
-T[3204]="Gazz'uz"
-T[3205]="Zalazane"
-T[3206]="Voodootroll"
-T[3207]="Verhexter Troll"
-T[3208]="Margoz"
-T[3209]="Kriegerheldin Windfeder"
-T[3210]="Kriegerheld Stolzhaupt"
-T[3211]="Kriegerheld Blitzhorn"
-T[3212]="Kriegerheld Eisenhorn"
-T[3213]="Kriegerheld Rennender Wolf"
-T[3214]="Kriegerheld Großhuf"
-T[3215]="Kriegerheld Schmetternder Schlag"
-T[3216]="Neeru Feuerklinge"
-T[3217]="Kriegerheldin Sternenadler"
-T[3218]="Kriegerheldin Flinker Wind"
-T[3219]="Kriegerheldin Springender Hirsch"
-T[3220]="Kriegerheld Düsterhimmel"
-T[3221]="Kriegerheld Felshorn"
-T[3222]="Kriegerheld Wildläufer"
-T[3223]="Kriegerheldin Regenfänger"
-T[3224]="Kriegerheld Wolkenmähne"
-T[3225]="Verderbter scheckiger Eber"
-T[3226]="Verderbter Skorpid"
-T[3227]="Verderbter Blutkrallensensenschlund"
-T[3228]="Verderbter Brandungskriecher"
-T[3229]="'Quietscher' Dornenmantel"
-T[3230]="Nazgrel"
-T[3231]="Verderbter Schaudermagenkrokilisk"
-T[3232]="Eindringling der Borstennacken"
-T[3233]="Wissenshüter Regentotem"
-T[3234]="Verirrter Brachlandkodo"
-T[3236]="Brachlandkodo"
-T[3238]="Sturmechse"
-T[3239]="Donnerkopf"
-T[3240]="Sturmschnauze"
-T[3241]="Savannenpatriarch"
-T[3242]="Zhevraläufer"
-T[3243]="Savannenhochmähne"
-T[3244]="Großer Ebenenschreiter"
-T[3245]="Störrischer Ebenenschreiter"
-T[3246]="Flüchtiger Ebenenschreiter"
-T[3247]="Donnerfalkenjungtier"
-T[3248]="Brachlandgiraffe"
-T[3249]="Großer Donnerfalke"
-T[3250]="Silithidkrabbler"
-T[3251]="Silithidlarve"
-T[3252]="Silithidschwärmer"
-T[3253]="Silithidernter"
-T[3254]="Sonnenschuppenschmetterschwanz"
-T[3255]="Sonnenschuppenkreischer"
-T[3256]="Sonnenschuppensensenklaue"
-T[3258]="Jäger der Borstennacken"
-T[3260]="Wassersucher der Borstennacken"
-T[3261]="Dornenwirker der Borstennacken"
-T[3263]="Geomant der Borstennacken"
-T[3265]="Jäger der Klingenmähnen"
-T[3266]="Verteidiger der Klingenmähnen"
-T[3267]="Brandschatzer der Klingenmähnen"
-T[3268]="Dornenwirker der Klingenmähnen"
-T[3269]="Geomant der Klingenmähnen"
-T[3270]="Alte Mystikerin Grimmschnauze"
-T[3271]="Mystiker der Klingenmähnen"
-T[3272]="Zänker der Kolkar"
-T[3273]="Sturmruferin der Kolkar"
-T[3274]="Rudelläufer der Kolkar"
-T[3275]="Marodeur der Kolkar"
-T[3276]="Harpyie der Hexenschwingen"
-T[3277]="Wildfeder der Hexenschwingen"
-T[3278]="Töterin der Hexenschwingen"
-T[3279]="Wegelagerin der Hexenschwingen"
-T[3280]="Windruferin der Hexenschwingen"
-T[3281]="Sarkoth"
-T[3282]="Söldner der Venture Co."
-T[3283]="Vollstrecker der Venture Co."
-T[3284]="Zwangsarbeiter der Venture Co."
-T[3285]="Peon der Venture Co."
-T[3286]="Vorarbeiter der Venture Co."
-T[3287]="Hana'zua"
-T[3290]="Deek Zischelblitz"
-T[3291]="Greishan Eisenherd"
-T[3292]="Braumeister Drohn"
-T[3293]="Rezlak"
-T[3294]="Ophek"
-T[3295]="Schlickanomalie"
-T[3296]="Grunzer von Orgrimmar"
-T[3297]="Behüter von Sen'jin"
-T[3298]="Gabrielle Chase"
-T[3300]="Otter"
-T[3304]="Meister Vornal"
-T[3305]="Grisha"
-T[3306]="Keldas"
-T[3309]="Karus"
-T[3310]="Doras"
-T[3312]="Olvia"
-T[3313]="Trak'gen"
-T[3314]="Urtharo"
-T[3315]="Tor'phan"
-T[3316]="Handor"
-T[3317]="Ollanus"
-T[3318]="Koma"
-T[3319]="Sana"
-T[3320]="Soran"
-T[3321]="Morgum"
-T[3322]="Kaja"
-T[3323]="Horthus"
-T[3324]="Grol'dar"
-T[3325]="Mirket"
-T[3326]="Zevrost"
-T[3327]="Gest"
-T[3328]="Ormok"
-T[3329]="Kor'jus"
-T[3330]="Muragus"
-T[3331]="Kareth"
-T[3332]="Lumak"
-T[3333]="Shankys"
-T[3334]="Rekkul"
-T[3335]="Hagrus"
-T[3336]="Takrin Pfadsucher"
-T[3337]="Kargal Schlachtnarbe"
-T[3338]="Sergra Dunkeldorn"
-T[3339]="Kapitän Thalo'thas Blendsonn"
-T[3341]="Gann Steinkeil"
-T[3342]="Shan'ti"
-T[3343]="Grelkor"
-T[3344]="Kardris Traumsucher"
-T[3345]="Godan"
-T[3346]="Kithas"
-T[3347]="Yelmak"
-T[3348]="Kor'geld"
-T[3349]="Ukra'nor"
-T[3350]="Asoran"
-T[3351]="Magenius"
-T[3352]="Ormak Grimmschlag"
-T[3353]="Grezz Zornfaust"
-T[3354]="Sorek"
-T[3355]="Saru Stahlzorn"
-T[3356]="Sumi"
-T[3357]="Makaru"
-T[3358]="Gorina"
-T[3359]="Kiro"
-T[3360]="Koru"
-T[3361]="Shoma"
-T[3362]="Ogunaro Wolfsläufer"
-T[3363]="Magar"
-T[3364]="Borya"
-T[3365]="Karolek"
-T[3366]="Tamar"
-T[3367]="Felika"
-T[3368]="Borstan"
-T[3369]="Gotri"
-T[3370]="Urtrun Klanrufer"
-T[3371]="Tamaro"
-T[3372]="Sarlek"
-T[3373]="Arnok"
-T[3374]="Ausgräber von Bael'dun"
-T[3375]="Großknecht von Bael'dun"
-T[3376]="Soldat von Bael'dun"
-T[3377]="Scharfschütze von Bael'dun"
-T[3378]="Offizier von Bael'dun"
-T[3379]="Haudrauf der Brennenden Klinge"
-T[3380]="Akolyth der Brennenden Klinge"
-T[3381]="Brigant der Südmeerfreibeuter"
-T[3382]="Kanonier der Südmeerfreibeuter"
-T[3383]="Halsabschneider der Südmeerfreibeuter"
-T[3384]="Kaperer der Südmeerfreibeuter"
-T[3385]="Marinesoldat von Theramore"
-T[3386]="Bewahrerin von Theramore"
-T[3387]="Jorn Himmelsdeuter"
-T[3388]="Mahren Himmelsdeuter"
-T[3389]="Regthar Totenfurt"
-T[3390]="Apotheker Helbrim"
-T[3391]="Gazlowe"
-T[3392]="Ausgrabungsleiter Khazgorm"
-T[3393]="Hauptmann Hellstieg"
-T[3394]="Barak Kodobann"
-T[3396]="Hezrul Blutmal"
-T[3397]="Blutstürmer der Kolkar"
-T[3398]="Gesharahan"
-T[3399]="Zamja"
-T[3400]="Xen'to"
-T[3401]="Shenthul"
-T[3402]="Zando'zan"
-T[3403]="Sian'tsu"
-T[3404]="Jandi"
-T[3405]="Zeal'aya"
-T[3406]="Xor'juul"
-T[3407]="Sian'dur"
-T[3408]="Zel'mak"
-T[3409]="Zendo'jian"
-T[3410]="Jin'sora"
-T[3411]="Denni'ka"
-T[3412]="Nogg"
-T[3413]="Sovik"
-T[3414]="General Doppelzopf"
-T[3415]="Savannenjägerin"
-T[3416]="Savannenmatriarchin"
-T[3418]="Kirge Sternhorn"
-T[3419]="Apothekerin Zamah"
-T[3421]="Feegly der Verbannte"
-T[3424]="Donnerfalkenwolkenkitzler"
-T[3425]="Savannenstreuner"
-T[3426]="Zhevrastürmer"
-T[3428]="Korran"
-T[3429]="Thork"
-T[3430]="Quetschzahn"
-T[3431]="Grenthar"
-T[3432]="Mankrik"
-T[3433]="Tatternack Stahlformer"
-T[3434]="Nak"
-T[3435]="Lok Orcfluch"
-T[3436]="Kuz"
-T[3438]="Kreenig Grantelschnauze"
-T[3439]="Kurbelwizz' Schredder"
-T[3441]="Melor Steinhuf"
-T[3442]="Stotterspritter"
-T[3443]="Grub"
-T[3444]="Grubenratte"
-T[3445]="Vorsteher Lugwizz"
-T[3446]="Mebok Mizzyrix"
-T[3447]="Pawe Nebelläufer"
-T[3448]="Tonga Runentotem"
-T[3449]="Darsok Schnelldolch"
-T[3452]="Serena Blutfeder"
-T[3453]="Werftmeister Flunkerblick"
-T[3454]="Kanonier Hecksler"
-T[3455]="Kanonier Knoch"
-T[3456]="Pfadfinder der Klingenmähnen"
-T[3457]="Schleicher der Klingenmähnen"
-T[3458]="Seher der Klingenmähnen"
-T[3459]="Kriegsberserker der Klingenmähnen"
-T[3461]="Oasenschnappkiefer"
-T[3463]="Wandernde Brachlandgiraffe"
-T[3464]="Gazrog"
-T[3465]="Feuerzweig"
-T[3466]="Zhevrarenner"
-T[3467]="Baron Küstenschipper"
-T[3468]="Urtum der Lehren"
-T[3469]="Urtum des Krieges"
-T[3470]="Rathorian"
-T[3471]="Tüftler Kichers"
-T[3472]="Washte Pawne"
-T[3473]="Owatanka"
-T[3474]="Lakota'mani"
-T[3476]="Isha Awak"
-T[3477]="Hraq"
-T[3478]="Traugh"
-T[3479]="Nargal Totauge"
-T[3480]="Moorane Kornbäcker"
-T[3481]="Barg"
-T[3482]="Tari'qa"
-T[3483]="Jahan Falkenschwinge"
-T[3484]="Kil'hala"
-T[3485]="Wrahk"
-T[3486]="Halija Schneegänger"
-T[3487]="Kalyimah Sturmwolke"
-T[3488]="Uthrok"
-T[3489]="Zargh"
-T[3490]="Hula'mahi"
-T[3491]="Eisenzar"
-T[3492]="Grimmspindel"
-T[3493]="Grazlix"
-T[3494]="Tüftelwiz"
-T[3495]="Quietschspross"
-T[3496]="Fuzzruckel"
-T[3497]="Kilxx"
-T[3498]="Jazzik"
-T[3499]="Ranik"
-T[3500]="Tarhus"
-T[3501]="Wache der Horde"
-T[3502]="Haudrauf von Ratschet"
-T[3503]="Silithidbeschützer"
-T[3504]="Gil"
-T[3505]="Pat"
-T[3507]="Andi"
-T[3508]="Mikey"
-T[3509]="Geoff"
-T[3510]="Twain"
-T[3511]="Steven"
-T[3512]="Jimmy"
-T[3513]="Fräulein Danna"
-T[3514]="Tenaron Sturmgewalt"
-T[3515]="Corithras Mondzorn"
-T[3516]="Erzdruide Fandral Hirschhaupt"
-T[3517]="Rellian Grünwipfel"
-T[3518]="Thomas Müller"
-T[3519]="Schildwache Arynia Wolkenbruch"
-T[3520]="Alte Emma"
-T[3521]="Ak'Zeloth"
-T[3522]="Constance Brisboise"
-T[3523]="Bowen Brisboise"
-T[3528]="Rüstungsschmied von Lohenscheit"
-T[3530]="Schneider von Lohenscheit"
-T[3532]="Lederer von Lohenscheit"
-T[3534]="Wallace der Blinde"
-T[3535]="Schwarzmoos der Stinker"
-T[3536]="Kris Legat"
-T[3537]="Zixil"
-T[3538]="Überwacher V. I"
-T[3539]="Ott"
-T[3540]="Hal McAllister"
-T[3541]="Sarah Lichthof"
-T[3542]="Jaysin Lanyda"
-T[3543]="Robert Aebischer"
-T[3544]="Jason Lemieux"
-T[3545]="Claude Erksine"
-T[3546]="Bernie Heisten"
-T[3547]="Hamlin Atkins"
-T[3548]="Selina Weston"
-T[3549]="Shelene Rhobart"
-T[3550]="Martine Tramblei"
-T[3551]="Patrice Düsters"
-T[3552]="Alexandre Lefevre"
-T[3553]="Sebastian Meloche"
-T[3554]="Andrea Boynton"
-T[3555]="Johan Focht"
-T[3556]="Andrew Hilbert"
-T[3557]="Geraldine Sorouy"
-T[3561]="Kyrai"
-T[3562]="Alaindia"
-T[3566]="Flachlandstreuner"
-T[3567]="Tallonkai Flinkwurzel"
-T[3568]="Nebel"
-T[3571]="Schildwache von Teldrassil"
-T[3572]="Zizzek"
-T[3577]="Braumeister von Mühlenbern"
-T[3578]="Minenarbeiter von Mühlenbern"
-T[3581]="Kanalbestie"
-T[3583]="Barithras Mondschatten"
-T[3584]="Therylune"
-T[3585]="Therysil"
-T[3586]="Minenarbeiter Johnson"
-T[3587]="Lyrai"
-T[3588]="Khardan Klingenstolz"
-T[3589]="Keina"
-T[3590]="Janna Mondenschein"
-T[3591]="Freja Nachtschwinge"
-T[3592]="Andiss"
-T[3593]="Alyissia"
-T[3594]="Frahun Schattenflüsterer"
-T[3595]="Shanda"
-T[3596]="Ayanna Immerlauf"
-T[3597]="Mardant Starkeiche"
-T[3598]="Kyra Windklinge"
-T[3599]="Jannok Windsang"
-T[3600]="Laurna Morgenglanz"
-T[3601]="Dazalar"
-T[3602]="Kal"
-T[3603]="Cyndra Samtwisper"
-T[3604]="Malorne Messerblatt"
-T[3605]="Nadyia Schopfweber"
-T[3606]="Alanna Rabenauge"
-T[3607]="Androl Eichenhand"
-T[3608]="Aldia"
-T[3609]="Shalomon"
-T[3610]="Jeena Federbogen"
-T[3611]="Brannol Adlermond"
-T[3612]="Sinda"
-T[3613]="Meri Eisenweber"
-T[3614]="Narret Schattenhain"
-T[3615]="Devrak"
-T[3616]="Onu"
-T[3617]="Bürger von Lordaeron"
-T[3620]="Harruk"
-T[3621]="Kurll"
-T[3622]="Grokor"
-T[3624]="Zudd"
-T[3625]="Rarck"
-T[3626]="Jenn Langstein"
-T[3627]="Erich Lohan"
-T[3628]="Steven Lohan"
-T[3629]="David Langstein"
-T[3630]="Deviatwinder"
-T[3631]="Deviatdornenpeitscher"
-T[3632]="Deviatkrabbler"
-T[3633]="Deviattöter"
-T[3634]="Deviatpirscher"
-T[3636]="Deviatverheerer"
-T[3637]="Deviatwächter"
-T[3638]="Verschlingendes Ektoplasma"
-T[3639]="Schildwache Tysha Mondklinge"
-T[3640]="Entstehendes Ektoplasma"
-T[3641]="Deviatlauerer"
-T[3644]="Cerellean Weißklaue"
-T[3649]="Thundris Windwirker"
-T[3650]="Asterion"
-T[3652]="Trigore der Peitscher"
-T[3653]="Kresh"
-T[3655]="Zausel der Verrückte"
-T[3657]="Schildwache Elissa Sternenhauch"
-T[3658]="Lizzarik"
-T[3659]="Jorb"
-T[3660]="Athrikus Narassin"
-T[3661]="Balthule Schattenhieb"
-T[3662]="Delmanis der Verhasste"
-T[3663]="Delgren der Läuterer"
-T[3664]="Ilkrud Magskluve"
-T[3665]="Kranführer Moppelfuzz"
-T[3666]="Hexknall Kurbeldreh"
-T[3667]="Anaya Dämmerflucht"
-T[3669]="Lord Kobrahn"
-T[3670]="Lord Pythas"
-T[3672]="Boahn"
-T[3673]="Lord Serpentis"
-T[3674]="Skum"
-T[3678]="Muyoh"
-T[3679]="Naralex"
-T[3681]="Irrwisch"
-T[3682]="Vrang Wildblut"
-T[3683]="Kiknikle"
-T[3684]="Pelzknochl"
-T[3685]="Harb Klauenhuf"
-T[3688]="Reban Freiläufer"
-T[3689]="Laer Steppenläufer"
-T[3690]="Kar Sturmsang"
-T[3691]="Raene Wolfsläufer"
-T[3692]="Volcor"
-T[3693]="Terenthis"
-T[3695]="Grimmklaue"
-T[3696]="Ran Blutreißer"
-T[3698]="Bolyun"
-T[3700]="Jadenvis Meeresblick"
-T[3701]="Tharnariun Baumwahrer"
-T[3702]="Alanndarian Nachtweise"
-T[3703]="Krulmoo Vollmond"
-T[3704]="Mahani"
-T[3705]="Gahroot"
-T[3706]="Tai'jin"
-T[3707]="Ken'jai"
-T[3708]="Gruna"
-T[3711]="Myrmidone der Rächerflossen"
-T[3712]="Klingenschwanz der Rächerflossen"
-T[3713]="Wellenreiter der Rächerflossen"
-T[3715]="Meerhexe der Rächerflossen"
-T[3717]="Zauberin der Rächerflossen"
-T[3721]="Nebelpeitscherhydra"
-T[3722]="Nebelpeitscherschinder"
-T[3725]="Kultist des Dunklen Strangs"
-T[3727]="Vollstrecker des Dunklen Strangs"
-T[3728]="Adept des Dunklen Strangs"
-T[3730]="Ausgräber des Dunklen Strangs"
-T[3732]="Sucher der Verlassenen"
-T[3733]="Kräuterkundiger der Verlassenen"
-T[3734]="Orcischer Aufseher"
-T[3735]="Apotheker Falthis"
-T[3736]="Dunkeltöter Mordenthal"
-T[3737]="Pfützenspringer der Salzflossen"
-T[3739]="Krieger der Salzflossen"
-T[3740]="Matschwirbler der Salzflossen"
-T[3742]="Orakel der Salzflossen"
-T[3743]="Krieger der Fäulnisklauen"
-T[3745]="Pfadfinder der Fäulnisklauen"
-T[3746]="Höhlenbehüter der Fäulnisklauen"
-T[3748]="Schamane der Fäulnisklauen"
-T[3749]="Ursa der Fäulnisklauen"
-T[3750]="Totemiker der Fäulnisklauen"
-T[3752]="Schurke von Xavian"
-T[3754]="Verräter von Xavian"
-T[3755]="Teufelsanbeter von Xavian"
-T[3757]="Höllenrufer von Xavian"
-T[3758]="Satyr der Teufelshufe"
-T[3759]="Schurke der Teufelshufe"
-T[3762]="Teufelsanbeter der Teufelshufe"
-T[3763]="Schattenpirscher der Teufelshufe"
-T[3765]="Satyr der Herzschinder"
-T[3767]="Schwindler der Herzschinder"
-T[3770]="Schattenpirscher der Herzschinder"
-T[3771]="Höllenrufer der Herzschinder"
-T[3772]="Niedere Teufelswache"
-T[3773]="Akkrilus"
-T[3774]="Teufelstöter"
-T[3779]="Syurana"
-T[3780]="Angesengter Schlurfer"
-T[3781]="Schattendickichtholzformer"
-T[3782]="Schattendickichtsteinrücker"
-T[3783]="Schattendickichtregenrufer"
-T[3784]="Schattendickichtborkenreißer"
-T[3789]="Terrowulffleischreißer"
-T[3791]="Terrowulfschattenwirker"
-T[3792]="Terrowulfrudelführer"
-T[3797]="Cenarischer Beschützer"
-T[3799]="Abtrünniger Druide"
-T[3801]="Abtrünniger Schläfer"
-T[3802]="Abtrünniger Träumer"
-T[3803]="Abtrünniger Bewahrer"
-T[3804]="Eindringling der Verlassenen"
-T[3806]="Spitzel der Verlassenen"
-T[3807]="Auftragsmörder der Verlassenen"
-T[3808]="Dunkelpirscher der Verlassenen"
-T[3809]="Eschentalbär"
-T[3810]="Alter Eschentalbär"
-T[3811]="Riesiger Eschentalbär"
-T[3812]="Rasselnder Kriecher"
-T[3814]="Stachelkriecher"
-T[3815]="Flimmerdrache"
-T[3816]="Wildbock"
-T[3817]="Schattenhornhirsch"
-T[3818]="Alter Schattenhornhirsch"
-T[3819]="Wilddornpirscher"
-T[3820]="Wilddorngiftspucker"
-T[3821]="Wilddornlauerer"
-T[3823]="Geisterpfotenläufer"
-T[3824]="Geisterpfotenheuler"
-T[3825]="Geisterpfotenalpha"
-T[3833]="Cenarischer Verteidiger"
-T[3834]="Wahnsinniges Urtum"
-T[3835]="Gallkröte"
-T[3836]="Gebirgsjägerin Feinkiesel"
-T[3838]="Vesprystus"
-T[3840]="Druide des Giftzahns"
-T[3841]="Teldira Mondfeder"
-T[3842]="Brombar Feilschebart"
-T[3845]="Shindrell Feuerflink"
-T[3846]="Talen"
-T[3847]="Orendil Rundblatt"
-T[3848]="Kayneth Stillwind"
-T[3849]="Todespirscher Adamant"
-T[3850]="Zauberer Aschengrund"
-T[3851]="Weißskalp der Schattenfänge"
-T[3853]="Mondwandler der Schattenfänge"
-T[3854]="Wolfswache der Schattenfänge"
-T[3855]="Dunkelseele der Schattenfänge"
-T[3857]="Nimmersatt der Schattenfänge"
-T[3859]="Wutzahn der Schattenfänge"
-T[3861]="Düsterer Worg"
-T[3862]="Sabbernder Worg"
-T[3863]="Werwolfschrecken"
-T[3866]="Üble Fledermaus"
-T[3868]="Blutsucher"
-T[3872]="Todeshöriger Hauptmann"
-T[3873]="Gepeinigter Offizier"
-T[3875]="Verhexter Bediensteter"
-T[3877]="Klagender Gardist"
-T[3880]="Schildwache Melyria Frostschatten"
-T[3881]="Grimtak"
-T[3882]="Zlagk"
-T[3883]="Moodan Sonnenkorn"
-T[3884]="Jhawna Saatwind"
-T[3885]="Schildwache Velene Sternenschlag"
-T[3886]="Klingenklaue der Metzger"
-T[3887]="Baron Silberlein"
-T[3888]="Korra"
-T[3890]="Brakgul Todesbringer"
-T[3891]="Teronis' Leichnam"
-T[3892]="Relara Weißmond"
-T[3894]="Pelturas Weißmond"
-T[3897]="Krolg"
-T[3901]="Illiyana"
-T[3914]="Rotkralle"
-T[3915]="Dagri"
-T[3916]="Shael'dryn"
-T[3917]="Beschmutzter Wasserelementar"
-T[3919]="Siechendes Urtum"
-T[3920]="Anilia"
-T[3921]="Ursa der Distelfelle"
-T[3922]="Totemiker der Distelfelle"
-T[3923]="Höhlenbehüter der Distelfelle"
-T[3924]="Schamane der Distelfelle"
-T[3925]="Rächer der Distelfelle"
-T[3926]="Pfadfinder der Distelfelle"
-T[3927]="Wolfmeister Nandos"
-T[3928]="Faulender Schleim"
-T[3931]="Schattendickichtorakel"
-T[3932]="Wache von Blutreißer"
-T[3933]="Hai'zan"
-T[3934]="Gastwirt Boorand Steppenwind"
-T[3935]="Toddrick"
-T[3936]="Shandris Mondfeder"
-T[3937]="Kira Liederschein"
-T[3940]="Taneel Finsterwald"
-T[3941]="Uthil Mondweise"
-T[3942]="Mavoris Wolkenbruch"
-T[3943]="Ruuzel"
-T[3944]="Priesterin der Rächerflossen"
-T[3945]="Karawanenführer Ruzzgot"
-T[3947]="Goblinschiffbauer"
-T[3948]="Honni Goldsaat"
-T[3951]="Bhaldaran Rabenschwarz"
-T[3952]="Aeolynn"
-T[3953]="Tandaan Lichthaupt"
-T[3954]="Dalria"
-T[3955]="Shandrina"
-T[3956]="Harklan Mondhain"
-T[3958]="Lardan"
-T[3959]="Nantar"
-T[3960]="Ulthaan"
-T[3961]="Maliynn"
-T[3962]="Haljan Eichenherz"
-T[3963]="Danlaar Nachtwandler"
-T[3964]="Kylanna"
-T[3965]="Cylania Dornenpirscher"
-T[3967]="Aayndia Blütenwind"
-T[3969]="Fahran Flüsterklinge"
-T[3970]="Llana"
-T[3974]="Hundemeister Loksey"
-T[3975]="Herod"
-T[3976]="Scharlachroter Kommandant Mograine"
-T[3977]="Hochinquisitorin Weißsträhne"
-T[3978]="Weiser Wahrspruch"
-T[3979]="Bibliothekarin Mae Bleichstaub"
-T[3980]="Raleigh der Andächtige"
-T[3981]="Vorrel Sengutz"
-T[3982]="Monika Sengutz"
-T[3983]="Befrager Vishas"
-T[3984]="Nancy Vishas"
-T[3985]="Großvater Vishas"
-T[3986]="Sarilus Faulmut"
-T[3987]="Dal Blutklaue"
-T[3988]="Maschinenführer der Venture Co."
-T[3989]="Holzarbeiter der Venture Co."
-T[3991]="Roder der Venture Co."
-T[3992]="Bewacher der Venture Co."
-T[3993]="Maschinenschmied der Venture Co."
-T[3994]="Bewahrer Albagorm"
-T[3995]="Hexendoktor Jin'Zil"
-T[3996]="Faldreas Goeth'Shael"
-T[3999]="Buddler der Scherwindmine"
-T[4003]="Geomant der Scherwindmine"
-T[4004]="Oberanführer der Scherwindmine"
-T[4005]="Kluftmooskrabbler"
-T[4006]="Kluftmoosnetzweber"
-T[4007]="Kluftmoosgiftspucker"
-T[4008]="Klippenstürmer"
-T[4009]="Tobender Klippenstürmer"
-T[4011]="Junge Prachtschwinge"
-T[4012]="Prachtschwingenwyvern"
-T[4013]="Prachtschwingenhimmelsjäger"
-T[4014]="Prachtschwingenkonsort"
-T[4015]="Prachtschwingenpatriarch"
-T[4016]="Feendrache"
-T[4017]="Verschlagener Feendrache"
-T[4018]="Gehörnter Renner"
-T[4019]="Großer Renner"
-T[4020]="Blutsaftbestie"
-T[4021]="Verderbte Blutsaftbestie"
-T[4022]="Harpyie der Blutfurien"
-T[4023]="Wildfeder der Blutfurien"
-T[4024]="Töterin der Blutfurien"
-T[4025]="Wegelagerin der Blutfurien"
-T[4026]="Windruferin der Blutfurien"
-T[4027]="Sturmhexe der Blutfurien"
-T[4028]="Verkohltes Urtum"
-T[4029]="Geschwärztes Urtum"
-T[4030]="Rachsüchtiges Urtum"
-T[4031]="Schimärenjunges"
-T[4032]="Junge Schimäre"
-T[4034]="Wütender Steingeist"
-T[4035]="Wutschäumender Steingeist"
-T[4036]="Wilder Flammengeist"
-T[4037]="Brennender Verheerer"
-T[4038]="Brennender Zerstörer"
-T[4040]="Höhlenpirscher"
-T[4041]="Versengter Basilisk"
-T[4042]="Angesengter Basilisk"
-T[4043]="Galthuk"
-T[4044]="Schwarzgebratener Basilisk"
-T[4046]="Magatha Grimmtotem"
-T[4047]="Zor Einbaum"
-T[4048]="Falfindel Wegeshut"
-T[4049]="Seereth Bruchstein"
-T[4050]="Cenarischer Verwalter"
-T[4051]="Cenarischer Botaniker"
-T[4052]="Cenarischer Druide"
-T[4053]="Tochter des Cenarius"
-end)
+if not (BayzUI_Data and BayzUI_Data._WantLocale and BayzUI_Data._WantLocale("deDE") and BayzUI_Data._RegisterPacked) then return end
+BayzUI_Data._RegisterPacked("Names-deDE", "sv", "item", [=[
+85	Schmutzige Lederweste
+117	Zähes Stockfleisch
+118	Schwacher Heiltrank
+159	Erfrischendes Quellwasser
+182	Garricks Kopf
+193	Zerlumpte Stoffweste
+194	Zerlumpte Stoffhose
+195	Zerlumpte Stoffstiefel
+200	Dicke Stoffweste
+201	Dicke Stoffhose
+202	Dicke Stoffschuhe
+203	Dicke Stoffhandschuhe
+209	Schmutzige Lederhose
+210	Schmutzige Lederstiefel
+236	Geschmeidige Lederrüstung
+237	Geschmeidige Lederhose
+238	Geschmeidige Lederstiefel
+239	Geschmeidige Lederhandschuhe
+285	Schuppenpanzerweste
+286	Schuppenpanzerhose
+287	Schuppenpanzerstiefel
+414	Pikanter Dalarankäse
+422	Zwergenmild
+537	Glanzlose Frenzyschuppe
+555	Raue Geierfedern
+556	Bussardschnabel
+711	Zerlumpte Stoffhandschuhe
+714	Schmutzige Lederhandschuhe
+718	Schuppenpanzerhandschuhe
+723	Geiferzahnleber
+724	Pastete aus Geiferzahnleber
+725	Gnolltatze
+728	Rezept: Westfall-Eintopf
+729	Sehniges Geierfleisch
+730	Murlocauge
+731	Geiferzahnschnauze
+732	Okraschote
+733	Westfall-Eintopf
+735	Medaillons von Rolf und Malakai
+737	Wasser der Heiligen Quelle
+738	Sack Gerste
+739	Sack Korn
+740	Sack Roggen
+742	Ast eines Bergahorns
+743	Verkohltes Eichenbündel
+750	Zähes Wolfsfleisch
+752	Rotes Sackleinenkopftuch
+755	Geschmolzene Kerze
+763	Eisbedeckte Armschienen
+765	Silberblatt
+769	Brocken Eberfleisch
+770	Spitzer Krokiliskenzahn
+771	Gesplitterter Eberhauer
+772	Große Kerze
+773	Goldstaub
+774	Malachit
+777	Streunerzähne
+778	Ausgrabungshacke eines Kobolds
+779	Glänzende Seemuschelschale
+780	Zerrissene Murlocflosse
+781	Steingnollhammer
+782	Bemalte Gnollarmbinde
+783	Leichter Balg
+785	Maguskönigskraut
+787	Glitschhautmakrele
+792	Gestrickte Sandalen
+793	Gestrickte Handschuhe
+794	Gestrickte Hose
+795	Gestrickte Tunika
+796	Raue Lederstiefel
+797	Raue Lederhandschuhe
+798	Raue Lederhose
+799	Raue Lederweste
+814	Fläschchen Öl
+818	Tigerauge
+829	Rotes Lederkopftuch
+837	Schwere Stoffrüstung
+838	Schwere Stoffhose
+839	Schwere Stoffhandschuhe
+840	Schwere Stoffschuhe
+841	Furlbrows Taschenuhr
+843	Gegerbte Lederstiefel
+844	Gegerbte Lederhandschuhe
+845	Gegerbte Lederhose
+846	Gegerbtes Lederwams
+847	Kettenpanzerrüstung
+848	Kettenpanzerhose
+849	Kettenpanzerstiefel
+850	Kettenpanzerhandschuhe
+851	Entersäbel
+852	Streitkolben
+853	Kriegsbeil
+854	Hirtenstab
+858	Geringer Heiltrank
+878	Faustgroße Spinndrüse
+884	Ghulrippe
+887	Pfund Fleisch
+893	Terrorwolf-Fangzahn
+910	Ein niemals zugestellter Brief
+915	Rotes Seidenkopftuch
+921	Eine verblasste Tagebuchseite
+922	Dakische Sichel
+923	Langschwert
+924	Schlägel
+925	Dreschflegel
+926	Streitaxt
+927	Doppelaxt
+928	Langstab
+929	Heiltrank
+933	Großer Rucksack
+935	Kurzschwert der Nachtwache
+954	Rolle der Stärke
+955	Rolle der Intelligenz
+981	Bernices Halskette
+1006	Messinghalsband
+1013	Eisenniete
+1015	Magere Wolfflanke
+1017	Gewürzter Wolfskebab
+1019	Rotes Leinenkopftuch
+1075	Schattenfellanhänger
+1080	Zähes Kondorfleisch
+1081	Knuspriges Spinnenfleisch
+1082	Rotkammgulasch
+1129	Ghulfangzahn
+1130	Phiole mit Spinnengift
+1132	Horn des Waldwolfs
+1175	Ein Goldzahn
+1177	Oil of Olaf
+1179	Eiskalte Milch
+1180	Rolle der Ausdauer
+1181	Rolle der Willenskraft
+1187	Stachelhalsband
+1194	Bastardschwert
+1195	Bergbauschaufel eines Kobolds
+1196	Tabar
+1197	Riesiger Streitkolben
+1198	Claymore
+1200	Großer Holzschild
+1201	Glanzloser Langschild
+1202	Wallschild
+1205	Melonensaft
+1206	Moosachat
+1210	Schattenedelstein
+1212	Gnollspeichel
+1221	Welpenbauchschuppe
+1251	Leinenverband
+1256	Kristalltangwedel
+1260	Tharil'zuns Kopf
+1261	Mitternachtskugel
+1274	Hopfen
+1288	Großer Giftbeutel
+1307	Goldabholplan
+1309	Oslows Werkzeugkasten
+1349	Calvinius' Kiste
+1364	Struppige Lederweste
+1366	Struppige Lederhose
+1367	Struppige Lederstiefel
+1368	Struppige Lederhandschuhe
+1369	Struppiger Ledergürtel
+1370	Struppige Lederarmschienen
+1372	Struppiger Umhang
+1374	Ausgefranste Schuhe
+1376	Ausgefranster Umhang
+1377	Ausgefranste Handschuhe
+1378	Ausgefranste Hose
+1380	Ausgefranste Robe
+1381	Eine mysteriöse Nachricht
+1384	Glanzlose Klinge
+1389	Bergbauschlaghammer eines Kobolds
+1399	Magische Kerze
+1401	Grünteeblatt
+1411	Verwitterter Stab
+1412	Kunstloses Bastardschwert
+1413	Schwächliches Schwert
+1414	Gesprungener Vorschlaghammer
+1415	Zimmermanns Schlaghammer
+1416	Rostiges Kriegsbeil
+1417	Gehämmerte Streitaxt
+1418	Abgenutzter Ledergürtel
+1419	Abgenutzte Lederstiefel
+1420	Abgenutzte Lederarmschienen
+1421	Abgenutzter Balgumhang
+1422	Abgenutzte Lederhandschuhe
+1423	Abgenutzte Lederhose
+1425	Abgenutzte Lederweste
+1427	Flickwerkschuhe
+1429	Flickwerkumhang
+1430	Flickwerkhandschuhe
+1431	Flickwerkhose
+1433	Flickwerkrüstung
+1445	Blackrockschulterstücke
+1464	Bussardkralle
+1467	Gefleckter Sonnenfisch
+1468	Murlocflosse
+1470	Tasche aus Murlochaut
+1475	Kleiner Giftbeutel
+1476	Abgeknicktes Spinnengliedmaß
+1477	Rolle der Beweglichkeit II
+1478	Rolle des Schutzes II
+1485	Heugabel
+1519	Ohr der Bloodscalp
+1524	Hauer der Skullsplitter
+1528	Hand voll Hafer
+1529	Jade
+1532	Schrumpfkopf
+1598	Faulblüte
+1630	Zerbrochene Elektrolaterne
+1645	Mondbeerensaft
+1686	Gesträubtes Schnurrbarthaar
+1687	Einziehbare Klaue
+1688	Langer weicher Schwanz
+1696	Geschwungene Raptorkralle
+1697	Beißender Raptorzahn
+1701	Geschwungene Basiliskenklaue
+1702	Intaktes Basiliskenrückgrat
+1703	Kristallenes Basiliskenrückgrat
+1705	Geringer Mondstein
+1706	Azuredeep-Splitter
+1707	Brie aus Stormwind
+1708	Süßer Nektar
+1710	Großer Heiltrank
+1711	Rolle der Ausdauer II
+1712	Rolle der Willenskraft II
+1725	Große Reisetasche
+1738	Geschnürter Panzergürtel
+1739	Geschnürte Panzerstiefel
+1740	Geschnürte Panzerarmschienen
+1741	Geschnürter Umhang
+1742	Geschnürte Panzerhandschuhe
+1743	Geschnürte Panzerhose
+1744	Geschnürte Panzerschulterpolster
+1745	Geschnürte Panzerweste
+1754	Verstärkter Kettengürtel
+1755	Verstärkte Kettenstiefel
+1756	Verstärkte Kettenarmschienen
+1757	Verstärkter Kettenumhang
+1758	Verstärkte Kettenhandschuhe
+1759	Verstärkte Kettenhose
+1760	Verstärkte Kettenschulterpolster
+1761	Verstärkte Kettenweste
+1764	Segeltuchschuhe
+1766	Segeltuchumhang
+1767	Segeltuchhandschuhe
+1768	Segeltuchhose
+1769	Segeltuchschulterpolster
+1770	Segeltuchweste
+1780	Kreuznahtsandalen
+1782	Kreuznahtumhang
+1783	Kreuznahthandschuhe
+1784	Kreuznahthose
+1785	Kreuznahtschulterpolster
+1786	Kreuznahtweste
+1787	Geflickter Ledergürtel
+1788	Geflickte Lederstiefel
+1789	Geflickte Lederarmschienen
+1790	Geflickter Umhang
+1791	Geflickte Lederhandschuhe
+1792	Geflickte Lederhose
+1793	Geflickte Lederschulterstücke
+1794	Geflicktes Lederwams
+1803	Fester Ledergürtel
+1804	Feste Lederstiefel
+1805	Feste Lederarmschienen
+1806	Fester Umhang
+1807	Feste Lederhandschuhe
+1808	Feste Lederhose
+1809	Feste Lederschulterpolster
+1810	Feste Lederrüstung
+1811	Stumpfes Claymore
+1812	Kurzstielige Streitaxt
+1813	Gesplitterter Bauernstecken
+1814	Ramponierter Schlaghammer
+1815	Ornamentstreitkolben
+1816	Unausgewuchtete Axt
+1817	Stämmiges Kurzschwert
+1825	Unförmiger Knüttel
+1826	Steinschlägel
+1827	Fleischerbeil
+1828	Steinkriegsaxt
+1829	Kurzer Entersäbel
+1830	Langes Bastardschwert
+1831	Eichener Kriegsstab
+1835	Schmutziger Ledergürtel
+1836	Schmutzige Lederarmschienen
+1839	Rauer Ledergürtel
+1840	Raue Lederarmschienen
+1843	Gegerbter Ledergürtel
+1844	Gegerbte Lederarmschienen
+1845	Kettenpanzergürtel
+1846	Kettenpanzerarmschienen
+1849	Geschmeidiger Ledergürtel
+1850	Geschmeidige Lederarmschienen
+1852	Schuppenpanzerarmschienen
+1853	Schuppenpanzergürtel
+1875	Thistlenettles Abzeichen
+1894	Gewerkschaftsausweis eines Minenarbeiters
+1913	Beschlagener Totschläger
+1923	Ranzen des Botschafters
+1931	Gewaltige Gnollklaue
+1939	Schlauch mit süßem Rum
+1941	Fässlein mit Merlot
+1942	Flasche mit Fusel
+1946	Marys Handspiegel
+1962	Leuchtender Schattenfellanhänger
+1968	Ogermonokel
+1972	Westfall-Urkunde
+1993	Ogergeistring
+2004	Grelin Whitebeards Tagebuch
+2005	Die erste Troll-Legende
+2006	Die zweite Troll-Legende
+2007	Die dritte Troll-Legende
+2008	Die vierte Troll-Legende
+2024	Espandon
+2025	Hakenaxt
+2026	Steinhammer
+2027	Krummsäbel
+2028	Hammer
+2029	Spaltbeil
+2030	Knorriger Stab
+2054	Trogg-Handaxt
+2055	Kleiner Holzhammer
+2064	Trogg-Keule
+2065	Klinge der Felsenkiefer
+2066	Schädelkriegsbeil
+2067	Frostbiss-Stab
+2070	Darnassischer Blauschimmelkäse
+2085	Fleischbrocken
+2091	Magischer Staub
+2101	Leichter Köcher
+2102	Kleiner Munitionsbeutel
+2112	Holzfällerwams
+2114	Schneebedeckte Robe
+2117	Dünne Stoffschuhe
+2119	Dünne Stoffhandschuhe
+2120	Dünne Stoffhose
+2121	Dünne Stoffrüstung
+2122	Gesprungener Ledergürtel
+2123	Gesprungene Lederstiefel
+2124	Gesprungene Lederarmschienen
+2125	Gesprungene Lederhandschuhe
+2126	Gesprungene Lederhose
+2127	Gesprungene Lederweste
+2129	Großer runder Schild
+2130	Keule
+2131	Kurzschwert
+2132	Kurzstab
+2134	Handaxt
+2138	Geschärfter Brieföffner
+2139	Langdolch
+2141	Weichlederweste
+2142	Weichledergürtel
+2143	Weichlederstiefel
+2144	Weichlederarmschienen
+2145	Weichlederhandschuhe
+2146	Weichlederhose
+2148	Polierter Schuppengürtel
+2149	Polierte Schuppenstiefel
+2150	Polierte Schuppenarmschienen
+2151	Polierte Schuppenhandschuhe
+2152	Polierte Schuppengamaschen
+2153	Polierte Schuppenweste
+2156	Gefütterte Stiefel
+2158	Gefütterte Handschuhe
+2159	Gefütterte Hose
+2160	Gefütterte Rüstung
+2207	Jambiya
+2208	Poignard
+2209	Kris
+2210	Ramponierter Rundschild
+2211	Gebogener großer Schild
+2212	Gesprungener Rundschild
+2213	Abgenutzter großer Schild
+2216	Einfacher Rundschild
+2217	Rechteckiger Schild
+2221	Tartschenschild
+2222	Turmschild
+2239	Der Ring des Sammlers
+2251	Klebriges Spinnenbein
+2257	Stab der Frostmane
+2258	Kurzschwert der Frostmane
+2259	Keule der Frostmane
+2260	Handaxt der Frostmane
+2268	Splittersteinklinge
+2282	Rodentia-Kurzschwert
+2287	Fleischschenkel
+2289	Rolle der Stärke II
+2290	Rolle der Intelligenz II
+2295	Großer Eberhauer
+2296	Große Geiferzahnschnauze
+2300	Geprägte Lederweste
+2302	Handgenähte Lederstiefel
+2303	Handgenähte Lederhose
+2304	Leichtes Rüstungsset
+2307	Feine Lederstiefel
+2308	Feiner Lederumhang
+2309	Geprägte Lederstiefel
+2310	Geprägter Lederumhang
+2311	Weißes Lederwams
+2312	Feine Lederhandschuhe
+2313	Mittleres Rüstungsset
+2314	Gekräftigte Lederrüstung
+2315	Graue Lederstiefel
+2316	Dunkler Lederumhang
+2317	Dunkle Ledertunika
+2318	Leichtes Leder
+2319	Mittleres Leder
+2320	Grober Faden
+2321	Feiner Faden
+2324	Bleiche
+2325	Schwarzer Farbstoff
+2327	Stabile Lederarmschienen
+2364	Gewebte Weste
+2366	Gewebte Hose
+2367	Gewebte Stiefel
+2369	Gewebte Handschuhe
+2370	Ramponierter Lederharnisch
+2371	Ramponierter Ledergürtel
+2372	Ramponierte Lederhose
+2373	Ramponierte Lederstiefel
+2374	Ramponierte Lederarmschienen
+2375	Ramponierte Lederhandschuhe
+2376	Abgenutzter Langschild
+2378	Skelettfinger
+2379	Befleckte Kettenweste
+2380	Befleckter Kettengürtel
+2381	Befleckte Kettengamaschen
+2383	Befleckte Kettenstiefel
+2384	Befleckte Kettenarmschienen
+2385	Befleckte Kettenhandschuhe
+2386	Verrostete Kettenweste
+2387	Verrosteter Kettengürtel
+2388	Verrostete Kettengamaschen
+2389	Verrostete Kettenstiefel
+2390	Verrostete Kettenarmschienen
+2391	Verrostete Kettenhandschuhe
+2392	Leichte Panzerrüstung
+2393	Leichter Panzergürtel
+2394	Leichte Panzergamaschen
+2395	Leichte Panzerstiefel
+2396	Leichte Panzerarmschienen
+2397	Leichte Panzerhandschuhe
+2398	Leichte Kettenrüstung
+2399	Leichter Kettengürtel
+2400	Leichte Kettengamaschen
+2401	Leichte Kettenstiefel
+2402	Leichte Kettenarmschienen
+2403	Leichte Kettenhandschuhe
+2411	Rappenzaumzeug
+2414	Schecke
+2417	Aufgebesserte Kettenweste
+2418	Aufgebesserte Kettengamaschen
+2419	Aufgebesserter Kettengürtel
+2420	Aufgebesserte Kettenstiefel
+2421	Aufgebesserte Kettenarmschienen
+2422	Aufgebesserte Kettenhandschuhe
+2423	Brigantinenweste
+2424	Brigantinengürtel
+2425	Brigantinengamaschen
+2426	Brigantinenstiefel
+2427	Brigantinenarmschienen
+2428	Brigantinenhandschuhe
+2429	Rotbraune Weste
+2431	Rotbraune Hose
+2432	Rotbraune Stiefel
+2434	Rotbraune Handschuhe
+2435	Bestickte Rüstung
+2437	Bestickte Hose
+2438	Bestickte Stiefel
+2440	Bestickte Handschuhe
+2445	Großer Metallschild
+2446	Viereckschild
+2447	Friedensblume
+2448	Schwere Pavese
+2449	Erdwurzel
+2450	Wilddornrose
+2451	Wappenlangschild
+2452	Flitzdistel
+2453	Beulengras
+2454	Elixier der schwachen Stärke
+2455	Schwacher Manatrank
+2456	Schwacher Verjüngungstrank
+2457	Elixier der schwachen Beweglichkeit
+2458	Elixier der schwachen Seelenstärke
+2459	Hurtigkeitstrank
+2463	Beschlagenes Doublet
+2464	Beschlagener Gürtel
+2465	Beschlagene Hose
+2466	Fetisch der Skullsplitter
+2467	Beschlagene Stiefel
+2468	Beschlagene Armschienen
+2469	Beschlagene Handschuhe
+2470	Verstärkte Lederweste
+2471	Verstärkter Ledergürtel
+2472	Verstärkte Lederhose
+2473	Verstärkte Lederstiefel
+2474	Verstärkte Lederarmschienen
+2475	Verstärkte Lederhandschuhe
+2476	Gekühlter Basiliskenschenkel
+2479	Breitaxt
+2480	Große Keule
+2488	Gladius
+2489	Zweihandschwert
+2490	Tomahawk
+2491	Große Axt
+2492	Knüppel
+2493	Hölzerner Schlaghammer
+2494	Stilett
+2495	Wanderstecken
+2504	Abgenutzter Kurzbogen
+2505	Polierter Kurzbogen
+2506	Hornholz-Doppelbogen
+2507	Laminierter Doppelbogen
+2508	Alte Donnerbüchse
+2509	Verschnörkelte Donnerbüchse
+2510	Robuste Donnerbüchse
+2511	Jägerschießeisen
+2512	Rauer Pfeil
+2515	Scharfer Pfeil
+2516	Leichtes Geschoss
+2519	Schweres Geschoss
+2520	Breitschwert
+2521	Flamberg
+2522	Sichelaxt
+2523	Bullova
+2524	Schlagstock
+2525	Kriegshammer
+2526	Parierdolch
+2527	Kampfstab
+2528	Krummschwert
+2529	Bidenhänder
+2530	Franziska
+2531	Großaxt
+2532	Morgenstern
+2533	Kriegsschlägel
+2534	Rondel
+2535	Kriegsstab
+2536	Trogg-Steinzahn
+2546	Königlicher Gurt der Frostmane
+2561	Chok'suls Kopf
+2568	Braune Leinenweste
+2569	Leinenstiefel
+2570	Leinenumhang
+2572	Rote Leinenrobe
+2575	Rotes Leinenhemd
+2576	Weißes Leinenhemd
+2577	Blaues Leinenhemd
+2578	Barbarische Leinenweste
+2579	Grünes Leinenhemd
+2580	Verstärktes Leinencape
+2581	Schwerer Leinenverband
+2582	Grüne Wollweste
+2583	Wollstiefel
+2584	Wollcape
+2585	Graue Wollrobe
+2587	Graues Wollhemd
+2589	Leinenstoff
+2590	Waldspinnennetz
+2591	Schmutziger Trogg-Stoff
+2592	Wollstoff
+2593	Fläschchen Stormwinder Goldtropfen
+2594	Krug Zwergenhonigmet
+2595	Henkelkrug Ödlandbourbon
+2596	Schlauch mit zwergischem Starkbier
+2604	Roter Farbstoff
+2605	Grüner Farbstoff
+2606	Lauerergift
+2607	Kristall der Mo'grosh
+2608	Dreschadonambra
+2611	Kunstloser Feuerstein
+2612	Schlichte Robe
+2613	Doppelt genähte Roben
+2614	Robe der Lehrlingszeit
+2615	Chromatische Robe
+2616	Schimmernde Seidenroben
+2617	Brennende Roben
+2618	Silberne Ausgehroben
+2629	Geldkassettenschlüssel der INTREPID
+2633	Dschungelarznei
+2634	Giftfarnextrakt
+2635	Lockerer Kettengürtel
+2636	Verzierter Steingötze
+2640	Minenarbeiterausstattung
+2642	Lockere Kettenstiefel
+2643	Lockere Kettenarmschienen
+2644	Lockerer Kettenumhang
+2645	Lockere Kettenhandschuhe
+2646	Lockere Kettenhose
+2648	Lockere Kettenweste
+2649	Sehr leichter Kettengürtel
+2650	Sehr leichte Kettenstiefel
+2651	Sehr leichte Kettenarmschienen
+2652	Sehr leichter Kettenumhang
+2653	Sehr leichte Kettenhandschuhe
+2654	Sehr leichte Kettenhose
+2656	Sehr leichte Kettenweste
+2658	Ados-Fragment
+2659	Modr-Fragment
+2660	Golm-Fragment
+2661	Neru-Fragment
+2665	Würzkräuter aus Sturmwind
+2667	MacGranns Trockenfleisch
+2671	Wendigomähne
+2672	Sehniges Wolfsfleisch
+2673	Kojotenfleisch
+2674	Kriecherfleisch
+2675	Kriecherklaue
+2676	Schimmerkraut
+2677	Eberrippchen
+2678	Milde Gewürze
+2679	Verkohltes Wolfsfleisch
+2680	Gewürztes Wolfsfleisch
+2681	Geröstetes Eberfleisch
+2682	Gekochte Krebsschere
+2683	Krebsküchlein
+2684	Kojotensteak
+2685	Saftige Schweinerippchen
+2686	Donnerbier
+2687	Trockene Schweinerippchen
+2692	Scharfe Gewürze
+2697	Rezept: Pastete aus Geiferzahnleber
+2698	Rezept: Gekochte Krebsschere
+2699	Rezept: Rotkammgulasch
+2700	Rezept: Saftige Schweinerippchen
+2701	Rezept: Gewürzter Wolfskebab
+2702	Lichtschmiedeblock
+2713	Old Sootys Kopf
+2723	Flasche Dalaran Noir
+2764	Kleiner Dolch
+2766	Flinkes Stilett
+2770	Kupfererz
+2771	Zinnerz
+2772	Eisenerz
+2773	Gesprungener Kurzbogen
+2774	Rostbedeckte Donnerbüchse
+2775	Silbererz
+2776	Golderz
+2779	Tilloaträne
+2780	Leichter Jagdbogen
+2781	Schmutzige Donnerbüchse
+2783	Schäbige Donnerbüchse
+2784	Bisamwurzel
+2785	Steifer Doppelbogen
+2786	Geölte Donnerbüchse
+2797	Herz von Mokk
+2798	Rethbanerz
+2799	Gorillafangzahn
+2828	Nissas sterbliche Überreste
+2829	Gregors sterbliche Überreste
+2830	Thurmans sterbliche Überreste
+2831	Devlins sterbliche Überreste
+2833	Das Zauberbuch des Lichs
+2834	Einbalsamierungssekret
+2835	Rauer Stein
+2836	Grober Stein
+2838	Schwerer Stein
+2839	Ein Brief an Yvette
+2840	Kupferbarren
+2841	Bronzebarren
+2842	Silberbarren
+2843	Schmutzige Knöchelknochen
+2844	Kupferstreitkolben
+2845	Kupferaxt
+2846	Tirisfalkürbis
+2847	Kupferkurzschwert
+2848	Bronzener Streitkolben
+2849	Bronzene Axt
+2850	Bronzenes Kurzschwert
+2851	Kupferner Kettengürtel
+2852	Kupferne Kettenhose
+2853	Kupferarmschienen
+2854	Runenverzierte Kupferarmschienen
+2855	Eitrige Klaue
+2856	Eisenspitze
+2857	Runenverzierter Kupfergürtel
+2858	Schattenhundblut
+2859	Finsterflossenschuppe
+2862	Rauer Wetzstein
+2863	Grober Wetzstein
+2864	Runenverzierte Kupferbrustplatte
+2865	Raue bronzene Gamaschen
+2866	Rauer bronzener Kürass
+2867	Raue bronzene Armschienen
+2868	Gemusterte bronzene Armschienen
+2869	Bronzene Brustplatte mit Versilberung
+2870	Leuchtende silberne Brustplatte
+2871	Schwerer Wetzstein
+2872	Heimtückisches Nachtweberspinnengift
+2874	Ein nie abgeschickter Brief
+2875	Scharlachroter Insignienring
+2876	Nachtsaugerpelz
+2880	Schwacher Fluxus
+2885	Dokumente des Scharlachroten Kreuzzugs
+2886	Klippeneberrippchen
+2888	Eberrippchen in Biersauce
+2889	Rezept: Eberrippchen in Biersauce
+2892	Tödliches Gift
+2893	Tödliches Gift II
+2894	Rhapsody-Malzbier
+2898	Gebirgsjägerbrustharnisch
+2901	Spitzhacke
+2909	Rotes Wollkopftuch
+2924	Krokiliskenfleisch
+2925	Krokiliskenhaut
+2926	Kopf von Bazil Thredd
+2928	Staub des Verfalls
+2930	Essenz des Schmerzes
+2934	Verdorbene Lederfetzen
+2939	Krokiliskenträne
+2940	Blutige Bärentatze
+2946	Ausbalancierter Wurfdolch
+2947	Kleines Wurfmesser
+2996	Leinenstoffballen
+2997	Wollstoffballen
+2998	Ein einfacher Kompass
+3008	Wendigofellumhang
+3010	Feiner Sand
+3012	Rolle der Beweglichkeit
+3013	Rolle des Schutzes
+3014	Kampferprobte Axt
+3023	Großkalibrige Donnerbüchse
+3024	BKP 2700 "Vollstrecker"
+3025	BKP 42 "Ultra"
+3026	Verstärkter Bogen
+3027	Schwerer Doppelbogen
+3030	Schneidenpfeil
+3033	Robustes Geschoss
+3080	Kerze des Heranlockens
+3082	Dargols Schädel
+3083	Restabilisationszahnrad
+3084	Gyromechanische Getriebeteile
+3107	Beißendes Wurfmesser
+3108	Schwerer Wurfdolch
+3110	Tunnelrattenohr
+3111	Kunstlose Wurfaxt
+3131	Beschwerte Wurfaxt
+3135	Scharfe Wurfaxt
+3137	Tödliche Wurfaxt
+3155	Arznei des Arugal
+3156	Nimmersattfessel
+3157	Dunkelseelenfessel
+3162	Schartige Rippe
+3163	Geschwärzter Schädel
+3164	Verfärbtes Worgherz
+3167	Dickes Spinnenhaar
+3169	Gesplitterter Bärenzahn
+3170	Großer Bärenzahn
+3171	Zerbrochener Eberhauer
+3172	Ebergedärme
+3173	Bärenfleisch
+3174	Spinnensekret
+3175	Verdorbener Drachenbalg
+3176	Kleine Klaue
+3177	Winziger Fangzahn
+3179	Rissige Drachenhaut
+3180	Gesprenkelte Raptorschuppe
+3181	Teilweise verdautes Fleisch
+3182	Spinnenseide
+3183	Räudige Klaue
+3218	Pyrewood-Fessel
+3220	Blutwurst
+3224	Silbergefütterte Armschienen
+3225	Blutbeflecktes Messer
+3233	Gnollbalgsack
+3236	Moderfellsekret
+3239	Rauer Gewichtsstein
+3240	Grober Gewichtsstein
+3241	Schwerer Gewichtsstein
+3253	Herz eines ergrauten Bären
+3254	Huschendes Blut
+3255	Berards Tagebuch
+3256	Seeschleichermoos
+3257	Seekrabblermoos
+3258	Verhärteter Tumor
+3261	Eingesponnener Umhang
+3264	Nachtsaugerflügel
+3265	Aasfressertatze
+3266	Scharlachrote Armbinde
+3277	Stab des Exekutors
+3295	Totmannsklinge
+3297	Teufelsmoos
+3299	Gerissener Eckzahn
+3300	Hasenpfote
+3301	Scharfer Eckzahn
+3311	Zeremonieller Lederknöchelschutz
+3317	Ein sprechender Kopf
+3319	Kurzer Säbel
+3321	Graue Fellstiefeletten
+3322	Hauchdünner Umhang
+3323	Geisterhafte Armschienen
+3325	Streitaxt der Finsterflossen
+3327	Orakelstab der Finsterflossen
+3328	Spinnennetzrobe
+3329	Stachelholzbohle
+3331	Melraches Cape
+3332	Perrines Stiefel
+3335	Bauernbesen
+3337	Kriegsflagge der Dragonmaw
+3339	Zwergenzunder
+3340	Pyrophorerz
+3348	Riesige Krokiliskenhaut
+3349	Sidas Tasche
+3354	Anhänger aus Dalaran
+3355	Wildstahlblume
+3356	Königsblut
+3357	Lebenswurz
+3358	Khadgars Schnurrbart
+3363	Ausgefranster Gürtel
+3365	Ausgefranste Armschienen
+3369	Grabmoos
+3370	Flickwerkgürtel
+3371	Leere Phiole
+3372	Verbleite Phiole
+3373	Flickwerkarmschienen
+3376	Segeltuchgürtel
+3377	Segeltucharmschienen
+3380	Kreuznahtgürtel
+3381	Kreuznahtarmschienen
+3382	Schwaches Trollblutelixier
+3383	Elixier der Weisheit
+3384	Schwacher Magiewiderstandstrank
+3385	Geringer Manatrank
+3386	Trank der Giftreinigung
+3387	Begrenzter Unverwundbarkeitstrank
+3388	Geringes Trollblutelixier
+3389	Elixier der geringen Verteidigung
+3390	Elixier der geringen Beweglichkeit
+3391	Elixier der Ogerstärke
+3397	Haut eines jungen Krokilisken
+3399	Geierkralle
+3401	Raue Krokiliskenschuppe
+3402	Weicher Fellflicken
+3403	Elfenbeineberhauer
+3404	Bussardflügel
+3405	Rabenkrallentalisman
+3406	Schwarzer Federkiel
+3407	Saphir des Himmels
+3408	Rune des Nistens
+3409	Nachtsäbler-Fangzahn
+3411	Strigideulenfeder
+3412	Waldweberspinnenseide
+3418	Teufelszapfen
+3419	Rote Rose
+3420	Schwarze Rose
+3421	Einfache Wildblumen
+3422	Schöne Wildblumen
+3423	Weißer Rosenstrauß
+3424	Schwarzer Rosenstrauß
+3426	Knallgelbes Hemd
+3427	Modisches schwarzes Hemd
+3428	Gewöhnliches graues Hemd
+3466	Starker Fluxus
+3467	Glanzloser Eisenschlüssel
+3469	Kupferne Kettenstiefel
+3470	Rauer Schleifstein
+3471	Kupferne Kettenweste
+3472	Runenverzierte Kupferstulpen
+3473	Runenverzierte Kupferhose
+3474	Edelsteinbesetzte Kupferstulpen
+3476	Graubärenzunge
+3477	Krabblersekret
+3478	Grober Schleifstein
+3480	Raue bronzene Schultern
+3481	Bronzene Schultern mit Versilberung
+3482	Bronzene Stiefel mit Versilberung
+3483	Bronzene Stulpen mit Versilberung
+3484	Grüne Eisenstiefel
+3485	Grüne Eisenstulpen
+3486	Schwerer Schleifstein
+3487	Schweres Kupferbreitschwert
+3488	Kupferstreitaxt
+3489	Dicke Kriegsaxt
+3490	Tödlicher Bronzepoignard
+3491	Schwerer bronzener Streitkolben
+3492	Mächtiger Eisenhammer
+3496	Berglöwenblut
+3499	Polierter goldener Schlüssel
+3502	Morastschnauzenkappen
+3505	Alteracsiegelring
+3509	Säbelflossenschuppe
+3510	Fetzenflossenauge
+3514	Mor'Ladims Schädel
+3515	Ataerics Stab
+3517	Fässchen Shindigger-Starkbier
+3530	Wollverband
+3531	Schwerer Wollverband
+3550	Targs Kopf
+3551	Muckrakes Kopf
+3552	Glommus' Kopf
+3553	Mug'Thols Kopf
+3554	Krone des Willens
+3564	Eisenlieferung
+3575	Eisenbarren
+3576	Zinnbarren
+3577	Goldbarren
+3587	Bestickter Gürtel
+3588	Bestickte Armschienen
+3589	Schwerer Stoffgürtel
+3590	Schwere Stoffarmschienen
+3591	Gefütterter Gürtel
+3592	Gefütterte Armschienen
+3593	Rotbrauner Gürtel
+3594	Rotbraune Armschienen
+3595	Zerlumpter Stoffgürtel
+3596	Zerlumpte Stoffarmschienen
+3597	Dicker Stoffgürtel
+3598	Dicke Stoffarmschienen
+3599	Dünner Stoffgürtel
+3600	Dünne Stoffarmschienen
+3601	Schreiben des Syndikats
+3602	Gestrickter Gürtel
+3603	Gestrickte Armschienen
+3606	Gewebter Gürtel
+3607	Gewebte Armschienen
+3613	Valdreds Hände
+3614	Jaulers Tatze
+3615	Kurzens Kopf
+3616	Gedankenauge
+3617	Schattenanhänger
+3618	Gobblers Kopf
+3619	Snelligs Schnupftabakdose
+3621	Ivars Kopf
+3623	Thules Kopf
+3625	Nek'roshs Kopf
+3626	Kopf von Baron Vardus
+3627	Fangzahn von Vagash
+3628	Hand von Dextren Ward
+3629	Ring der Familie Mistmantle
+3630	Targorrs Kopf
+3631	Stopfwansts Hauer
+3632	Fangors Tatze
+3633	Garth'Ilzoggs Kopf
+3634	Grimsons Kopf
+3635	Madenauges Tatze
+3636	Schuppe von Old Murk-Eye
+3637	Van Cleefs Kopf
+3638	Sarlatans Kralle
+3639	Balgaras' Ohr
+3640	Deepfurys Kopf
+3657	Stadtverzeichnis von Hillsbrad
+3658	Zurückgeholter Foliant
+3659	Abgenutztes Lederbuch
+3662	Krokiliskensteak
+3663	Murlocflossensuppe
+3664	Krokiliskengumbo
+3665	Seltsam schmeckendes Omelett
+3666	Klebriger Spinnenkuchen
+3667	Zartes Krokiliskenfleisch
+3669	Gelatineartige Schmiere
+3672	Nagaz' Kopf
+3676	Schleimiges Sekret
+3678	Rezept: Krokiliskensteak
+3679	Rezept: Blutwurst
+3680	Rezept: Murlocflossensuppe
+3681	Rezept: Krokiliskengumbo
+3682	Rezept: Seltsam schmeckendes Omelett
+3683	Rezept: Klebriger Spinnenkuchen
+3684	Perenolde-Tiara
+3685	Raptorei
+3688	Blutsteinoval
+3689	Blutsteinmarmor
+3690	Blutsteinsplitter
+3691	Blutsteinkeil
+3693	Humberts Schwert
+3702	Bärengallenblase
+3703	Southshore-Starkbier
+3704	Verrosteter Eisenschlüssel
+3706	Verhextes Pergament
+3708	Helculars Rute
+3711	Belamoores Forschungstagebuch
+3712	Schildkrötenfleisch
+3713	Feine Gewürze
+3714	Abgenutzte Steinmarke
+3715	Armschienen der Erdbindung
+3716	Kopf eines Murloc
+3719	Umhang des Hügelwächters
+3720	Yetifell
+3722	Familiarbalg
+3723	Familiarfangzahn
+3724	Familiarklaue
+3725	Familiarhorn
+3726	Großes Bärensteak
+3727	Scharfe Löwenkoteletts
+3728	Schmackhaftes Löwensteak
+3729	Milde Schildkrötensuppe
+3730	Großbärenfleisch
+3731	Löwenfleisch
+3734	Rezept: Großes Bärensteak
+3735	Rezept: Scharfe Löwenkoteletts
+3745	Rune des Öffnens
+3766	Greifenfederkiel
+3767	Feines Pergament
+3769	Zerbrochener Zauberstab
+3770	Hammelkoteletts
+3771	Wildschweinschenkel
+3775	Verkrüppelndes Gift
+3777	Lethargiewurzel
+3778	Gespannter Kompaktbogen
+3779	Kräftige Kriegsaxt
+3780	Langläufige Muskete
+3781	Breites Claymore
+3782	Große Kriegskeule
+3818	Blassblatt
+3819	Winterbiss
+3820	Würgetang
+3821	Golddorn
+3823	Geringer Unsichtbarkeitstrank
+3824	Schattenöl
+3825	Elixier der geringen Seelenstärke
+3826	Trollblutelixier
+3827	Manatrank
+3828	Trunk der Entdeckung geringer Unsichtbarkeit
+3829	Frostöl
+3835	Grüne Eisenarmschienen
+3836	Grüner Eisenhelm
+3837	Goldene Schuppenhelmkappe
+3838	Schattentatzenklaue
+3839	Makelloser Tigerinnen-Fangzahn
+3840	Grüne Eisenschultern
+3841	Goldene Schuppenschultern
+3842	Grüne Eisengamaschen
+3843	Goldene Schuppengamaschen
+3844	Grüne Eisenhalsberge
+3845	Goldener Schuppenkürass
+3846	Polierte Stahlstiefel
+3847	Goldene Schuppenstiefel
+3848	Großes bronzenes Messer
+3849	Gehärtetes Eisenkurzschwert
+3850	Jadeschlangenklinge
+3851	Robuster Eisenschlägel
+3852	Goldener Eisenzerstörer
+3853	Mondstahlbreitschwert
+3854	Frosttigerklinge
+3855	Massive Eisenaxt
+3856	Schattensichelaxt
+3857	Kohle
+3858	Mithrilerz
+3859	Stahlbarren
+3860	Mithrilbarren
+3862	Sehne eines alten Gorillas
+3863	Dschungelpirscherfeder
+3864	Citrin
+3876	Fangzahn von Bhag'thera
+3877	Kralle von Tethis
+3879	Tatze von Sin'Dall
+3880	Bangalashs Kopf
+3882	Bussardfeder
+3889	Rotbrauner Hut
+3890	Beschlagener Hut
+3891	Aufgebesserter Kettenhelm
+3892	Bestickter Hut
+3893	Verstärkte Lederkappe
+3894	Brigantinenhelm
+3897	Dizzys Auge
+3900	Pupellyverbos-Portwein
+3901	Hauer der Bloodscalp
+3904	Gan'zulahs Kopf
+3905	Nezzlioks Kopf
+3906	Balia'mah-Trophäe
+3907	Ziata'jai-Trophäe
+3908	Zul'Mamwe-Trophäe
+3909	Zerbrochene Rüstung von Ana'thek
+3910	Schnupftabak
+3911	Pulsierender blauer Splitter
+3914	Gesellenrucksack
+3915	Blutige Knochenhalskette
+3916	Spaltknochenhalskette
+3917	Singender blauer Kristall
+3918	Singender Kristallsplitter
+3919	Nebeltalinnereien
+3920	Blutsegelkarten
+3921	Blutsegelbefehle
+3923	Armschienen eines Wasserelementars
+3924	Maurys Klumpfuß
+3925	Jon-Jons goldenes Handfernrohr
+3926	Chuckys gewaltiger Ring
+3927	Feiner alter Cheddar
+3928	Überragender Heiltrank
+3930	Maurys Schlüssel
+3931	Vergifteter Spinnenfangzahn
+3932	Smotts' Truhe
+3944	Köpergürtel
+3945	Köperstiefel
+3946	Köperarmschienen
+3947	Köperumhang
+3948	Köperhandschuhe
+3949	Köperhose
+3950	Köperschulterpolster
+3951	Köperweste
+3969	Glatter Ledergürtel
+3970	Glatte Lederstiefel
+3971	Glatte Lederarmschienen
+3972	Glatter Umhang
+3973	Glatte Lederhandschuhe
+3974	Glatte Lederhose
+3975	Glatte Lederschulterpolster
+3976	Glatte Lederrüstung
+3987	Abwehrturm
+3990	Wappen-Rundschild
+3992	Laminierter Schuppengürtel
+3993	Laminierte Schuppenstiefel
+3994	Laminierte Schuppenarmschienen
+3995	Laminierter Schuppenumhang
+3996	Laminierte Schuppenhandschuhe
+3997	Laminierte Schuppenhose
+3998	Laminierte Schuppenschulterstücke
+3999	Laminierte Schuppenrüstung
+4016	Zanzils Mixtur
+4022	Schmetterschlägel
+4027	Catelyns Klinge
+4029	Akirisschilfrohr
+4034	Stein der Gezeiten
+4053	Große Flusskrokiliskenhaut
+4056	Cortellos Rätsel
+4092	Prismabasiliskenschuppe
+4093	Großer Basiliskenschwanz
+4094	Schrifttafelsplitter
+4096	Grobes Gorillahaar
+4097	Gesplitterter Gorillazahn
+4098	Sorgfältig gefaltete Notiz
+4099	Büschel Gorillahaare
+4100	Zusammengeknüllte Notiz
+4101	Zerfetzte Notiz
+4102	Zerrissene Notiz
+4103	Fesselschlüssel
+4104	Schnappkieferkrokiliskenhaut
+4105	Haut eines alten Krokilisken
+4106	Gerommelter Kristall
+4213	Zauberfoliant der Verdammnis
+4231	Geschmeidiger leichter Balg
+4232	Mittlerer Balg
+4233	Geschmeidiger mittlerer Balg
+4234	Schweres Leder
+4235	Schwerer Balg
+4236	Geschmeidiger schwerer Balg
+4237	Handgenähter Ledergürtel
+4238	Leinentasche
+4239	Geprägte Lederhandschuhe
+4240	Wolltasche
+4241	Grüne Wolltasche
+4242	Geprägte Lederhose
+4243	Feine Ledertunika
+4244	Lederweste des Hügelwächters
+4245	Kleines Seidenpack
+4246	Feiner Ledergürtel
+4247	Lederhandschuhe des Hügelwächters
+4248	Dunkle Lederhandschuhe
+4249	Dunkler Ledergürtel
+4250	Gürtel des Hügelwächters
+4251	Schultern des Hügelwächters
+4252	Dunkle Lederschultern
+4253	Gekräftigte Lederhandschuhe
+4254	Barbarische Handschuhe
+4255	Grüne Lederrüstung
+4256	Wächterrüstung
+4257	Grüner Ledergürtel
+4258	Wächtergürtel
+4259	Grüne Lederarmschienen
+4260	Wächterlederarmschienen
+4261	Sollidens Beinkleider
+4262	Edelsteinbesetzter Ledergürtel
+4263	Standardausrüstungsschild
+4264	Barbarischer Gürtel
+4265	Schweres Rüstungsset
+4278	Geringes Blutsteinerz
+4289	Salz
+4291	Seidenfaden
+4302	Kleiner grüner Dolch
+4304	Dickes Leder
+4305	Seidenstoffballen
+4306	Seidenstoff
+4307	Schwere Leinenhandschuhe
+4308	Grüne Leinenarmschienen
+4309	Handgenähte Leinenkniehosen
+4310	Schwere Wollhandschuhe
+4311	Schwerer Wollumhang
+4312	Leinenschuhe mit weichen Sohlen
+4313	Rote Wollstiefel
+4314	Doppelt genähte Wollschultern
+4315	Verstärkte Wollschultern
+4316	Schwere Wollhose
+4317	Phönixhose
+4318	Handschuhe der Meditation
+4319	Azurblaue Seidenhandschuhe
+4320	Spinnenseidenstiefel
+4321	Spinnenseidenslipper
+4322	Verzaubererkutte
+4323	Schattenkapuze
+4324	Azurblaue Seidenweste
+4325	Stiefel des Verzauberers
+4326	Langer Seidenumhang
+4327	Eisiger Umhang
+4328	Spinnengürtel
+4329	Sternengürtel
+4330	Modisches rotes Hemd
+4331	Phönixhandschuhe
+4332	Hellgelbes Hemd
+4333	Dunkles Seidenhemd
+4334	Formelles weißes Hemd
+4335	Dunkellilanes Seidenhemd
+4336	Schwarzes Schwadroneurshemd
+4337	Dicke Spinnenseide
+4338	Magiestoff
+4339	Magiestoffballen
+4340	Grauer Farbstoff
+4341	Gelber Farbstoff
+4342	Lila Farbstoff
+4343	Braune Leinenhose
+4344	Braunes Leinenhemd
+4350	Muster: Spinnenseidenslipper
+4355	Muster: Eisiger Umhang
+4357	Raues Sprengpulver
+4358	Raues Dynamit
+4359	Eine Hand voll Kupferbolzen
+4360	Raue Kupferbombe
+4361	Kupferrohr
+4362	Raues Schießeisen
+4363	Kupfermodulator
+4364	Grobes Sprengpulver
+4365	Grobes Dynamit
+4366	Zielattrappe
+4367	Kleine Zephyriumladung
+4368	Fliegerbrille
+4369	Tödliche Donnerbüchse
+4370	Große Kupferbombe
+4371	Bronzeröhre
+4372	Liebevoll hergestelltes Schießeisen
+4373	Schattenschutzbrille
+4374	Kleine Bronzebombe
+4375	Surrendes bronzenes Dingsda
+4376	Flammendeflektor
+4377	Schweres Sprengpulver
+4378	Schweres Dynamit
+4379	Versilberte Schrotflinte
+4380	Große Bronzebombe
+4381	Schwacher Rekombobulator
+4382	Bronzegerüst
+4383	Mondsichtgewehr
+4384	Explodierendes Schaf
+4385	Schutzbrille mit grünen Gläsern
+4386	Eisdeflektor
+4387	Eisenstrebe
+4388	Diskombobulatorstrahl
+4389	Gyrochronatom
+4390	Eisengranate
+4391	Kompaktes Ernteschnitterset
+4392	Hochentwickelte Zielattrappe
+4393	Handwerkermonokel
+4394	Große Eisenbombe
+4395	Goblin-Landmine
+4396	Mechanischer Drachling
+4397	Gnomisches Verbergungsgerät
+4398	Große Zephyriumladung
+4399	Holzgriff
+4400	Schwerer Griff
+4401	Kasten mit mechanischem Eichhörnchen
+4402	Kleiner Flammenbeutel
+4403	Tragbarer bronzener Mörser
+4404	Silberkontakt
+4405	Kunstloses Zielfernrohr
+4406	Standardzielfernrohr
+4407	Genaues Zielfernrohr
+4411	Bauplan: Flammendeflektor
+4413	Bauplan: Diskombobulatorstrahl
+4415	Bauplan: Handwerkermonokel
+4419	Rolle der Intelligenz III
+4421	Rolle des Schutzes III
+4422	Rolle der Ausdauer III
+4424	Rolle der Willenskraft III
+4425	Rolle der Beweglichkeit III
+4426	Rolle der Stärke III
+4428	Spinnentaster
+4433	Durchnässter Umschlag
+4435	Korn von Myzrael
+4440	Siegelzeichen von Strom
+4450	Siegelzeichenfragment
+4455	Raptorbalgharnisch
+4456	Raptorbalggürtel
+4457	Gegrillter Bussardflügel
+4458	Siegelzeichen von Arathor
+4459	Spröder Großdrachenknochen
+4461	Raptorbalg
+4466	Siegelzeichen von Trollbane
+4469	Rute der Ordnung
+4470	Einfaches Holz
+4471	Feuerstein und Zunder
+4479	Brennender Glücksbringer
+4480	Donnernder Glücksbringer
+4481	Schäumender Glücksbringer
+4482	Versiegelter Ordner
+4483	Brennender Schlüssel
+4484	Wappenschlüssel
+4485	Donnernder Schlüssel
+4487	Karten der TOLLEN MINNA
+4488	Karten der SILBERGEIST
+4489	Logbuch der TOLLEN MINNA
+4490	Logbuch der SILBERGEIST
+4492	Elfen-Edelstein
+4495	Blutsteinamulett
+4496	Kleiner brauner Beutel
+4497	Schwere braune Tasche
+4498	Brauner Lederranzen
+4499	Gewaltiger brauner Sack
+4500	Reiserucksack
+4503	Hauer der Witherbark
+4506	Abzeichen von Stromgarde
+4510	Beschmutzte Blutsteinkugel
+4512	Hochlandraptorauge
+4513	Raptorherz
+4515	Marez' Kopf
+4516	Ottos Kopf
+4517	Falkensteins Kopf
+4518	Zerrissenes Rollenfragment
+4519	Zerknülltes Rollenfragment
+4520	Angesengtes Rollenfragment
+4521	Alteracgranit
+4522	Medizinbeutel der Witherbark
+4525	Trelanes Zauberstab der Herbeirufung
+4527	Azurblauer Achat
+4530	Trelanes Phylakterium
+4531	Trelanes Kugel
+4532	Trelanes Glutachat
+4536	Glänzender roter Apfel
+4537	Tel'Abim-Banane
+4538	Schnappranken-Wassermelone
+4539	Goldrindenapfel
+4540	Zäher Brocken Brot
+4541	Frisch gebackenes Brot
+4542	Saftiges Maisbrot
+4544	Gewürzbrot aus Mulgore
+4551	Or'Kalars Kopf
+4553	Gezacktes Steinstück
+4555	Dicker geschuppter Schwanz
+4556	Getupftes Muschelschalenfragment
+4558	Leeres Fass
+4580	Säblerfangzahn
+4581	Feiner Fellflicken
+4582	Weicher buschiger Schweif
+4583	Dicke fellige Mähne
+4585	Tropfender Spinnenunterkiefer
+4586	Glatte Raptorenhaut
+4587	Stammesraptorfedern
+4588	Makelloser Raptorschädel
+4589	Lange elegante Feder
+4590	Geschwungener gelber Schnabel
+4591	Adlerauge
+4592	Langzahniger Matschschnapper
+4593	Stoppelfühlerwels
+4594	Steinschuppenkabeljau
+4595	Dschungelrankenwein
+4596	Schwacher verfärbter Heiltrank
+4599	Räucherschinkensteak
+4600	Kirschgrog
+4601	Weiches Bananenbrot
+4602	Monderntekürbis
+4603	Roher Tüpfelgelbschwanz
+4604	Waldpilzkappe
+4605	Rotgetupfter Pilz
+4606	Schwammerl
+4607	Köstlicher Höhlenschimmel
+4608	Roher schwarzer Trüffel
+4609	Rezept: Gegrillter Bussardflügel
+4610	Verzierte Steinurne
+4611	Blaue Perle
+4612	Schwarzdrachenherz
+4616	Ryedols Glückshacke
+4621	Botschafter Infernus' Armschienen
+4623	Geringer Steinschildtrank
+4625	Feuerblüte
+4626	Kleiner Steinsplitter
+4627	Große Steinplatte
+4628	Armschienen der Steinbindung
+4629	Vorratskiste
+4630	Metallschrott
+4631	Schrifttafel von Ryun'eh
+4632	Verschnörkelte bronzene Schließkassette
+4633	Schwere bronzene Schließkassette
+4635	Hammertoes Amulett
+4637	Stahlschließkassette
+4638	Verstärkte Stahlschließkassette
+4639	Verzauberter Seetang
+4640	Zeichen der Erde
+4644	Das Herz des Vermächtnisses
+4646	Stern von Xil'yeh
+4655	Riesenmuschelfleisch
+4656	Kleiner Kürbis
+4702	Ausgrabungsleiterhacke
+4739	Ebenenschreiter-Fleisch
+4740	Ebenenschreiter-Feder
+4742	Bergpumapelz
+4751	Windfurienkralle
+4752	Azurblaue Feder
+4753	Bronzene Feder
+4755	Wasserkanne
+4757	Gesprungene Eierschalen
+4758	Präriewolftatze
+4759	Ebenenschreiterkralle
+4765	Emailliertes Breitschwert
+4766	Wildklinge
+4769	Trophäen-Sturzfliegerkiel
+4770	Gürtel der Borstennacken
+4777	Eisenholzschlägel
+4778	Schwerer Stachelkolben
+4779	Glanzloser Kodozahn
+4780	Kodohornfragment
+4781	Flüsternde Weste
+4782	Sonnenwend-Robe
+4786	Weisengürtel
+4787	Brennendes Pech
+4788	Bewegliche Stiefel
+4789	Standfeste Stiefel
+4790	Inferno-Umhang
+4791	Verzaubertes Wasser
+4792	Umhang des Willens
+4793	Sylvanumhang
+4794	Wolf-Armschienen
+4795	Bären-Armschienen
+4796	Eulenarmschienen
+4797	Feuriger Umhang
+4798	Schwerer runenverzierter Umhang
+4799	Antiquierter Umhang
+4800	Mächtige Kettenhose
+4801	Pirscherklauen
+4802	Pumaklauen
+4803	Präriealphazahn
+4804	Herz eines Präriewolfs
+4805	Knochen eines Flachlandpumas
+4806	Schuppe eines Ebenenschreiters
+4807	Muskelmagen eines Sturzfliegers
+4808	Quellstein
+4809	Bernsteinkorn
+4813	Kleiner Lederkragen
+4814	Verfärbter Fangzahn
+4816	Legionärs-Gamaschen
+4817	Gesegnetes Claymore
+4818	Henkerschwert
+4819	Fizsprockets Klemmbrett
+4820	Wächterrundschild
+4821	Bären-Rundschild
+4822	Eulenscheibe
+4824	Verschwommene Axt
+4825	Gefühllose Axt
+4826	Marodeursaxt
+4827	Hexer-Gürtel
+4828	Nachtwind-Gürtel
+4829	Träumer-Gürtel
+4830	Säbel-Gamaschen
+4831	Pirsch-Hose
+4832	Mystikersarong
+4833	Glorreiche Schultern
+4835	Eliteschultern
+4836	Feuerfeste Kugel
+4837	Stärke des Willens
+4838	Kugel der Macht
+4841	Horn von Arra'chea
+4843	Amethystrunenstein
+4844	Opalrunenstein
+4845	Diamantrunenstein
+4848	Kampfeberschnauze
+4849	Kampfeberflanke
+4851	Schmutzbefleckte Karte
+4852	Blitzstrahlbombe
+4854	Dämonennarben-Umhang
+4859	Medaillon der Burning Blade
+4860	Glitzernde Frenzyschuppe
+4862	Skorpidarbeiterschwanz
+4863	Gnomen-Werkzeuge
+4864	Minshinas Schädel
+4865	Verdorbener Pelz
+4866	Zalazanes Kopf
+4867	Gebrochenes Skorpidbein
+4869	Fizzles Klaue
+4870	Segeltuchreste
+4871	Senghalsband
+4872	Trockenes Skorpidauge
+4873	Trockener gehärteter Rankenfuß
+4874	Abgenagte Gräten
+4875	Schleimiger Knochen
+4876	Blutiger Lederstiefel
+4877	Steinpfeilspitze
+4878	Zerbrochener blutbefleckter Bogen
+4879	Zerquetschtes Hasengerippe
+4880	Zerbrochener Speer
+4881	Vergilbter Umschlag
+4882	Benedicts Schlüssel
+4886	Giftbeutel eines Siechstachelskorpiden
+4887	Intaktes Makruraauge
+4888	Kriechersekret
+4890	Schwanzpeitscher-Ei
+4891	Krons Amulett
+4892	Durotar-Tigerfell
+4893	Savannenlöwenhauer
+4894	Ebenenschreiter-Niere
+4895	Donnerechsen-Horn
+4896	Kodoleber
+4897	Donnerfalken-Speicheldrüse
+4898	Blitzschlag-Drüse
+4903	Auge des brennenden Schatten
+4905	Sarkoths zerstückelte Klaue
+4918	Sack Vorräte
+4926	Chens leeres Fässchen
+4951	Quietschers Gürtel
+5006	Khazgorms Tagebuch
+5012	Pilzsporen
+5017	Nitroglyzerin
+5018	Holzbrei
+5019	Natriumnitrat
+5020	Beuteschlüssel der Kolkar
+5022	Kodobanns Kopf
+5025	Hezruls Kopf
+5026	Feuerteer
+5029	Talisman des Nagalords
+5030	Zentaurenarmschienen
+5038	Träne der Monde
+5040	Schattenjägermesser
+5042	Geschenkpapier mit rotem Band
+5048	Geschenkpapier mit blauem Band
+5050	Zündschlüssel
+5051	Grubenratte
+5052	Bewusstlose Grubenratte
+5055	Intaktes Raptorhorn
+5056	Wurzelprobe
+5058	Silithidenei
+5060	Diebeswerkzeug
+5061	Gestohlenes Silber
+5062	Raptorkopf
+5063	Kreenig Grantelschnauzes Hauer
+5064	Kralle der Hexenschwingen
+5065	Harpyienoffiziersring
+5066	Felsspaltenpflanze
+5067	Serenas Kopf
+5072	Loks Schädel
+5073	Naks Schädel
+5074	Kuz' Schädel
+5075	Blutsplitter
+5076	Stiefellieferung
+5077	Teleskoplinse
+5078	Medaille von Theramore
+5081	Kodobalgtasche
+5082	Dünnes Kodoleder
+5084	Baron Küstenschippers Kopf
+5085	Stacheleberhauer der Borstennacken
+5086	Zhevra-Hufe
+5087	Ebenenschreiter-Schnabel
+5089	Konsolenschlüssel
+5092	Verkohlter Grimmhauerzauberstab
+5093	Grimmhauerrückenstecher
+5094	Grimmhauerkriegsschild
+5095	Regenbogenflossenthunfisch
+5096	Streunerklauen
+5097	Katzenaugensmaragd
+5098	Veränderte Schnappkieferschale
+5099	Huf von Lakota'mani
+5102	Owatankas Schwanzstachel
+5103	Washte Pawnes Feder
+5104	Herz von Isha Awak
+5107	Deckmatrosenhemd
+5108	Dunkeleisenleder
+5109	Splittersteinlumpen
+5110	Hexerrobe von Dalaran
+5113	Mal des Syndikats
+5116	Lange Schwanzfeder
+5117	Farbenprächtiger Federbusch
+5118	Großer flacher Zahn
+5119	Feines loses Haar
+5120	Langes Schweifhaar
+5121	Schmutzige Kodoschuppe
+5122	Dickes Kodohaar
+5123	Stählerne Pfeilspitze
+5124	Kleiner Raptorzahn
+5125	Aufgeladene Schuppe
+5128	Abgeworfene Echsenhaut
+5133	Undichter Muskelmagen
+5134	Kleine pelzige Tatze
+5135	Dünne schwarze Klaue
+5136	Zerrissenes pelziges Ohr
+5137	Heller Augapfel
+5138	Ernterkopf
+5140	Blitzstrahlpulver
+5143	Donnerechsenblut
+5164	Donnerfalkenflügel
+5165	Bluthornfeder
+5166	Waldwebergiftbeutel
+5167	Waldweberei
+5168	Bäumlingssamenkorn
+5169	Bäumlingsspross
+5170	Moosartiger Tumor
+5173	Todeskraut
+5179	Moosumschlungenes Herz
+5203	Flachlandstreunerklauen
+5204	Blutfedergürtel
+5208	Glimmender Zauberstab
+5209	Düsterniszauberstab
+5210	Brennender Zauberstab
+5211	Dämmerungszauberstab
+5221	Melenas Kopf
+5233	Stein von Relu
+5234	Flagonguts Fossil
+5236	Brennbarer Zauberstab
+5237	Gedankenbenebelndes Gift
+5238	Pechholzzauberstab
+5239	Schwarzknochenzauberstab
+5263	Fussel
+5268	Gesprungene Silithidenschale
+5269	Silithidensekret
+5270	Todeskappe
+5271	Schorfstängling
+5273	Mathystra-Relikt
+5319	Hieb-Schulterstücke
+5329	Katzenstatuette
+5334	99 Jahre alter Portwein
+5336	Grell-Ohrring
+5338	Altes Mondstein-Siegel
+5339	Schlangenflaum
+5347	Zauberstab der Pestilenz
+5348	Abgenutztes Pergament
+5352	Buch: Die Macht in der Tiefe
+5359	Lorgalis-Manuskript
+5360	Hochgeborenenrelikt
+5366	Leuchtender Seelenedelstein
+5373	Glücksbringer
+5375	Rückenkratzer
+5376	Zerbrochener Spiegel
+5382	Anayas Anhänger
+5383	Athrikus Narassins Kopf
+5385	Kriecherbein
+5386	Feiner Mondpirscherpelz
+5388	Ran Blutreißers Schädel
+5397	Schießpulver der Defias
+5412	Drescherauge
+5413	Mondpirscher-Fangzahn
+5414	Ergrauter Skalp
+5424	Antike Statuette
+5430	Kompliziertes Schmuckstück
+5432	Hickory-Pfeife
+5437	Bathranshaar
+5439	Kleiner Köcher
+5440	Krankheitsflasche
+5441	Kleiner Geschossbeutel
+5442	Arugals Kopf
+5445	Ring von Zoram
+5446	Zerbrochene Elementararmschiene
+5447	Beschädigte Elementararmschiene
+5448	Gerissene Elementararmschiene
+5451	Zerschmetterte Elementararmschiene
+5461	Zweig des Cenarius
+5463	Leuchtender Edelstein
+5464	Eisenschaft
+5465	Kleines Spinnenbein
+5466	Skorpidstachel
+5467	Kodofleisch
+5468	Weiches Frenzyfleisch
+5469	Schreiterfleisch
+5470	Donnerechsenschwanz
+5471	Hirschfleisch
+5472	Kaldorei-Spinnenkebab
+5473	Skorpid Surprise
+5474	Geröstetes Kodofleisch
+5475	Holzschlüssel
+5476	Frenzyfilet
+5477	Schreitereintopf
+5478	Grubenratteneintopf
+5479	Knuspriger Donnerechsenschwanz
+5480	Mageres Wildbret
+5481	Satyrhörner
+5483	Rezept: Skorpid Surprise
+5484	Rezept: Geröstetes Kodofleisch
+5485	Rezept: Frenzyfilet
+5486	Rezept: Schreitereintopf
+5488	Rezept: Knuspriger Donnerechsenschwanz
+5489	Rezept: Mageres Wildbret
+5490	Kopf einer Rächerflosse
+5493	Elunes Träne
+5494	Hand voll Sternenstaub
+5498	Kleine irisierende Perle
+5500	Schillernde Perle
+5503	Muschelfleisch
+5504	Würziges Muschelfleisch
+5505	Teronis' Tagebuch
+5506	Knopfaugenstängel
+5507	Verschnörkeltes Handfernrohr
+5508	Gefallener Mondstein
+5516	Dreschadonfangzahn
+5520	Velindes Tagebuch
+5523	Kleine rankenfüßige Muschel
+5524	Dickschalige Muschel
+5525	Gekochte Muscheln
+5526	Muschelsuppe
+5527	Scharfe Muscheln nach Goblin-Art
+5528	Rezept: Muschelsuppe
+5529	Grabmalstaub
+5533	Ilkrud Magthrulls Foliant
+5535	Kompendium der Gefallenen
+5536	Mythologie der Titanen
+5537	Sarilus Foulbornes Kopf
+5538	Vorrels Ehering
+5540	Perlengriffdolch
+5541	Schillernder Hammer
+5542	Perlenschnallenumhang
+5544	Dal Blutklaues Schädel
+5565	Höllenstein
+5566	Zerbrochenes Geweih
+5567	Silberhaken
+5568	Glatter Kiesel
+5569	Seetang
+5570	Kluftmoosei
+5582	Steinkrallen-Saft
+5583	Siechdrachenschuppe
+5584	Schnurrhaar eines Mondlichtläufers
+5585	Rennerauge
+5601	Ausgebrüteter Eierbeutel
+5602	Klebriges Spinnennetz
+5620	Phiole mit unschuldigem Blut
+5631	Wuttrank
+5633	Großer Wuttrank
+5634	Trank der freien Aktion
+5635	Scharfe Klaue
+5636	Zierliche Feder
+5637	Großer Fangzahn
+5640	Rezept: Wuttrank
+5642	Rezept: Trank der freien Aktion
+5643	Rezept: Großer Wuttrank
+5655	Kastanienbraune Stute
+5656	Braunes Pferd
+5659	Glimmende Holzscheite
+5664	Zerfressenes Schrapnell
+5665	Horn des Terrorwolfs
+5668	Horn des braunen Wolfs
+5669	Staubteufeltrümmer
+5675	Kristallisierte Schuppen
+5686	Ordanus' Kopf
+5687	Torhüterschlüssel
+5689	Schläfer-Schlüssel
+5690	Klauen-Schlüssel
+5691	Grabhügel-Schlüssel
+5717	Briefe der Venture Co.
+5718	Konstruktionspläne der Venture Co.
+5734	Superschnitter-6000-Blaupause
+5736	Gerenzos mechanischer Arm
+5739	Barbarischer Harnisch
+5740	Rote Feuerwerksrakete
+5741	Steinbruchstück
+5758	Mithrilschließkassette
+5759	Thoriumschließkassette
+5760	Eterniumschließkassette
+5762	Rote Leinentasche
+5763	Rote Wolltasche
+5764	Grünes Seidenpack
+5765	Schwarzes Seidenpack
+5766	Geringe Hexerrobe
+5767	Violette Roben
+5770	Roben von Arcana
+5771	Muster: Rote Leinentasche
+5772	Muster: Rote Wolltasche
+5775	Muster: Schwarzes Seidenpack
+5780	Murlocschuppengürtel
+5781	Murlocschuppenbrustplatte
+5782	Dicke Murlocrüstung
+5783	Murlocschuppenarmschienen
+5784	Schleimige Murlocschuppe
+5785	Dicke Murlocschuppe
+5786	Muster: Murlocschuppengürtel
+5787	Muster: Murlocschuppenbrustplatte
+5788	Muster: Dicke Murlocrüstung
+5789	Muster: Murlocschuppenarmschienen
+5791	Henrik Lonebrows Tagebuch
+5792	Razorflanks Medaillon
+5793	Razorflanks Herz
+5794	Salziges Skorpidgift
+5795	Gehärteter Schildkrötenpanzer
+5796	Verkrustete Schwanzflosse
+5797	Induriumspäne
+5798	Raketenwagenteile
+5801	Kral-Guano
+5803	Körnchen Traumstaub
+5808	Prachtschwingengiftbeutel
+5809	Steilhanggiftbeutel
+5810	Frisches Gerippe
+5824	Schrifttafel des Willens
+5830	Kenatas Kopf
+5831	Fardels Kopf
+5832	Marcels Kopf
+5833	Induriumerz
+5834	Mok'Morokks Schnupftabak
+5835	Mok'Morokks Grog
+5836	Mok'Morokks Geldkassette
+5837	Stahlbiss' Rippe
+5839	Tagebuchseite
+5840	Sengende Zunge
+5841	Sengendes Herz
+5842	Unbearbeitete Erzprobe
+5844	Fragmente von Rok'Alim
+5847	Schlammflossenkopf
+5848	Hohler Geierknochen
+5851	Cozzles Schlüssel
+5852	Treibstoffreglerblaupausen
+5853	Intakter Silithidenknochenpanzer
+5854	Silithidenkralle
+5855	Silithidenherz
+5860	Vermächtnis der Aspekte
+5861	Anfänge der Bedrohung durch die Untoten
+5862	Zephyriumnachbrenner
+5864	Grauer Widder
+5867	Geätzte Phiole
+5869	Gespaltener Huf
+5871	Großer Huf
+5872	Brauner Widder
+5873	Weißer Widder
+5876	Blaulaubknolle
+5877	Gesprungener Silithidenknochenpanzer
+5879	Twilightanhänger
+5880	Kiste mit Löchern
+5881	Kelris Kopf
+5882	Captain-Dokumente
+5883	Gespaltene Schlammpanzerzunge
+5884	Unzerplatztes Graunebelauge
+5897	Schnüffelnasenbesitzeranleitung
+5938	Makelloses Kriecherbein
+5942	Juwelenbesetzter Anhänger
+5945	Schlammwühlers Zahn
+5947	Liste der Defias
+5952	Verderbter Hirnstamm
+5956	Schmiedehammer
+5957	Handgenähte Lederweste
+5958	Feine Lederhose
+5959	Säuregiftbeutel
+5961	Dunkle Lederhose
+5962	Wächterhose
+5963	Barbarische Gamaschen
+5964	Barbarische Schultern
+5965	Wächterumhang
+5966	Wächterhandschuhe
+5973	Muster: Barbarische Gamaschen
+5976	Gildenwappenrock
+5996	Trunk der Wasseratmung
+5997	Elixier der schwachen Verteidigung
+6037	Echtsilberbarren
+6038	Riesenmuschelrisotto
+6039	Rezept: Riesenmuschelrisotto
+6040	Goldene Schuppenarmschienen
+6041	Stahlwaffenkette
+6042	Eisenschildstachel
+6043	Eisengegengewicht
+6047	Pläne: Goldene Schuppenhelmkappe
+6048	Schattenschutztrank
+6049	Feuerschutztrank
+6050	Frostschutztrank
+6051	Heiligschutztrank
+6052	Naturschutztrank
+6053	Rezept: Heiligschutztrank
+6054	Rezept: Schattenschutztrank
+6055	Rezept: Feuerschutztrank
+6056	Rezept: Frostschutztrank
+6057	Rezept: Naturschutztrank
+6065	Khadgars Abhandlungen über dimensionale Konvergenz
+6066	Khan Dez'hepahs Kopf
+6068	Rezept: Schattenöl
+6069	Primitiv getrocknetes Fleisch
+6071	Draenethystkristall
+6072	Khan Jehns Kopf
+6073	Khan Shakas Kopf
+6074	Kriegshornmundstück
+6079	Kunstloser Glücksbringer
+6080	Schattenpantherherz
+6081	Morastlordfungus
+6082	Tiefschreitertumor
+6083	Zerbrochene Tränen
+6146	Sonnengetrocknetes Treibholz
+6147	Rattiger alter Gürtel
+6148	Gespinstbedeckte Stiefel
+6149	Großer Manatrank
+6166	Kojotenkieferknochen
+6168	Sägezahnschnapperklaue
+6169	Unverarbeitete Sägezahnflanke
+6170	Hexer-Reagenzien
+6172	Verlorene Vorräte
+6175	Artefakt der Atal'ai
+6181	Fetisch von Hakkar
+6184	Monströses Kriecherbein
+6190	Draenethystsplitter
+6196	Noborus Knüppel
+6201	Wendige Stiefel
+6202	Fingerlose Handschuhe
+6203	Rohlingschild
+6206	Felsenkratzer
+6211	Rezept: Elixier der Ogerstärke
+6212	Jammal'ans Kopf
+6214	Schwerer Kupferschlägel
+6217	Kupferrute
+6218	Runenverzierte Kupferrute
+6219	Bogenlichtschraubenschlüssel
+6238	Braune Leinenrobe
+6239	Rote Leinenweste
+6240	Blaue Leinenweste
+6241	Weiße Leinenrobe
+6242	Blaue Leinenrobe
+6243	Grüne Wollrobe
+6245	Karnitols Ranzen
+6246	Zornsäerklaue
+6247	Zornsäerhorn
+6248	Skorpashigift
+6249	Gealterter Kodobalg
+6250	Teufelshundgehirn
+6251	Netherflügel
+6252	Verdammniswächterblut
+6256	Angel
+6257	Muskelmagen eines Roc
+6258	Eisenfellleber
+6259	Groddoc-Leber
+6260	Blauer Farbstoff
+6261	Oranger Farbstoff
+6263	Blauer Overall
+6264	Große Adeptenrobe
+6270	Muster: Blaue Leinenweste
+6272	Muster: Blaue Leinenrobe
+6274	Muster: Blauer Overall
+6275	Muster: Große Adeptenrobe
+6281	Schädel eines klappernden Skeletts
+6283	Das Buch von Ur
+6285	Egalins Zauberfoliant
+6288	Schrifttafel der Atal'ai
+6289	Roher Langzahniger Matschschnapper
+6290	Glänzender Kleinfisch
+6291	Roher glänzender Kleinfisch
+6293	Getrocknetes Fledermausblut
+6296	Büschel Fledermaushaar
+6298	Blutiger Fledermaus-Fangzahn
+6302	Zierlicher Insektenflügel
+6303	Rohe Glitschhautmakrele
+6308	Roher Stoppelfühlerwels
+6312	Dalins Herz
+6313	Cormas Herz
+6316	Lochfrenzy Supreme
+6317	Roher Lochfrenzy
+6325	Rezept: Glänzender Kleinfisch
+6326	Rezept: Glitschhautmakrele
+6328	Rezept: Langzahniger Matschschnapper
+6329	Rezept: Lochfrenzy Supreme
+6330	Rezept: Stoppelfühlerwels
+6338	Silberrute
+6339	Runenverzierte Silberrute
+6342	Formel: Brust - Schwache Intelligenz
+6346	Formel: Brust - Geringe Intelligenz
+6349	Formel: Zweihandwaffe - Geringe Intelligenz
+6350	Raue bronzene Stiefel
+6358	Öliges Schwarzmaul
+6359	Feuerflossenschnapper
+6361	Roher Regenbogenflossenthunfisch
+6362	Roher Steinschuppenkabeljau
+6365	Starke Angel
+6368	Rezept: Regenbogenflossenthunfisch
+6369	Rezept: Steinschuppenkabeljau
+6370	Schwarzmaulöl
+6371	Feueröl
+6372	Schwimmtempotrank
+6373	Elixier der Feuermacht
+6377	Formel: Stiefel - Schwache Beweglichkeit
+6384	Modisches blaues Hemd
+6385	Modisches grünes Hemd
+6401	Muster: Dunkles Seidenhemd
+6441	Schattenpirscherskalp
+6442	Orakelkristall
+6443	Deviatbalg
+6444	Gespaltene Zunge
+6445	Abgestreifte Schlangenhaut
+6450	Seidenverband
+6451	Schwerer Seidenverband
+6452	Gegengift
+6453	Starkes Gegengift
+6464	Klageessenz
+6466	Deviatschuppenumhang
+6467	Deviatschuppenhandschuhe
+6468	Deviatschuppengürtel
+6470	Deviatschuppe
+6471	Perfekte Deviatschuppe
+6474	Muster: Deviatschuppenumhang
+6475	Muster: Deviatschuppenhandschuhe
+6486	Angesengte Schuppe
+6487	Kopf eines schändlichen Familiars
+6508	Infanterieumhang
+6520	Pionierumhang
+6522	Deviatfisch
+6523	Schnallenharnisch
+6524	Beschlagener Lederharnisch
+6525	Grunzerharnisch
+6526	Kampfharnisch
+6529	Glänzendes Schmuckstück
+6530	Nachtkriecher
+6532	Helle Schmuckstücke
+6533	Aquadynamischer Fischanlocker
+6534	Schmiedestahlbarren
+6535	Schrifttafel der Verga
+6566	Schimmernde Amicia
+6579	Verteidigerschiftung
+6634	Ritualsalbe
+6637	Wassersapta
+6640	Teufelspirscherhuf
+6652	Reagenzienbeutel
+6655	Leuchtendes Holzscheit
+6657	Pikantes Deviat-Supreme
+6662	Elixier des Riesenwuchses
+6684	Schnüffelnasenleitstecken
+6709	Mondscheinweste
+6712	Übungsschloss
+6714	EZ-Thro-Dynamit
+6730	Ironforgekette
+6731	Ironforgebrustplatte
+6733	Ironforgestulpen
+6753	Federglücksbringer
+6767	Tyranis' Anhänger
+6782	Marshal Haggards Abzeichen
+6783	Stumpfzahns Schlüssel
+6785	Macht der Leere
+6786	Einfaches Kleid
+6787	Weißes Wollkleid
+6795	Weißes Schwadroneurshemd
+6796	Rotes Schwadroneurshemd
+6799	Vejreks Kopf
+6800	Umbralerz
+6805	Horn von Vorlus
+6808	Eluniterz
+6809	Eluras Medaillon
+6810	Surenas Halsschmuck
+6826	Blitzende Schuppe
+6838	Versengter Spinnenfangzahn
+6839	Verkohltes Horn
+6840	Galvanisiertes Horn
+6841	Phiole mit Phlogiston
+6844	Brennendes Blut
+6845	Brennender Fels
+6846	Schrift der Defias
+6847	Dunkeleisenmanuskript
+6848	Sengkoralle
+6849	Sonnenverbrannte Schale
+6887	Tüpfelgelbschwanz
+6888	Kräutergebackenes Ei
+6889	Kleines Ei
+6890	Geräuchertes Bärenfleisch
+6892	Rezept: Geräuchertes Bärenfleisch
+6893	Werkstattschlüssel
+6895	Jordans Schmiedehammer
+6912	Herzholz
+6914	Soran'ruk-Fragment
+6915	Großes Soran'ruk-Fragment
+6930	Rute des Kanalisierens
+6931	Schimmliger Foliant
+6947	Sofort wirkendes Gift
+6949	Sofort wirkendes Gift II
+6950	Sofort wirkendes Gift III
+6952	Dickes Bärenfell
+6986	Purpurroter Lotus
+6989	Phiole mit Zornsäerblut
+6990	Geringer Höllenstein
+6991	Glimmende Kohle
+6992	Jordans Erzlieferung
+6994	Weißsteineichenholz
+6995	Verderbter Kor-Edelstein
+6997	Zerlumptes Manuskript
+7005	Kürschnermesser
+7026	Leinengürtel
+7027	Stiefel der Dunkelheit
+7046	Azurblaue Seidenhose
+7047	Hände der Dunkelheit
+7048	Azurblaue Seidenkapuze
+7049	Handschuhe des wahren Glaubens
+7050	Seidenes Stirnband
+7051	Irdene Weste
+7052	Azurblauer Seidengürtel
+7053	Azurblauer Seidenumhang
+7054	Robe der Macht
+7055	Purpurroter Seidengürtel
+7056	Purpurroter Seidenumhang
+7057	Grüne Seidenschultern
+7058	Purpurrote Seidenweste
+7059	Purpurrote Seidenschultern
+7060	Azurblaue Schultern
+7061	Irdener Seidengürtel
+7062	Purpurrote Seidenpantalons
+7063	Purpurrote Seidenrobe
+7064	Purpurrote Seidenhandschuhe
+7065	Grüne Seidenrüstung
+7067	Elementarerde
+7068	Elementarfeuer
+7069	Elementarluft
+7070	Elementarwasser
+7071	Eiserne Gürtelschnalle
+7072	Nagaschuppe
+7073	Zerbrochener Fangzahn
+7074	Gesplitterte Klaue
+7075	Erdenkern
+7076	Essenz der Erde
+7077	Herz des Feuers
+7078	Essenz des Feuers
+7079	Kugel des Wassers
+7080	Essenz des Wassers
+7081	Odem des Windes
+7082	Essenz der Luft
+7087	Muster: Purpurroter Seidenumhang
+7088	Muster: Purpurrote Seidenrobe
+7089	Muster: Azurblauer Seidenumhang
+7090	Muster: Grüne Seidenrüstung
+7094	Treibholzast
+7096	Ausgezupfte Feder
+7097	Beinfleisch
+7098	Abgesplitterter Hauer
+7099	Abgespaltene Zange
+7100	Klebriges Sekret
+7101	Käferauge
+7114	Muster: Azurblaue Seidenhandschuhe
+7119	Zuckender Fühler
+7126	Rauchiger Eisenblock
+7127	Pulverisierter Azurit
+7128	Ungespaltener Satyrhuf
+7131	Schienbeinknochen eines Dragonmaw
+7146	Der scharlachrote Schlüssel
+7148	Goblin-Überbrückungskabel
+7166	Kupferdolch
+7189	Goblin-Raketenstiefel
+7191	Verschmorte Verkabelung
+7209	Tazans Ranzen
+7226	Magitastischer Gizmonitor
+7227	Balnirlöwenmäulchen
+7228	Skippis Eiscreme
+7231	Astors Vorstellungsschreiben
+7247	Truhe mit Verwahrungskästen
+7249	Aufgeladener Rissedelstein
+7266	Urs Abhandlung über Schattenmagie
+7267	Makellose Spinnenseide
+7270	Haar der lachenden Schwester
+7273	Totemstecken der Witherbark
+7274	Rituale der Macht
+7276	Handgenähter Lederumhang
+7277	Handgenähte Armschienen
+7278	Leichter Lederköcher
+7279	Kleiner Ledermunitionsbeutel
+7280	Unverwüstliche Lederhose
+7281	Leichte Lederarmschienen
+7282	Leichte Lederhose
+7283	Schwarzwelpenumhang
+7284	Rotwelpenhandschuhe
+7285	Behände Lederhandschuhe
+7286	Schwarzwelpenschuppe
+7287	Rotwelpenschuppe
+7289	Muster: Schwarzwelpenumhang
+7290	Muster: Rotwelpenhandschuhe
+7291	Höllenkugel
+7293	Manaedelstein aus Dalaran
+7294	Androns Geschäftsbuch
+7306	Fenwicks Kopf
+7307	Fleischfressender Wurm
+7308	Inkantation der Manifestation
+7309	Statusbericht von Dalaran
+7337	Der Felsen
+7338	Stimmungsring
+7339	Winzigkleiner Diamantring
+7340	Fehlerloser Diamantsolitär
+7341	Eckiger Zirkonring
+7342	Silbernes Piffenyband
+7343	Bingles Schraubenschlüssel
+7345	Bingles Schraubendreher
+7346	Bingles Hammer
+7348	Pfeilmacher-Handschuhe
+7349	Kräuterkundigenhandschuhe
+7352	Irdene Lederschultern
+7358	Plündererhandschuhe
+7359	Schwere irdene Handschuhe
+7361	Muster: Kräuterkundigenhandschuhe
+7362	Muster: Irdene Lederschultern
+7365	Gnoam-Sprecklesprocket
+7371	Schwerer Köcher
+7372	Schwerer Ledermunitionsbeutel
+7373	Schwärzliche Ledergamaschen
+7374	Schwärzliche Lederrüstung
+7375	Grünwelpenrüstung
+7376	Bingles Superspreng
+7377	Frostlederumhang
+7378	Schwärzliche Armschienen
+7386	Grünwelpen-Armschienen
+7387	Schwärzlicher Gürtel
+7389	Geschäftsbuch der Venture Co.
+7390	Schwärzliche Stiefel
+7391	Hurtige Stiefel
+7392	Grünwelpenschuppe
+7428	Schattenkatzenbalg
+7451	Muster: Grünwelpen-Armschienen
+7498	Spitze von Gelkaks Schlüssel
+7499	Mitte von Gelkaks Schlüssel
+7500	Unterteil von Gelkaks Schlüssel
+7506	Gnomen-Universalfernbedienung
+7560	Bauplan: Gnomen-Universalfernbedienung
+7561	Bauplan: Goblin-Überbrückungskabel
+7566	Schwert der Familie Agamand
+7567	Axt der Familie Agamand
+7568	Dolch der Familie Agamand
+7569	Streitkolben der Familie Agamand
+7613	Muster: Grüne Lederrüstung
+7666	Zerrissene Halskette
+7669	Zerrissene Halskette-Rubin
+7670	Zerrissene Halskette-Saphir
+7671	Zerrissene Halskette-Topas
+7672	Zerrissene Halskette-Kraftquelle
+7675	Lieferzeitplan der Defias
+7676	Disteltee
+7740	Gni'kiv-Medaillon
+7741	Der Schaft von Tsol
+7742	Bauplan: Gnomisches Verbergungsgerät
+7806	Lutscher
+7807	Schokoriegel
+7808	Schokoladentafel
+7812	Verderbte Manifestations-Armschienen
+7846	Klippenkojotenfangzahn
+7847	Bussardmuskelmagen
+7848	Felselementarsplitter
+7871	Marke der Diebeskunst
+7906	Hörner von Nez'ra
+7908	Klaven Mortwakes Tagebuch
+7909	Aquamarin
+7910	Sternrubin
+7911	Echtsilbererz
+7912	Robuster Stein
+7913	Barbarische Eisenschultern
+7914	Barbarische Eisenbrustplatte
+7915	Barbarischer Eisenhelm
+7916	Barbarische Eisenstiefel
+7917	Barbarische Eisenhandschuhe
+7918	Schwere Mithrilschulter
+7919	Schwere Mithrilstulpen
+7920	Mithrilplattenhose
+7921	Schwere Mithrilhose
+7922	Stahlplattenhelm
+7923	Turmschlüssel der Defias
+7924	Mithrilplattenarmschienen
+7925	Mithrilplattenhandschuhe
+7926	Verschnörkelte Mithrilhose
+7927	Verschnörkelte Mithrilhandschuhe
+7928	Verschnörkelte Mithrilschultern
+7929	Orc-Kriegsgamaschen
+7930	Schwere Mithrilbrustplatte
+7931	Mithrilhelmkappe
+7932	Mithrilplattenschultern
+7933	Schwere Mithrilstiefel
+7934	Schwerer Mithrilhelm
+7935	Verschnörkelte Mithrilbrustplatte
+7936	Verschnörkelte Mithrilstiefel
+7937	Verschnörkelter Mithrilhelm
+7938	Echtsilberstulpen
+7939	Echtsilberbrustplatte
+7941	Schwere Mithrilaxt
+7942	Blaue glitzernde Axt
+7943	Tückische Mithrilklinge
+7944	Funkelndes Mithrilrapier
+7945	Großer schwarzer Streitkolben
+7946	Runenverzierter Mithrilhammer
+7947	Ebenholzmesser
+7954	Der Zertrümmerer
+7955	Kupferclaymore
+7956	Bronzener Kriegshammer
+7957	Bronzenes Großschwert
+7958	Bronzene Streitaxt
+7959	Verseuchung
+7960	Echtsilberchampion
+7961	Phantomklinge
+7963	Stahlbrustplatte
+7964	Robuster Wetzstein
+7965	Robuster Gewichtsstein
+7966	Robuster Schleifstein
+7967	Mithrilschildstachel
+7969	Mithrilsporen
+7971	Schwarze Perle
+7972	Sekret des Untodes
+7973	Großmaulmuschel
+7974	Scharfes Muschelfleisch
+7990	Pläne: Schwerer Mithrilhelm
+7995	Pläne: Mithrilplattenarmschienen
+7997	Rote Maske der Defias
+8009	Dentrium-Kraftstein
+8026	Familienschatz der Garretts
+8027	Krom Stoutarms Schatz
+8030	Pläne: Ebenholzmesser
+8047	Magenta Funguskappe
+8048	Smaragdgrüner Traumfänger
+8049	Halskette der Knarzklauen
+8052	An'Alleum-Kraftstein
+8053	Obsidiankraftquelle
+8067	Gefertigtes leichtes Geschoss
+8068	Gefertigtes schweres Geschoss
+8069	Gefertigtes robustes Geschoss
+8073	Behälter mit Zanzils veränderter Mixtur
+8074	Gallywixs Kopf
+8080	Leichter Plattenbrustharnisch
+8081	Leichter Plattengürtel
+8082	Leichte Plattenstiefel
+8083	Leichte Plattenarmschienen
+8084	Leichte Plattenhandschuhe
+8085	Leichte Plattenhose
+8086	Leichte Plattenschulterpolster
+8088	Plattenpanzergürtel
+8089	Plattenpanzerstiefel
+8090	Plattenpanzerarmschienen
+8091	Plattenpanzerhandschuhe
+8092	Plattenpanzerhelm
+8093	Plattenpanzergamaschen
+8094	Plattenpanzerrüstung
+8136	Riesengroßer Tumor
+8146	Tückische Klaue
+8150	Tiefsteinsalz
+8151	Fläschchen Mojo
+8152	Fläschchen großes Mojo
+8153	Wildranke
+8154	Skorpidschuppe
+8165	Abgenutzte Drachenschuppe
+8167	Schildkrötenschuppe
+8168	Pechschwarze Feder
+8169	Dicker Balg
+8170	Unverwüstliches Leder
+8171	Unverwüstlicher Balg
+8172	Geschmeidiger dicker Balg
+8173	Dickes Rüstungsset
+8174	Bequemer Lederhut
+8175	Tunika des Nachtschleichers
+8176	Stirnband des Nachtschleichers
+8185	Schildkrötenschuppengamaschen
+8187	Schildkrötenschuppenhandschuhe
+8189	Schildkrötenschuppenbrustplatte
+8191	Schildkrötenschuppenhelm
+8192	Schultern des Nachtschleichers
+8193	Hose des Nachtschleichers
+8195	Umhang des Nachtschleichers
+8197	Stiefel des Nachtschleichers
+8198	Schildkrötenschuppenarmschienen
+8200	Große Voodoorobe
+8201	Große Voodoomaske
+8202	Große Voodoohose
+8203	Feste Skorpidbrustplatte
+8204	Feste Skorpidhandschuhe
+8205	Feste Skorpidarmschienen
+8206	Feste Skorpidgamaschen
+8207	Feste Skorpidschulterstücke
+8208	Fester Skorpidhelm
+8209	Feste Skorpidstiefel
+8210	Wildlederschultern
+8211	Wildlederweste
+8212	Wildledergamaschen
+8213	Wildlederstiefel
+8214	Wildlederhelm
+8215	Wildlederumhang
+8216	Großer Voodooumhang
+8217	Schnellziehköcher
+8218	Dicker Ledermunitionsbeutel
+8244	Fehlerlose Draenethystsphäre
+8343	Schwerer Seidenfaden
+8344	Silbrige Spinndrüsen
+8345	Wolfskopfhelm
+8346	Stulpen des Meeres
+8347	Drachenschuppenstulpen
+8348	Helm des Feuers
+8349	Gefiederte Brustplatte
+8363	Voodooglücksbringer des Schamanen
+8364	Mithrilkopfforelle
+8365	Rohe Mithrilkopfforelle
+8367	Drachenschuppenbrustplatte
+8368	Dicker Wolfsbalg
+8385	Muster: Schildkrötenschuppenhandschuhe
+8390	Muster: Großer Voodooumhang
+8391	Kicherfangunterkiefer
+8392	Feuerverbrannte Eberlunge
+8393	Skorpokzange
+8394	Basiliskengehirn
+8395	Muster: Feste Skorpidbrustplatte
+8396	Geiermuskelmagen
+8397	Muster: Feste Skorpidarmschienen
+8398	Muster: Feste Skorpidhandschuhe
+8399	Muster: Feste Skorpidstiefel
+8400	Muster: Feste Skorpidschulterstücke
+8401	Muster: Feste Skorpidgamaschen
+8402	Muster: Fester Skorpidhelm
+8409	Muster: Schultern des Nachtschleichers
+8428	Gefüllte Taudrüse
+8429	Durchstochene Taudrüse
+8430	Leere Taudrüse
+8431	Spule des Lichts Chartreuse Seidenfaden
+8443	Gahz'ridian-Ornament
+8444	Henkerschlüssel
+8463	Kriegshäuptlingsbefehle
+8483	Wasserbeutel eines Wüstenläufers
+8485	Katzentransportkorb (Bombay)
+8486	Katzentransportkorb (Cornish Rex)
+8487	Katzentransportkorb (Orangene Tigerkatze)
+8488	Katzentransportkorb (Silberne Tigerkatze)
+8489	Katzentransportkorb (Weißes Kätzchen)
+8490	Katzentransportkorb (Siamkatze)
+8491	Katzentransportkorb (Schwarze Tigerkatze)
+8492	Papageienkäfig (Grünflügel-Ara)
+8495	Papageienkäfig (Senegal)
+8496	Papageienkäfig (Nymphensittich)
+8497	Hasenkäfig (Schneehase)
+8500	Große Ohreule
+8501	Falkeneule
+8508	Große Flosse
+8523	Feldtestset
+8526	Violetter Tragan
+8529	Noggenfogger-Elixier
+8544	Magiestoffverband
+8545	Schwerer Magiestoffverband
+8548	Wünschel-mato-Rute
+8563	Roter Roboschreiter
+8564	Hippogryphen-Ei
+8587	Centipaarinsektenteile
+8588	Pfeife des smaragdfarbenen Raptors
+8591	Pfeife des türkisfarbenen Raptors
+8592	Pfeife des violetten Raptors
+8593	Scrimshanks Feldmesser-Ausstattung
+8595	Blauer Roboschreiter
+8629	Zügel des gestreiften Nachtsäblers
+8631	Zügel des gestreiften Frostsäblers
+8632	Zügel des gefleckten Frostsäblers
+8683	Claras frischer Apfel
+8684	Hinterland-Honigwelle
+8723	Kalif Skorpidstichs Kopf
+8748	Doppelpanzerhelmkappe
+8752	Laminierter Schuppenreif
+8753	Glatter Lederhelm
+8754	Köperbedeckung
+8755	Leichter Plattenhelm
+8766	Trichterwindentau
+8827	Trunk des Wasserwandelns
+8831	Lila Lotus
+8836	Arthas' Tränen
+8838	Sonnengras
+8839	Blindkraut
+8845	Geisterpilz
+8846	Gromsblut
+8923	Essenz der Pein
+8924	Staub der Verschlechterung
+8925	Kristallphiole
+8926	Sofort wirkendes Gift IV
+8927	Sofort wirkendes Gift V
+8928	Sofort wirkendes Gift VI
+8932	Alteraclochkäse
+8948	Getrockneter Königsboletus
+8949	Elixier der Beweglichkeit
+8950	Hausgemachter Kirschkuchen
+8951	Elixier der Verteidigung
+8952	Geröstete Wachtel
+8953	Frittierte Kochbanane
+8956	Öl des Feuerbrandes
+8957	Rückenflossenheilbutt
+8959	Roher Rückenflossenheilbutt
+8973	Dicker Yetibalg
+8984	Tödliches Gift III
+8985	Tödliches Gift IV
+9030	Regenerationstrank
+9036	Magiewiderstandstrank
+9060	Veredelter Mithrilzylinder
+9061	Goblin-Raketentreibstoff
+9088	Arthas' Gabe
+9144	Wildrankentrank
+9149	Stein der Weisen
+9153	Maschinenblaupausen
+9154	Trunk der Untotenentdeckung
+9155	Arkanes Elixier
+9172	Unsichtbarkeitstrank
+9179	Elixier der großen Intelligenz
+9187	Elixier der großen Beweglichkeit
+9189	Shays Glocke
+9197	Trunk der Traumvision
+9206	Elixier der großen Stärke
+9210	Geisterfarbstoff
+9214	Zauberfoliant des Infernos
+9224	Trank des Dämonentötens
+9233	Trunk der Dämonenentdeckung
+9234	Tiara der Tiefen
+9237	Mähne eines Waldpfotengnolls
+9238	Unbeschädigte Skarabäusschale
+9241	Hochheiliger Schlaghammer
+9242	Uralte Schrifttafel
+9244	Stoleys Lieferung
+9246	Feuerbarts Kopf
+9247	Nagaschuppe der Hasskämme
+9248	Geheimnisvolles Relikt
+9255	Lahassa-Essenz
+9256	Imbel-Essenz
+9257	Samha-Essenz
+9258	Byltan-Essenz
+9260	Flüchtiger Rum
+9262	Schwarzes Vitriol
+9264	Elixier der Schattenmacht
+9276	Piraten-Schließkiste
+9277	Techbots Speicherkern
+9278	Grundlegendes Artifix
+9279	Weiße Lochkarte
+9294	Rezept: Wildrankentrank
+9299	Thermapluggs Safekombination
+9300	Rezept: Trank des Dämonentötens
+9301	Rezept: Elixier der Schattenmacht
+9302	Rezept: Geisterfarbstoff
+9303	Rezept: Stein der Weisen
+9304	Rezept: Eisen in Gold transmutieren
+9305	Rezept: Mithril in Echtsilber transmutieren
+9308	Schmutzverkrustetes Objekt
+9309	Robomechanische Gedärme
+9312	Blaues Feuerwerk
+9313	Grünes Feuerwerk
+9314	Feuerwerk mit roten Streifen
+9315	Feuerwerk mit gelben Rosen
+9318	Rotes Feuerwerk
+9320	Schädel der Witherbark
+9322	Unbeschädigter Giftbeutel
+9326	Schmutzverkrusteter Ring
+9327	DELTA-Daten-Sicherheitszugangskarte
+9332	Verkrustete Verbände
+9333	Befleckte silberne Halskette
+9334	Gesprungene Töpferwaren
+9335	Zerbrochene Obsidiankeule
+9336	Goldüberkronter Troll-Hauer
+9355	Kreolen-Ohrring
+9356	Ein Holzbein
+9357	Ein Papageienskelett
+9358	Ein Kopftuch
+9366	Goldene Schuppenstulpen
+9369	Schillernder Grimmlingflitzerflügel
+9370	Gordunnischriftrolle
+9371	Gordunnikugel
+9437	Ungetestete Basilisken-Probe
+9439	Ungetestete Hyänenprobe
+9442	Ungetestete Skorpidprobe
+9444	Techbot-CPU-Hülle
+9451	Blubberwasser
+9460	Grimmtotemhorn
+9472	Hexxs Schlüssel
+9523	Trollaushärter
+9530	Horn von Hasskralle
+9589	Verkrustete Mineralien
+9590	Abgesplitterter Baumstamm
+9591	Widerstandsfähige Sehne
+9592	Metallische Fragmente
+9719	Zerbrochene Klinge der Helden
+9738	Edelstein von Kobrahn
+9739	Edelstein von Anacondra
+9740	Edelstein von Pythas
+9741	Edelstein von Serpentis
+9998	Schwarze Magiestoffweste
+9999	Schwarze Magiestoffgamaschen
+10000	Margols Horn
+10001	Schwarze Magiestoffrobe
+10002	Schattenzwirnhose
+10003	Schwarze Magiestoffhandschuhe
+10004	Schattenzwirnrobe
+10007	Rote Magiestoffweste
+10008	Weiße Banditenmaske
+10009	Rote Magiestoffhose
+10010	Sturmstoffhose
+10011	Sturmstoffhandschuhe
+10018	Rote Magiestoffhandschuhe
+10019	Traumzwirnhandschuhe
+10020	Sturmstoffweste
+10021	Traumzwirnweste
+10023	Schattenzwirnhandschuhe
+10024	Schwarzes Magiestoffstirnband
+10025	Schattenzwirnmaske
+10026	Schwarze Magiestoffstiefel
+10027	Schwarze Magiestoffschultern
+10028	Schattenzwirnschultern
+10029	Rote Magiestoffschultern
+10030	Admiralshut
+10031	Schattenzwirnstiefel
+10032	Sturmstoffstirnband
+10033	Rotes Magiestoffstirnband
+10034	Smokinghemd
+10035	Smokinghose
+10036	Smokingjacke
+10038	Sturmstoffschultern
+10039	Sturmstoffstiefel
+10040	Weißes Hochzeitskleid
+10041	Traumzwirnreif
+10042	Aschenstoffrobe
+10044	Aschenstoffstiefel
+10045	Einfache Leinenhose
+10046	Einfache Leinenstiefel
+10047	Einfacher Kilt
+10048	Bunter Kilt
+10050	Magiestofftasche
+10051	Rote Magiestofftasche
+10052	Oranges Kampfhemd
+10053	Einfaches schwarzes Kleid
+10054	Lavendelfarbenes Magiestoffhemd
+10055	Rosa Magiestoffhemd
+10056	Oranges Magiestoffhemd
+10249	Meisterumhang
+10284	Herkömmliches Mehl
+10285	Schattenseide
+10286	Herz der Wildnis
+10290	Rosa Farbstoff
+10305	Rolle des Schutzes IV
+10306	Rolle der Willenskraft IV
+10307	Rolle der Ausdauer IV
+10308	Rolle der Intelligenz IV
+10309	Rolle der Beweglichkeit IV
+10310	Rolle der Stärke IV
+10311	Muster: Oranges Kampfhemd
+10314	Muster: Lavendelfarbenes Magiestoffhemd
+10317	Muster: Rosa Magiestoffhemd
+10318	Muster: Admiralshut
+10321	Muster: Smokinghemd
+10323	Muster: Smokinghose
+10325	Muster: Weißes Hochzeitskleid
+10326	Muster: Smokingjacke
+10338	Frischer Zhevra-Kadaver
+10360	Schwarze Königsnatter
+10361	Braune Natter
+10392	Purpurrote Natter
+10393	Kakerlake
+10394	Präriehundepfeife
+10420	Schädel des Kältebringers
+10421	Raue Kupferweste
+10423	Bronzene Gamaschen mit Versilberung
+10438	Felix' Kasten
+10442	Geheimnisvolles Artefakt
+10446	Herz von Obsidion
+10450	Unbeschädigte Hippogryphenfeder
+10458	Gebet an Elune
+10459	Häuptling Spitzhauer Dornenmantels Kopf
+10467	Händlerranzen
+10498	Gyromatischer Mikroregler
+10499	Hellaugenschutzbrille
+10500	Feuerschutzbrille
+10501	Katzenaugen-Ultraschutzbrille
+10502	Zaubermachtschutzbrille Xtrem
+10503	Rosarote Schutzbrille
+10504	Grüne Linse
+10505	Robustes Sprengpulver
+10506	Tiefentaucherhelm
+10507	Robustes Dynamit
+10508	Mithrildonnerbüchse
+10509	Herz der Flamme
+10510	Schwerkalibriges Mithrilgewehr
+10511	Golemöl
+10512	Stark einschlagende Mithrilpatronen
+10513	Gyro-Mithrilgeschoss
+10514	Mithrilschrapnellbombe
+10518	Fallschirmumhang
+10538	Schrifttafel von Beth'Amara
+10539	Schrifttafel von Jin'yael
+10540	Schrifttafel von Markri
+10541	Schrifttafel von Sael'hai
+10542	Goblin-Bergbauhelm
+10543	Goblinscher Schutzhelm
+10545	Gnomen-Schutzbrille
+10546	Tödliches Zielfernrohr
+10548	Heckenschützen-Zielfernrohr
+10551	Thoriumbeschichteter Dolch
+10552	Symbol von Ragnaros
+10556	Steinkreis
+10558	Goldkraftkern
+10559	Mithrilrohr
+10560	Instabiler Auslöser
+10561	Mithrilgehäuse
+10562	Hochexplosive Bombe
+10563	Abpausbild: Rune von Beth'Amara
+10564	Abpausbild: Rune von Jin'yael
+10565	Abpausbild: Rune von Markri
+10566	Abpausbild: Rune von Sael'hai
+10576	Mechanischer Mithrildrachling
+10577	Goblinmörser
+10579	Explosiver Pfeil
+10586	Der Große
+10587	Goblinbombenspender
+10588	Goblin-Raketenhelm
+10592	Katzenaugentrunk
+10598	Blutiger Hetärenkopf
+10599	Geschlagener Hetärenkopf
+10600	Verwundeter Hetärenkopf
+10601	Bauplan: Hellaugenschutzbrille
+10602	Bauplan: Tödliches Zielfernrohr
+10607	Bauplan: Tiefentaucherhelm
+10609	Bauplan: Mechanischer Mithrildrachling
+10620	Thoriumerz
+10621	Runenverzierte Rolle
+10639	Hyazinth-Pilz
+10640	Waldwebersekret
+10641	Mondblütenlilie
+10644	Rezept: Goblin-Raketentreibstoff
+10645	Gnomentodesstrahl
+10646	Goblinsche Pioniersprengladung
+10647	Ingenieurstinte
+10648	Leeres Pergament
+10660	Erste Mosh'aru-Schrifttafel
+10661	Zweite Mosh'aru-Schrifttafel
+10684	Kolossaler Fallschirm
+10713	Pläne: Veredelter Mithrilzylinder
+10714	Kristallisierter Azsharit
+10715	Kim'jaels Zielfernrohr
+10716	Gnomenschrumpfstrahl
+10717	Kim'jaels Kompass
+10718	Kim'jaels Wizzlegoober
+10719	Mobiler Alarm
+10720	Gnomen-Net-o-Matik-Projektor
+10721	Gnomen-Unglücksverhinderungsgürtel
+10722	Kim'jaels gefülltes Huhn
+10724	Gnomen-Raketenstiefel
+10725	Gnomen-Kampfhuhn
+10726	Gnomen-Gedankenkontrollkappe
+10727	Goblinscher Drachenwerfer
+10728	Muster: Schwarzes Schwadroneurshemd
+10752	Smaragdbesetzte Truhe
+10753	Amulett von Grol
+10754	Amulett von Sevine
+10755	Amulett von Allistarj
+10819	Wildekinfeder
+10839	Kristallisierte Notiz
+10840	Kristallisierte Notiz
+10841	Golddorntee
+10858	Pläne: Robuster Eisenschlägel
+10918	Wundgift
+10920	Wundgift II
+10921	Wundgift III
+10922	Wundgift IV
+10938	Geringe Magieessenz
+10939	Große Magieessenz
+10940	Seltsamer Staub
+10958	Hilarys Halskette
+10978	Kleiner gleißender Splitter
+10998	Geringe Astralessenz
+10999	Ironfel
+11018	Un'Goro-Erde
+11020	Immergrünbeutel
+11022	Paket mit Tharlendrissamenkörnern
+11023	Ancona-Huhn
+11026	Baumfrosch-Kasten
+11027	Waldfrosch-Kasten
+11039	Formel: Umhang - Schwache Beweglichkeit
+11040	Morgenkorn
+11058	Sha'nis Nasenring
+11078	Reliktkastenschlüssel
+11080	Gor'teshs abgehackter Kopf
+11082	Große Astralessenz
+11083	Seelenstaub
+11084	Großer gleißender Splitter
+11101	Formel: Armschiene - Geringe Stärke
+11108	Verblasste Fotografie
+11109	Spezial-Hühnerfutter
+11112	Forscherausrüstung
+11113	Kiste mit Lebensmitteln
+11114	Dinosaurierknochen
+11119	Millys Ernte
+11126	Schrifttafel von Kurniya
+11127	Aufgestöberte Waren
+11128	Goldrute
+11129	Essenz der Elemente
+11130	Runenverzierte Goldrute
+11134	Geringe Mystikeressenz
+11135	Große Mystikeressenz
+11137	Visionenstaub
+11138	Kleiner leuchtender Splitter
+11139	Großer leuchtender Splitter
+11140	Gefängniszellenschlüssel
+11141	Köder
+11143	Nugget-Patrone
+11144	Echtsilberrute
+11145	Runenverzierte Echtsilberrute
+11147	Samophlang-Handbuchumschlag
+11148	Samophlang-Handbuchseite
+11150	Formel: Handschuhe - Bergbau
+11151	Formel: Handschuhe - Kräuterkunde
+11152	Formel: Handschuhe - Angeln
+11163	Formel: Armschiene - Geringe Abwehr
+11166	Formel: Handschuhe - Kürschnerei
+11172	Silbrige Klauen
+11173	Eisenstammherz
+11174	Geringe Netheressenz
+11175	Große Netheressenz
+11176	Traumstaub
+11177	Kleiner strahlender Splitter
+11178	Großer strahlender Splitter
+11179	Goldene Flamme
+11184	Blauer Machtkristall
+11185	Grüner Machtkristall
+11186	Roter Machtkristall
+11188	Gelber Machtkristall
+11203	Formel: Handschuhe - Hochentwickelter Bergbau
+11205	Formel: Handschuhe - Hochentwickelte Kräuterkunde
+11206	Formel: Umhang - Geringe Beweglichkeit
+11207	Formel: Waffe - Feurige Waffe
+11223	Formel: Armschiene - Abwehr
+11225	Formel: Armschiene - Große Ausdauer
+11242	Evowurzel
+11266	Gerissener Elementarsplitter
+11268	Argelmachs Kopf
+11269	Intakter Elementarkern
+11284	Genaue Patronen
+11285	Gezackter Pfeil
+11287	Geringer Magiezauberstab
+11288	Großer Magiezauberstab
+11289	Geringer Mystikerzauberstab
+11291	Sternenholz
+11303	Feiner Kurzbogen
+11304	Feiner Langbogen
+11305	Handfester Kurzbogen
+11306	Stabiler Doppelbogen
+11307	Massiver Langbogen
+11308	Sylvankurzbogen
+11309	Das Herz des Berges
+11313	Ribblys Kopf
+11316	Blutblüte
+11318	Dunst der Atal'ai
+11325	Dunkeleisenbierbecher
+11362	Mittlerer Köcher
+11370	Dunkeleisenerz
+11371	Dunkeleisenbarren
+11382	Blut des Berges
+11384	Zerbrochene Basiliskenzähne
+11385	Basiliskenschuppe
+11386	Matschiges Basiliskenauge
+11387	Basiliskenherz
+11388	Basiliskengift
+11389	Schimmernde Basiliskenhaut
+11390	Zerbrochener Fledermaus-Fangzahn
+11391	Stachelfledermausflügel
+11392	Abgespaltene Fledermausklaue
+11393	Kleiner Fledermausschädel
+11394	Fledermausherz
+11395	Fledermausohr
+11402	Schicker Fledermauspelz
+11403	Großer Fledermausfangzahn
+11404	Böses Fledermausauge
+11405	Riesensilbervene
+11406	Faulendes Bärengerippe
+11407	Zerrissener Bärenpelz
+11408	Bärenkiefer
+11409	Bärenflanke
+11410	Klaue eines wilden Bären
+11411	Großer Bärenknochen
+11414	Ergraute Mähne
+11415	Gemischte Beeren
+11416	Zierlicher Brustkorb
+11419	Mysteriöses unausgebrütetes Ei
+11420	Elegantes Schreibwerkzeug
+11444	Fleisch aus dem 'Grimmigen Säufer'
+11464	Marshal Windsors verlorene Informationen
+11465	Marshal Windsors verlorene Informationen
+11467	Medaillon der Blackrock
+11468	Dunkeleisengürteltasche
+11472	Silbermähnenpirscherflanke
+11476	U'chas Pelz
+11477	Weiße Ravasaurusklaue
+11478	Un'Goro-Gorillapelz
+11479	Un'Goro-Stampferpelz
+11480	Un'Goro-Donnererpelz
+11503	Blutharz
+11504	Teil eines Dreschadongerippes
+11513	Besudeltes Vitriol
+11514	Teufelsunhold
+11583	Kaktusapfel
+11590	Mechanisches Reparierset
+11604	Dunkeleisenplatte
+11605	Dunkeleisenschultern
+11606	Dunkeleisenpanzer
+11607	Dunkeleisenzerreißer
+11608	Dunkeleisenpulverisierer
+11611	Pläne: Dunkeleisenzerreißer
+11612	Pläne: Dunkeleisenplatte
+11614	Pläne: Dunkeleisenpanzer
+11615	Pläne: Dunkeleisenschultern
+11668	Flöte des Xavaric
+11674	Jadefeuerteufelsbinder
+11723	Goodsteels ausbalancierter Flamberg
+11724	Überfälliges Päckchen
+11725	Robuster Kristallbeinschaft
+11727	Goodsteel-Geschäftsbuch
+11751	Brennende Essenz
+11752	Schwarzes Blut der Gequälten
+11753	Auge von Kajal
+11754	Schwarzer Diamant
+11813	Formel: Rauchendes Herz des Berges
+11818	Schlüssel für Grimesilt-Nebengebäude
+11825	Winzige wandelnde Bombe
+11826	Lil' Smoky
+11827	Bauplan: Lil' Smoky
+11828	Bauplan: Winzige wandelnde Bombe
+11829	Un'Goro-Asche
+11830	Eingesponnene Dimetrodonschuppe
+11831	Eingesponnene Pterrordaxschuppe
+11834	Superklebriger Teer
+11837	Gorishiduftdrüse
+11840	Meistererbauerhemd
+11885	Schattenschmiedefackel
+11937	Praller Sack Münzen
+11938	Sack Edelsteine
+11939	Glänzender Armreif
+11940	Funkelnde Halskette
+11941	Falsche Dokumente
+11942	Rechtsdokumente
+11944	Dunkeleisenkinderstiefel
+11945	Dunkeleisenring
+11946	Feueropalhalskette
+11966	Kleiner Sack Münzen
+12033	Juwelen der Familie Thaurissan
+12037	Eigenartiges Fleisch
+12162	Pläne: Gehärtetes Eisenkurzschwert
+12163	Pläne: Mondstahlbreitschwert
+12164	Pläne: Massive Eisenaxt
+12184	Raptorfleisch
+12190	Trank des traumlosen Schlafs
+12191	Schließkassette der SILBERMORGEN
+12192	Schließkassette der NEBELSCHLEIER
+12202	Tigerfleisch
+12203	Rotes Wolfsfleisch
+12204	Schweres Kodofleisch
+12205	Weißes Spinnenfleisch
+12206	Zartes Krebsfleisch
+12207	Riesenei
+12208	Zartes Wolfsfleisch
+12209	Mageres Wolfsteak
+12210	Gerösteter Raptor
+12212	Dschungeleintopf
+12213	Aas Surprise
+12214	Eigenartiger Eintopf
+12215	Schwerer Kodoeintopf
+12216	Gewürzter Chilikrebs
+12217	Drachenodemchili
+12218	Monsteromelett
+12220	Intakte Elementararmschiene
+12223	Fleischiger Fledermausflügel
+12224	Knuspriger Fledermausflügel
+12226	Rezept: Knuspriger Fledermausflügel
+12228	Rezept: Gerösteter Raptor
+12229	Rezept: Scharfe Wolfrippchen
+12230	Teufelswaldschleimprobe
+12231	Rezept: Dschungeleintopf
+12232	Rezept: Aas Surprise
+12233	Rezept: Eigenartiger Eintopf
+12235	Un'Goro-Brühschleimer-Probe
+12237	Feine Krebsbrocken
+12239	Rezept: Drachenodemchili
+12240	Rezept: Schwerer Kodoeintopf
+12242	Meereskreaturknochen
+12247	Breitklingenmesser
+12248	Langdolch der Tollkühnheit
+12249	Gnadenlose Axt
+12250	Mitternachtsaxt
+12251	Großer Stecken
+12252	Stab des Schutzes
+12253	Blitzendroter Umhang
+12254	Gut eingeölter Umhang
+12255	Bleiche Gamaschen
+12256	Aschenstoffgamaschen
+12257	Schwerer gekerbter Gürtel
+12259	Glitzernder Stahldolch
+12260	Sengende Goldklinge
+12289	Meeresschildkrötenüberreste
+12334	Frosthagelsplitter
+12335	Edelstein der Gluthauer
+12336	Edelstein der Felsspitzoger
+12337	Edelstein der Blutäxte
+12341	Obstprobe der Schwarzfelle
+12342	Getreideprobe der Schwarzfelle
+12343	Nussprobe der Schwarzfelle
+12345	Bijous Habseligkeiten
+12352	Doomriggers Schnalle
+12356	Ei eines Steilhangflügeldrachen
+12358	Darkstone-Schrifttafel
+12359	Thoriumbarren
+12360	Arkanitbarren
+12361	Blauer Saphir
+12363	Arkankristall
+12364	Gewaltiger Smaragd
+12365	Verdichteter Stein
+12366	Dickes Yetifell
+12367	Makelloses Yetihorn
+12382	Schlüssel zur Stadt
+12383	Mondbestrahlte Feder
+12402	Uraltes Ei
+12404	Verdichteter Wetzstein
+12405	Thoriumrüstung
+12406	Thoriumgürtel
+12408	Thoriumarmschienen
+12409	Thoriumstiefel
+12410	Thoriumhelm
+12411	Dritte Mosh'aru-Schrifttafel
+12412	Vierte Mosh'aru-Schrifttafel
+12414	Thoriumgamaschen
+12415	Strahlende Brustplatte
+12416	Strahlender Gürtel
+12417	Strahlender Reif
+12418	Strahlende Handschuhe
+12419	Strahlende Stiefel
+12420	Strahlende Gamaschen
+12422	Imperiale Plattenrüstung
+12424	Imperialer Plattengürtel
+12425	Imperiale Plattenarmschienen
+12426	Imperiale Plattenstiefel
+12427	Imperialer Plattenhelm
+12428	Imperiale Plattenschultern
+12429	Imperiale Plattengamaschen
+12430	E'ko eines Frostsäblers
+12431	E'ko der Winterfelle
+12432	E'ko eines Splitterzahns
+12433	E'ko eines Wildekins
+12434	E'ko einer Eiswindschimäre
+12435	E'ko eines Eisdistelyetis
+12436	E'ko der Frosthagelriesen
+12444	Unbeschädigtes Horn einer Eiswindschimäre
+12467	Fremdartiges Ei
+12524	Blaugefiedertes Amulett
+12525	Jarons Laden
+12530	Spitzenspinnenei
+12533	Beschlagene Pike
+12534	Omokks Kopf
+12558	Blaugefiederte Halskette
+12562	Wichtige Blackrockdokumente
+12564	Auftragsmordnotiz
+12584	Langschwert des Großmarschalls
+12586	Unreifer Giftbeutel
+12607	Glänzende chromatische Schuppe
+12610	Runenverzierte Plattenschultern
+12611	Runenverzierte Plattenstiefel
+12612	Runenverzierter Plattenhelm
+12613	Runenverzierte Brustplatte
+12614	Runenverzierte Plattengamaschen
+12618	Verzauberte Thoriumbrustplatte
+12619	Verzauberte Thoriumgamaschen
+12620	Verzauberter Thoriumhelm
+12622	Splitterzahnfleisch
+12623	Fleisch einer Eiswindschimäre
+12624	Wilddornpanzerung
+12625	Schultern der Morgenröte
+12631	Feurige Plattenstulpen
+12632	Sturmstulpen
+12633	Helm der weißen Seele
+12636	Helm des großen Häuptlings
+12638	Andorhal-Uhr
+12639	Festungsstulpen
+12640	Löwenherzhelm
+12641	Unverwundbarer Panzer
+12643	Verdichteter Gewichtsstein
+12644	Verdichteter Schleifstein
+12645	Thoriumschildstachel
+12655	Verzauberter Thoriumbarren
+12662	Dämonische Rune
+12703	Muster: Sturmstulpen
+12706	Pläne: Runenverzierte Plattenschultern
+12707	Pläne: Runenverzierte Plattenstiefel
+12708	Crossroads Vorratskisten
+12714	Pläne: Runenverzierter Plattenhelm
+12718	Pläne: Runenverzierte Brustplatte
+12719	Pläne: Runenverzierte Plattengamaschen
+12722	Andere Glücksbringerhälfte
+12728	Muster: Unverwundbarer Panzer
+12732	Brandpulveragave
+12733	Hochheiliges Frostsäblerfleisch
+12734	Verzauberter scharlachroter Faden
+12735	Ausgefranste Monstrositätenstickerei
+12736	Frostraunens Balsamierungsflüssigkeit
+12737	Düsterkraut
+12738	Dalsons Plumpskloschlüssel
+12740	Fünfte Mosh'aru-Schrifttafel
+12741	Sechste Mosh'aru-Schrifttafel
+12753	Schattenhaut
+12764	Thoriumgroßschwert
+12765	Geheimnotiz Nr.1
+12766	Geheimnotiz Nr.2
+12768	Geheimnotiz Nr.3
+12769	Kahlholzhacke
+12771	Leeres Feuerwasserfläschchen
+12772	Veredelter Thoriumhammer
+12773	Verschnörkelte Thoriumhandaxt
+12774	Dämmerungsschneide
+12775	Gewaltige Thoriumstreitaxt
+12776	Verzauberter Kampfhammer
+12777	Loderflammenrapier
+12780	General Drakkisaths Befehl
+12781	Beschaulichkeit
+12782	Verderbnis
+12783	Herzsucher
+12784	Arkanitschnitter
+12790	Arkanitchampion
+12792	Vulkanischer Hammer
+12794	Meisterlicher Sturmhammer
+12795	Blutkralle
+12796	Hammer der Titanen
+12797	Frostwache
+12798	Vernichter
+12799	Großer Opal
+12800	Azerothianischer Diamant
+12802	Dunkelspeer
+12803	Essenz des Lebens
+12804	Mächtiges Mojo
+12806	Ungeschmiedete runenbedeckte Brustplatte
+12808	Essenz des Untodes
+12809	Wächterstein
+12810	Verzaubertes Leder
+12811	Rechtschaffene Kugel
+12812	Ungebrannte Plattenstulpen
+12814	Flaschenflamme
+12819	Pläne: Verschnörkelte Thoriumhandaxt
+12820	Feuerwasser der Winterfelle
+12822	Toxinschrecken-Tröpfchen
+12823	Pläne: Gewaltige Thoriumstreitaxt
+12827	Pläne: Beschaulichkeit
+12828	Pläne: Vulkanischer Hammer
+12829	Kiste der Winterfelle
+12830	Pläne: Verderbnis
+12833	Pläne: Hammer der Titanen
+12834	Pläne: Arkanitchampion
+12835	Pläne: Vernichter
+12836	Pläne: Frostwache
+12837	Pläne: Meisterlicher Sturmhammer
+12838	Pläne: Arkanitschnitter
+12839	Pläne: Herzsucher
+12841	Geißelstein des Eindringlings
+12842	Kunstlos geschriebenes Log
+12843	Geißelstein des Verderbers
+12845	Medaillon des Glaubens
+12884	Arnaks Huf
+12886	Pamelas Puppenkopf
+12887	Pamelas Puppe, linke Seite
+12888	Pamelas Puppe, rechte Seite
+12894	Josephs Ehering
+12896	Erstes Reliktfragment
+12897	Zweites Reliktfragment
+12898	Drittes Reliktfragment
+12899	Viertes Reliktfragment
+12900	Annalen von Darrowshire
+12924	Ritualkerze
+12938	Blut von Helden
+12946	Hyperkondensator-Dingsda
+12954	Davils Buchband
+12955	Redpaths Schild
+12956	Schädel von Horgus
+12957	Zertrümmertes Schwert von Marduk
+12958	Rezept: Arkanit transmutieren
+12973	Scharlachrote Kanonenkugel
+12976	Verzahnte Klinge
+12990	Messers Schneide
+13086	Zügel des Winterspringfrostsäblers
+13140	Blutroter Schlüssel
+13157	Stinkender Schädel
+13164	Herz der Schuppe
+13174	Verseuchte Fleischprobe
+13176	Geißeldaten
+13180	Weihwasser von Stratholme
+13207	Schattenlord Fel'dans Kopf
+13251	Kopf von Baron Rivendare
+13287	Muster: Raptorbalgharnisch
+13288	Muster: Raptorbalggürtel
+13302	Marktgasse, Briefkastenschlüssel
+13303	Kreuzzüglerplatz, Briefkastenschlüssel
+13304	Feststraße, Briefkastenschlüssel
+13305	Ältestenplatz, Briefkastenschlüssel
+13306	Königsplatz, Briefkastenschlüssel
+13307	Ezra Grimms Briefkastenschlüssel
+13308	Bauplan: Eisdeflektor
+13309	Bauplan: Liebevoll hergestelltes Schießeisen
+13310	Bauplan: Genaues Zielfernrohr
+13311	Bauplan: Mechanischer Drachling
+13313	Hochheilige Schriften der Hochgeborenen
+13320	Arkanbeschleuniger
+13321	Grüner Roboschreiter
+13322	Unlackierter Roboschreiter
+13331	Rotes Skelettpferd
+13332	Blaues Skelettpferd
+13333	Braunes Skelettpferd
+13334	Grünes Skelettschlachtross
+13352	Vosh'gajins Schlangenstein
+13354	Ektoplasmaresonator
+13356	Somatischer Verstärker
+13357	Knöcherner Aufstachler
+13362	Brief von der Front
+13363	Gemeinde-Proklamation
+13364	Ezra Grimms Werbung
+13365	Stadtversammlungsnotiz
+13366	Geniales Spielzeug
+13367	Eingepacktes Geschenk
+13371	Vater Flamme
+13422	Steinschuppenaal
+13423	Steinschuppenöl
+13442	Mächtiger Wuttrank
+13443	Überragender Manatrank
+13444	Erheblicher Manatrank
+13445	Elixier der großen Verteidigung
+13446	Erheblicher Heiltrank
+13447	Elixier der Weisen
+13448	Die Besitzurkunde für Caer Darrow
+13450	Die Besitzurkunde für Southshore
+13451	Die Besitzurkunde für Tarrens Mühle
+13452	Elixier des Mungos
+13453	Elixier der rohen Gewalt
+13454	Großes Arkanelixier
+13455	Großer Steinschildtrank
+13456	Großer Frostschutztrank
+13457	Großer Feuerschutztrank
+13458	Großer Naturschutztrank
+13459	Großer Schattenschutztrank
+13460	Großer Heiligschutztrank
+13461	Großer Arkanschutztrank
+13462	Läuterungstrank
+13463	Traumblatt
+13464	Goldener Sansam
+13465	Bergsilberweisling
+13466	Pestblüte
+13467	Eiskappe
+13468	Schwarzer Lotus
+13469	Kopf von Weldon Barov
+13470	Kopf von Alexi Barov
+13471	Die Besitzurkunde für Brill
+13476	Rezept: Mächtiger Wuttrank
+13477	Rezept: Überragender Manatrank
+13478	Rezept: Elixier der überragenden Verteidigung
+13479	Rezept: Elixier der Weisen
+13480	Rezept: Erheblicher Heiltrank
+13482	Rezept: Luft zu Feuer transmutieren
+13483	Rezept: Feuer zu Erde transmutieren
+13484	Rezept: Erde zu Wasser transmutieren
+13485	Rezept: Wasser zu Luft transmutieren
+13491	Rezept: Elixier des Mungos
+13494	Rezept: Großer Feuerschutztrank
+13495	Rezept: Großer Frostschutztrank
+13497	Rezept: Großer Arkanschutztrank
+13501	Rezept: Erheblicher Manatrank
+13503	Alchimistenstein
+13506	Fläschchen der Versteinerung
+13509	Klammer der Voraussicht
+13510	Fläschchen der Titanen
+13511	Fläschchen mit destillierter Weisheit
+13512	Fläschchen mit oberster Macht
+13513	Fläschchen mit chromatischem Widerstand
+13519	Rezept: Fläschchen der Titanen
+13521	Rezept: Fläschchen mit oberster Macht
+13523	Das Blut Unschuldiger
+13536	Horn der Erweckung
+13545	Schalentier
+13585	Andenken der Erinnerung
+13626	Menschlicher Kopf von Ras Frostraunen
+13702	Verdammniskraut
+13703	Kodoknochen
+13724	Angereicherter Manakeks
+13725	Krastinovs Tasche der Schrecken
+13754	Roher glänzender Machtfisch
+13755	Roher Winterkalmar
+13756	Roher Sommerbarsch
+13758	Roher Rotkiemen
+13759	Roher Nachtflossenschnapper
+13760	Roher Sonnenschuppenlachs
+13810	Gesegnete Sonnenfrucht
+13813	Gesegneter Sonnenfruchtsaft
+13815	Beliebige Rune
+13816	Feines Langschwert
+13817	Schmales Großschwert
+13818	Gezackte Axt
+13819	Ausbalancierte Kriegsaxt
+13820	Schlagkolben
+13821	Unförmiger Schlägel
+13822	Stacheldolch
+13823	Plumper Kriegsstab
+13824	Doppellangbogen
+13825	Scharfe Muskete
+13850	Rumbleshots Munition
+13851	Scharfe Wolfrippchen
+13853	Scheibe Aaswurmfleisch
+13856	Runenstoffgürtel
+13857	Runenstofftunika
+13858	Runenstoffrobe
+13860	Runenstoffumhang
+13863	Runenstoffhandschuhe
+13864	Runenstoffstiefel
+13865	Runenstoffhose
+13866	Runenstoffstirnband
+13867	Runenstoffschultern
+13868	Winterzwirnrobe
+13869	Winterzwirntunika
+13870	Winterzwirnhandschuhe
+13871	Winterzwirnhose
+13872	Kleinholzbündel
+13873	Schlüssel zum Vorführraum
+13888	Dunkelklauenhummer
+13889	Roher Weißschuppenlachs
+13890	Roher Panzerfisch
+13893	Großer roher Machtfisch
+13895	Formeller Dangui
+13896	Dunkelgrüner Hochzeitshanbok
+13897	Weißer traditioneller Hanbok
+13898	Königlicher Dangui
+13899	Roter traditioneller Hanbok
+13900	Grüner Hochzeitshanbok
+13920	Gesunde Großdrachenschuppe
+13926	Goldene Perle
+13927	Gekochter glänzender Machtfisch
+13928	Gegrillter Kalmar
+13929	Scharfer geräucherter Barsch
+13930	Rotkiemenfilet
+13931	Nachtflossensuppe
+13932	Gedünsteter Sonnenschuppenlachs
+13933	Hummereintopf
+13934	Machtfischsteak
+13935	Gebackener Lachs
+13939	Rezept: Tüpfelgelbschwanz
+13940	Rezept: Gekochter glänzender Machtfisch
+13941	Rezept: Rotkiemenfilet
+13942	Rezept: Gegrillter Kalmar
+13943	Rezept: Scharfer geräucherter Barsch
+13945	Rezept: Nachtflossensuppe
+13946	Rezept: Gedünsteter Sonnenschuppenlachs
+13947	Rezept: Hummereintopf
+13948	Rezept: Machtfischsteak
+13949	Rezept: Gebackener Lachs
+14042	Aschenstoffweste
+14043	Aschenstoffhandschuhe
+14044	Aschenstoffumhang
+14045	Aschenstoffhose
+14046	Runenstofftasche
+14047	Runenstoff
+14048	Runenstoffballen
+14100	Hellstoffrobe
+14101	Hellstoffhandschuhe
+14103	Hellstoffumhang
+14104	Hellstoffhose
+14106	Teufelsstoffrobe
+14107	Teufelsstoffhose
+14108	Teufelsstoffstiefel
+14111	Teufelsstoffkapuze
+14112	Teufelsstoffschultern
+14128	Hexerzwirnrobe
+14130	Hexerzwirnturban
+14132	Hexerzwirngamaschen
+14134	Umhang des Feuers
+14136	Robe der Winternacht
+14137	Mondstoffgamaschen
+14138	Mondstoffweste
+14139	Mondstoffschultern
+14140	Mondstoffreif
+14141	Geisterzwirnweste
+14142	Geisterzwirnhandschuhe
+14143	Geisterzwirngürtel
+14144	Geisterzwirnhose
+14146	Handschuhe der Zauberbeherrschung
+14152	Robe des Erzmagiers
+14153	Robe der Leere
+14154	Trachten des wahren Glaubens
+14155	Mondstofftasche
+14156	Bodenlose Tasche
+14157	Heiden-Mantel
+14227	Eisenweberseide
+14256	Teufelsstoff
+14341	Runenfaden
+14342	Mondstoff
+14343	Kleiner glänzender Splitter
+14344	Großer glänzender Splitter
+14395	Schattenzauber
+14396	Zauberformeln aus dem Nether
+14468	Muster: Runenstofftasche
+14469	Muster: Runenstoffrobe
+14471	Muster: Aschenstoffweste
+14472	Muster: Runenstoffumhang
+14476	Muster: Aschenstoffhandschuhe
+14477	Muster: Geisterzwirnhandschuhe
+14481	Muster: Runenstoffhandschuhe
+14483	Muster: Teufelsstoffhose
+14485	Muster: Hexerzwirngamaschen
+14486	Muster: Umhang des Feuers
+14488	Muster: Runenstoffstiefel
+14493	Muster: Robe der Winternacht
+14495	Muster: Geisterzwirnhose
+14500	Muster: Hexerzwirnrobe
+14505	Muster: Hexerzwirnturban
+14513	Muster: Robe des Erzmagiers
+14526	Muster: Mondstoff
+14529	Runenstoffverband
+14530	Schwerer Runenstoffverband
+14540	Herz von Taragaman dem Hungerleider
+14544	Insignien des Lieutenants
+14617	Sägeknochens Hemd
+14619	Skelettfragmente
+14625	Symbol der verlorenen Ehre
+14627	Muster: Hellgelbes Hemd
+14630	Muster: Verzauberergugel
+14634	Rezept: Frostöl
+14635	Muster: Edelsteinbesetzter Ledergürtel
+14639	Bauplan: Schwacher Rekombobulator
+14679	Von Liebe und Familie
+15043	Pestland-Termiten
+15045	Grüne Drachenschuppenbrustplatte
+15046	Grüne Drachenschuppengamaschen
+15047	Rote Drachenschuppenbrustplatte
+15048	Blaue Drachenschuppenbrustplatte
+15049	Blaue Drachenschuppenschultern
+15050	Schwarze Drachenschuppenbrustplatte
+15051	Schwarze Drachenschuppenschultern
+15052	Schwarze Drachenschuppengamaschen
+15053	Vulkanische Brustplatte
+15054	Vulkanische Gamaschen
+15055	Vulkanische Schultern
+15056	Sturmschleierrüstung
+15057	Sturmschleierhose
+15058	Sturmschleierschultern
+15059	Lebendige Brustplatte
+15060	Lebendige Gamaschen
+15061	Lebendige Schultern
+15062	Teufelssauriergamaschen
+15063	Teufelssaurierstulpen
+15064	Kriegsbärenharnisch
+15065	Kriegsbärenwollwäsche
+15066	Eisenfederbrustplatte
+15067	Eisenfederschultern
+15068	Frostsäblertunika
+15069	Frostsäblergamaschen
+15070	Frostsäblerhandschuhe
+15071	Frostsäblerstiefel
+15072	Schimärengamaschen
+15073	Schimärenstiefel
+15074	Schimärenhandschuhe
+15075	Schimärenweste
+15076	Schwere Skorpidweste
+15077	Schwere Skorpidarmschienen
+15078	Schwere Skorpidstulpen
+15079	Schwere Skorpidgamaschen
+15080	Schwerer Skorpidhelm
+15081	Schwere Skorpidschultern
+15082	Schwerer Skorpidgürtel
+15083	Tückische Lederstulpen
+15084	Tückische Lederarmschienen
+15085	Tückische Lederrüstung
+15086	Tückisches Lederstirnband
+15087	Tückische Lederhose
+15088	Tückischer Ledergürtel
+15090	Runenverzierte Lederrüstung
+15091	Runenverzierte Lederstulpen
+15092	Runenverzierte Lederarmschienen
+15093	Runenverzierter Ledergürtel
+15094	Runenverziertes Lederstirnband
+15095	Runenverzierte Lederhose
+15096	Runenverzierte Lederschultern
+15138	Onyxiaschuppenumhang
+15141	Onyxiaschuppenbrustplatte
+15196	Wams des Gefreiten
+15197	Wams des Spähers
+15198	Ritterfarben
+15199	Herold des Steingardisten
+15200	Abzeichen des Schlachtrufers
+15277	Grauer Kodo
+15290	Brauner Kodo
+15313	Wild-Schulterpolster
+15326	Gleißende Wurfaxt
+15327	Tückischer Wurfdolch
+15407	Geschmeidiger unverwüstlicher Balg
+15408	Schwere Skorpidschuppe
+15409	Raffiniertes Tiefsteinsalz
+15410	Schuppe von Onyxia
+15412	Grüne Drachenschuppe
+15414	Rote Drachenschuppe
+15415	Blaue Drachenschuppe
+15416	Schwarze Drachenschuppe
+15417	Teufelssaurierleder
+15419	Kriegsbärenleder
+15420	Eisenfeder
+15422	Frostsäblerleder
+15423	Schimärenleder
+15447	Lebendige Fäulnis
+15564	Unverwüstliches Rüstungsset
+15696	Verdorbener Foliant
+15724	Muster: Schwere Skorpidarmschienen
+15725	Muster: Tückische Lederstulpen
+15726	Muster: Grüne Drachenschuppenbrustplatte
+15727	Muster: Schwere Skorpidweste
+15728	Muster: Tückische Lederarmschienen
+15729	Muster: Schimärenhandschuhe
+15730	Muster: Rote Drachenschuppenbrustplatte
+15732	Muster: Vulkanische Gamaschen
+15733	Muster: Grüne Drachenschuppengamaschen
+15734	Muster: Lebendige Schultern
+15735	Muster: Eisenfederschultern
+15738	Muster: Schwere Skorpidstulpen
+15739	Muster: Runenverzierte Lederarmschienen
+15740	Muster: Frostsäblerstiefel
+15741	Muster: Sturmschleierhose
+15747	Muster: Frostsäblergamaschen
+15748	Muster: Schwere Skorpidgamaschen
+15749	Muster: Vulkanische Brustplatte
+15750	Szepter des Lichts
+15751	Muster: Blaue Drachenschuppenbrustplatte
+15752	Muster: Lebendige Gamaschen
+15753	Muster: Sturmschleierrüstung
+15756	Muster: Runenverziertes Lederstirnband
+15758	Muster: Teufelssaurierstulpen
+15759	Muster: Schwarze Drachenschuppenbrustplatte
+15760	Muster: Eisenfederbrustplatte
+15761	Muster: Frostsäblerhandschuhe
+15762	Muster: Schwerer Skorpidhelm
+15763	Muster: Blaue Drachenschuppenschultern
+15764	Muster: Sturmschleierschultern
+15767	Hameyas Schlüssel
+15768	Muster: Tückischer Ledergürtel
+15770	Muster: Schwarze Drachenschuppenschultern
+15773	Muster: Tückische Lederrüstung
+15775	Muster: Vulkanische Schultern
+15776	Muster: Runenverzierte Lederrüstung
+15779	Muster: Frostsäblertunika
+15781	Muster: Schwarze Drachenschuppengamaschen
+15785	Zaeldarrs Kopf
+15802	Mondstoffstiefel
+15807	Leichte Armbrust
+15808	Feine leichte Armbrust
+15809	Schwere Armbrust
+15810	Kurzer Speer
+15811	Schwerer Speer
+15846	Salzstreuer
+15847	Quel'Thalas-Registratur
+15850	Fellflicken von Dämmerschwinge
+15851	Lunarfungus
+15852	Kodohorn
+15868	Befehl des obersten Kreuzzüglers
+15869	Silberdietrich
+15870	Golddietrich
+15871	Echtsilberdietrich
+15872	Arkanitdietrich
+15874	Weichschalige Muschel
+15877	Schrein-Schmuckstück
+15878	Rackmores silberner Schlüssel
+15879	Klaue von Oberanführer Ror
+15881	Rackmores goldener Schlüssel
+15882	Halber Anhänger der Wasser-Belastbarkeit
+15883	Halber Anhänger der Wasser-Beweglichkeit
+15884	Augustus' Quittungsbuch
+15902	Ein Krabbelsack
+15903	Rechtshändige Klaue
+15904	Rechtshändige Klingen
+15905	Rechtshändiger Messingschlagring
+15906	Linkshändiger Messingschlagring
+15907	Linkshändige Klaue
+15909	Linkshändige Klingen
+15924	Weichschaliges Muschelfleisch
+15992	Dichtes Sprengpulver
+15993	Thoriumgranate
+15994	Thoriumapparat
+15995	Thoriumgewehr
+15996	Lebensechte mechanische Kröte
+15997	Thoriumpatronen
+15999	Zaubermachtschutzbrille Xtrem Plus
+16000	Thoriumröhre
+16001	SI:7-Insignie (Fredo)
+16002	SI:7-Insignie (Turyen)
+16003	SI:7-Insignie (Rutger)
+16004	Dunkeleisengewehr
+16005	Dunkeleisenbombe
+16006	Empfindlicher Arkanitwandler
+16007	Fehlerloses Arkanitgewehr
+16008	Schutzbrille des Meisteringenieurs
+16009	Modularer Stimmenverstärker
+16022	Arkanitdrachling
+16023	Meisterliche Zielattrappe
+16040	Arkane Bombe
+16041	Bauplan: Thoriumgranate
+16042	Bauplan: Thoriumapparat
+16046	Bauplan: Meisterliche Zielattrappe
+16047	Bauplan: Thoriumröhre
+16050	Bauplan: Empfindlicher Arkanitwandler
+16051	Bauplan: Thoriumpatronen
+16052	Bauplan: Modularer Stimmenverstärker
+16059	Gewöhnliches braunes Hemd
+16060	Gewöhnliches weißes Hemd
+16072	Expertenkochbuch
+16083	Expertenangeln - Der Barsch und du
+16084	Erste Hilfe für Experten - Verbinden, aber richtig
+16110	Rezept: Monsteromelett
+16111	Rezept: Gewürzter Chilikrebs
+16112	Handbuch: Schwerer Seidenverband
+16113	Handbuch: Magiestoffverband
+16166	Bohnensuppe
+16167	Versifarben-Leckerei
+16168	Himmlischer Pfirsich
+16169	Wilder Reiskuchen
+16170	Gedünsteter Mandu
+16171	Shinsollo
+16190	Überreste der Blutfurienzerfetzerin
+16192	Besseleths Fangzahn
+16202	Geringe ewige Essenz
+16203	Große ewige Essenz
+16204	Illusionsstaub
+16205	Gaeasamenkorn
+16206	Arkanitrute
+16207	Runenverzierte Arkanitrute
+16217	Formel: Schild - Große Ausdauer
+16220	Formel: Stiefel - Willenskraft
+16221	Formel: Brust - Erhebliche Ausdauer
+16224	Formel: Umhang - Überragende Verteidigung
+16243	Formel: Runenverzierte Arkanitrute
+16244	Formel: Handschuhe - Große Stärke
+16247	Formel: Zweihandwaffe - Überragender Einschlag
+16249	Formel: Zweihandwaffe - Erhebliche Intelligenz
+16250	Formel: Waffe - Überragendes Schlagen
+16255	Formel: Zweihandwaffe - Erhebliche Willenskraft
+16302	Zauberfoliant des Feuerblitzes (Rang 2)
+16303	Ursangus' Tatze
+16304	Schattumbras Kopf
+16305	Klaue von Scharfkralle
+16312	Pyrophore
+16313	Felix' Truhe
+16314	Felix' Bolzeneimer
+16316	Zauberfoliant des Feuerblitzes (Rang 3)
+16317	Zauberfoliant des Feuerblitzes (Rang 4)
+16318	Zauberfoliant des Feuerblitzes (Rang 5)
+16319	Zauberfoliant des Feuerblitzes (Rang 6)
+16320	Zauberfoliant des Feuerblitzes (Rang 7)
+16321	Zauberfoliant des Blutpakts (Rang 1)
+16322	Zauberfoliant des Blutpakts (Rang 2)
+16323	Zauberfoliant des Blutpakts (Rang 3)
+16324	Zauberfoliant des Blutpakts (Rang 4)
+16325	Zauberfoliant des Blutpakts (Rang 5)
+16326	Zauberfoliant des Feuerschilds (Rang 1)
+16327	Zauberfoliant des Feuerschilds (Rang 2)
+16328	Zauberfoliant des Feuerschilds (Rang 3)
+16329	Zauberfoliant des Feuerschilds (Rang 4)
+16330	Zauberfoliant des Feuerschilds (Rang 5)
+16331	Zauberfoliant der Phasenverschiebung
+16332	Thazz'rils Hacke
+16333	Samuels sterbliche Überreste
+16335	Abzeichen des Schlachtrufers
+16341	Umhang des Waffenträgers
+16342	Cape des Landsknechts
+16345	Schwert des Obersten Kriegsfürsten
+16346	Zauberfoliant der Qual (Rang 2)
+16347	Zauberfoliant der Qual (Rang 3)
+16348	Zauberfoliant der Qual (Rang 4)
+16349	Zauberfoliant der Qual (Rang 5)
+16350	Zauberfoliant der Qual (Rang 6)
+16351	Zauberfoliant der Opferung (Rang 1)
+16352	Zauberfoliant der Opferung (Rang 2)
+16353	Zauberfoliant der Opferung (Rang 3)
+16354	Zauberfoliant der Opferung (Rang 4)
+16355	Zauberfoliant der Opferung (Rang 5)
+16356	Zauberfoliant der Opferung (Rang 6)
+16357	Zauberfoliant des Schattenverzehrens (Rang 1)
+16358	Zauberfoliant des Schattenverzehrens (Rang 2)
+16359	Zauberfoliant des Schattenverzehrens (Rang 3)
+16360	Zauberfoliant des Schattenverzehrens (Rang 4)
+16361	Zauberfoliant des Schattenverzehrens (Rang 5)
+16362	Zauberfoliant des Schattenverzehrens (Rang 6)
+16363	Zauberfoliant des Leidens (Rang 1)
+16364	Zauberfoliant des Leidens (Rang 2)
+16365	Zauberfoliant des Leidens (Rang 3)
+16366	Zauberfoliant des Leidens (Rang 4)
+16368	Zauberfoliant der Schmerzenspeitsche (Rang 2)
+16371	Zauberfoliant der Schmerzenspeitsche (Rang 3)
+16372	Zauberfoliant der Schmerzenspeitsche (Rang 4)
+16373	Zauberfoliant der Schmerzenspeitsche (Rang 5)
+16374	Zauberfoliant der Schmerzenspeitsche (Rang 6)
+16375	Zauberfoliant des besänftigenden Kusses (Rang 1)
+16376	Zauberfoliant des besänftigenden Kusses (Rang 2)
+16377	Zauberfoliant des besänftigenden Kusses (Rang 3)
+16378	Zauberfoliant des besänftigenden Kusses (Rang 4)
+16379	Zauberfoliant der Verführung
+16380	Zauberfoliant der geringen Unsichtbarkeit
+16381	Zauberfoliant des Magieverschlingens (Rang 2)
+16382	Zauberfoliant des Magieverschlingens (Rang 3)
+16383	Zauberfoliant des Magieverschlingens (Rang 4)
+16384	Zauberfoliant des besudelten Blutes (Rang 1)
+16385	Zauberfoliant des besudelten Blutes (Rang 2)
+16386	Zauberfoliant des besudelten Blutes (Rang 3)
+16387	Zauberfoliant des besudelten Blutes (Rang 4)
+16388	Zauberfoliant der Zaubersperre (Rang 1)
+16389	Zauberfoliant der Zaubersperre (Rang 2)
+16390	Zauberfoliant der Paranoia
+16408	Beschmutzte Wasserkugel
+16437	Seidene Fußlappen des Marschalls
+16440	Seidene Handschuhe des Marschalls
+16441	Kronenreif des Feldmarschalls
+16442	Seidene Gamaschen des Marschalls
+16443	Seidene Tracht des Feldmarschalls
+16444	Seidene Schiftung des Feldmarschalls
+16446	Lederne Fußschützer des Marschalls
+16448	Drachenlederstulpen des Marschalls
+16449	Drachenlederschiftung des Feldmarschalls
+16450	Drachenlederbeinschützer des Marschalls
+16451	Drachenlederhelm des Feldmarschalls
+16452	Drachenlederbrustplatte des Feldmarschalls
+16453	Lederner Brustharnisch des Feldmarschalls
+16454	Lederner Handschutz des Marschalls
+16455	Lederne Maske des Feldmarschalls
+16456	Lederne Gamaschen des Marschalls
+16457	Lederne Schulterklappen des Feldmarschalls
+16459	Drachenlederstiefel des Marschalls
+16462	Kettenstiefel des Marschalls
+16463	Kettenhandschutz des Marschalls
+16465	Kettenhelm des Feldmarschalls
+16466	Kettenbrustplatte des Feldmarschalls
+16467	Kettenbeinschützer des Marschalls
+16468	Kettenschiftung des Feldmarschalls
+16471	Lamellenhandschuhe des Marschalls
+16472	Lamellenstiefel des Marschalls
+16473	Lamellenbrustharnisch des Feldmarschalls
+16474	Lamellengesichtsschutz des Feldmarschalls
+16475	Lamellenbeinplatten des Marschalls
+16476	Lamellenschulterstücke des Feldmarschalls
+16477	Plattenrüstung des Feldmarschalls
+16478	Plattenhelm des Feldmarschalls
+16479	Plattenbeinschützer des Marschalls
+16480	Plattenschulterschutz des Feldmarschalls
+16483	Plattenstiefel des Marschalls
+16484	Plattenstulpen des Marschalls
+16486	Seidenmanschetten des Rottenmeisters
+16497	Lederarmschützer des Rottenmeisters
+16532	Panzerhandgelenksschützer des Rottenmeisters
+16533	Seidene Gugel des Kriegsfürsten
+16534	Seidene Beinkleider des Kriegsherrn
+16535	Seidene Gewandung des Kriegsfürsten
+16536	Seidene Amicia des Kriegsfürsten
+16539	Seidene Stiefel des Kriegsherrn
+16540	Seidene Handschützer des Kriegsherren
+16541	Plattenrüstung des Kriegsfürsten
+16542	Plattenkopfstück des Kriegsfürsten
+16543	Plattengamaschen des Kriegsherrn
+16544	Plattenschultern des Kriegsfürsten
+16545	Plattenstiefel des Kriegsherrn
+16548	Plattenstulpen des Kriegsherrn
+16549	Drachenlederhalsberge des Kriegsfürsten
+16550	Drachenlederhelm des Kriegsfürsten
+16551	Drachenlederschulterklappen des Kriegsfürsten
+16552	Drachenledergamaschen des Kriegsherrn
+16554	Drachenlederstiefel des Kriegsherrn
+16555	Drachenlederhandschuhe des Kriegsherrn
+16558	Ledertreter des Kriegsherrn
+16560	Lederfäustlinge des Kriegsherrn
+16561	Lederhelm des Kriegsfürsten
+16562	Lederschiftung des Kriegsfürsten
+16563	Lederbrustplatte des Kriegsfürsten
+16564	Lederbeinschützer des Kriegsherrn
+16565	Kettenbrustharnisch des Kriegsfürsten
+16566	Kettenhelm des Kriegsfürsten
+16567	Kettenbeinschützer des Kriegsherrn
+16568	Kettenschultern des Kriegsfürsten
+16569	Kettensabatons des Kriegsherrn
+16571	Kettenhandschuhe des Kriegsherren
+16573	Panzerstiefel des Kriegsherrn
+16574	Panzerstulpen des Kriegsherrn
+16577	Panzerrüstung des Kriegsfürsten
+16578	Panzerhelm des Kriegsfürsten
+16579	Panzergamaschen des Kriegsherrn
+16580	Panzerschiftung des Kriegsfürsten
+16581	Resonitkristall
+16583	Dämonenstatuette
+16602	Troll-Glücksbringer
+16645	Schredderanleitung - Seite 1
+16646	Schredderanleitung - Seite 2
+16647	Schredderanleitung - Seite 3
+16648	Schredderanleitung - Seite 4
+16649	Schredderanleitung - Seite 5
+16650	Schredderanleitung - Seite 6
+16651	Schredderanleitung - Seite 7
+16652	Schredderanleitung - Seite 8
+16653	Schredderanleitung - Seite 9
+16654	Schredderanleitung - Seite 10
+16655	Schredderanleitung - Seite 11
+16656	Schredderanleitung - Seite 12
+16663	Blut des schwarzen Großdrachen-Helden
+16665	Foliant des einlullenden Schusses
+16743	Holzfällerseil
+16744	Warsongöl
+16745	Warsongaxtlieferung
+16762	Tiefenkern
+16766	Undermine-Muschelsuppe
+16767	Rezept: Undermine-Muschelsuppe
+16768	Medizinbeutel der Furbolgs
+16769	Medizintotem der Furbolgs
+16784	Saphir von Aku'Mai
+16786	Schwarzes Drachenbrutauge
+16790	Feuchte Notiz
+16869	Der Schädel des Wahrsagers
+16870	Der Schädel des Somnus
+16871	Der Schädel des Chronalis
+16872	Der Schädel des Axtroz
+16885	Schwere Plunderkiste
+16976	Murguts Totem
+16979	Flimmerkernhandschuhe
+16980	Flimmerkernmantel
+16982	Kernhundstiefel
+16983	Schmelzhelm
+16984	Schwarze Drachenschuppenstiefel
+16988	Feurige Kettenschultern
+16989	Feuriger Kettengurt
+17008	Kleine Rolle
+17009	Kopf von Botschafter Malcin
+17010	Feuerkern
+17011	Lavakern
+17012	Kernleder
+17013	Dunkeleisengamaschen
+17014	Dunkeleisenarmschienen
+17015	Dunkeleisenhäscher
+17016	Dunkeleisenzerstörer
+17017	Muster: Flimmerkernmantel
+17018	Muster: Flimmerkernhandschuhe
+17020	Arkanes Pulver
+17021	Wilde Beeren
+17022	Muster: Kernhundstiefel
+17023	Muster: Schmelzhelm
+17025	Muster: Schwarze Drachenschuppenstiefel
+17026	Wilder Dornwurz
+17028	Heilige Kerze
+17029	Hochheilige Kerze
+17030	Ankh
+17031	Rune der Teleportation
+17032	Rune der Portale
+17033	Symbol der Offenbarung
+17034	Ahornsamenkorn
+17035	Schlingendornsamenkorn
+17036	Eschenholzsamenkorn
+17037	Hainbuchensamenkorn
+17038	Eisenholzsamenkorn
+17049	Pläne: Feuriger Kettengurt
+17051	Pläne: Dunkeleisenarmschienen
+17052	Pläne: Dunkeleisengamaschen
+17053	Pläne: Feurige Kettenschultern
+17056	Leichte Feder
+17057	Glänzende Fischschuppen
+17059	Pläne: Dunkeleisenhäscher
+17060	Pläne: Dunkeleisenzerstörer
+17062	Rezept: Mithrilkopfforelle
+17073	Erderschütterer
+17111	Medaillon des lodernden Zorns
+17119	Untergrundratten-Kebab
+17183	Zerbeulter Rundschild
+17184	Kleiner Schild
+17185	Runder Rundschild
+17186	Kleine Tartsche
+17187	Bebänderter Rundschild
+17188	Beringter Rundschild
+17189	Metallrundschild
+17190	Verschnörkelter Rundschild
+17192	Verstärkte Tartsche
+17193	Sulfuronhammer
+17194	Festtagsgewürze
+17195	Unechter Mistelzweig
+17196	Festtagsgeister
+17197	Lebkuchen
+17198	Eierflip
+17200	Rezept: Lebkuchen
+17201	Rezept: Eierflip
+17202	Schneeball
+17203	Sulfuronblock
+17222	Spinnenwurst
+17303	Geschenkpapier mit blauem Band
+17304	Geschenkpapier mit grünem Band
+17307	Geschenkpapier mit lila Band
+17322	Auge des Glutsehers
+17329	Hand von Lucifron
+17330	Hand von Sulfuron
+17331	Hand von Gehennas
+17332	Hand von Shazzrah
+17344	Bonbonstange
+17345	Silithidenglibber
+17348	Erhebliches Heilgebräu
+17349	Überragendes Heilgebräu
+17351	Erhebliches Managebräu
+17352	Überragendes Managebräu
+17402	Altvater Winters Bier
+17403	Steamwheedle-Prickelschnaps
+17404	Bohnengebräu
+17405	Grüner Gartentee
+17406	Festtagskäserad
+17407	Graccus hausgemachte Fleischpastete
+17408	Brachländer Würstchen
+17411	Dampfsäge
+17522	Irondeep-Vorräte
+17542	Coldtooth-Vorräte
+17578	Koronale des Feldmarschalls
+17579	Schreckenszwirngamaschen des Marschalls
+17580	Schreckenszwirnschultern des Feldmarschalls
+17581	Schreckenszwirnrobe des Feldmarschalls
+17583	Schreckenszwirnstiefel des Marschalls
+17584	Schreckenszwirnhandschuhe des Marschalls
+17586	Schreckenszwirnstiefel des Kriegsherrn
+17588	Schreckenszwirnhandschuhe des Kriegsherrn
+17590	Schreckenszwirnmantel des Kriegsfürsten
+17591	Schreckenszwirnkapuze des Kriegsfürsten
+17592	Schreckenszwirnrobe des Kriegsfürsten
+17593	Schreckenszwirnhose des Kriegsherrn
+17602	Kopfputz des Feldmarschalls
+17603	Satinhose des Marschalls
+17604	Satinmantel des Feldmarschalls
+17605	Satintracht des Feldmarschalls
+17607	Satinsandalen des Marschalls
+17608	Satinhandschuhe des Marschalls
+17618	Satinstiefel des Kriegsherren
+17620	Satinhandschuhe des Kriegsherren
+17622	Satinmantel des Kriegsfürsten
+17623	Satinkutte des Kriegsfürsten
+17624	Satinroben des Kriegsfürsten
+17625	Satingamaschen des Kriegsherrn
+17642	Alteracwidderbalg
+17643	Frostwolfbalg
+17662	Gestohlene Leckereien
+17702	Celebriangriff
+17703	Celebriandiamant
+17704	Schneide des Winters
+17708	Elixier der Frostmacht
+17716	Schneemeister 9000
+17721	Handschuhe des Altvaters
+17723	Grünes Festtagshemd
+17747	Schlingwurzel
+17756	Schattensplitter
+17757	Amulett der Geister
+17771	Elementiumbarren
+17849	Banner der Stormpike
+17850	Banner der Frostwolf
+17962	Blauer Sack voller Edelsteine
+17963	Grüner Sack voller Edelsteine
+17964	Grauer Sack voller Edelsteine
+17965	Gelber Sack voller Edelsteine
+17966	Rucksack aus Onyxias Haut
+17967	Aufbereitete Schuppe von Onyxia
+17969	Roter Sack voller Edelsteine
+18045	Zartes Wolfsteak
+18046	Rezept: Zartes Wolfsteak
+18160	Rezept: Disteltee
+18168	Machtreaktive Scheibe
+18169	Flammenmantel der Dämmerung
+18170	Frostmantel der Dämmerung
+18171	Arkaner Mantel der Dämmerung
+18172	Naturmantel der Dämmerung
+18173	Schattenmantel der Dämmerung
+18182	Chromatischer Mantel der Dämmerung
+18222	Dornenranke
+18223	Gezackte Blüte
+18224	Wildschlagwurzel
+18225	Abgetragene Laufschuhe
+18227	Abgekauter Schnuller
+18232	Feldreparaturbot-74A
+18233	Verweintes Taschentuch
+18234	Dokument von Schießeisen-Importe
+18236	Gordoks Beißring
+18237	Doggenkiefer
+18238	Schattenhauthandschuhe
+18239	Muster: Schattenhauthandschuhe
+18240	Ogergerbemittel
+18241	Schwarzes Schlachtrosszaumzeug
+18242	Zügel des schwarzen Kriegstigers
+18243	Schwarzer Schlachtenschreiter
+18244	Schwarzer Kriegswidder
+18245	Horn des schwarzen Kriegswolfs
+18246	Pfeife des schwarzen Kriegsraptors
+18247	Schwarzer Kriegskodo
+18248	Rotes Skelettschlachtross
+18249	Mondsichelschlüssel
+18250	Gordokfesselschlüssel
+18251	Kernrüstungsset
+18253	Erheblicher Verjüngungstrank
+18254	Runn Tum Knolle Surprise
+18255	Runn Tum Knolle
+18256	Magieerfüllte Phiole
+18258	Ogeranzug der Gordok
+18261	Buch der Zauberformeln
+18262	Elementarwetzstein
+18263	Flimmerkernwickeltücher
+18266	Schlüssel für die Gordokhoftür
+18267	Rezept: Runn Tum Knolle Surprise
+18268	Schlüssel für die Gordokinnentür
+18269	Grüner Gordokgrog
+18282	Kernscharfschützengewehr
+18283	Biznicks 247x128 treffsicheres Zielfernrohr
+18284	Kreegs Hauwegstarkbier
+18285	Kristallisierter Manasplitter
+18286	Verdichtetes Manafragment
+18287	Lichteraus
+18288	Molasses Feuerwasser
+18294	Trunk der verbesserten Wasseratmung
+18297	Dornlingsamen
+18299	Hydrobrutessenz
+18332	Buchband der Schnelligkeit
+18333	Buchband des Fokus
+18334	Buchband des Schutzes
+18335	Makelloser schwarzer Diamant
+18336	Stulpen der Gordokmacht
+18356	Garona: Eine Studie über Heimlichkeit und Verrat
+18357	Kodex der Verteidigung
+18358	Das Arkanistenkochbuch
+18359	Vom Licht und wie man es schwingt
+18360	Schatten einspannen
+18361	Das größte Volk von Jägern
+18362	Heiliger Fleischklops: Was das Licht Dir nicht erzählt
+18363	Frostschock und Du
+18364	Der Smaragdgrüne Traum
+18365	Eine zerlesene Ausgabe von "Nat Pagles Extremangeln"
+18405	Gürtel des Erzmagiers
+18407	Teufelsstoffhandschuhe
+18408	Infernohandschuhe
+18409	Mondstoffhandschuhe
+18412	Kernfragment
+18413	Schutzumhang der Verteidigung
+18414	Muster: Gürtel des Erzmagiers
+18415	Muster: Teufelsstoffhandschuhe
+18416	Muster: Infernohandschuhe
+18417	Muster: Mondstoffhandschuhe
+18418	Muster: Schutzumhang der Verteidigung
+18422	Onyxias Kopf
+18423	Onyxias Kopf
+18426	Lethtendris' Netz
+18427	Umhang des Waffenträgers
+18428	Insignien des Schlachtrufers
+18429	Plattenarmschienen des Rottenmeisters
+18430	Plattenarmschienen des Rottenmeisters
+18432	Panzerhandgelenksschutz des Rottenmeisters
+18434	Drachenlederarmschützer des Rottenmeisters
+18435	Lederarmschützer des Rottenmeisters
+18436	Drachenlederarmschützer des Rottenmeisters
+18437	Seidenmanschetten des Rottenmeisters
+18440	Cape des Landsknechts
+18441	Cape des Landsknechts
+18442	Abzeichen des Feldwebels
+18443	Abzeichen des Feldwebels
+18444	Abzeichen des Feldwebels
+18445	Plattenhandgelenksschützer des Fähnrichs
+18447	Plattenhandgelenksschutz des Fähnrichs
+18448	Kettenarmschützer des Fähnrichs
+18449	Kettenarmschützer des Fähnrichs
+18452	Lederarmsplinte des Fähnrichs
+18453	Lederarmsplinte des Fähnrichs
+18454	Drachenlederarmsplinte des Fähnrichs
+18455	Drachenlederarmsplinte des Fähnrichs
+18456	Seidenmanschetten des Fähnrichs
+18457	Seidenmanschetten des Fähnrichs
+18461	Umhang des Waffenträgers
+18486	Mondstoffrobe
+18487	Muster: Mondstoffrobe
+18501	Teufelsrankensplitter
+18504	Gurt der Einsicht
+18506	Mungostiefel
+18508	Armschienen der schnellen Flucht
+18509	Chromatischer Umhang
+18510	Balg der Wildnis
+18511	Veränderlicher Umhang
+18512	Larvensäure
+18514	Muster: Gurt der Einsicht
+18515	Muster: Mungostiefel
+18516	Muster: Armschienen der schnellen Flucht
+18517	Muster: Chromatischer Umhang
+18518	Muster: Balg der Wildnis
+18519	Muster: Veränderlicher Umhang
+18543	Ring der Entropie
+18562	Elementiumerz
+18563	Fesseln des Windsuchers
+18564	Fesseln des Windsuchers
+18567	Elementarfluxus
+18587	Goblin-Überbrückungskabel XL
+18588	EZ-Thro-Dynamit II
+18590	Blut tobender Bestien
+18594	Mächtige Zephyriumladung
+18603	Satyrblut
+18604	Träne der Hederine
+18606	Schlachtstandarte der Allianz
+18607	Schlachtstandarte der Horde
+18622	Reine Teufelsessenz (Jaedenar)
+18623	Reine Teufelsessenz (Dunkles Portal)
+18624	Reine Teufelsessenz (Azshara)
+18625	Kroshius' Höllenbestienkern
+18629	Schwarzer Leitstein
+18631	Echtsilberumwandler
+18632	Moonbrook Tumult-Toffee
+18633	Styleens Sauerlolly
+18634	Gyrofrosteisreflektor
+18635	Bellaras Nussriegel
+18637	Großer Rekombobulator
+18638	Hyperstrahlender Flammenreflektor
+18639	Ultrablendender Schattenreflektor
+18640	Lustiger Spaßstein
+18641	Dichtes Dynamit
+18645	Gnomsicher Alarm-O-Bot
+18646	Das Auge der Offenbarung
+18647	Bauplan: Rotes Feuerwerk
+18648	Bauplan: Grünes Feuerwerk
+18649	Bauplan: Blaues Feuerwerk
+18650	Bauplan: EZ-Thro-Dynamit II
+18651	Bauplan: Echtsilberumwandler
+18652	Bauplan: Gyrofrosteisreflektor
+18653	Bauplan: Goblin-Überbrückungskabel XL
+18655	Bauplan: Großer Rekombobulator
+18656	Bauplan: Mächtige Zephyriumladung
+18658	Bauplan: Ultrablendender Schattenreflektor
+18660	Weltvergrößerer
+18662	Schwerer Lederball
+18663	J'eevees Glas
+18664	Eine Abhandlung über die militärischen Ränge
+18665	Das Auge der Schatten
+18670	Xorothianische Glyphen
+18675	Militärische Ränge der Horde & Allianz
+18687	Xorothianischer Sternenstaub
+18703	Uraltes versteinertes Blatt
+18704	Sehne eines ausgewachsenen blauen Drachen
+18705	Sehne eines ausgewachsenen schwarzen Drachen
+18719	Das Herz des Verräters
+18731	Muster: Schwerer Lederball
+18746	Orakel der Anrufung
+18760	Nekromantisches Band
+18766	Zügel des schnellen Frostsäblers
+18767	Zügel des schnellen Schattensäblers
+18772	Schneller grüner Roboschreiter
+18773	Schneller weißer Roboschreiter
+18774	Schneller gelber Roboschreiter
+18776	Schnelles Palomino
+18777	Schneller Brauner
+18778	Schnelles weißes Ross
+18779	Untere Hälfte von 'Hochentwickelte Rüstungsschmiedekunst: Band 1'
+18780	Obere Hälfte von 'Hochentwickelte Rüstungsschmiedekunst: Band 1'
+18782	Obere Hälfte von 'Hochentwickelte Rüstungsschmiedekunst: Band 2'
+18785	Schneller weißer Widder
+18786	Schneller brauner Widder
+18787	Schneller grauer Widder
+18788	Schneller blauer Raptor
+18789	Schneller olivfarbener Raptor
+18790	Schneller orangener Raptor
+18791	Purpurnes Skelettschlachtross
+18792	Gesegnetes Arkanitpferdegeschirr
+18793	Großer weißer Kodo
+18794	Großer brauner Kodo
+18795	Großer grauer Kodo
+18796	Horn des schnellen braunen Wolfs
+18797	Horn des schnellen Waldwolfs
+18798	Horn des schnellen Grauwolfs
+18802	Schattenhafter Trank
+18820	Talisman der ephemeren Macht
+18821	Ring des rasanten Schlags
+18825	Aegis des Großmarschalls
+18826	Schildwall des Obersten Kriegsfürsten
+18827	Handaxt des Großmarschalls
+18828	Spaltbeil des Obersten Kriegsfürsten
+18830	Zerreißer des Großmarschalls
+18831	Streitaxt des Obersten Kriegsfürsten
+18833	Bullseye des Großmarschalls
+18834	Insigne der Horde
+18835	Doppelbogen des Obersten Kriegsfürsten
+18836	Repetierarmbrust des Großmarschalls
+18837	Armbrust des Obersten Kriegsfürsten
+18838	Langdolch des Großmarschalls
+18839	Gefechtsheiltrank
+18840	Schneide des Obersten Kriegsfürsten
+18841	Gefechtsmanatrank
+18843	Rechte Handklinge des Großmarschalls
+18844	Rechte Klaue des Obersten Kriegsfürsten
+18845	Insignien der Horde
+18846	Insignien der Horde
+18847	Linke Handklinge des Großmarschalls
+18848	Linke Klaue des Obersten Kriegsfürsten
+18849	Insignien der Horde
+18850	Insignien der Horde
+18851	Insignien der Horde
+18852	Insignien der Horde
+18853	Insignien der Horde
+18854	Insigne der Allianz
+18855	Handkanone des Großmarschalls
+18856	Insignien der Allianz
+18857	Insignien der Allianz
+18858	Insignien der Allianz
+18859	Insignien der Allianz
+18860	Der Straßenfeger des Obersten Kriegsfürsten
+18862	Insignien der Allianz
+18863	Insignien der Allianz
+18864	Insignien der Allianz
+18865	Prügler des Großmarschalls
+18866	Knüttel des Obersten Kriegsfürsten
+18867	Schlachthammer des Großmarschalls
+18868	Pulverisierer des Obersten Kriegsfürsten
+18869	Gleve des Großmarschalls
+18871	Schweinestecher des Obersten Kriegsfürsten
+18873	Stab des Großmarschalls
+18874	Kriegsstab des Obersten Kriegsfürsten
+18876	Claymore des Großmarschalls
+18877	Großschwert des Obersten Kriegsfürsten
+18879	Schwerer Dunkeleisenring
+18902	Zügel des schnellen Sturmsäblers
+18922	Geheimpläne: Feuriger Fluxus
+18943	Dunkeleisenkissen
+18944	Incendosaurierschuppe
+18946	Kopf des Aufsehers Maltorius
+18947	Wutschrammyetibalg
+18948	Barbarische Armschienen
+18949	Muster: Barbarische Armschienen
+18958	Wasserelementarkerne
+18959	Schmiedewindform
+18960	Ausguck-Handfernrohr
+18961	Zukk'ashknochenpanzer
+18962	Zornstachels Drüsen
+18969	Makelloser Yetibalg
+18972	Perfekter Yetibalg
+18984	Dimensionszerfetzer - Everlook
+18986	Extrem sicherer Transporter: Gadgetzan
+18987	Blackhands Befehl
+19023	Katooms bester Köder
+19025	Himmelsfürsten-Federbusch
+19026	Schlangenexplosionsfeuerwerk
+19027	Bauplan: Schlangenexplosionsfeuerwerk
+19029	Horn des Frostwolfheulers
+19030	Streitwidder der Stormpike
+19031	Wappenrock der Frostwolf
+19032	Wappenrock der Stormpike
+19033	Slagtrees verlorene Werkzeuge
+19043	Schwerer Gürtel der Holzschlundfeste
+19044	Macht der Holzschlundfeste
+19045	Schlachtstandarte der Stormpike
+19046	Schlachtstandarte der Frostwolf
+19047	Weisheit der Holzschlundfeste
+19048	Schwere Stiefel der Holzschlundfeste
+19049	Kampfhandschuhe der Holzschlundfeste
+19050	Mantel der Holzschlundfeste
+19051	Gurt der Dämmerung
+19052	Stiefel der Dämmerung
+19056	Argentumstiefel
+19057	Handschuhe der Dämmerung
+19058	Goldener Mantel der Dämmerung
+19059	Argentumschultern
+19060	Angereicherte Ration der Warsongschlucht
+19061	Eiserne Ration der Warsongschlucht
+19062	Feldration der Warsongschlucht
+19064	Fesselschlüssel
+19066	Runenstoffverband der Warsongschlucht
+19067	Magiestoffverband der Warsongschlucht
+19068	Seidenverband der Warsongschlucht
+19069	Malkors Schädel
+19070	Malkors Knochen
+19071	Gefäß mit besudelten Blut
+19083	Legionärsumhang der Frostwolf
+19084	Umhang des Stormpike-Soldaten
+19085	Mentorenumhang der Frostwolf
+19086	Umhang des Stormpike-Weisen
+19087	Plattengürtel der Frostwolf
+19088	Panzergürtel der Frostwolf
+19089	Ledergürtel der Frostwolf
+19090	Stoffgürtel der Frostwolf
+19091	Plattengurt der Stormpike
+19092	Panzergurt der Stormpike
+19093	Ledergurt der Stormpike
+19094	Stoffgurt der Stormpike
+19095	Legionärsanhänger der Frostwolf
+19096	Mentorenanhänger der Frostwolf
+19097	Anhänger des Stormpike-Soldaten
+19098	Anhänger des Stormpike-Weisen
+19099	Gletscherklinge
+19100	Aufgeladener Dolch
+19101	Blendstab
+19102	Knisterstab
+19103	Frostschneide
+19104	Sturmschlaghammer
+19140	Band der Ausbrennung
+19147	Ring der Zaubermacht
+19148	Dunkeleisenhelm
+19149	Lavagürtel
+19156	Flimmerkernrobe
+19157	Chromatische Stulpen
+19162	Kernhundgürtel
+19163	Geschmolzener Gürtel
+19164	Dunkeleisenstulpen
+19165	Flimmerkerngamaschen
+19166	Schwarze Amnestie
+19167	Schattenzorn
+19168	Finsterer Streiter
+19169	Nachtlauer
+19170	Ebenholzhand
+19183	Stundenglassand
+19202	Muster: Schwerer Gürtel der Holzschlundfeste
+19203	Pläne: Gurt der Dämmerung
+19204	Muster: Schwere Stiefel der Holzschlundfeste
+19205	Pläne: Handschuhe der Dämmerung
+19206	Pläne: Dunkeleisenhelm
+19207	Pläne: Dunkeleisenstulpen
+19208	Pläne: Schwarze Amnestie
+19209	Pläne: Schattenzorn
+19210	Pläne: Ebenholzhand
+19211	Pläne: Finsterer Streiter
+19212	Pläne: Nachtlauer
+19215	Muster: Weisheit der Holzschlundfeste
+19216	Muster: Argentumstiefel
+19217	Muster: Argentumschultern
+19218	Muster: Mantel der Holzschlundfeste
+19219	Muster: Flimmerkernrobe
+19220	Muster: Flimmerkerngamaschen
+19221	Dunkelmond-Spezialmischung
+19222	Billiges Bier
+19223	Dunkelmond-Zipferl
+19224	Würzige Hähnchenschlegel
+19225	Frittierter Schokoriegel
+19227	Bestien Ass
+19258	Kriegsfürst Ass
+19268	Elementar Ass
+19299	Prickelndes Marktgetränk
+19300	Winterspring-Flaschenwasser
+19301	Alterac Manakeks
+19302	Dunkelmond-Ring
+19303	Dunkelmond-Halskette
+19304	Gewürztes Rinderstockfleisch
+19305	Gepökelter Kodofuß
+19306	Knusperfrosch
+19307	Alterac Schwerer Runenstoffverband
+19308	Foliant der arkanen Beherrschung
+19309	Foliant der Schattengewalt
+19310	Foliant des Eislords
+19311	Foliant der feurigen Arkane
+19312	Kranz des Lebensspenders
+19315	Therazanes Berührung
+19316	Eisgewirkter Pfeil
+19317	Eisgewirkte Kugel
+19318	Abgefülltes Alteracquellwasser
+19319	Köcher aus Harpienhaut
+19320	Schultergürtel aus Gnollhaut
+19321	Das unbewegliche Objekt
+19323	Die unaufhaltbare Macht
+19324	Der Geistesbrecher
+19325	Don Julios Band
+19326	Muster: Macht der Holzschlundfeste
+19327	Muster: Kampfhandschuhe der Holzschlundfeste
+19328	Muster: Stiefel der Dämmerung
+19329	Muster: Goldener Mantel der Dämmerung
+19330	Muster: Lavagürtel
+19331	Muster: Chromatische Stulpen
+19332	Muster: Kernhundgürtel
+19333	Muster: Geschmolzener Gürtel
+19336	Edelstein der arkanen Kraft
+19337	Das schwarze Buch
+19339	Edelstein des Gedankensprungs
+19340	Rune der Metamorphose
+19341	Lebensspendender Edelstein
+19342	Gifttotem
+19343	Rollen des Blendenden Lichts
+19344	Kristall der Naturverbundenheit
+19345	Aegis der Bewahrung
+19371	Anhänger des gefallenen Drachen
+19395	Edelstein der Verjüngung
+19397	Ring des Blackrock
+19403	Band der erzwungenen Konzentration
+19406	Drachenzahntalisman
+19431	Styleens verhindernder Skarabäus
+19432	Kreis der angewandten Macht
+19434	Band der dunklen Herrschaft
+19440	Mächtiges Gegengift
+19441	Riesiger Giftbeutel
+19442	Formel: Mächtiges Gegengift
+19444	Formel: Waffe - Stärke
+19445	Formel: Waffe - Beweglichkeit
+19446	Formel: Armschiene - Manaregeneration
+19447	Formel: Armschiene - Heilung
+19448	Formel: Waffe - Mächtige Willenskraft
+19449	Formel: Waffe - Mächtige Intelligenz
+19483	Schrittweise zum Sieg
+19484	Frostwölfe abserviert
+19505	Wappenrock der Warsong
+19506	Wappenrock der Silverwing
+19510	Band des Legionärs
+19511	Band des Legionärs
+19512	Band des Legionärs
+19513	Band des Legionärs
+19514	Band des Beschützers
+19515	Band des Beschützers
+19516	Band des Beschützers
+19517	Band des Beschützers
+19518	Ring des Beraters
+19519	Ring des Beraters
+19520	Ring des Beraters
+19521	Ring des Beraters
+19522	Ring des Wissenshüters
+19523	Ring des Wissenshüters
+19524	Ring des Wissenshüters
+19525	Ring des Wissenshüters
+19526	Umhang des Feldheilers
+19527	Umhang des Feldheilers
+19528	Umhang des Feldheilers
+19529	Umhang des Feldheilers
+19530	Cape des Verwalters
+19531	Cape des Verwalters
+19532	Cape des Verwalters
+19533	Cape des Verwalters
+19534	Medaillon des Spähers
+19535	Medaillon des Spähers
+19536	Medaillon des Spähers
+19537	Medaillon des Spähers
+19538	Medaillon der Schildwache
+19539	Medallion der Schildwache
+19540	Medallion der Schildwache
+19541	Medallion der Schildwache
+19542	Klinge des Spähers
+19543	Klinge des Spähers
+19544	Klinge des Spähers
+19545	Klinge des Spähers
+19546	Klinge der Schildwache
+19547	Klinge der Schildwache
+19548	Klinge der Schildwache
+19549	Klinge der Schildwache
+19550	Schwert des Legionärs
+19551	Schwert des Legionärs
+19552	Schwert des Legionärs
+19553	Schwert des Legionärs
+19554	Schwert des Beschützers
+19555	Schwert des Beschützers
+19556	Schwert des Beschützers
+19557	Schwert des Beschützers
+19558	Bogen der Vorhut
+19559	Bogen der Vorhut
+19560	Bogen der Vorhut
+19561	Bogen der Vorhut
+19562	Bogen des Kundschafters
+19563	Bogen des Kundschafters
+19564	Bogen des Kundschafters
+19565	Bogen des Kundschafters
+19566	Knorriger Stab des Beraters
+19567	Knorriger Stab des Beraters
+19568	Knorriger Stab des Beraters
+19569	Knorriger Stab des Beraters
+19570	Stab des Wissenshüters
+19571	Stab des Wissenshüters
+19572	Stab des Wissenshüters
+19573	Stab des Wissenshüters
+19578	Berserkerarmschienen
+19580	Berserkerarmschienen
+19581	Berserkerarmschienen
+19582	Handgelenksschutz des Windsprechers
+19583	Handgelenksschutz des Windsprechers
+19584	Handgelenksschutz des Windsprechers
+19587	Armschienen des Waldpirschers
+19589	Armschienen des Waldpirschers
+19590	Armschienen des Waldpirschers
+19595	Handgelenksschoner des Dryaden
+19596	Handgelenksschoner des Dryaden
+19597	Handgelenksschoner des Dryaden
+19682	Blutrebenweste
+19683	Blutrebengamaschen
+19684	Blutrebenstiefel
+19685	Urzeitliches Fledermaushautwams
+19686	Urzeitliche Fledermaushauthandschuhe
+19687	Urzeitliche Fledermaushautarmschienen
+19688	Bluttigerbrustplatte
+19689	Bluttigerschultern
+19690	Blutseelenbrustplatte
+19691	Blutseelenschultern
+19692	Blutseelenstulpen
+19693	Dunkelseelenbrustplatte
+19694	Dunkelseelengamaschen
+19695	Dunkelseelenschultern
+19716	Urzeitliche Hakkaribindungen
+19717	Urzeitliche Hakkariarmsplinte
+19718	Urzeitliche Hakkaristütze
+19719	Urzeitlicher Hakkarigurt
+19720	Urzeitliche Hakkarischärpe
+19721	Urzeitlicher Hakkarischal
+19722	Urzeitlicher Hakkariwappenrock
+19723	Urzeitlicher Hakkarikosak
+19724	Urzeitliche Aegis der Hakkari
+19726	Blutrebe
+19727	Blutsense
+19764	Muster: Blutrebenweste
+19765	Muster: Blutrebengamaschen
+19766	Muster: Blutrebenstiefel
+19767	Urzeitliches Fledermausleder
+19768	Urzeitliches Tigerleder
+19769	Muster: Urzeitliches Fledermaushautwams
+19770	Muster: Urzeitliche Fledermaushauthandschuhe
+19771	Muster: Urzeitliche Fledermaushautarmschienen
+19772	Muster: Bluttigerbrustplatte
+19773	Muster: Bluttigerschultern
+19774	Soldarit
+19776	Muster: Blutseelenbrustplatte
+19777	Muster: Blutseelenschultern
+19778	Muster: Blutseelenstulpen
+19779	Muster: Dunkelseelenbrustplatte
+19780	Muster: Dunkelseelengamaschen
+19781	Muster: Dunkelseelenschultern
+19802	Herz von Hakkar
+19807	Gesprenkelter Leckerfisch
+19813	Durchstochene Voodoopuppe
+19814	Durchstochene Voodoopuppe
+19815	Durchstochene Voodoopuppe
+19816	Durchstochene Voodoopuppe
+19817	Durchstochene Voodoopuppe
+19818	Durchstochene Voodoopuppe
+19819	Durchstochene Voodoopuppe
+19820	Durchstochene Voodoopuppe
+19821	Durchstochene Voodoopuppe
+19872	Schneller Razzashiraptor
+19881	Kopf des Kanalisierers
+19884	Jin'dos Richturteil
+19902	Schneller zulianischer Tiger
+19911	Peitschenkrautherz
+19931	Mojowahnsinn der Gurubashi
+19933	Leuchtendes Skorpidblut
+19934	Große Skorpidklaue
+19935	Leerer Giftbeutel
+19936	Getrockneter Skorpidknochenpanzer
+19937	Kleine Skorpidklaue
+19938	Schweres Skorpidbein
+19943	Gewaltig viel Mojo
+19974	Matschstinkerköder
+19975	Zulianischer Matschstinker
+19994	Erntedankobst
+19995	Erntedankeber
+19996	Erntedankfisch
+19997	Erntedanknektar
+19998	Blutrebenlinse
+19999	Blutrebenschutzbrille
+20000	Bauplan: Blutrebenschutzbrille
+20001	Bauplan: Blutrebenlinse
+20002	Großer Trank des traumlosen Schlafs
+20004	Erhebliches Trollblutelixier
+20007	Magierblutelixier
+20008	Trank der lebhaften Aktion
+20011	Rezept: Magierblutelixier
+20012	Rezept: Großer Trank des traumlosen Schlafs
+20013	Rezept: Trank der lebhaften Aktion
+20014	Rezept: Erhebliches Trollblutelixier
+20015	Federn eines alten Raptors
+20016	Raptorschädeltrophäe
+20017	Perfektes Rennergeweih
+20019	Morphaz' Zahn
+20022	Azurblauer Schlüssel
+20023	Verschlüsseltes Fragment
+20025	Morphaz' Blut
+20027	Gesunde Rennerdrüse
+20028	Glitzernder Staub
+20029	Verzauberte Koralle
+20039	Dunkeleisenstiefel
+20040	Pläne: Dunkeleisenstiefel
+20041	Plattengurt des Highlanders
+20042	Lamellengurt des Highlanders
+20043	Kettengurt des Highlanders
+20044	Panzergurt des Highlanders
+20045	Ledergurt des Highlanders
+20046	Echsenledergurt des Highlanders
+20047	Stoffgurt des Highlanders
+20048	Plattenschienbeinschützer des Highlanders
+20049	Lamellenschienbeinschützer des Highlanders
+20050	Kettenschienbeinschützer des Highlanders
+20051	Panzerschienbeinschützer des Highlanders
+20052	Lederstiefel des Highlanders
+20053	Echsenlederstiefel des Highlanders
+20054	Stoffstiefel des Highlanders
+20055	Kettenschulterstücke des Highlanders
+20056	Panzerschulterstücke des Highlanders
+20057	Plattenschiftung des Highlanders
+20058	Lamellenschiftung des Highlanders
+20059	Lederschultern des Highlanders
+20060	Echsenlederschultern des Highlanders
+20061	Schulterklappen des Highlanders
+20068	Todeswachen-Umhang
+20069	Eisenborkenstab
+20070	Klaue der Weisheit
+20071	Talisman von Arathor
+20072	Talisman der Entweihten
+20073	Umhang der Ehrenwache
+20074	Schwerer Krokiliskeneintopf
+20075	Rezept: Schwerer Krokiliskeneintopf
+20085	Arkaner Splitter
+20087	Wellenhauerschuppen
+20088	Kettengurt des Highlanders
+20089	Kettengurt des Highlanders
+20090	Kettengurt des Highlanders
+20091	Kettenschienbeinschützer des Highlanders
+20092	Kettenschienbeinschützer des Highlanders
+20093	Kettenschienbeinschützer des Highlanders
+20094	Stoffstiefel des Highlanders
+20095	Stoffstiefel des Highlanders
+20096	Stoffstiefel des Highlanders
+20097	Stoffgurt des Highlanders
+20098	Stoffgurt des Highlanders
+20099	Stoffgurt des Highlanders
+20100	Echsenlederstiefel des Highlanders
+20101	Echsenlederstiefel des Highlanders
+20102	Echsenlederstiefel des Highlanders
+20103	Echsenledergurt des Highlanders
+20104	Echsenledergurt des Highlanders
+20105	Echsenledergurt des Highlanders
+20106	Lamellengurt des Highlanders
+20107	Lamellengurt des Highlanders
+20108	Lamellengurt des Highlanders
+20109	Lamellenschienbeinschützer des Highlanders
+20110	Lamellenschienbeinschützer des Highlanders
+20111	Lamellenschienbeinschützer des Highlanders
+20112	Lederstiefel des Highlanders
+20113	Lederstiefel des Highlanders
+20114	Lederstiefel des Highlanders
+20115	Ledergurt des Highlanders
+20116	Ledergurt des Highlanders
+20117	Ledergurt des Highlanders
+20118	Panzergurt des Highlanders
+20119	Panzergurt des Highlanders
+20120	Panzergurt des Highlanders
+20121	Panzerschienbeinschützer des Highlanders
+20122	Panzerschienbeinschützer des Highlanders
+20123	Panzerschienbeinschützer des Highlanders
+20124	Plattengurt des Highlanders
+20125	Plattengurt des Highlanders
+20126	Plattengurt des Highlanders
+20127	Plattenschienbeinschützer des Highlanders
+20128	Plattenschienbeinschützer des Highlanders
+20129	Plattenschienbeinschützer des Highlanders
+20150	Kettengurt der Entweihten
+20151	Kettengurt der Entweihten
+20152	Kettengurt der Entweihten
+20153	Kettengurt der Entweihten
+20154	Kettenschienbeinschützer der Entweihten
+20155	Kettenschienbeinschützer der Entweihten
+20156	Kettenschienbeinschützer der Entweihten
+20157	Kettenschienbeinschützer der Entweihten
+20158	Kettenschulterstücke der Entweihten
+20159	Stoffstiefel der Entweihten
+20160	Stoffstiefel der Entweihten
+20161	Stoffstiefel der Entweihten
+20162	Stoffstiefel der Entweihten
+20163	Stoffgurt der Entweihten
+20164	Stoffgurt der Entweihten
+20165	Stoffgurt der Entweihten
+20166	Stoffgurt der Entweihten
+20167	Drachenlederstiefel der Entweihten
+20168	Drachenlederstiefel der Entweihten
+20169	Drachenlederstiefel der Entweihten
+20170	Drachenlederstiefel der Entweihten
+20171	Drachenledergurt der Entweihten
+20172	Drachenledergurt der Entweihten
+20173	Drachenledergurt der Entweihten
+20174	Drachenledergurt der Entweihten
+20175	Drachenlederschultern der Entweihten
+20176	Schulterklappen der Entweihten
+20186	Lederstiefel der Entweihten
+20187	Lederstiefel der Entweihten
+20188	Lederstiefel der Entweihten
+20189	Lederstiefel der Entweihten
+20190	Ledergurt der Entweihten
+20191	Ledergurt der Entweihten
+20192	Ledergurt der Entweihten
+20193	Ledergurt der Entweihten
+20194	Lederschultern der Entweihten
+20195	Panzergurt der Entweihten
+20196	Panzergurt der Entweihten
+20197	Panzergurt der Entweihten
+20198	Panzergurt der Entweihten
+20199	Panzerschienbeinschützer der Entweihten
+20200	Panzerschienbeinschützer der Entweihten
+20201	Panzerschienbeinschützer der Entweihten
+20202	Panzerschienbeinschützer der Entweihten
+20203	Panzerschulterstücke der Entweihten
+20204	Plattengurt der Entweihten
+20205	Plattengurt der Entweihten
+20206	Plattengurt der Entweihten
+20207	Plattengurt der Entweihten
+20208	Plattenschienbeinschützer der Entweihten
+20209	Plattenschienbeinschützer der Entweihten
+20210	Plattenschienbeinschützer der Entweihten
+20211	Plattenschienbeinschützer der Entweihten
+20212	Plattenschiftung der Entweihten
+20214	Gedankenreißer
+20220	Eisenborkenstab
+20222	Angereicherte Ration der Entweihten
+20223	Feldration der Entweihten
+20224	Eiserne Ration der Entweihten
+20225	Angereicherte Ration des Highlanders
+20226	Feldration des Highlanders
+20227	Eiserne Ration des Highlanders
+20232	Magiestoffverband der Entweihten
+20234	Runenstoffverband der Entweihten
+20235	Seidenverband der Entweihten
+20237	Magiestoffverband des Highlanders
+20243	Runenstoffverband des Highlanders
+20244	Seidenverband des Highlanders
+20253	Muster: Kriegsbärenharnisch
+20254	Muster: Kriegsbärenwollwäsche
+20295	Blaue Drachenschuppengamaschen
+20296	Grüne Drachenschuppenstulpen
+20310	Geschundene Dämonenhaut
+20373	Steinpanzerskorpidstachel
+20374	Steinpanzerzangenstachel
+20375	Steinpanzerschinderstachel
+20376	Sandhuschergiftzahn
+20377	Felspirschergiftzahn
+20378	Schrifttafelfragment der Twilight
+20379	Noggles Ranzen
+20380	Traumschuppenbrustplatte
+20381	Traumschuppe
+20382	Muster: Traumschuppenbrustplatte
+20383	Kopf des Brutwächters Dreschbringer
+20384	Silithidenknochenpanzerfragment
+20385	Totenstachels Zange
+20387	Stinkbomben der Verlassenen
+20394	Lexikon der Twilight - Kapitel 1
+20395	Lexikon der Twilight - Kapitel 2
+20396	Lexikon der Twilight - Kapitel 3
+20404	Verschlüsselter Text der Twilight
+20406	Twilightkultistenmantel
+20407	Twilightkultistenrobe
+20408	Twilightkultistenkutte
+20424	Sandwurmfleisch
+20425	Knorriger Stab des Beraters
+20426	Ring des Beraters
+20427	Umhang des Feldheilers
+20428	Cape des Verwalters
+20429	Band des Legionärs
+20430	Schwert des Legionärs
+20431	Ring des Wissenshüters
+20434	Stab des Wissenshüters
+20437	Bogen der Vorhut
+20438	Bogen des Kundschafters
+20439	Band des Beschützers
+20440	Schwert des Beschützers
+20441	Klinge des Spähers
+20442	Medaillon des Spähers
+20443	Klinge der Schildwache
+20444	Medaillon der Schildwache
+20451	Herrschaftsring eines Twilightkultisten
+20452	Geräucherte Wüstenknödel
+20457	Silithidengehirn des Ashischwarms
+20458	Silithidengehirn des Zoraschwarms
+20459	Silithidengehirn des Regalschwarms
+20461	Brann Bronzebeards verlorener Brief
+20466	Vyrals Siegelring
+20476	Sandpirscherarmschienen
+20477	Sandpirscherstulpen
+20478	Sandpirscherbrustplatte
+20479	Feuerspuckerbrustplatte
+20480	Feuerspuckerstulpen
+20481	Feuerspuckerarmschienen
+20498	Silithidenchitin
+20499	Zerbrochenes Silithidenchitin
+20500	Leichter Silithidenknochenpanzer
+20501	Schwerer Silithidenknochenpanzer
+20506	Muster: Feuerspuckerarmschienen
+20507	Muster: Feuerspuckerstulpen
+20508	Muster: Feuerspuckerbrustplatte
+20509	Muster: Sandpirscherarmschienen
+20510	Muster: Sandpirscherstulpen
+20511	Muster: Sandpirscherbrustplatte
+20516	Knalliger Apfel
+20519	Südmeerpiratenhut
+20520	Dunkelrune
+20537	Runenverzierte stygische Stiefel
+20538	Runenverzierte stygische Gamaschen
+20539	Runenverzierter stygischer Gürtel
+20549	Dunkelrunenstulpen
+20550	Dunkelrunenbrustplatte
+20551	Dunkelrunenhelm
+20557	Kürbisdrops der Schlotternächte
+20575	Schwarzwelpentunika
+20576	Muster: Schwarzwelpentunika
+20606	Gelbe Voodoofeder
+20607	Blaue Voodoofeder
+20608	Grüne Voodoofeder
+20610	Blutunterlaufenes Spinnenauge
+20611	Dicke schwarze Klaue
+20613	Faules Holz
+20614	Blutgiftessenz
+20708	Gut versiegeltes Gehäuse
+20709	Klarer Rumsey-Rum
+20725	Nexuskristall
+20726	Formel: Handschuhe - Bedrohung
+20727	Formel: Handschuhe - Schattenmacht
+20728	Formel: Handschuhe - Frostmacht
+20729	Formel: Handschuhe - Feuermacht
+20730	Formel: Handschuhe - Heilkraft
+20731	Formel: Handschuhe - Überragende Beweglichkeit
+20732	Formel: Umhang - Großer Feuerwiderstand
+20733	Formel: Umhang - Großer Naturwiderstand
+20734	Formel: Umhang - Verstohlenheit
+20735	Formel: Umhang - Feingefühl
+20736	Formel: Umhang - Ausweichen
+20741	Ritualtotem der Totenwaldfelle
+20742	Ritualtotem der Winterfelle
+20744	Schwaches Zauberöl
+20745	Schwaches Manaöl
+20746	Geringes Zauberöl
+20747	Geringes Manaöl
+20748	Hervorragendes Manaöl
+20749	Hervorragendes Zauberöl
+20750	Zauberöl
+20752	Formel: Schwaches Manaöl
+20753	Formel: Geringes Zauberöl
+20754	Formel: Geringes Manaöl
+20755	Formel: Zauberöl
+20756	Formel: Hervorragendes Zauberöl
+20757	Formel: Hervorragendes Manaöl
+20758	Formel: Schwaches Zauberöl
+20761	Rezept: Elementarfeuer transmutieren
+20763	Beschädigte Waffe
+20766	Schleimbeutel
+20767	Schaumbedeckter Beutel
+20768	Schlammiger Beutel
+20770	Blubberndes grünes Sekret
+20803	Schlachtordnungen der Twilight
+20844	Tödliches Gift V
+20866	Azurgötze
+20867	Onyxgötze
+20868	Züngelnder Götze
+20869	Bernsteingötze
+20870	Jaspisgötze
+20871	Obsidiangötze
+20872	Zinnobergötze
+20873	Alabastergötze
+20874	Götze der Sonne
+20875	Götze der Nacht
+20876	Götze des Todes
+20877	Götze der Weisen
+20878	Götze der Wiedergeburt
+20879	Götze des Lebens
+20881	Götze des Kampfes
+20882	Götze des Krieges
+20884	Gebieterring der Qiraji
+20885	Kampftuch der Qiraji
+20886	Stachelgriff der Qiraji
+20888	Zeremonienring der Qiraji
+20889	Hoheitstuch der Qiraji
+20890	Verschnörkelter Griff der Qiraji
+20926	Vek'nilashs Reif
+20928	Befehlsbindungen der Qiraji
+20929	Knochenpanzer des alten Gottes
+20930	Vek'lors Diadem
+20932	Dominanzbindungen der Qiraji
+20933	Hülle des alten Gottes
+20944	Taktischer Einsatz IX
+20951	Narains Wahrsagebrille
+21023	Dirges abgefahrene Chimaerokkoteletts
+21024	Chimaeroklenden
+21027	Lakmaerans Kadaver
+21030	Darnassischer Kimchikuchen
+21031	Weißkohlkimchi
+21033	Rettichkimchi
+21038	Festgeformter Schneeball
+21071	Roher Weisenfisch
+21072	Geräucherter Weisenfisch
+21099	Rezept: Geräucherter Weisenfisch
+21103	Drachisch für Dummies
+21104	Drachisch für Dummies
+21105	Drachisch für Dummies
+21108	Drachisch für Dummies
+21113	Wasserdichter Koffer
+21114	Dunkler Rumsey-Rum
+21115	Talisman der Entweihten
+21116	Talisman der Entweihten
+21117	Talisman von Arathor
+21118	Talisman von Arathor
+21119	Talisman von Arathor
+21120	Talisman der Entweihten
+21126	Stich des Todes
+21130	Tagebuch von Weavil
+21134	Dunkle Schneide des Irrsinns
+21146	Verderbnisfragment des Alptraums
+21147	Verderbnisfragment des Alptraums
+21148	Verderbnisfragment des Alptraums
+21150	Eisenbeschlagener Koffer
+21151	Schwarzer Rumsey Rum
+21153	Roher großer Weisenfisch
+21154	Festtagskleid
+21156	Skarabäustasche
+21174	Leerer Festtagskrug
+21177	Symbol der Könige
+21211	Beutel mit Rentierstaub
+21214	Foliant des Frostblitzes XI
+21217	Weisenfisch Supreme
+21218	Blauer Qirajiresonanzkristall
+21219	Rezept: Weisenfisch Supreme
+21220	Kopf von Ossirian dem Narbenlosen
+21221	Auge von C'Thun
+21222	Gepanzertes Chitin
+21223	Schwarzer Stein
+21224	Uraltes Rüstungsfragment
+21225	Schwere Silithidenhülle
+21226	Runenverzierter Stein
+21227	Schädel eines uralten Helden
+21228	Mithrilbeschlagener Koffer
+21229	Insignien des Qirajilords
+21230	Uraltes Qirajiartefakt
+21232	Imperiale Qirajiwaffen
+21237	Imperiales Qirajiinsigne
+21267	Trinkbecher
+21277	Ruhiger mechanischer Yeti
+21278	Sturmschleierhandschuhe
+21279	Foliant des Feuerballs XII
+21280	Foliant der arkanen Geschosse VIII
+21281	Zauberfoliant des Schattenblitzes X
+21282	Zauberfoliant des Feuerbrandes VIII
+21283	Zauberfoliant der Verderbnis VII
+21284	Kodex der großen Heilung V
+21285	Kodex der Erneuerung X
+21287	Kodex des Gebets der Heilung V
+21288	Buchband: Segen der Weisheit VI
+21289	Buchband: Segen der Macht VII
+21290	Buchband: Heiliges Licht IX
+21291	Schrifttafel der Welle der Heilung X
+21292	Schrifttafel des Totems der Erdstärke V
+21293	Schrifttafel des Totems der luftgleichen Anmut III
+21294	Buch der heilenden Berührung XI
+21295	Buch des Sternenfeuers VII
+21296	Buch der Verjüngung XI
+21297	Handbuch des heldenhaften Stoßes IX
+21298	Handbuch des Schlachtrufs VII
+21299	Handbuch der Rache VI
+21300	Leitfaden des Meuchelns IX
+21302	Leitfaden des tödlichen Gifts V
+21303	Leitfaden der Finte V
+21304	Lehrbuch: Mehrfachschuss V
+21306	Lehrbuch: Schlangenbiss IX
+21307	Lehrbuch: Aspekt des Falken VII
+21323	Grüner Qirajiresonanzkristall
+21324	Gelber Qirajiresonanzkristall
+21340	Seelenbeutel
+21341	Teufelsstofftasche
+21342	Kernteufelsstofftasche
+21358	Muster: Seelenbeutel
+21377	Kopfputzfeder der Totenwaldfelle
+21383	Geisterperlen der Winterfelle
+21473	Auge von Moam
+21477	Ring des Zorns
+21483	Ring der Wüstenwinde
+21488	Chitinstachelfetisch
+21542	Festtagsanzug
+21546	Elixier der heiligen Kraft
+21548	Muster: Sturmschleierhandschuhe
+21552	Streifengelbschwanz
+21557	Kleine rote Rakete
+21558	Kleine blaue Rakete
+21559	Kleine grüne Rakete
+21560	Kleine lila Rakete
+21561	Kleine weiße Rakete
+21562	Kleine gelbe Rakete
+21563	Don Rodrigos Band
+21565	Rune der Perfektion
+21566	Rune der Perfektion
+21567	Rune der Pflicht
+21568	Rune der Pflicht
+21569	Zünder für Feuerwerk
+21570	Zünder für Raketenbündel
+21571	Blaues Raketenbündel
+21574	Grünes Raketenbündel
+21575	Lila Raketenbündel
+21576	Rotes Raketenbündel
+21577	Weißes Raketenbündel
+21578	Gelbes Raketenbündel
+21579	Bezwungene Tentakel von C'Thun
+21581	Stulpen der Vernichtung
+21582	Griff des alten Gottes
+21583	Umhang der Klarsicht
+21585	Stulpen der dunklen Stürme
+21586	Gürtel der endlosen Pein
+21589	Große blaue Rakete
+21590	Große grüne Rakete
+21591	Große lila Rakete
+21592	Große rote Rakete
+21593	Große weiße Rakete
+21595	Große gelbe Rakete
+21596	Ring des Göttertöters
+21597	Königliches Szepter von Vek'lor
+21598	Königlicher Qirajigürtel
+21600	Stiefel der göttlichen Erscheinung
+21601	Ring des Imperators Vek'lor
+21602	Vollstreckungsarmschienen der Qiraji
+21604	Armreifen der königlichen Erlösung
+21605	Handschuhe des verborgenen Tempels
+21606	Gürtel des gefallenen Imperators
+21607	Griff des gefallenen Imperators
+21608	Amulett von Vek'nilash
+21609	Vek'nilashs Gürtel der Regeneration
+21616	Huhurans Stachel
+21618	Handgelenksschutz des Schwarmbauentweihers
+21619	Handschuhe des Messias
+21620	Ring des Märtyrers
+21622	Geschärfter Silithidenknochen
+21623	Stulpen des rechtschaffenen Champions
+21624	Stulpen von Kalimdor
+21625	Skarabäusbrosche
+21645	Stiefel des Schwarmbaugräbers
+21647	Fetisch des Sandhäschers
+21648	Zusammengesetzte Stiefel
+21650	Uralter Qirajizerfetzer
+21663	Roben des Schutzheiligen
+21664	Stachelhalsschmuck
+21665	Mantel der boshaften Rache
+21667	Beinplatten des flammenden Lichts
+21669	Kriecherrankenhelm
+21670	Abzeichen der Schwarmwache
+21672	Handschuhe der Vollstreckung
+21674	Stulpen der festen Entschlossenheit
+21677	Ring des Qirajizorns
+21678	Halskette der Reinheit
+21681	Ring des Verschlungenen
+21685	Versteinerter Skarabäus
+21687	Ukkos Ring der Dunkelheit
+21690	Angelistas Glücksbringer
+21693	Erscheinung des Verschlingers
+21694	Dreistoffmantel
+21695	Angelistas Berührung
+21700	Anhänger des Qirajiwächters
+21702	Amulett des faulen Zauberschutzes
+21707	Ring des wirren Gedankens
+21714	Großes blaues Raketenbündel
+21716	Großes grünes Raketenbündel
+21717	Großes lila Raketenbündel
+21718	Großes rotes Raketenbündel
+21719	Großes weißes Raketenbündel
+21720	Großes gelbes Raketenbündel
+21721	Mondschein
+21747	Festtagsknallfrosch
+21761	Schlüssel für einen Skarabäuskasten
+21762	Schlüssel für einen großen Skarabäuskasten
+21809	Zorn des vergessenen Schwarms
+21815	Zeichen der Liebe
+21829	Parfümflakon
+21833	Duftwasserflakon
+21839	Szepter des falschen Propheten
+21928	Blutprobe aus Winterspring
+21935	Stabiles Ektoplasma
+21936	Gefrorenes Ektoplasma
+21937	Versengtes Ektoplasma
+21938	Magmakern
+21939	Teufelselementarer Brennstab
+21982	Ogerkriegsperlen
+21987	Incendius' Pyrophor
+21988	Glutsehers Glut
+22014	Geheiligtes Räuchergefäß
+22048	Lord Valthalaks Amulett
+22052	Räuchergefäß der Beschwörung
+22094	Bluttang
+22191	Obsidianpanzertunika
+22192	Bluttangelixier des Ausweichens
+22193	Bluttangelixier des Widerstands
+22194	Dunkler Griff des Zerstörers
+22195	Leichter Obsidiangürtel
+22196	Dicke Obsidianbrustplatte
+22197	Schwerer Obsidiangürtel
+22198	Gezackter Obsidianschild
+22201	Reliquiar der Reinheit
+22202	Kleiner Obsidiansplitter
+22203	Großer Obsidiansplitter
+22206	Roter Rosenstrauß
+22209	Pläne: Schwerer Obsidiangürtel
+22214	Pläne: Leichter Obsidiangürtel
+22216	Venoxis' Giftbeutel
+22217	Kurinnaxx' Giftbeutel
+22220	Pläne: Dunkler Griff des Zerstörers
+22222	Pläne: Dicke Obsidianbrustplatte
+22224	Essenz eines spöttischen Geisterwesens
+22226	Druidenüberreste
+22227	Relikt von Starbreeze
+22228	Gleißendes Schwert des Zeloten
+22229	Seelenasche der Verbannten
+22246	Verzauberter Magiestoffbeutel
+22248	Verzauberte Runenstofftasche
+22249	Große Verzauberertasche
+22250	Kräuterbeutel
+22251	Cenarische Kräutertasche
+22252	Cenarischer Ranzen
+22307	Muster: Verzauberter Magiestoffbeutel
+22308	Muster: Verzauberte Runenstofftasche
+22309	Muster: Große Verzauberertasche
+22310	Muster: Cenarische Kräutertasche
+22312	Muster: Cenarischer Ranzen
+22324	Winterkimchi
+22338	Vulkanasche
+22349	Entweihte Brustplatte
+22350	Entweihte Tunika
+22351	Entweihte Robe
+22352	Entweihte Beinplatten
+22353	Entweihter Helm
+22354	Entweihte Schulterstücke
+22355	Entweihte Armschienen
+22356	Entweihter Taillenschutz
+22357	Entweihte Stulpen
+22358	Entweihte Sabatons
+22359	Entweihte Beinschützer
+22360	Entweihtes Kopfstück
+22361	Entweihte Schiftung
+22362	Entweihter Handgelenksschutz
+22363	Entweihter Gurt
+22364	Entweihte Handschützer
+22365	Entweihte Stiefel
+22366	Entweihte Gamaschen
+22367	Entweihter Reif
+22368	Entweihte Schulterpolster
+22369	Entweihte Bindungen
+22370	Entweihter Gürtel
+22371	Entweihte Handschuhe
+22372	Entweihte Sandalen
+22381	Giftprobe aus Silithus
+22383	Weisenklinge
+22384	Willensbrecher
+22385	Gamaschen der Titanen
+22392	Formel: Zweihandwaffe - Beweglichkeit
+22396	Totem des Lebens
+22399	Götze der Gesundheit
+22402	Buchband der Anmut
+22434	Blutkappenpilz
+22435	Gorishistachel
+22520	Kel'Thuzads Phylakterium
+22525	Teile einer Gruftsatanskreatur
+22526	Knochenfragmente
+22527	Kern der Elemente
+22529	Wildwedel
+22637	Urzeitlicher Hakkarigötze
+22651	Plattenbeinschützer der Vorhut
+22652	Gletscherweste
+22654	Gletscherhandschuhe
+22655	Gletscherhandschutz
+22658	Gletscherumhang
+22660	Gaeas Umarmung
+22661	Polartunika
+22662	Polarhandschuhe
+22663	Polararmschienen
+22664	Eisschuppenbrustplatte
+22665	Eisschuppenarmschienen
+22666	Eisschuppenstulpen
+22669	Eisfluchbrustplatte
+22670	Eisfluchstulpen
+22671	Eisflucharmschienen
+22672	Plattenbeinschützer der Schildwache
+22673	Kettengamaschen der Vorhut
+22676	Panzergamaschen der Vorhut
+22682	Gefrorene Rune
+22683	Muster: Gaeas Umarmung
+22726	Bruchstück von Atiesh
+22728	Dampfpanzersteuerung
+22732	Mal von C'Thun
+22733	Stabkopf von Atiesh
+22734	Stabfuß von Atiesh
+22740	Lederhose der Vorhut
+22741	Echsenlederhose der Vorhut
+22747	Seidene Gamaschen der Vorhut
+22748	Kettengamaschen der Schildwache
+22749	Lederhose der Schildwache
+22750	Echsenlederhose der Schildwache
+22752	Seidene Gamaschen der Schildwache
+22753	Lamellenbeinschützer der Schildwache
+22756	Sylvanweste
+22757	Sylvankrone
+22758	Sylvanschultern
+22759	Dornenholzhelm
+22760	Dornenholzstiefel
+22761	Dornenholzgürtel
+22766	Pläne: Eisenrankenbrustplatte
+22767	Pläne: Eisenrankenhandschuhe
+22768	Pläne: Eisenrankengürtel
+22769	Muster: Dornenholzgürtel
+22770	Muster: Dornenholzstiefel
+22771	Muster: Dornenholzhelm
+22772	Muster: Sylvanschultern
+22773	Muster: Sylvankrone
+22774	Muster: Sylvanweste
+22843	Kettenschienbeinschützer des Blutgardisten
+22852	Drachenledertreter des Blutgardisten
+22855	Schreckenszwirnlaufschuhe des Blutgardisten
+22856	Lederlaufschuhe des Blutgardisten
+22857	Panzerschienbeinschützer des Blutgardisten
+22858	Plattenschienbeinschützer des Blutgardisten
+22859	Satinlaufschuhe des Blutgardisten
+22860	Seidenlaufschuhe des Blutgardisten
+22862	Kettenklemmen des Blutgardisten
+22863	Drachenlederhandschutz des Blutgardisten
+22864	Lederhandschutz des Blutgardisten
+22865	Schreckenszwirnhandlappen des Blutgardisten
+22867	Panzerklemmen des Blutgardisten
+22868	Plattenstulpen des Blutgardisten
+22869	Satinhandlappen des Blutgardisten
+22870	Seidenhandlappen des Blutgardisten
+22872	Plattenhalsberge des Zornbringers
+22873	Plattengamaschen des Zornbringers
+22874	Kettenhalsberge des Zornbringers
+22875	Kettenbeinschützer des Zornbringers
+22876	Panzerhalsberge des Zornbringers
+22877	Drachenlederbrustharnisch des Zornbringers
+22878	Drachenledergamaschen des Zornbringers
+22879	Lederbrustharnisch des Zornbringers
+22880	Lederbeinschützer des Zornbringers
+22881	Schreckenszwirnbeinschützer des Zornbringers
+22882	Satinbeinschützer des Zornbringers
+22883	Seidenbeinschützer des Zornbringers
+22884	Schreckenszwirntunika des Zornbringers
+22885	Satintunika des Zornbringers
+22886	Seidentunika des Zornbringers
+22887	Panzerbeinschützer des Zornbringers
+22890	Foliant des Frostzauberschutzes V
+22892	Dunkler nekrotischer Stein
+22897	Foliant des Essen-Herbeizauberns VII
+22935	Berührung des Frosts
+22939	Band der unerhörten Gebete
+22940	Eisfluchschulterstücke
+22941	Polarschulterpolster
+22943	Heimtückischer Steinanhänger
+22947	Anhänger der vergessenen Namen
+22954	Kuss der Spinne
+22961	Band des neuen Lebens
+22967	Eisschuppenschiftung
+22968	Gletschermantel
+22981	Gluths verschollenes Halsband
+23001	Auge des Schwunds
+23004	Götze der Langlebigkeit
+23005	Totem des Wasserlaufs
+23006	Buchband des Lichts
+23018	Siegel des gefallenen Verteidigers
+23019	Eisfluchhelm
+23020	Polarhelm
+23023	Sadistenhalsband
+23025	Siegel der Verdammten
+23027	Güte der Vergebung
+23028	Hagelschauerband
+23031	Band des Unvermeidlichen
+23032	Gletscherkopfputz
+23033	Eisschuppenhelmkappe
+23036	Halskette der Leichenschau
+23037	Ring des Seeleneifers
+23038	Band der unnatürlichen Kräfte
+23042	Loathebs Abglanz
+23053	Stormrages Talisman des Zorns
+23055	Wort des Tauens
+23057	Edelstein der gefangenen Unschuld
+23059	Ring des Schreckenspanzers
+23060	Ring der Knochensense
+23061	Ring des Glaubens
+23062	Frostfeuerring
+23063	Ring des verseuchten Herzens
+23064	Ring des Traumwandlers
+23065	Ring des Erdspalters
+23066	Ring der Erlösung
+23067	Ring des Gruftpirschers
+23125	Fesseln des Lichs
+23160	Freundschaftsbrot
+23161	Frisch gepresste Limonade
+23197	Götze des Mondes
+23199	Totem des Sturms
+23203	Buchband der Inbrunst
+23237	Ring der ewigen Flamme
+23243	Plattenschultern des Feldherren
+23244	Plattenhelm des Feldherren
+23250	Prismatische Muschel
+23251	Kettenhelm des Feldherren
+23252	Kettenschultern des Feldherren
+23253	Drachenlederkopfschutz des Feldherren
+23254	Drachenlederschultern des Feldherren
+23255	Schreckenszwirngugel des Feldherrn
+23256	Schreckenszwirnschiftung des Feldherren
+23257	Lederhelm des Feldherren
+23258	Lederschultern des Feldherren
+23259	Panzerkopfschutz des Feldherren
+23260	Panzerschulterstücke des Feldherren
+23261	Satinkapuze des Feldherren
+23262	Satinmantel des Feldherren
+23263	Seidengugel des Feldherrn
+23264	Seidenmantel des Feldherren
+23272	Lamellenbrustplatte des Kürassiers
+23273	Lamellengamaschen des Kürassiers
+23274	Lamellenstulpen des Hauptmanns
+23275	Lamellensabatons des Hauptmanns
+23276	Lamellenkopfschutz des Feldkommandanten
+23277	Lamellenschultern des Feldkommandanten
+23278	Kettenschienbeinschützer des Hauptmanns
+23279	Kettenklemmen des Hauptmanns
+23280	Drachenlederhandschutz des Hauptmanns
+23281	Drachenledertreter des Hauptmanns
+23282	Schreckenszwirnhandlappen des Hauptmanns
+23283	Schreckenszwirnlaufschuhe des Hauptmanns
+23284	Lederhandschutz des Hauptmanns
+23285	Lederlaufschuhe des Hauptmanns
+23286	Plattenstulpen des Hauptmanns
+23287	Plattenschienbeinschützer des Hauptmanns
+23288	Satinhandlappen des Hauptmanns
+23289	Satinlaufschuhe des Hauptmanns
+23290	Seidenhandlappen des Hauptmanns
+23291	Seidenlaufschuhe des Hauptmanns
+23292	Kettentorso des Kürassiers
+23293	Kettenbeinschützer des Kürassiers
+23294	Drachenlederbrustharnisch des Kürassiers
+23295	Drachenledergamaschen des Kürassiers
+23296	Schreckenszwirnbeinschützer des Kürassiers
+23297	Schreckenszwirntunika des Kürassiers
+23298	Lederner Brustharnisch des Kürassiers
+23299	Lederbeinschützer des Kürassiers
+23300	Plattenhalsberge des Kürassiers
+23301	Plattengamaschen des Kürassiers
+23302	Satinbeinschützer des Kürassiers
+23303	Satintunika des Kürassiers
+23304	Seidenbeinschützer des Kürassiers
+23305	Seidentunika des Kürassiers
+23306	Kettenhelm des Feldkommandanten
+23307	Kettenschultern des Feldkommandanten
+23308	Drachenlederkopfschutz des Feldkommandanten
+23309	Drachenlederschultern des Feldkommandanten
+23310	Schreckenszwirngugel des Feldkommandanten
+23311	Schreckenszwirnschiftung des Feldkommandanten
+23312	Lederhelm des Feldkommandanten
+23313	Lederschultern des Feldkommandanten
+23314	Plattenhelm des Feldkommandanten
+23315	Plattenschultern des Feldkommandanten
+23316	Satinkapuze des Feldkommandanten
+23317	Satinmantel des Feldkommandanten
+23318	Seidengugel des Feldkommandanten
+23319	Seidenmantel des Feldkommandanten
+23320	Schrifttafel des Flammenschocks VI
+23451	Magierklinge des Großmarschalls
+23452	Machtfoliant des Großmarschalls
+23453	Wiederherstellungsfoliant des Großmarschalls
+23454	Kriegshammer des Großmarschalls
+23455	Verwüster des Großmarschalls
+23456	Schnellklinge des Großmarschalls
+23464	Streitkolben des Obersten Kriegsfürsten
+23465	Zerstörer des Obersten Kriegsfürsten
+23466	Zauberklinge des Obersten Kriegsfürsten
+23467	Schnellklinge des Obersten Kriegsfürsten
+23468	Zerstörungsfoliant des Obersten Kriegsfürsten
+23469	Heilungsfoliant des Obersten Kriegsfürsten
+23567	DEPRECATED ITEM
+23684	Kristalldurchdrungener Verband
+24101	Buch des wilden Bisses V
+24102	Handbuch des Ausweidens IX
+34085	Rote Winterkleidung
+34086	Winterstiefel
+34087	Grüne Winterkleidung
+210147	Automatische Bergungseinheit Schredder
+210781	Phönixbindungen
+215365	Mantel des Herbeirufers
+215366	Kordel des Herbeirufers
+217287	Großer Mystikerzauberstab
+220606	Götze des Traums
+228175	Buchband des heiligen Eifers
+228176	Totem des Donners
+232433	Dichter Runenstoffverband
+241650	Erheblicher verfärbter Heiltrank
+246948	Destilliertes Feuerwasser
+247239	Geringer verfärbter Heiltrank
+247240	Verfärbter Heiltrank
+247241	Großer verfärbter Heiltrank
+247242	Überragender verfärbter Heiltrank
+247754	Schwaches Arkanelixier
+247755	Elixier der schwachen Gewalt
+247786	Magiepartikel
+247789	Übungszauberstab des Novizen
+248707	Abgefangene Kiste: Bauteile des Gesellen
+248815	Schweres Thoriumerz
+248819	Teufelskristall
+248820	Tobernit
+248821	Dämonensalbei
+248822	Todeslotus
+248823	Mahrblatt
+248824	Teufelsbalg
+248825	Teufelsleder
+249144	Verwirbelter Netherzauberstab
+249232	Kleiner ewiger Zauberstab
+249234	Traumzweigzauberstab
+249237	Großer ewiger Zauberstab
+249274	Würgerebe
+249385	Hervorragender Zauberstab
+249391	Pyrit
+249392	Schimmernder Stab
+249393	Seelenstab
+249394	Kugel der mystischen Einsicht
+249395	Kugel der Seelen
+249396	Mystischer Pilz
+249397	Grundsätze der Silbernen Hand
+249398	Ikone aus poliertem Treibholz
+249399	Gekräuselte Flechte
+249409	Himmelblauer Farbstoff
+249410	Schwefelsäure
+249424	Rosenkappe
+249425	Bauxit
+249426	Pechblende
+249427	Makelloses Leder
+249428	Makelloser Balg
+249429	Makellose Schuppe
+249430	Magentafarbener Farbstoff
+249431	Viridiangrüner Farbstoff
+249432	Sandpapier
+249441	Klauen des Zorns
+249442	Buchband der Anrufung
+249443	Totem des Schutzes der Ahnen
+249453	Strahlender Stab
+249454	Traumstab
+249455	Echtsilbermedium
+249456	Gefäß der gewundenen Essenz
+249469	Gefrorenes Herz des Berges
+249470	Geschmolzenes Herz des Berges
+249473	Schlafendes Herz des Berges
+249726	Azerothiumbarren
+249796	Hyjalbeeren
+249865	Ruhetee
+249866	Königlicher Tee
+249867	Wurzeltee
+249868	Triagetee
+249869	Sonniger Tee
+249870	Tee des Weisen
+249871	Giftiger Smoothie
+249872	Schleimiger Smoothie
+249873	Mrrggl Smrrthle
+249874	Verkalkter Smoothie
+249875	Scharfer Smoothie
+249876	Heftiger Smoothie
+250065	Pikante Hirschfrikadelle
+250066	Erhabener Rollbraten
+250067	Fledermausragout
+250068	Pikanter Schildkröteneintopf
+250069	Pfefferflanke
+250070	Bärengeschnetzeltes
+250071	Dampfendes Hirschsteak
+250072	Flinkschlagsteak
+250073	Rippchen vom tobenden Raptor
+250074	Bärenbraten
+250075	Langsam gegarter prähistorischer Raptor
+250076	Raptorrouladen
+250077	Zweifach gewürzte Raptorscheibe
+250078	Riesiges Rührei
+250079	Schmackhafte Raptorenhappen
+250080	Frühstücksomelett
+250081	Muschellinguine
+250327	Trank der Raubtierinstinkte
+250328	Elixier der Gerissenheit
+250329	Elixier der Phalanx
+250330	Schwaches Klerikerelixier
+250331	Geringes Klerikerelixier
+250332	Klerikerelixier
+250333	Großes Klerikerelixier
+250334	Elixier der Seelenstärke
+250335	Elixier der großen Seelenstärke
+250336	Elixier der bösartigen Regeneration
+250337	Elixier der Eule
+250338	Elixier der Weisen
+250339	Schwaches Magierblutelixier
+250340	Geringes Magierblutelixier
+250341	Großes Magierblutelixier
+250342	Geringes Arkanelixier
+250343	Elixier der Naturmacht
+250344	Elixier der schwachen Willenskraft
+250345	Elixier der geringen Willenskraft
+250346	Elixier der Willenskraft
+250347	Elixier der großen Willenskraft
+250348	Elixier des Wals
+250349	Elixier der Stärke
+250350	Elixier der Wildheit
+250351	Elixier des Grizzlybären
+250353	Elixier der geringen Intelligenz
+250354	Elixier der Intelligenz
+250482	Leuchtende Kupferstiefel
+250483	Sterlingsilberstiefel
+250484	Sterlingsilbergamaschen
+250485	Sterlingsilberstulpen
+250486	Sterlingsilberschulterstücke
+250487	Sterlingsilberbrustplatte
+250488	Kettenhemd des Veteranen
+250489	Kettenhemd des Gardisten
+250490	Kettenhemd des Beschützers
+250491	Kettenhemd des Akolythen
+250492	Kettenhemd des Kreuzfahrers
+250493	Kettengamaschen des Veteranen
+250494	Kettengamaschen des Gardisten
+250495	Kettengamaschen des Beschützers
+250496	Kettengamaschen des Akolythen
+250497	Kettengamaschen des Kreuzfahrers
+250498	Kettenhelm des Veteranen
+250499	Kettenhelm des Gardisten
+250500	Kettenhelm des Beschützers
+250501	Kettenhelm des Akolythen
+250502	Kettenhelm des Kreuzfahrers
+250503	Stiefel des Veteranen
+250504	Stiefel des Gardisten
+250505	Stiefel des Beschützers
+250506	Stiefel des Akolythen
+250507	Stiefel des Kreuzfahrers
+250508	Handschuhe des Veteranen
+250509	Handschuhe des Gardisten
+250510	Handschuhe des Beschützers
+250511	Handschuhe des Akolythen
+250512	Handschuhe des Kreuzfahrers
+250513	Kettengürtel des Veteranen
+250514	Kettengürtel des Gardisten
+250515	Kettengürtel des Beschützers
+250516	Kettengürtel des Akolythen
+250517	Kettengürtel des Kreuzfahrers
+250518	Versilbertes Kettenhemd des Veteranen
+250519	Versilbertes Kettenhemd des Gardisten
+250520	Versilbertes Kettenhemd des Beschützers
+250521	Versilbertes Kettenhemd des Akolythen
+250522	Versilbertes Kettenhemd des Kreuzfahrers
+250523	Versilberte Kettengamaschen des Veteranen
+250524	Versilberte Kettengamaschen des Gardisten
+250525	Versilberte Kettengamaschen des Beschützers
+250526	Versilberte Kettengamaschen des Akolythen
+250527	Versilberte Kettengamaschen des Kreuzfahrers
+250528	Versilberter Kettenhelm des Veteranen
+250529	Versilberter Kettenhelm des Gardisten
+250530	Versilberter Kettenhelm des Beschützers
+250531	Versilberter Kettenhelm des Akolythen
+250532	Versilberter Kettenhelm des Kreuzfahrers
+250533	Hartgoldkürass
+250534	Hartgoldstiefel
+250535	Hartgoldarmschienen
+250536	Hartgoldgamaschen
+250537	Hartgoldkappe
+250538	Hartgoldstulpen
+250539	Hartgoldschulterstücke
+250540	Glänzende Mithrilbrustplatte
+250541	Glänzende Mithrilschulterstücke
+250542	Glänzende Mithrilstiefel
+250543	Glänzender Mithrilhelm
+250544	Glänzende Mithrilhose
+250545	Glänzende Mithrilstulpen
+250546	Stiefel des Offiziers
+250547	Stiefel der Schildwache
+250548	Stiefel der Wacht
+250549	Stiefel des Präfekten
+250550	Stiefel des Rechtsprechers
+250551	Handschuhe des Offiziers
+250552	Handschuhe der Schildwache
+250553	Handschuhe der Wacht
+250554	Handschuhe des Präfekten
+250555	Handschuhe des Rechtsprechers
+250556	Gürtel des Offiziers
+250557	Gürtel der Schildwache
+250558	Gürtel der Wacht
+250559	Gürtel des Präfekten
+250560	Gürtel des Rechtsprechers
+250561	Sabatons des Offiziers
+250562	Sabatons der Schildwache
+250563	Sabatons der Wacht
+250564	Sabatons des Präfekten
+250565	Sabatons des Rechtsprechers
+250566	Stulpen des Offiziers
+250567	Stulpen der Schildwache
+250568	Stulpen der Wacht
+250569	Stulpen des Präfekten
+250570	Stulpen des Rechtsprechers
+250571	Taillenschutz des Offiziers
+250572	Taillenschutz der Schildwache
+250573	Taillenschutz der Wacht
+250574	Taillenschutz des Präfekten
+250575	Taillenschutz des Rechtsprechers
+250576	Schulterstücke des Offiziers
+250577	Schulterstücke der Schildwache
+250578	Schulterstücke der Wacht
+250579	Schulterstücke des Präfekten
+250580	Schulterstücke des Rechtsprechers
+250581	Handgelenksschützer des Offiziers
+250582	Handgelenksschützer der Schildwache
+250583	Handgelenksschützer der Wacht
+250584	Handgelenksschützer des Präfekten
+250585	Handgelenksschützer des Rechtsprechers
+250586	Gesegnete Plattenschulterstücke
+250587	Gesegnete Plattenstiefel
+250588	Gesegnete Plattenstulpen
+250589	Imperiale Plattenstulpen
+250590	Gesegnete Plattenarmschienen
+250591	Gesegnete Plattengamaschen
+250592	Gesegneter Plattengürtel
+250593	Gesegneter Plattenhelm
+250594	Gesegnete Plattenrüstung
+250595	Angereicherte Thoriumbrustplatte
+250596	Angereicherte Thoriumgamaschen
+250597	Angereicherter Thoriumhelm
+250598	Beinplatten des Feldherrn
+250599	Bruchfester Helm
+250600	Märtyrerbeinplatten
+250601	Erretterbrustplatte
+250602	Messingschlagring
+250603	Bronzenes Dory
+250604	Eisenfäuste
+250605	Stahlspeer
+250606	Eiserner Morgenstern
+250607	Mithrilkurzschwert
+250608	Mithrilkriegshammer
+250609	Mithrilklauen
+250610	Mithrilclaymore
+250611	Mithrilstilett
+250612	Geladene Mithrilstreitaxt
+250613	Thoriumgroßstreitkolben
+250614	Thoriumcestus
+250615	Thoriumstangenaxt
+250616	Grober Dolch
+250617	Sturmschnitzer
+250618	Baghnakh
+250619	Gleve des Legioniten
+250620	Edelsteinbesetzte Kupferstiefel
+250621	Seltsame Bronzestiefel
+250932	Schwacher Trank des Zauberschlags
+250933	Geringer Trank des Zauberschlags
+250934	Trank des Zauberschlags
+250935	Großer Trank des Zauberschlags
+250936	Überragender Trank des Zauberschlags
+250937	Erheblicher Trank des Zauberschlags
+250938	Schwacher Trank der Raserei
+250939	Geringer Trank der Raserei
+250940	Trank der Raserei
+250941	Großer Trank der Raserei
+250942	Überragender Trank der Raserei
+250943	Erheblicher Trank der Raserei
+250944	Schwacher Trank des Heilers
+250945	Geringer Trank des Heilers
+250946	Trank des Heilers
+250947	Großer Trank des Heilers
+250948	Überragender Trank des Heilers
+250949	Erheblicher Trank des Heilers
+250950	Trank des giftigen Blutes
+250951	Trank des ätzenden Dunstes
+250953	Drachenfeuertrank
+250954	Trank der Elementarbannung
+250955	Trank des Wildtiertötens
+251290	Legionitbarren
+251291	Schwerer Thoriumbarren
+251524	Schalkflosse
+251525	Pikantes Schalkflosse Supreme
+252424	Schwarzwelpenpantoffeln
+252425	Dunkle Lederstiefel
+252426	Murlocschuppenschuhe
+252427	Mondscheinstiefel
+252428	Ledergürtel des Grubenkämpfers
+252429	Ledergürtel des Fallenstellers
+252430	Ledergürtel des Verteidigers
+252431	Totemikerledergürtel
+252432	Ledergürtel des Sturmreiters
+252433	Ledergürtel der Weisheit
+252434	Lederrüstung des Verteidigers
+252435	Totemikerlederrüstung
+252436	Mystisches mittleres Rüstungsset
+252437	Kraftvolles mittleres Rüstungsset
+252439	Lederstiefel des Grubenkämpfers
+252440	Lederstiefel des Fallenstellers
+252441	Lederstiefel des Verteidigers
+252442	Totemikerlederstiefel
+252443	Lederstiefel des Sturmreiters
+252444	Lederstiefel der Weisheit
+252445	Lederhose des Verteidigers
+252446	Totemikerlederhose
+252447	Lederkapuze des Verteidigers
+252448	Totemikerlederkapuze
+252449	Lederstiefel des Hügelwächters
+252450	Ledertunika des Verteidigers
+252451	Totemikerledertunika
+252452	Mystisches schweres Rüstungsset
+252453	Kraftvolles schweres Rüstungsset
+252455	Lederhelm des Verteidigers
+252456	Totemikerlederhelm
+252457	Lederkilt des Verteidigers
+252458	Totemikerledergamaschen
+252459	Ledergürtel des Streuners
+252460	Ledergürtel des Aufsehers
+252461	Ledergürtel des Scharmützlers
+252462	Mystisches dickes Rüstungsset
+252463	Kraftvolles dickes Rüstungsset
+252465	Lederschuhe des Streuners
+252466	Lederschuhe des Aufsehers
+252467	Blaue Wildlederschuhe
+252468	Lederstiefel des Streuners
+252469	Lederstiefel des Schleichers
+252470	Lederstiefel des Aufsehers
+252471	Lederstiefel des Himmelsrufers
+252472	Lederstiefel des Heilers
+252473	Ledertaillenschutz des Streuners
+252474	Ledertaillenschutz des Schleichers
+252475	Ledertaillenschutz des Aufsehers
+252476	Ledertaillenschutz des Himmelsrufers
+252477	Ledertaillenschutz des Heilers
+252478	Blaue Wildlederhose
+252479	Tückische Lederstiefel
+252480	Blaue Wildlederrüstung
+252481	Blauer Wildledergürtel
+252482	Blauer Wildlederhut
+252483	Dämmerrüstung
+252484	Tunika der Holzschlundfeste
+252485	Kriegsbärenhelm
+252486	Eisenfedergamaschen
+252487	Mystisches unverwüstliches Rüstungsset
+252488	Kraftvolles unverwüstliches Rüstungsset
+252490	Lederrüstung des Grubenkämpfers
+252491	Lederrüstung des Fallenstellers
+252492	Lederrüstung des Sturmreiters
+252493	Lederrüstung der Weisheit
+252494	Lederhandschuhe des Grubenkämpfers
+252495	Lederhandschuhe des Fallenstellers
+252496	Lederhandschuhe des Verteidigers
+252497	Totemikerlederhandschuhe
+252498	Lederhandschuhe des Sturmreiters
+252499	Lederhandschuhe der Weisheit
+252500	Lederhose des Grubenkämpfers
+252501	Lederhose des Fallenstellers
+252502	Lederhose des Sturmreiters
+252503	Lederhose der Weisheit
+252504	Lederkapuze des Grubenkämpfers
+252505	Lederkapuze des Fallenstellers
+252506	Lederkapuze des Sturmreiters
+252507	Lederkapuze der Weisheit
+252508	Ledertunika des Grubenkämpfers
+252509	Ledertunika des Fallenstellers
+252510	Ledertunika des Sturmreiters
+252511	Ledertunika der Weisheit
+252512	Lederhelm des Grubenkämpfers
+252513	Lederhelm des Fallenstellers
+252514	Lederhelm des Sturmreiters
+252515	Lederhelm der Weisheit
+252516	Lederbeinschützer des Grubenkämpfers
+252517	Lederbeinschützer des Fallenstellers
+252518	Lederkilt des Sturmreiters
+252519	Ledergamaschen der Weisheit
+252520	Ledergürtel des Schleichers
+252521	Ledergürtel des Pirschers
+252522	Ledergürtel des Himmelsrufers
+252523	Ledergürtel des Heilers
+252524	Lederhandschuhe des Streuners
+252525	Lederhandschuhe des Schleichers
+252526	Lederhandschuhe des Pirschers
+252527	Lederhandschuhe des Aufsehers
+252528	Lederhandschuhe des Scharmützlers
+252529	Lederhandschuhe des Himmelsrufers
+252530	Lederhandschuhe des Heilers
+252531	Lederschuhe des Schleichers
+252532	Lederschuhe des Himmelsrufers
+252533	Lederschuhe des Heilers
+252534	Lederschultern des Pirschers
+252535	Lederschulterstücke des Schleichers
+252536	Lederschultern des Wächters
+252537	Lederschultern des Himmelsrufers
+252538	Lederschultern des Heilers
+252539	Lederarmschienen des Streuners
+252540	Lederarmschienen des Schleichers
+252541	Lederarmschienen des Aufsehers
+252542	Lederarmschienen des Himmelsrufers
+252543	Lederarmschienen des Heilers
+252544	Kunstvoll gefertigter Ledergürtel
+252545	Kunstvoll gefertigte Lederstiefel
+252546	Blaue Wildlederhandschuhe
+252547	Lederstulpen des Streuners
+252548	Lederstulpen des Schleichers
+252549	Lederstulpen des Aufsehers
+252550	Lederstulpen des Himmelsrufers
+252551	Lederstulpen des Heilers
+252552	Kunstvoll gefertigte Lederrüstung
+252553	Kunstvoll gefertigte Lederstulpen
+252554	Blaue Wildlederschultern
+252555	Kunstvoll gefertigte Lederkrone
+252556	Tückische Lederschulterstücke
+252557	Kunstvoll gefertigte Lederarmschienen
+252558	Kunstvoll gefertigte Lederschulterklappen
+252559	Blaue Wildlederarmschienen
+252560	Kunstvoll gefertigte Lederhose
+252561	Lebendige Krone
+252562	Panzerstiefel des Pirschers
+252563	Panzerstiefel des Himmelsrufers
+252564	Panzerstiefel des Scharmützlers
+252565	Panzerstiefel des Heilers
+252566	Panzerschultern des Pirschers
+252567	Panzerschultern des Himmelsrufers
+252568	Panzerschultern des Scharmützlers
+252569	Panzerschultern des Heilers
+252570	Panzerarmschienen des Pirschers
+252571	Panzerarmschienen des Himmelsrufers
+252572	Panzerarmschienen des Scharmützlers
+252573	Panzerarmschienen des Heilers
+252574	Weiche Skorpidstiefel
+252575	Geladener Skorpidgürtel
+252576	Panzersabatons des Pirschers
+252577	Panzersabatons des Himmelsrufers
+252578	Panzersabatons des Scharmützlers
+252579	Panzersabatons des Heilers
+252580	Weiche Skorpidgamaschen
+252581	Geladener Skorpidhelm
+252582	Weiche Skorpidarmschienen
+252583	Geladene Skorpidschultern
+252584	Panzerstulpen des Pirschers
+252585	Panzerstulpen des Himmelsrufers
+252586	Panzerstulpen des Scharmützlers
+252587	Panzerstulpen des Heilers
+252588	Panzergürtel des Pirschers
+252589	Panzergürtel des Himmelsrufers
+252590	Panzergürtel des Scharmützlers
+252591	Panzergürtel des Heilers
+252592	Geschmeidige Skorpidschultern
+252593	Geladene Skorpidarmschienen
+252594	Schwere Skorpidstiefel
+252595	Weicher Skorpidgürtel
+252596	Geladene Skorpidstulpen
+252597	Weicher Skorpidhelm
+252598	Geladene Skorpidweste
+252599	Weiche Skorpidweste
+252600	Geladene Skorpidgamaschen
+252601	Weiche Skorpidsabatons
+252602	Geladene Skorpidstiefel
+252603	Rote Drachenschuppengamaschen
+252604	Blauer Drachenschuppenhelm
+252605	Schwarzer Drachenschuppenhelm
+252606	Makellose Skorpidgamaschen
+253664	Leinenreagenzientasche
+253667	Wollreagenzientasche
+253885	Schärpe des Novizenarkanisten
+253887	Schärpe des inbrünstigen Novizen
+253889	Makellose Stiefel
+253891	Seidenstiefel
+253893	Flammenstiefel
+253895	Schattenstiefel
+253897	Perlenstiefel
+253899	Glänzende Stiefel
+253901	Filigrane makellose Robe
+253903	Filigrane Seidenrobe
+253905	Filigrane Flammenrobe
+253907	Filigrane Schattenrobe
+253909	Filigrane Perlenrobe
+253911	Filigrane glänzende Robe
+253913	Makellose Handschuhe
+253915	Seidenhandschuhe
+253917	Flammenhandschuhe
+253919	Schattenhandschuhe
+253921	Perlenhandschuhe
+253923	Glänzende Handschuhe
+253925	Makellose Schärpe
+253927	Seidenschärpe
+253929	Flammenschärpe
+253931	Schattenschärpe
+253933	Perlenschärpe
+253935	Glänzende Schärpe
+253937	Filigrane makellose Gamaschen
+253939	Filigrane Seidengamaschen
+253941	Filigrane Flammengamaschen
+253943	Filigrane Schattengamaschen
+253945	Filigrane Perlengamaschen
+253947	Filigrane glänzende Gamaschen
+253949	Makelloser Reif
+253951	Seidenreif
+253953	Flammenreif
+253955	Schattenreif
+253957	Perlenreif
+253959	Glänzender Reif
+253961	Makellose Robe
+253963	Seidenrobe
+253965	Flammenrobe
+253967	Schattenrobe
+253969	Perlenrobe
+253971	Glänzende Robe
+253973	Seidenreagenzientasche
+253975	Filigraner makelloser Reif
+253977	Filigraner Seidenreif
+253979	Filigraner Flammenreif
+253981	Filigraner Schattenreif
+253983	Filigraner Perlenreif
+253985	Filigraner glänzender Reif
+253987	Makellose Gamaschen
+253989	Seidengamaschen
+253991	Flammengamaschen
+253993	Schattengamaschen
+253995	Perlengamaschen
+253997	Glänzende Gamaschen
+253999	Gamaschen der Irdenen
+254001	Vergoldete Pantoffeln
+254003	Schäumende Pantoffeln
+254005	Feurige Pantoffeln
+254007	Schwarze Pantoffeln
+254009	Goldene Pantoffeln
+254011	Strahlende Pantoffeln
+254013	Irdene Seidenpantoffeln
+254015	Irdene Seidenkapuze
+254017	Irdene Seidenhandschuhe
+254019	Irdene Seidenmanschetten
+254021	Vergoldete Handwickel
+254023	Schäumende Handwickel
+254025	Feurige Handwickel
+254027	Schwarze Handwickel
+254029	Goldene Handwickel
+254031	Strahlende Handwickel
+254033	Irdene Seidenschulterstücke
+254035	Magiestoffreagenzientasche
+254037	Vergoldete Kordel
+254039	Schäumende Kordel
+254041	Feurige Kordel
+254043	Schwarze Kordel
+254045	Goldene Kordel
+254047	Strahlende Kordel
+254049	Nethergeldschulterstücke
+254051	Netherschaumschulterstücke
+254053	Netherflammenschulterstücke
+254055	Netherperlenschulterstücke
+254057	Netherglanzschulterstücke
+254059	Netherlichtschulterstücke
+254061	Nethergeldmanschetten
+254063	Netherschaummanschetten
+254065	Netherflammenmanschetten
+254067	Netherperlenmanschetten
+254069	Netherglanzmanschetten
+254071	Netherlichtmanschetten
+254073	Geisterzwirnkordel
+254075	Irdene Stoffhandschuhe
+254077	Irdene Stoffkordel
+254079	Runenstoffreagenzientasche
+254081	Vergoldeter Hüftgürtel
+254083	Schäumender Hüftgürtel
+254085	Feuriger Hüftgürtel
+254087	Schwarzer Hüftgürtel
+254089	Goldener Hüftgürtel
+254091	Strahlender Hüftgürtel
+254093	Irdene Stoffstiefel
+254095	Vergoldete Handschuhe
+254097	Schäumende Handschuhe
+254099	Feurige Handschuhe
+254101	Schwarze Handschuhe
+254103	Goldene Handschuhe
+254105	Strahlende Handschuhe
+254107	Vergoldete Sandalen
+254109	Schäumende Sandalen
+254111	Feurige Sandalen
+254113	Schwarze Sandalen
+254115	Goldene Sandalen
+254117	Strahlende Sandalen
+254119	Irdener Stoffmantel
+254121	Irdene Stoffweste
+254123	Runenstoffmanschetten
+254125	Irdene Stoffgamaschen
+254127	Geisterzwirnmantel
+254129	Geisterzwirnstiefel
+254131	Irdene Stoffmanschetten
+254133	Mondstoffreagenzientasche
+254135	Geisterzwirnkapuze
+254137	Irdene Stoffkrone
+254139	Bodenlose Reagenzientasche
+255007	Golemisofeder
+255645	Geschwollener Giftbeutel
+255715	Wirksames Gegengift
+255716	Einfache Schlammpackung
+255717	Schlaue Schlammpackung
+255718	Überragende Schlammpackung
+255719	Starke Schlammpackung
+255720	Wollabschnürbinde
+255721	Lederabschnürbinde
+255722	Chirurgische Abschnürbinde
+260784	SAF-T-Griffe
+260792	SAF-T-Dynamit
+260793	SAF-T-Kupferbombe
+260794	EZ-Thro-Wickel
+260795	EZ-Thro-Kupferbombe XL
+260796	Rutschfeste SAF-T-Polsterung
+260797	SAF-T-Bronzebombe
+260798	Riesiges SAF-T-Dynamit
+260799	SAF-T-Glocke
+260800	Sicherheitsschafe
+260801	Feuerfeste EZ-Thro-Lunte
+260802	EZ-Thro-Bronzemörser
+260803	EZ-Thro-Granate
+260804	SAF-T-Hülle
+260805	SAF-T-Bombe
+260806	Notfallfeldumhang
+260807	Kompakter Kleintiertransportkorb
+260808	EZ-Thro Tru-Trigger
+260809	Tru-Trigger-Schrapnellbombe
+260810	SAF-T-Einwegfallschirm
+260811	Gnomisches Armeemesser
+260812	Plünderang
+260813	SAF-T-Röhre
+260814	Schlaues SAF-T-Dynamit
+260815	EZ-Thro-Gehäuse
+260816	EZ-Thro-Thoriumgranate
+260817	EZ-Thro-Dunkelbombe
+260818	EZ-Thro-Manabombe
+260819	EZ-Thro-Feldtransporter: Gadgetzan
+260820	SAF-T-Notzerfetzer: Everlook
+260821	EZ- und SAF-Feldtransporter: Hyjalgipfel
+260822	Ultrasichere wiederaufladbare Batterie
+260823	Dimensionstransporter: Hyjalgipfel
+260824	Gnomischer Geflügelisierer
+260825	Ultraleichter Goblingleiter
+260826	Gnomish Weather Machine NYI
+260827	Tarner 52
+260828	SAF-T-Nitrobooster
+260829	Magnetischer EZ-Thro-Versetzer
+260830	SAF-T-Teleporter
+262888	Versiegelte Verfügung des Gesellen
+262889	Versiegelte Verfügung des Experten
+262890	Versiegelte Verfügung des Fachmanns
+263509	Himmelswallsoufflé
+263512	Zangenhappen
+267341	Süßtatzenmarmelade
+269900	Aufstellvorrichtung für Zentaurenbanner
+269902	Hufförmiges Pedal
+270866	Relikt der Titanen
+272403	Taillenschutz des Recken
+272941	Dicke Holzscheite
+273125	Lichs Zeigefinger
+273127	Golemherz
+273128	Funke des Schöpfers
+273129	Essenz der Anarchie
+273130	Untoter Motor
+273131	Schreie in Flaschen
+273295	Fischsteaks der Saison
+274030	Formbare Essenz der Natur
+274273	Fläschchen der natürlichen Genauigkeit
+274274	Fläschchen der natürlichen Aggression
+274275	Fläschchen der natürlichen Präzision
+274276	Fläschchen der natürlichen Schnelligkeit
+274387	Flinkfederpfeil
+274388	Flinkschlagschuss
+274971	Salziger Meeresfrüchteeintopf
+274976	Stinknormaler Bleichhauer
+275604	Handschuhe des Giftspeiers
+275605	Kordel des Giftspeiers
+275606	Fußpolster des Giftspeiers
+275607	Handschuhe des Schwarmpflegers
+275608	Kordel des Schwarmpflegers
+275609	Fußpolster des Schwarmpflegers
+275610	Gallblasenklauen
+275611	Gallblasengurt
+275612	Gallblasenstiefel
+275613	Klauen des Schwarmschlägers
+275614	Gurt des Schwarmschlägers
+275615	Stiefel des Schwarmschlägers
+275616	Schuppendarmklammerer
+275617	Schuppendarmgürtel
+275618	Schuppendarmtreter
+275619	Klammerer des Brutwächters
+275620	Gürtel des Brutwächters
+275621	Treter des Brutwächters
+275622	Handschutz des Schreckensschlitzers
+275623	Unterstützung des Schreckensschlitzers
+275624	Stampfer des Schreckensschlitzers
+275625	Handschutz des Gelegefürsten
+275626	Unterstützung des Gelegefürsten
+275627	Stampfer des Gelegefürsten
+275968	Initiandensiegel der Wildheit
+275969	Initiandensiegel der Brillanz
+275970	Initiandensiegel der Entschlossenheit
+275971	Initiandensiegel der Wachsamkeit
+276538	Geistruferkilt
+276539	Geistruferhandschuhe
+276540	Geistrufermantelung
+276541	Geistruferstiefel
+276992	Wolkenblaues himmelsgeschmiedetes Kettenhemd
+276993	Wolkenblauer himmelsgeschmiedeter Handgelenksschutz
+276994	Wolkenblaue himmelsgeschmiedete Stulpen
+276995	Wolkenblaue himmelsgeschmiedete Kette
+276996	Wolkenblaue himmelsgeschmiedete Beinschützer
+276997	Wolkenblaue himmelsgeschmiedete Beinschützer
+276998	Wolkenblauer böengewobener Harnisch
+276999	Wolkenblaue böengewobene Armschienen
+277000	Wolkenblaue böengewobene Handschuhe
+277001	Wolkenblauer böengewobener Gürtel
+277002	Wolkenblaue böengewobene Beinkleider
+277003	Wolkenblaue böengewobene Stiefel
+277004	Wolkenblaues windgewickeltes Wams
+277005	Wolkenblaue windgewickelte Armschützer
+277006	Wolkenblaue windgewickelte Fäustlinge
+277007	Wolkenblaues windgewickeltes Band
+277008	Wolkenblaue windgewickelte Hosen
+277009	Wolkenblaue windgewickelte Fußlappen
+277010	Wolkenblaue sturmgenähte Weste
+277011	Wolkenblaue sturmgenähte Manschetten
+277012	Wolkenblaue sturmgenähte Handwickel
+277013	Wolkenblaue sturmgenähte Kordel
+277014	Wolkenblaue sturmgenähte Gamaschen
+277015	Wolkenblaue sturmgenähte Schuhe
+277016	Azurblaues himmelsgeschmiedetes Kettenhemd
+277017	Azurblauer himmelsgeschmiedeter Handgelenksschutz
+277018	Azurblaue himmelsgeschmiedete Stulpen
+277019	Azurblaue himmelsgeschmiedete Kette
+277020	Azurblaue himmelsgeschmiedete Beinschützer
+277021	Azurblaue himmelsgeschmiedete Beinschützer
+277022	Azurblauer böengewobener Harnisch
+277023	Azurblaue böengewobene Armschienen
+277024	Azurblaue böengewobene Handschuhe
+277025	Azurblauer böengewobener Gürtel
+277026	Azurblaue böengewobene Beinkleider
+277027	Azurblaue böengewobene Stiefel
+277028	Azurblaues windgewickeltes Wams
+277029	Azurblaue windgewickelte Armschützer
+277030	Azurblaue windgewickelte Fäustlinge
+277031	Azurblaues windgewickeltes Band
+277032	Azurblaue windgewickelte Hosen
+277033	Azurblaue windgewickelte Fußlappen
+277034	Azurblaue sturmgenähte Weste
+277035	Azurblaue sturmgenähte Manschetten
+277036	Azurblaue sturmgenähte Handwickel
+277037	Azurblaue sturmgenähte Kordel
+277038	Azurblaue sturmgenähte Gamaschen
+277039	Azurblaue sturmgenähte Schuhe
+277040	Wolkenblauer himmelsgeschmiedeter Helm
+277041	Wolkenblaue himmelsgeschmiedete Schulterstücke
+277042	Wolkenblaue böengewobene Kapuze
+277043	Wolkenblaue böengewobene Schiftung
+277044	Wolkenblaue windgewickelte Bedeckung
+277045	Wolkenblaues windgewickeltes Tuch
+277046	Wolkenblaue sturmgenähte Gugel
+277047	Wolkenblaue sturmgenähte Schulterklappen
+277048	Azurblauer himmelsgeschmiedeter Helm
+277049	Azurblaue himmelsgeschmiedete Schulterstücke
+277050	Azurblaue böengewobene Kapuze
+277051	Azurblaue böengewobene Schiftung
+277052	Azurblaue windgewickelte Bedeckung
+277053	Azurblaues windgewickeltes Tuch
+277054	Azurblaue sturmgenähte Gugel
+277055	Azurblaue sturmgenähte Schulterklappen
+277132	Überschreibender Signalwirker für Erntearbeiter
+277672	Raue kupferne Kettenstiefel
+277715	Leichte Lederreagenzientasche
+279246	Fackel des Lichts
+279247	Standhafter Buchband
+279248	Buchband der Infusion
+279249	Totem der Dringlichkeit
+279250	Götze der Schnelligkeit
+279251	Götze der Bärenzwillinge
+279252	Holderwildkordel
+279253	Halsband des Gesetzlosen
+279254	Holderwildhosen
+279255	Ewigkeitsschulterstücke
+279256	Gelassene Handgelenksschützer
+279257	Trauernde Handschützer
+279258	Wildlederrüstungsset
+279259	Eisenholzklinge
+279260	Axt des Waldverteidigers
+279261	Grünhammer
+279262	Immergrüner Schild
+279263	Ausgelaugte Thoriumsabatons
+279264	Schwere Thoriumstulpen
+279265	Azerothiumbeinplatten
+279266	Roben der schwelenden Verwüstung
+279267	Manaerfüllte Kordel
+279268	Reifverkrustete Stiefel
+279269	Teufelscape
+279270	Umhang von Erde und Himmel
+279271	Teufelsblutseelenbeutel
+279272	SAF-T-Ultrapräzisionsfernrohr
+279273	Hyper-Scharfschützengewehr Mk XVII Deluxe
+279938	Werkbank des Fallenstellers
+279940	Toxinstudie
+279941	Gerbrahmen
+279943	Spinnrad
+279944	Schleifstein
+279945	Nähmaschine
+279947	Saatenkreuzer
+279948	Felsgarten
+279949	Reparaturbot
+279950	Materialbot
+279951	Labor des Seuchenarztes
+279952	Geschmolzene Gießerei
+279955	Meisterschmiede
+279956	Manabrunnen
+279957	Krümels Festmahl
+279959	Webstuhl
+279960	Leitstein
+279961	Lagerfeuerset des Gesellen
+279962	Räucherkerze
+279964	Gewächshaus
+279965	Angelständer
+279966	Angelhütte
+279967	Fischglas
+279968	Verbandtasche
+279969	Leitfaden
+279970	Gärbehälter
+279972	Fraktionsbanner
+279973	Fraktionsbanner
+279974	Expertenlagerfeuerset
+279976	Verzauberte Laute
+279978	Lagerzelt
+279979	Lagerstuhl
+279981	Einfaches Lagerfeuerset
+279982	Eisenofen
+279985	Arkaner Wiederverwerter
+279987	Arkane Schmiede
+279988	Amboss
+279989	Werkbank des Anarchisten
+279990	Alchimielaboratorium
+280306	Launisches Hüfttuch
+280307	Gerätschaftengurt
+280308	Klapperkordel
+280310	Lockere Schutzbrille
+280311	Verbogene Schutzbrille
+280312	Klemmknopfschutzbrille
+280313	Verbeulte Schutzbrille
+284869	Ungeweihte Granate
+285275	Säckchen mit Kupferbomben
+285276	Säckchen mit Bronzebomben
+285277	Säckchen mit Eisenbomben
+285278	Säckchen mit Dunkeleisenbomben
+285279	Rissiger Schmiedehammer
+285280	Mithrilschmiedehammer
+285281	Arkanitschmiedehammer
+285872	Mantel des obersten Kreuzzüglers
+285873	Zerschmetterte Schulterstücke von Rivendare
+285960	Immerfrostprobe
+285962	Gandlings Siegelring
+286152	Panzerfisch
+291005	Köder des Lagerers
+]=], 2, 2)

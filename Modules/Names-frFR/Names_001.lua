@@ -1,8726 +1,6164 @@
-if not (BayzUI_Data and BayzUI_Data._RegisterChunk) then return end
-BayzUI_Data._RegisterChunk("Names-frFR", function()
-BayzUI_Data._Begin("Names-frFR", 2, 2)
-local T
-T = BayzUI_Data._Table("Names-frFR", "item")
-T[85]="Gilet en cuir sale"
-T[117]="Viande séchée coriace"
-T[118]="Potion de soins mineure"
-T[159]="Eau de source"
-T[182]="Tête de Garrick"
-T[193]="Gilet en étoffe rapiécée"
-T[194]="Pantalon en étoffe rapiécé"
-T[195]="Bottes en étoffe rapiécées"
-T[200]="Gilet en étoffe épaisse"
-T[201]="Pantalon en étoffe épaisse"
-T[202]="Chaussures en étoffe épaisse"
-T[203]="Gants en étoffe épaisse"
-T[209]="Pantalon en cuir sale"
-T[210]="Bottes en cuir sale"
-T[236]="Armure en cuir traité"
-T[237]="Pantalon en cuir traité"
-T[238]="Bottes en cuir traité"
-T[239]="Gants en cuir traité"
-T[285]="Haubergeon d'écailles"
-T[286]="Pantalon en écailles"
-T[287]="Bottes en écailles"
-T[414]="Dalaran piquant"
-T[422]="Caprice des nains"
-T[537]="Ecaille de Furie terne"
-T[555]="Plumes de vautour"
-T[556]="Bec de busard"
-T[711]="Gants en étoffe rapiécés"
-T[714]="Gants en cuir sale"
-T[718]="Gants en écailles"
-T[723]="Foie de Broche-tripes"
-T[724]="Tourte au foie de Broche-tripes"
-T[725]="Patte de gnoll"
-T[728]="Recette : Ragoût de la marche de l'Ouest"
-T[729]="Viande filandreuse de vautour"
-T[730]="Oeil de murloc"
-T[731]="Groin de Broche-tripes"
-T[732]="Okra"
-T[733]="Ragoût de la marche de l'Ouest"
-T[735]="Médaillons de Rolf et Malakai"
-T[737]="Eau de la source sacrée"
-T[738]="Sac d’orge"
-T[739]="Sac de maïs"
-T[740]="Sac de seigle"
-T[742]="Une branche de sycomore"
-T[743]="Fagot de chêne"
-T[750]="Viande de loup coriace"
-T[752]="Masque rouge"
-T[755]="Bougie fondue"
-T[763]="Brassards couverts de glace"
-T[765]="Feuillargent"
-T[769]="Morceau de viande de sanglier"
-T[770]="Croc pointu de crocilisque"
-T[771]="Défense ébréchée de sanglier"
-T[772]="Grande bougie"
-T[773]="Poussière d'or"
-T[774]="Malachite"
-T[777]="Dent de Rôdeur"
-T[778]="Pioche de kobold"
-T[779]="Coquillage luisant"
-T[780]="Aileron de murloc déchiré"
-T[781]="Marteau en pierre de gnoll"
-T[782]="Brassard peint de gnoll"
-T[783]="Peau légère"
-T[785]="Mage royal"
-T[787]="Maquereau ombré"
-T[792]="Sandales tricotées"
-T[793]="Gants tricotés"
-T[794]="Pantalon tricoté"
-T[795]="Tunique tricotée"
-T[796]="Bottes en cuir grossier"
-T[797]="Gants en cuir grossier"
-T[798]="Pantalon en cuir grossier"
-T[799]="Gilet en cuir grossier"
-T[814]="Flasque d'huile"
-T[818]="Oeil de tigre"
-T[829]="Masque en cuir rouge"
-T[837]="Armure en toile renforcée"
-T[838]="Pantalon en toile renforcée"
-T[839]="Gants en toile renforcée"
-T[840]="Chaussures en toile renforcée"
-T[841]="Montre de Froncebouille"
-T[843]="Bottes en cuir tanné"
-T[844]="Gants en cuir tanné"
-T[845]="Pantalon en cuir tanné"
-T[846]="Pourpoint en cuir tanné"
-T[847]="Cotte de mailles"
-T[848]="Pantalon en mailles"
-T[849]="Bottes en mailles"
-T[850]="Gants en mailles"
-T[851]="Coutelas"
-T[852]="Masse"
-T[853]="Hachette"
-T[854]="Bâton"
-T[858]="Potion de soins inférieure"
-T[878]="Petite filière"
-T[884]="Côte de goule"
-T[887]="Morceau de chair"
-T[893]="Croc de loup redoutable"
-T[910]="Une vieille lettre"
-T[915]="Masque rouge en soie"
-T[921]="Une vieille page de journal"
-T[922]="Faux dace"
-T[923]="Epée longue"
-T[924]="Maillet"
-T[925]="Fléau"
-T[926]="Hache de bataille"
-T[927]="Hache double"
-T[928]="Grand bâton"
-T[929]="Potion de soins"
-T[933]="Grand sac à dos"
-T[935]="Epée de veilleur"
-T[954]="Parchemin de force"
-T[955]="Parchemin d'intelligence"
-T[981]="Collier de Bernice"
-T[1006]="Collier de cuivre"
-T[1013]="Vis en fer"
-T[1015]="Steak de loup"
-T[1017]="Kébab de loup assaisonné"
-T[1019]="Masque rouge en lin"
-T[1075]="Pendentif sombrepoil"
-T[1080]="Viande de condor coriace"
-T[1081]="Chair croustillante d'araignée"
-T[1082]="Goulash des Carmines"
-T[1129]="Croc de goule"
-T[1130]="Fiole de venin d'araignée"
-T[1132]="Cor du loup des bois"
-T[1175]="Une dent en or"
-T[1177]="Huile d'Olaf"
-T[1179]="Lait glacé"
-T[1180]="Parchemin d'endurance"
-T[1181]="Parchemin d'esprit"
-T[1187]="Collier clouté"
-T[1194]="Bâtarde"
-T[1195]="Pelle de kobold"
-T[1196]="Tabard"
-T[1197]="Masse géante"
-T[1198]="Claymore"
-T[1200]="Grand bouclier en bois"
-T[1201]="Ecu terne"
-T[1202]="Pavois"
-T[1205]="Jus de melon"
-T[1206]="Agate mousse"
-T[1210]="Oeil ténébreux"
-T[1212]="Bave de gnoll"
-T[1221]="Ecaille ventrale de jeune dragon"
-T[1251]="Bandage en lin"
-T[1256]="Feuille de Varech cristallin"
-T[1260]="Tête de Tharil'zun"
-T[1261]="Orbe de minuit"
-T[1274]="Houblon"
-T[1288]="Grande glande à venin"
-T[1307]="Plan de route du Collecteur"
-T[1309]="Boîte d'outils d'Oslow"
-T[1349]="Caisse d'Abercrombie"
-T[1364]="Gilet rapiécé en cuir"
-T[1366]="Pantalon rapiécé en cuir"
-T[1367]="Bottes rapiécées en cuir"
-T[1368]="Gants rapiécés en cuir"
-T[1369]="Ceinture rapiécée en cuir"
-T[1370]="Brassards rapiécés en cuir"
-T[1372]="Cape déchirée"
-T[1374]="Chaussures râpées"
-T[1376]="Cape râpée"
-T[1377]="Gants râpés"
-T[1378]="Pantalon râpé"
-T[1380]="Robe râpée"
-T[1381]="Un message mystérieux"
-T[1384]="Lame terne"
-T[1389]="Marteau de mine kobold"
-T[1399]="Bougie magique"
-T[1401]="Feuille de Thé vert"
-T[1411]="Vieux bâton usé"
-T[1412]="Bâtarde rudimentaire"
-T[1413]="Epée médiocre"
-T[1414]="Masse craquelée"
-T[1415]="Marteau de charpentier"
-T[1416]="Hachette rouillée"
-T[1417]="Hache de guerre oxydée"
-T[1418]="Ceinture usée en cuir"
-T[1419]="Bottes usées en cuir"
-T[1420]="Brassards usés en cuir"
-T[1421]="Cape usée en peau"
-T[1422]="Gants usés en cuir"
-T[1423]="Pantalon usé en cuir"
-T[1425]="Gilet usé en cuir"
-T[1427]="Bottes en patchwork"
-T[1429]="Cape en patchwork"
-T[1430]="Gants en patchwork"
-T[1431]="Pantalon en patchwork"
-T[1433]="Armure en patchwork"
-T[1445]="Espauliers rochenoires"
-T[1464]="Serre de busard"
-T[1467]="Poisson-lune"
-T[1468]="Aileron de murloc"
-T[1470]="Sac en peau de murloc"
-T[1475]="Petite glande à venin"
-T[1476]="Patte d'araignée brisée"
-T[1477]="Parchemin d'Agilité II"
-T[1478]="Parchemin de Protection II"
-T[1485]="Fourche"
-T[1519]="Oreille de Bloodscalp"
-T[1524]="Défense de Skullsplitter"
-T[1528]="Poignée d'avoine"
-T[1529]="Jade"
-T[1532]="Tête réduite"
-T[1598]="Racine pourrie"
-T[1630]="Electro-lanterne cassée"
-T[1645]="Jus de baie lunaire"
-T[1686]="Moustache à poil dur"
-T[1687]="Griffe rétractile"
-T[1688]="Longue queue soyeuse"
-T[1696]="Griffe de raptor"
-T[1697]="Dent de raptor"
-T[1701]="Griffe de basilic"
-T[1702]="Epine dorsale intacte de basilic"
-T[1703]="Queue de basilic de cristal"
-T[1705]="Pierre de lune inférieure"
-T[1706]="Eclats de Profondazur"
-T[1707]="Brie de Hurlevent"
-T[1708]="Nectar sucré"
-T[1710]="Potion de soins supérieure"
-T[1711]="Parchemin d'Endurance II"
-T[1712]="Parchemin d'Esprit II"
-T[1725]="Grand sac à dos"
-T[1738]="Ceinture en mailles entrelacées"
-T[1739]="Bottes en mailles entrelacées"
-T[1740]="Brassards en mailles entrelacées"
-T[1741]="Cape lacée"
-T[1742]="Gants en mailles entrelacées"
-T[1743]="Pantalon en mailles entrelacées"
-T[1744]="Protège-épaules en mailles entrelacées"
-T[1745]="Haubergeon entrelacé"
-T[1754]="Ceinture en anneaux renforcés"
-T[1755]="Bottes en anneaux renforcés"
-T[1756]="Brassards en anneaux renforcés"
-T[1757]="Cape en anneaux renforcés"
-T[1758]="Gants en anneaux renforcés"
-T[1759]="Pantalon en anneaux renforcés"
-T[1760]="Protège-épaules en anneaux renforcés"
-T[1761]="Lorica renforcée"
-T[1764]="Chaussures en canevas"
-T[1766]="Cape en canevas"
-T[1767]="Gants en canevas"
-T[1768]="Pantalon en canevas"
-T[1769]="Protège-épaules en canevas"
-T[1770]="Gilet en canevas"
-T[1780]="Sandales à couture croisée"
-T[1782]="Cape à couture croisée"
-T[1783]="Gants à couture croisée"
-T[1784]="Pantalon à couture croisée"
-T[1785]="Protège-épaules à couture croisée"
-T[1786]="Gilet à couture croisée"
-T[1787]="Ceinture raccommodée en cuir"
-T[1788]="Bottes raccommodées en cuir"
-T[1789]="Brassards raccommodés en cuir"
-T[1790]="Cape raccommodée"
-T[1791]="Gants raccommodés en cuir"
-T[1792]="Pantalon raccommodé en cuir"
-T[1793]="Protège-épaules raccommodés en cuir"
-T[1794]="Pourpoint raccommodé en cuir"
-T[1803]="Ceinture en cuir armé"
-T[1804]="Bottes en cuir armé"
-T[1805]="Brassards en cuir armé"
-T[1806]="Cape en cuir armé"
-T[1807]="Gants en cuir armé"
-T[1808]="Pantalon en cuir armé"
-T[1809]="Protège-épaules en cuir armé"
-T[1810]="Armure en cuir armé"
-T[1811]="Claymore émoussée"
-T[1812]="Hachette de guerre"
-T[1813]="Bâton de guerre fendu"
-T[1814]="Maillet endommagé"
-T[1815]="Masse ornementale"
-T[1816]="Hache déséquilibrée"
-T[1817]="Epée courte militaire"
-T[1825]="Grand fracasseur"
-T[1826]="Brise-roc"
-T[1827]="Fendoir à viande"
-T[1828]="Hache de guerre du roc"
-T[1829]="Coutelas court"
-T[1830]="Bâtarde longue"
-T[1831]="Bâton de guerre en chêne"
-T[1835]="Ceinture en cuir sale"
-T[1836]="Brassards en cuir sale"
-T[1839]="Ceinture en cuir grossier"
-T[1840]="Brassards en cuir grossier"
-T[1843]="Ceinture en cuir tanné"
-T[1844]="Brassards en cuir tanné"
-T[1845]="Ceinture en mailles"
-T[1846]="Brassards en mailles"
-T[1849]="Ceinture en cuir traité"
-T[1850]="Brassards en cuir traité"
-T[1852]="Brassards en écailles"
-T[1853]="Ceinture en écailles"
-T[1875]="Plaque de Crispechardon"
-T[1894]="Carte du syndicat des mineurs"
-T[1913]="Masse cloutée"
-T[1923]="Sacoche de l'Ambassadeur"
-T[1931]="Grande griffe de gnoll"
-T[1939]="Outre de rhum doux"
-T[1941]="Tonneau de merlot"
-T[1942]="Bouteille de tord-boyaux"
-T[1946]="Miroir de Marie"
-T[1962]="Pendentif sombrepoil luminescent"
-T[1968]="Monocle d'ogre"
-T[1972]="Titre de propriété de la marche de l'Ouest"
-T[1993]="Anneau de concentration"
-T[2004]="Journal de Grelin Whitebeard"
-T[2005]="La première légende des trolls"
-T[2006]="La deuxième légende des trolls"
-T[2007]="La troisième légende des trolls"
-T[2008]="La quatrième légende des trolls"
-T[2024]="Espadon"
-T[2025]="Hache ébarbée"
-T[2026]="Marteau en pierre"
-T[2027]="Cimeterre"
-T[2028]="Marteau"
-T[2029]="Fendoir"
-T[2030]="Bâton noueux"
-T[2054]="Hache trogg"
-T[2055]="Petit marteau en bois"
-T[2064]="Gourdin trogg"
-T[2065]="Lame mâcheroc"
-T[2066]="Hachette mâcheroc"
-T[2067]="Bâton des froideurs"
-T[2070]="Bleu de Darnassus"
-T[2085]="Morceau de chair"
-T[2091]="Poussière magique"
-T[2101]="Carquois léger"
-T[2102]="Petite giberne"
-T[2112]="Pourpoint de bûcheron"
-T[2114]="Robe neigeuse"
-T[2117]="Chaussures en étoffe légère"
-T[2119]="Gants en étoffe légère"
-T[2120]="Pantalon en étoffe légère"
-T[2121]="Jacque en étoffe légère"
-T[2122]="Ceinture en cuir craquelé"
-T[2123]="Bottes en cuir craquelé"
-T[2124]="Brassards en cuir craquelé"
-T[2125]="Gants en cuir craquelé"
-T[2126]="Pantalon en cuir craquelé"
-T[2127]="Gilet en cuir craquelé"
-T[2129]="Grand bouclier rond"
-T[2130]="Gourdin"
-T[2131]="Epée courte"
-T[2132]="Bâton court"
-T[2134]="Hache courte"
-T[2138]="Dague aiguisée"
-T[2139]="Miséricorde"
-T[2141]="Gilet en cuir bouilli"
-T[2142]="Ceinture en cuir bouilli"
-T[2143]="Bottes en cuir bouilli"
-T[2144]="Brassards en cuir bouilli"
-T[2145]="Gants en cuir bouilli"
-T[2146]="Pantalon en cuir bouilli"
-T[2148]="Ceinture en écailles polies"
-T[2149]="Bottes en écailles polies"
-T[2150]="Brassards en écailles polies"
-T[2151]="Gants en écailles polies"
-T[2152]="Jambières en écailles polies"
-T[2153]="Broigne polie"
-T[2156]="Bottes matelassées"
-T[2158]="Gants matelassés"
-T[2159]="Pantalon matelassé"
-T[2160]="Gambison"
-T[2207]="Jambiya"
-T[2208]="Poignard"
-T[2209]="Kris"
-T[2210]="Targe endommagée"
-T[2211]="Grand bouclier endommagé"
-T[2212]="Targe craquelée"
-T[2213]="Grand bouclier usé"
-T[2216]="Targe simple"
-T[2217]="Bouclier rectangulaire"
-T[2221]="Petite targe"
-T[2222]="Pavois"
-T[2239]="Anneau du Collecteur"
-T[2251]="Patte d'araignée fondante"
-T[2257]="Bâton frostmane"
-T[2258]="Epée courte frostmane"
-T[2259]="Gourdin frostmane"
-T[2260]="Hachette frostmane"
-T[2268]="Lame brisepierre"
-T[2282]="Epée courte Rodentia"
-T[2287]="Cuissot"
-T[2289]="Parchemin de Force II"
-T[2290]="Parchemin d'Intelligence II"
-T[2295]="Grande défense de sanglier"
-T[2296]="Groin de grand Broche-tripes"
-T[2300]="Gilet en cuir estampé"
-T[2302]="Bottes en cuir cousu main"
-T[2303]="Pantalon en cuir cousu main"
-T[2304]="Renfort d'armure léger"
-T[2307]="Bottes élégantes en cuir"
-T[2308]="Cape élégante en cuir"
-T[2309]="Bottes en cuir estampé"
-T[2310]="Cape en cuir estampé"
-T[2311]="Pourpoint blanc en cuir"
-T[2312]="Gants élégants en cuir"
-T[2313]="Renfort d'armure moyen"
-T[2314]="Armure en cuir raffermi"
-T[2315]="Bottes en cuir gris"
-T[2316]="Cape noire en cuir"
-T[2317]="Tunique noire en cuir"
-T[2318]="Cuir léger"
-T[2319]="Cuir moyen"
-T[2320]="Bobine de fil grossier"
-T[2321]="Bobine de fil raffiné"
-T[2324]="Décolorant"
-T[2325]="Teinture noire"
-T[2327]="Brassards solides en cuir"
-T[2364]="Gilet tissé"
-T[2366]="Pantalon tissé"
-T[2367]="Bottes tissées"
-T[2369]="Gants tissés"
-T[2370]="Harnais endommagé en cuir"
-T[2371]="Ceinture endommagée en cuir"
-T[2372]="Pantalon endommagé en cuir"
-T[2373]="Bottes endommagées en cuir"
-T[2374]="Brassards endommagés en cuir"
-T[2375]="Gants endommagés en cuir"
-T[2376]="Vieil écu"
-T[2378]="Doigt de squelette"
-T[2379]="Lorica ternie"
-T[2380]="Ceinture en anneaux ternis"
-T[2381]="Jambières en anneaux ternis"
-T[2383]="Bottes en anneaux ternis"
-T[2384]="Brassards en anneaux ternis"
-T[2385]="Gants en anneaux ternis"
-T[2386]="Lorica rouillée"
-T[2387]="Ceinture en anneaux rouillés"
-T[2388]="Jambières en anneaux rouillés"
-T[2389]="Bottes en anneaux rouillés"
-T[2390]="Brassards en anneaux rouillés"
-T[2391]="Gants en anneaux rouillés"
-T[2392]="Cotte de mailles légère"
-T[2393]="Ceinture en mailles légères"
-T[2394]="Jambières en mailles légères"
-T[2395]="Bottes en mailles légères"
-T[2396]="Brassards en mailles légères"
-T[2397]="Gants en mailles légères"
-T[2398]="Cotte d'anneaux légère"
-T[2399]="Ceinture en anneaux légers"
-T[2400]="Jambières en anneaux légers"
-T[2401]="Bottes en anneaux légers"
-T[2402]="Brassards en anneaux légers"
-T[2403]="Gants en anneaux légers"
-T[2411]="Bride d'étalon noir"
-T[2414]="Bride de pinto"
-T[2417]="Lorica doublée"
-T[2418]="Jambières en anneaux doublés"
-T[2419]="Ceinture en anneaux doublés"
-T[2420]="Bottes en anneaux doublés"
-T[2421]="Brassards en anneaux doublés"
-T[2422]="Gants en anneaux doublés"
-T[2423]="Brigandine"
-T[2424]="Ceinture brigandine"
-T[2425]="Jambières brigandines"
-T[2426]="Bottes brigandines"
-T[2427]="Brassards brigandines"
-T[2428]="Gants brigandines"
-T[2429]="Gilet brun-roux"
-T[2431]="Pantalon brun-roux"
-T[2432]="Bottes brun-roux"
-T[2434]="Gants brun-roux"
-T[2435]="Gilet brodé"
-T[2437]="Pantalon brodé"
-T[2438]="Bottes brodées"
-T[2440]="Gants brodés"
-T[2445]="Grand bouclier en métal"
-T[2446]="Grand pavois"
-T[2447]="Pacifique"
-T[2448]="Pavois lourd"
-T[2449]="Terrestrine"
-T[2450]="Eglantine"
-T[2451]="Ecu noble"
-T[2452]="Chardonnier"
-T[2453]="Doulourante"
-T[2454]="Élixir de Force mineure"
-T[2455]="Potion de mana mineure"
-T[2456]="Potion de régénération mineure"
-T[2457]="Elixir d'Agilité mineure"
-T[2458]="Elixir de Robustesse mineure"
-T[2459]="Potion de rapidité"
-T[2463]="Doublet en cuir clouté"
-T[2464]="Ceinture en cuir clouté"
-T[2465]="Pantalon en cuir clouté"
-T[2466]="Fétiche Skullsplitter"
-T[2467]="Bottes en cuir clouté"
-T[2468]="Brassards en cuir clouté"
-T[2469]="Gants en cuir clouté"
-T[2470]="Gilet en cuir renforcé"
-T[2471]="Ceinture en cuir renforcé"
-T[2472]="Pantalon en cuir renforcé"
-T[2473]="Bottes en cuir renforcé"
-T[2474]="Brassards en cuir renforcé"
-T[2475]="Gants en cuir renforcé"
-T[2476]="Cuissot de basilic glacé"
-T[2479]="Hache large"
-T[2480]="Grand gourdin"
-T[2488]="Glaive"
-T[2489]="Epée à deux mains"
-T[2490]="Tomahawk"
-T[2491]="Hache lourde"
-T[2492]="Trique"
-T[2493]="Maillet en bois"
-T[2494]="Stylet"
-T[2495]="Bâton de marche"
-T[2504]="Vieil arc court"
-T[2505]="Arc court poli"
-T[2506]="Arc courbe en bois de corne"
-T[2507]="Arc courbe composite"
-T[2508]="Vieux tromblon"
-T[2509]="Tromblon orné"
-T[2510]="Tromblon solide"
-T[2511]="Espingole de chasseur"
-T[2512]="Flèche grossière"
-T[2515]="Flèche pointue"
-T[2516]="Balle légère"
-T[2519]="Balle lourde"
-T[2520]="Epée large"
-T[2521]="Flamberge"
-T[2522]="Croissant"
-T[2523]="Bullova"
-T[2524]="Matraque"
-T[2525]="Marteau de guerre"
-T[2526]="Main gauche"
-T[2527]="Bâton de combat"
-T[2528]="Falchion"
-T[2529]="Zweihander"
-T[2530]="Francisque"
-T[2531]="Grande hache"
-T[2532]="Etoile du matin"
-T[2533]="Maillet de guerre"
-T[2534]="Rondache"
-T[2535]="Bâton de guerre"
-T[2536]="Dent de pierre de trogg"
-T[2546]="Ceinturon royal Frostmane"
-T[2561]="Tête de Chok'sul"
-T[2568]="Gilet marron en lin"
-T[2569]="Bottes en lin"
-T[2570]="Cape en lin"
-T[2572]="Robe rouge en lin"
-T[2575]="Chemise rouge en lin"
-T[2576]="Chemise blanche en lin"
-T[2577]="Chemise bleue en lin"
-T[2578]="Gilet barbare en lin"
-T[2579]="Chemise verte en lin"
-T[2580]="Cape en lin renforcé"
-T[2581]="Bandage épais en lin"
-T[2582]="Gilet vert en laine"
-T[2583]="Bottes en laine"
-T[2584]="Cape en laine"
-T[2585]="Robe grise en laine"
-T[2587]="Chemise grise en laine"
-T[2589]="Etoffe de lin"
-T[2590]="Toile d'araignée des bois"
-T[2591]="Etoffe trogg sale"
-T[2592]="Etoffe de laine"
-T[2593]="Flacon de Tawny de Hurlevent"
-T[2594]="Cruche d’hydromiel nain"
-T[2595]="Bidon de bourbon des terres Ingrates"
-T[2596]="Outre de bière naine"
-T[2604]="Teinture rouge"
-T[2605]="Teinture verte"
-T[2606]="Venin de rôdeuse"
-T[2607]="Cristal Mo'grosh"
-T[2608]="Ambre gris de battrodon"
-T[2611]="Silex brut"
-T[2612]="Robe sobre"
-T[2613]="Robe à double couture"
-T[2614]="Robe d'apprentissage"
-T[2615]="Robe chromatique"
-T[2616]="Robe chatoyante en soie"
-T[2617]="Robe ardente"
-T[2618]="Robe argentée"
-T[2629]="Clé du coffre de l'Intrépide"
-T[2633]="Remède tropical"
-T[2634]="Extraits de fougère vénéneuse"
-T[2635]="Ceinture en anneaux distendus"
-T[2636]="Idole de pierre sculptée"
-T[2640]="Equipement de mineur"
-T[2642]="Bottes en anneaux distendus"
-T[2643]="Brassards en anneaux distendus"
-T[2644]="Cape en anneaux distendus"
-T[2645]="Gants en anneaux distendus"
-T[2646]="Pantalon en anneaux distendus"
-T[2648]="Lorica distendue"
-T[2649]="Ceinture en anneaux fins"
-T[2650]="Bottes en anneaux fins"
-T[2651]="Brassards en anneaux fins"
-T[2652]="Cape en anneaux fins"
-T[2653]="Gants en anneaux fins"
-T[2654]="Pantalon en anneaux fins"
-T[2656]="Lorica fine"
-T[2658]="Fragment Ados"
-T[2659]="Fragment Modr"
-T[2660]="Fragment Golm"
-T[2661]="Fragment Neru"
-T[2665]="Herbes aromatiques de Hurlevent"
-T[2667]="Viande séchée de MacGrann"
-T[2671]="Peau de wendigo"
-T[2672]="Viande de loup maigre"
-T[2673]="Viande de coyote"
-T[2674]="Chair de clampant"
-T[2675]="Pince de clampant"
-T[2676]="Chatoyante"
-T[2677]="Côtes de sanglier"
-T[2678]="Epices douces"
-T[2679]="Viande de loup grillée"
-T[2680]="Viande de loup épicée"
-T[2681]="Viande de sanglier rôtie"
-T[2682]="Pince de crabe farcie"
-T[2683]="Beignet de crabe"
-T[2684]="Steak de coyote"
-T[2685]="Côtes de porc aux herbes"
-T[2686]="Thunder Ale"
-T[2687]="Côtes de porc séchées"
-T[2692]="Epices fortes"
-T[2697]="Recette : Tourte au foie de Broche-tripes"
-T[2698]="Recette : Pince de crabe farcie"
-T[2699]="Recette : Goulash des Carmines"
-T[2700]="Recette : Côtes de porc aux herbes"
-T[2701]="Recette : Kébab de loup assaisonné"
-T[2702]="Lingot de sancteforge"
-T[2713]="Tête du vieux Noiraud"
-T[2723]="Bouteille de Dalaran noir"
-T[2764]="Petite dague"
-T[2766]="Stylet rapide"
-T[2770]="Minerai de cuivre"
-T[2771]="Minerai d'étain"
-T[2772]="Minerai de fer"
-T[2773]="Arc court craquelé"
-T[2774]="Tromblon couvert de rouille"
-T[2775]="Minerai d'argent"
-T[2776]="Minerai d'or"
-T[2779]="Larme de Tilloa"
-T[2780]="Arc de chasse léger"
-T[2781]="Tromblon sale"
-T[2783]="Tromblon de mauvaise qualité"
-T[2784]="Racine de Musquash"
-T[2785]="Arc à double courbure rigide"
-T[2786]="Tromblon huilé"
-T[2797]="Coeur de Mokk"
-T[2798]="Minerai de rethban"
-T[2799]="Croc de gorille"
-T[2828]="Cadavre de Nissa"
-T[2829]="Cadavre de Gregor"
-T[2830]="Cadavre de Thurman"
-T[2831]="Cadavre de Devlin"
-T[2833]="Le Grimoire de la Liche"
-T[2834]="Ichor d'embaumement"
-T[2835]="Pierre brute"
-T[2836]="Pierre grossière"
-T[2838]="Pierre lourde"
-T[2839]="Une lettre pour Yvette"
-T[2840]="Barre de cuivre"
-T[2841]="Barre de bronze"
-T[2842]="Barre d'argent"
-T[2843]="Articulation sale"
-T[2844]="Masse en cuivre"
-T[2845]="Hache en cuivre"
-T[2846]="Potiron de Tirisfal"
-T[2847]="Epée courte en cuivre"
-T[2848]="Masse en bronze"
-T[2849]="Hache en bronze"
-T[2850]="Epée courte en bronze"
-T[2851]="Ceinture en anneaux de cuivre"
-T[2852]="Pantalon en anneaux de cuivre"
-T[2853]="Brassards en cuivre"
-T[2854]="Brassards runiques en cuivre"
-T[2855]="Griffe putride"
-T[2856]="Clou en fer"
-T[2857]="Ceinture runique en cuivre"
-T[2858]="Sang de sombredogue"
-T[2859]="Ecaille d'Aileron noir"
-T[2862]="Pierre à aiguiser brute"
-T[2863]="Pierre à aiguiser grossière"
-T[2864]="Cuirasse runique en cuivre"
-T[2865]="Jambières grossières en bronze"
-T[2866]="Cuirasse grossière en bronze"
-T[2867]="Brassards grossiers en bronze"
-T[2868]="Brassards guillochés en bronze"
-T[2869]="Cuirasse en bronze argenté"
-T[2870]="Cuirasse en argent lumineux"
-T[2871]="Pierre à aiguiser lourde"
-T[2872]="Venin de Tisse-nuit vicieuse"
-T[2874]="Une lettre qui n'a pas été envoyée."
-T[2875]="Anneau de la Croisade écarlate"
-T[2876]="Peau de chauve-souris du crépuscule"
-T[2880]="Catalyseur léger"
-T[2885]="Documents de la Croisade écarlate"
-T[2886]="Côtes de sanglier des rochers"
-T[2888]="Côtes de sanglier à la bière"
-T[2889]="Recette : Côtes de sanglier à la bière"
-T[2892]="Poison mortel"
-T[2893]="Poison mortel II"
-T[2894]="Bière au malt Rhapsody"
-T[2898]="Plastron de montagnard"
-T[2901]="Pioche de mineur"
-T[2909]="Foulard en laine rouge"
-T[2924]="Viande de crocilisque"
-T[2925]="Peau de crocilisque"
-T[2926]="Tête de Bazil Thredd"
-T[2928]="Poudre de délabrement"
-T[2930]="Essence de douleur"
-T[2934]="Lanières de cuir déchirées"
-T[2939]="Larme de crocilisque"
-T[2940]="Patte d'ours sanglante"
-T[2946]="Dague de lancer équilibrée"
-T[2947]="Petit couteau de lancer"
-T[2996]="Rouleau d'étoffe en lin"
-T[2997]="Rouleau d'étoffe de laine"
-T[2998]="Une simple boussole"
-T[3008]="Cape en fourrure de wendigo"
-T[3010]="Sable fin"
-T[3012]="Parchemin d'Agilité"
-T[3013]="Parchemin de Protection"
-T[3014]="Hache détériorée"
-T[3023]="Tromblon de gros calibre"
-T[3024]="BKP 2700 \"Massacreur\""
-T[3025]="BKP 42 \"Ultra\""
-T[3026]="Arc renforcé"
-T[3027]="Arc courbe lourd"
-T[3030]="Flèche rasoir"
-T[3033]="Balle dure"
-T[3080]="Bougie de signal"
-T[3082]="Crâne de Dargol"
-T[3083]="Rouage de rééquilibrage"
-T[3084]="Engrenage gyromécanique"
-T[3107]="Couteau de lancer perçant"
-T[3108]="Couteau de lancer lourd"
-T[3110]="Oreille de Rat des tunnels"
-T[3111]="Hache de lancer grossière"
-T[3131]="Hache de lancer équilibrée"
-T[3135]="Hache de lancer aiguisée"
-T[3137]="Hache de lancer mortelle"
-T[3155]="Remède d'Arugal"
-T[3156]="Bracelet de Glouton"
-T[3157]="Bracelet de Ténébreux"
-T[3162]="Côtes ébréchées"
-T[3163]="Crâne noirci"
-T[3164]="Coeur de worg décoloré"
-T[3167]="Poil d'araignée épais"
-T[3169]="Dent d'ours abîmée"
-T[3170]="Grand croc d'ours"
-T[3171]="Défense de sanglier cassée"
-T[3172]="Tripes de sanglier"
-T[3173]="Viande d'ours"
-T[3174]="Ichor d'araignée"
-T[3175]="Peau de dragon déchirée"
-T[3176]="Petite griffe"
-T[3177]="Petit croc"
-T[3179]="Ecaille de dragon craquelée"
-T[3180]="Ecaille de raptor tacheté"
-T[3181]="Viande partiellement digérée"
-T[3182]="Soie d'araignée"
-T[3183]="Griffe galeuse"
-T[3218]="Chaîne de Bois-du-Bûcher"
-T[3220]="Boudin"
-T[3224]="Brassards bordés d'argent"
-T[3225]="Couteau taché de sang"
-T[3233]="Sac en peau de gnoll"
-T[3236]="Ichor de Poil-putride"
-T[3239]="Caillou brut"
-T[3240]="Caillou grossier"
-T[3241]="Caillou lourd"
-T[3253]="Coeur de vieil ours"
-T[3254]="Sang du Grouillement"
-T[3255]="Journal de Berard"
-T[3256]="Mousse de Furtif du lac"
-T[3257]="Mousse de Rampant du lac"
-T[3258]="Tumeur durcie"
-T[3261]="Cape entoilée"
-T[3264]="Aile de chauve-souris du crépuscule"
-T[3265]="Patte de charognard"
-T[3266]="Bracelets écarlates"
-T[3277]="Bâton du Bourreau"
-T[3295]="Lame du mort"
-T[3297]="Gangremousse"
-T[3299]="Canine cassée"
-T[3300]="Patte de lapin"
-T[3301]="Canine pointue"
-T[3311]="Bottines de cérémonie en cuir"
-T[3317]="Une tête qui parle"
-T[3319]="Sabre court"
-T[3321]="Bottines en fourrure grise"
-T[3322]="Cape légère"
-T[3323]="Brassards fantomatiques"
-T[3325]="Hache de guerre Aileron noir"
-T[3327]="Bâton d'Oracle Aileron noir"
-T[3328]="Robe toile d'araignée"
-T[3329]="Planche cloutée"
-T[3331]="Cape de Melrache"
-T[3332]="Bottes de Perrine"
-T[3335]="Balai de fermier"
-T[3337]="Etendard de guerre Dragonmaw"
-T[3339]="Combustible nain"
-T[3340]="Minerai d'incendicite"
-T[3348]="Peau de crocilisque géant"
-T[3349]="Sac de Sidonie"
-T[3354]="Pendentif de Dalaran"
-T[3355]="Aciérite sauvage"
-T[3356]="Sang-royal"
-T[3357]="Vietérule"
-T[3358]="Moustache de Khadgar"
-T[3363]="Ceinture râpée"
-T[3365]="Brassards râpés"
-T[3369]="Tombeline"
-T[3370]="Ceinture en patchwork"
-T[3371]="Fiole vide"
-T[3372]="Fiole plombée"
-T[3373]="Brassards en patchwork"
-T[3376]="Ceinture en canevas"
-T[3377]="Brassards en canevas"
-T[3380]="Ceinture à couture croisée"
-T[3381]="Brassards à couture croisée"
-T[3382]="Élixir de sang de Troll mineur"
-T[3383]="Elixir de Sagesse"
-T[3384]="Potion de résistance à la magie mineure"
-T[3385]="Potion de mana inférieure"
-T[3386]="Potion de purification du poison"
-T[3387]="Potion d'invulnérabilité limitée"
-T[3388]="Élixir de sang de Troll inférieur"
-T[3389]="Élixir de défense inférieure"
-T[3390]="Elixir d'Agilité inférieur"
-T[3391]="Élixir de force d’ogre"
-T[3397]="Peau de jeune crocilisque"
-T[3399]="Serre de vautour"
-T[3401]="Ecaille de crocilisque grossière"
-T[3402]="Touffe de fourrure douce"
-T[3403]="Défense de sanglier en ivoire"
-T[3404]="Aile de busard"
-T[3405]="Talisman de la griffe du Corbeau"
-T[3406]="Plume noire"
-T[3407]="Saphir des cieux"
-T[3408]="Rune de nidification"
-T[3409]="Croc de Sabre-de-nuit"
-T[3411]="Plume de Hibou Strigid"
-T[3412]="Soie d'araignée Tissebois"
-T[3418]="Gangrenoix"
-T[3419]="Rose rouge"
-T[3420]="Rose noire"
-T[3421]="Fleurs sauvages simples"
-T[3422]="Belles fleurs sauvages"
-T[3423]="Bouquet de roses blanches"
-T[3424]="Bouquet de roses noires"
-T[3426]="Chemise jaune soutenu"
-T[3427]="Chemise noire d'apparat"
-T[3428]="Chemise grise classique"
-T[3466]="Catalyseur puissant"
-T[3467]="Clé en fer terne"
-T[3469]="Bottes en anneaux de cuivre"
-T[3470]="Silex à aiguiser brut"
-T[3471]="Lorica en cuivre"
-T[3472]="Gantelets runiques en cuivre"
-T[3473]="Pantalon runique en cuivre"
-T[3474]="Gantelets ornementés en cuivre"
-T[3476]="Langue d'ours gris"
-T[3477]="Ichor de Rampant"
-T[3478]="Silex à aiguiser grossier"
-T[3480]="Epaulières grossières en bronze"
-T[3481]="Epaulières en bronze argenté"
-T[3482]="Bottes en bronze argenté"
-T[3483]="Gantelets en bronze argenté"
-T[3484]="Bottes en fer émeraude"
-T[3485]="Gantelets en fer émeraude"
-T[3486]="Silex à aiguiser lourd"
-T[3487]="Lourde épée large en cuivre"
-T[3488]="Hache de guerre en cuivre"
-T[3489]="Hache de guerre lourde"
-T[3490]="Poignard mortel en bronze"
-T[3491]="Masse lourde en bronze"
-T[3492]="Puissant marteau en fer"
-T[3496]="Sang de lion des montagnes"
-T[3499]="Clé en or bruni"
-T[3502]="Fleurs de fangemufle"
-T[3505]="Chevalière d'Alterac"
-T[3509]="Ecaille de Daguéchine"
-T[3510]="Oeil d'Aileron déchiré"
-T[3514]="Crâne de Mor'Ladim"
-T[3515]="Bâton d'Ataeric"
-T[3517]="Tonneau de Shindigger"
-T[3530]="Bandage en laine"
-T[3531]="Bandage épais en laine"
-T[3550]="Tête de Targ"
-T[3551]="Tête de Fouilleboue"
-T[3552]="Tête de Glommus"
-T[3553]="Tête de Mug'thol"
-T[3554]="Couronne de Volonté"
-T[3564]="Chargement de fer"
-T[3575]="Barre de fer"
-T[3576]="Barre d'étain"
-T[3577]="Barre d'or"
-T[3587]="Ceinture brodée"
-T[3588]="Brassards brodés"
-T[3589]="Ceinture en toile renforcée"
-T[3590]="Brassards en toile renforcée"
-T[3591]="Ceinture matelassée"
-T[3592]="Brassards matelassés"
-T[3593]="Ceinture brun-roux"
-T[3594]="Brassards brun-roux"
-T[3595]="Ceinture en étoffe rapiécée"
-T[3596]="Brassards en étoffe rapiécés"
-T[3597]="Ceinture en étoffe épaisse"
-T[3598]="Brassards en étoffe épaisse"
-T[3599]="Ceinture en étoffe légère"
-T[3600]="Brassards en étoffe légère"
-T[3601]="Missive du Syndicat"
-T[3602]="Ceinture tricotée"
-T[3603]="Brassards tricotés"
-T[3606]="Ceinture tissée"
-T[3607]="Brassards tissés"
-T[3613]="Mains de Valdred"
-T[3614]="Patte de Couineur"
-T[3615]="Tête de Kurzen"
-T[3616]="Vue de l'esprit"
-T[3617]="Pendentif des ombres"
-T[3618]="Tête d'Enfourneur"
-T[3619]="Tabatière de Snellig"
-T[3621]="Tête d'Ivar"
-T[3623]="Tête de Thule"
-T[3625]="Tête de Nek'rosh"
-T[3626]="Tête du baron Vardus"
-T[3627]="Croc de Vagash"
-T[3628]="Main de Dextren Ward"
-T[3629]="Chevalière des Mistmantle"
-T[3630]="Tête de Targorr"
-T[3631]="Défense de Fouailleventre"
-T[3632]="Patte de Fangore"
-T[3633]="Tête de Gath'Ilzogg"
-T[3634]="Tête de Grimson"
-T[3635]="Patte d'Oeil-de-ver"
-T[3636]="Ecaille du Vieux Troubloeil"
-T[3637]="Tête de VanCleef"
-T[3638]="Serre de Grondecroc"
-T[3639]="Oreille de Balgaras"
-T[3640]="Tête de Deepfury"
-T[3657]="Registre municipal d'Hillsbrad"
-T[3658]="Tome retrouvé"
-T[3659]="Livre de cuir usé"
-T[3662]="Steak de crocilisque"
-T[3663]="Soupe aux ailerons de murloc"
-T[3664]="Gombo de crocilisque"
-T[3665]="Omelette au goût étrange"
-T[3666]="Tourte d'araignée fondante"
-T[3667]="Viande de crocilisque tendre"
-T[3669]="Bave gélatineuse"
-T[3672]="Tête de Nagaz"
-T[3676]="Ichor visqueux"
-T[3678]="Recette : Steak de crocilisque"
-T[3679]="Recette : Boudin"
-T[3680]="Recette : Soupe aux ailerons de murloc"
-T[3681]="Recette : Gombo de crocilisque"
-T[3682]="Recette : Omelette au goût étrange"
-T[3683]="Recette : Tourte d'araignée fondante"
-T[3684]="Tiare de Perenolde"
-T[3685]="Oeuf de raptor"
-T[3688]="Pierre de sang ovale"
-T[3689]="Pierre de sang marbrée"
-T[3690]="Eclat de pierre de sang"
-T[3691]="Coeur de pierre de sang"
-T[3693]="Epée d'Humbert"
-T[3702]="Vésicule biliaire d'ours"
-T[3703]="Bière d’Austrivage"
-T[3704]="Clé rouillée en fer"
-T[3706]="Parchemin ensorcelé"
-T[3708]="Bâtonnet d'Helcular"
-T[3711]="Journal de recherche de Belamoore"
-T[3712]="Viande de tortue"
-T[3713]="Epices apaisantes"
-T[3714]="Rune gravée usée"
-T[3715]="Brassards de liaison de terre"
-T[3716]="Tête de murloc"
-T[3719]="Cape d'homme des collines"
-T[3720]="Fourrure de yéti"
-T[3722]="Peau de quasit"
-T[3723]="Croc de quasit"
-T[3724]="Griffe de quasit"
-T[3725]="Corne de quasit"
-T[3726]="Steak de grand ours"
-T[3727]="Côtelettes de lion épicées"
-T[3728]="Délicieux steak de lion"
-T[3729]="Bisque de tortue apaisante"
-T[3730]="Viande de grand ours"
-T[3731]="Viande de lion"
-T[3734]="Recette : Steak de grand ours"
-T[3735]="Recette : Côtelettes de lion épicées"
-T[3745]="Rune d'ouverture"
-T[3766]="Plume de gryphon"
-T[3767]="Fin parchemin"
-T[3769]="Baguette brisée"
-T[3770]="Côtelette de mouton"
-T[3771]="Jarret de cochon sauvage"
-T[3775]="Poison affaiblissant"
-T[3777]="Poudre léthargique"
-T[3778]="Arc composite de sarcasme"
-T[3779]="Hache de guerre impitoyable"
-T[3780]="Mousquet à canon long"
-T[3781]="Claymore large"
-T[3782]="Grand gourdin de guerre"
-T[3818]="Pâlerette"
-T[3819]="Hivernale"
-T[3820]="Etouffante"
-T[3821]="Dorépine"
-T[3823]="Potion d'Invisibilité inférieure"
-T[3824]="Huile des ténèbres"
-T[3825]="Élixir de robustesse inférieure"
-T[3826]="Élixir de sang de Troll"
-T[3827]="Potion de mana"
-T[3828]="Breuvage de détection de l’invisibilité inférieure"
-T[3829]="Huile glaciale"
-T[3835]="Brassards en fer émeraude"
-T[3836]="Heaume en fer émeraude"
-T[3837]="Camail en écailles dorées"
-T[3838]="Griffe d'Ombregueule"
-T[3839]="Croc de tigresse en parfait état"
-T[3840]="Epaulières en fer émeraude"
-T[3841]="Epaulières en écailles dorées"
-T[3842]="Jambières en fer émeraude"
-T[3843]="Jambières en écailles dorées"
-T[3844]="Haubert en fer émeraude"
-T[3845]="Cuirasse en écailles dorées"
-T[3846]="Bottes en acier poli"
-T[3847]="Bottes en écailles dorées"
-T[3848]="Grand couteau en bronze"
-T[3849]="Epée courte en fer trempé"
-T[3850]="Serpentine de jade"
-T[3851]="Solide maillet en fer"
-T[3852]="Destructeur en fer doré"
-T[3853]="Epée d'acier lunaire"
-T[3854]="Tigresse glaciale"
-T[3855]="Gigantesque hache en fer"
-T[3856]="Croissant des ombres"
-T[3857]="Charbon"
-T[3858]="Minerai de mithril"
-T[3859]="Barre d'acier"
-T[3860]="Barre de mithril"
-T[3862]="Tendon d'ancien gorille"
-T[3863]="Plume de Traqueur de la jungle"
-T[3864]="Citrine"
-T[3876]="Croc de Bhag'thera"
-T[3877]="Serre de Téthis"
-T[3879]="Patte de Sin'Dall"
-T[3880]="Tête de Bangalash"
-T[3882]="Plume de busard"
-T[3889]="Chapeau brun-roux"
-T[3890]="Chapeau en cuir clouté"
-T[3891]="Casque en anneaux doublés"
-T[3892]="Chapeau brodé"
-T[3893]="Coiffe en cuir renforcé"
-T[3894]="Casque brigandine"
-T[3897]="Oeil de Dizzy"
-T[3900]="Porto Pupellyverbos"
-T[3901]="Défense de Bloodscalp"
-T[3904]="Tête de Gan'zulah"
-T[3905]="Tête de Nezzliok"
-T[3906]="Trophée Balia'mah"
-T[3907]="Trophée Ziata'jai"
-T[3908]="Trophée Zul'Mamwe"
-T[3909]="Armure brisée d'Ana'thek"
-T[3910]="Tabac à priser"
-T[3911]="Eclat bleu vibrant"
-T[3914]="Sac à dos de compagnon"
-T[3915]="Collier d'os sanglant"
-T[3916]="Collier d'os brisés"
-T[3917]="Cristal bleu chantant"
-T[3918]="Eclat de cristal chantant"
-T[3919]="Abats de Valbrume"
-T[3920]="Cartes de la Voile sanglante"
-T[3921]="Ordres de la Voile sanglante"
-T[3923]="Bracelets d'élémentaire d'eau"
-T[3924]="Fléau de Maury"
-T[3925]="Longue-vue dorée de Jon-Jon"
-T[3926]="Grand anneau de Chucky"
-T[3927]="Cheddar affiné"
-T[3928]="Potion de soins excellente"
-T[3930]="Clé de Maury"
-T[3931]="Croc d'araignée empoisonné"
-T[3932]="Coffre de Smotts"
-T[3944]="Ceinture sergée"
-T[3945]="Bottes sergées"
-T[3946]="Brassards sergés"
-T[3947]="Cape sergée"
-T[3948]="Gants sergés"
-T[3949]="Pantalon sergé"
-T[3950]="Protège-épaules sergés"
-T[3951]="Gilet sergé"
-T[3969]="Ceinture en cuir lisse"
-T[3970]="Bottes en cuir lisse"
-T[3971]="Brassards en cuir lisse"
-T[3972]="Cape lisse"
-T[3973]="Gants en cuir lisse"
-T[3974]="Pantalon en cuir lisse"
-T[3975]="Protège-épaules en cuir lisse"
-T[3976]="Armure en cuir lisse"
-T[3987]="Pavois déflecteur"
-T[3990]="Targe noble"
-T[3992]="Ceinture en écailles laminées"
-T[3993]="Bottes en écailles laminées"
-T[3994]="Brassards en écailles laminées"
-T[3995]="Cape en écailles laminées"
-T[3996]="Gants en écailles laminées"
-T[3997]="Pantalon en écailles laminées"
-T[3998]="Protège-épaules en écailles laminées"
-T[3999]="Broigne laminée"
-T[4016]="Mixture de Zanzil"
-T[4022]="Maillet fracassant"
-T[4027]="Lame de Catelyn"
-T[4029]="Roseau akiris"
-T[4034]="Pierre des Marées"
-T[4053]="Grande peau de crocilisque des rivières"
-T[4056]="Devinette de Cortello"
-T[4092]="Ecaille de basilic prismatique"
-T[4093]="Grande queue de basilic"
-T[4094]="Eclat de tablette"
-T[4096]="Poil de gorille grossier"
-T[4097]="Croc de gorille ébréché"
-T[4098]="Une note soigneusement pliée"
-T[4099]="Touffe de poils de gorille"
-T[4100]="Note chiffonnée"
-T[4101]="Note en morceaux"
-T[4102]="Note déchirée"
-T[4103]="Clé de chaîne"
-T[4104]="Peau de Gueule d'acier"
-T[4105]="Peau d'ancien crocilisque"
-T[4106]="Cristal réduit"
-T[4213]="Grimoire de Malédiction"
-T[4231]="Peau légère traitée"
-T[4232]="Peau moyenne"
-T[4233]="Peau moyenne traitée"
-T[4234]="Cuir lourd"
-T[4235]="Peau lourde"
-T[4236]="Peau lourde traitée"
-T[4237]="Ceinture en cuir cousu main"
-T[4238]="Sac en lin"
-T[4239]="Gants en cuir estampé"
-T[4240]="Sac en laine"
-T[4241]="Sac vert en laine"
-T[4242]="Pantalon en cuir estampé"
-T[4243]="Tunique élégante en cuir"
-T[4244]="Gilet d'homme des collines en cuir"
-T[4245]="Petit sac en soie"
-T[4246]="Ceinture élégante en cuir"
-T[4247]="Gants d'homme des collines en cuir"
-T[4248]="Gants noirs en cuir"
-T[4249]="Ceinture noire en cuir"
-T[4250]="Ceinture d'homme des collines"
-T[4251]="Epaulières d'homme des collines"
-T[4252]="Epaulières noires en cuir"
-T[4253]="Gants en cuir raffermi"
-T[4254]="Gants barbares"
-T[4255]="Armure verte en cuir"
-T[4256]="Armure de gardien"
-T[4257]="Ceinture verte en cuir"
-T[4258]="Ceinture de gardien"
-T[4259]="Brassards verts en cuir"
-T[4260]="Brassards de gardien en cuir"
-T[4261]="Pantalon de Solliden"
-T[4262]="Ceinture en cuir clouté de gemmes"
-T[4263]="Bouclier militaire"
-T[4264]="Ceinture barbare"
-T[4265]="Renfort d'armure lourd"
-T[4278]="Minerai de pierre de sang inférieur"
-T[4289]="Sel"
-T[4291]="Bobine de soie"
-T[4302]="Petite dague verte"
-T[4304]="Cuir épais"
-T[4305]="Rouleau d'étoffe de soie"
-T[4306]="Etoffe de soie"
-T[4307]="Gants en lin épais"
-T[4308]="Brassards verts en lin"
-T[4309]="Culottes en lin cousu main"
-T[4310]="Gants en laine épaisse"
-T[4311]="Cape en laine épaisse"
-T[4312]="Bottes en lin à semelle souple"
-T[4313]="Bottes rouges en laine"
-T[4314]="Épaulières à double couture en laine"
-T[4315]="Epaulières renforcées en laine"
-T[4316]="Pantalon en laine épaisse"
-T[4317]="Pantalon du phénix"
-T[4318]="Gants de méditation"
-T[4319]="Gants azur en soie"
-T[4320]="Bottes en soie d'araignée"
-T[4321]="Mules en soie d'araignée"
-T[4322]="Capuche d'enchanteur"
-T[4323]="Chaperon des ombres"
-T[4324]="Gilet azur en soie"
-T[4325]="Bottes de l'enchanteur"
-T[4326]="Longue cape en soie"
-T[4327]="Cape glaciale"
-T[4328]="Ceinture de l'araignée"
-T[4329]="Ceinture de l'étoile"
-T[4330]="Chemise rouge d'apparat"
-T[4331]="Gants du phénix"
-T[4332]="Chemise jaune éclatant"
-T[4333]="Chemise noire en soie"
-T[4334]="Chemise blanche habillée"
-T[4335]="Riche chemise violette en soie"
-T[4336]="Chemise noire de bretteur"
-T[4337]="Soie d'araignée épaisse"
-T[4338]="Etoffe de tisse-mage"
-T[4339]="Rouleau de tisse-mage"
-T[4340]="Teinture grise"
-T[4341]="Teinture jaune"
-T[4342]="Teinture pourpre"
-T[4343]="Pantalon marron en lin"
-T[4344]="Chemise marron en lin"
-T[4350]="Patron : Mules en soie d'araignée"
-T[4355]="Patron : Cape glaciale"
-T[4357]="Poudre d'explosion basique"
-T[4358]="Dynamite basique"
-T[4359]="Poignée de boulons en cuivre"
-T[4360]="Bombe grossière en cuivre"
-T[4361]="Tube en cuivre"
-T[4362]="Espingole grossière"
-T[4363]="Modulateur en cuivre"
-T[4364]="Poudre d'explosion grossière"
-T[4365]="Dynamite grossière"
-T[4366]="Leurre"
-T[4367]="Petite charge d'hydroglycérine"
-T[4368]="Lunettes de tigre volant"
-T[4369]="Tromblon mortel"
-T[4370]="Grande bombe en cuivre"
-T[4371]="Tube en bronze"
-T[4372]="Espingole amoureusement construite"
-T[4373]="Lunettes des ombres"
-T[4374]="Petite bombe en bronze"
-T[4375]="Bidule bourdonnant en bronze"
-T[4376]="Pare-flammes"
-T[4377]="Poudre d'explosion majeure"
-T[4378]="Dynamite puissante"
-T[4379]="Fusil plaqué argent"
-T[4380]="Grande bombe en bronze"
-T[4381]="Recombobulateur mineur"
-T[4382]="Structure en bronze"
-T[4383]="Carabine vise-lune"
-T[4384]="Mouton explosif"
-T[4385]="Lunettes teintées vertes"
-T[4386]="Pare-glace"
-T[4387]="Contrefiche en fer"
-T[4388]="Rayon discombobulateur"
-T[4389]="Gyrochronatome"
-T[4390]="Grenade en fer"
-T[4391]="Kit de moissonneur compact"
-T[4392]="Leurre perfectionné"
-T[4393]="Monocle d'artisan"
-T[4394]="Grande bombe en fer"
-T[4395]="Mine gobeline"
-T[4396]="Petit dragon mécanique"
-T[4397]="Système d'occultation gnome"
-T[4398]="Grande charge d'hydroglycérine"
-T[4399]="Crosse en bois"
-T[4400]="Crosse lourde"
-T[4401]="Caisse d'Ecureuil mécanique"
-T[4402]="Petit sac de flammes"
-T[4403]="Mortier portable en bronze"
-T[4404]="Contact en argent"
-T[4405]="Lunette basique"
-T[4406]="Lunette standard"
-T[4407]="Lunette de précision"
-T[4411]="Schéma : Pare-flammes"
-T[4413]="Schéma : Rayon discombobulateur"
-T[4415]="Schéma : Monocle de l'artisan"
-T[4419]="Parchemin d'intelligence III"
-T[4421]="Parchemin de Protection III"
-T[4422]="Parchemin d'Endurance III"
-T[4424]="Parchemin d'Esprit III"
-T[4425]="Parchemin d'Agilité III"
-T[4426]="Parchemin de force III"
-T[4428]="Palpe d'araignée"
-T[4433]="Enveloppe détrempée"
-T[4435]="Poussières de Myzrael"
-T[4440]="Glyphe de Strom"
-T[4450]="Fragment de glyphe"
-T[4455]="Harnais en peau de raptor"
-T[4456]="Ceinture en peau de raptor"
-T[4457]="Aile de busard grillée"
-T[4458]="Glyphe d'Arathor"
-T[4459]="Fragile os de dragon"
-T[4461]="Peau de raptor"
-T[4466]="Glyphe de Trollbane"
-T[4469]="Bâtonnet de l'ordre"
-T[4470]="Bois simple"
-T[4471]="Silex et amadou"
-T[4479]="Charme ardent"
-T[4480]="Charme de tonnerre"
-T[4481]="Charme armorié"
-T[4482]="Documents scellés"
-T[4483]="Clé ardente"
-T[4484]="Clé armoriée"
-T[4485]="Clé de tonnerre"
-T[4487]="Cartes de la Folie de la Vierge"
-T[4488]="Cartes de l'Esprit des Pins argentés"
-T[4489]="Journal de la Folie de la Vierge"
-T[4490]="Journal de l'Esprit des Pins argentés"
-T[4492]="Gemme elfique"
-T[4495]="Amulette de pierre de sang"
-T[4496]="Petite sacoche marron"
-T[4497]="Sac lourd marron"
-T[4498]="Sacoche marron en cuir"
-T[4499]="Grand sac brun"
-T[4500]="Sac à dos de voyageur"
-T[4503]="Défense de Witherbark"
-T[4506]="Insigne de Stromgarde"
-T[4510]="Orbe de pierre de sang souillé"
-T[4512]="Oeil de raptor des hautes-terres"
-T[4513]="Coeur de raptor"
-T[4515]="Tête de Marez"
-T[4516]="Tête d'Otto"
-T[4517]="Tête de Falconcrest"
-T[4518]="Fragment de parchemin déchiré"
-T[4519]="Fragment de parchemin fripé"
-T[4520]="Fragment de parchemin noirci"
-T[4521]="Granit d'Alterac"
-T[4522]="Bourse-médecine Witherbark"
-T[4525]="Baguette d'invocation de Trelane"
-T[4527]="Agate azur"
-T[4530]="Phylactère de Trelane"
-T[4531]="Orbe de Trelane"
-T[4532]="Agate de braise de Trelane"
-T[4536]="Pomme rouge brillante"
-T[4537]="Banane de Tel'Abim"
-T[4538]="Pastèque claquevigne"
-T[4539]="Pomme dorette"
-T[4540]="Morceau de pain rassis"
-T[4541]="Pain sorti du four"
-T[4542]="Pain de maïs moelleux"
-T[4544]="Pain épicé de Mulgore"
-T[4551]="Tête d'Or'Kalar"
-T[4553]="Morceau de pierre délabré"
-T[4555]="Epaisse queue écailleuse"
-T[4556]="Fragment de carapace moucheté"
-T[4558]="Tonneau vide"
-T[4580]="Croc de Dents de sabre"
-T[4581]="Touffe de fourrure fine"
-T[4582]="Queue fournie soyeuse"
-T[4583]="Epaisse crinière"
-T[4585]="Mandibule d'araignée visqueuse"
-T[4586]="Peau lisse de raptor"
-T[4587]="Plumes de raptor tribales"
-T[4588]="Crâne de raptor en parfait état"
-T[4589]="Longue plume élégante"
-T[4590]="Bec jaune incurvé"
-T[4591]="Oeil d'aigle"
-T[4592]="Lutjan à longue mâchoire"
-T[4593]="Poisson-chat moustachu"
-T[4594]="Morue rochécaille"
-T[4595]="Vin de Junglevine"
-T[4596]="Potion de soins mineure décolorée"
-T[4599]="Jambonneau traité"
-T[4600]="Grog à la cerise"
-T[4601]="Pain de banane doux"
-T[4602]="Citrouille lunaire"
-T[4603]="Jaune-queue tacheté cru"
-T[4604]="Tête de champignon sylvestre"
-T[4605]="Champignon à pois rouges"
-T[4606]="Morilles spongieuses"
-T[4607]="Délicieux humus des grottes"
-T[4608]="Truffe noire brute"
-T[4609]="Recette : Aile de busard grillée"
-T[4610]="Urne de pierre gravée"
-T[4611]="Perle bleue"
-T[4612]="Coeur de drake noir"
-T[4616]="Piolet porte-bonheur de Ryedol"
-T[4621]="Bracelets de l'ambassadeur Infernus"
-T[4623]="Potion de Bouclier de pierre inférieure"
-T[4625]="Fleur de feu"
-T[4626]="Petit éclat de pierre"
-T[4627]="Grand bloc de pierre"
-T[4628]="Brassards de Liaison de pierre"
-T[4629]="Caisse de fournitures"
-T[4630]="Morceaux de métal"
-T[4631]="Tablette de Ryun'eh"
-T[4632]="Coffret orné en bronze"
-T[4633]="Coffret lourd en bronze"
-T[4635]="Amulette de Hammertoe"
-T[4637]="Coffret d'acier"
-T[4638]="Coffret d'acier renforcé"
-T[4639]="Varech enchanté"
-T[4640]="Signe de la Terre"
-T[4644]="Le Coeur de l'héritage"
-T[4646]="Etoile de Xil'yeh"
-T[4655]="Chair de palourde géante"
-T[4656]="Petite citrouille"
-T[4702]="Piolet de prospecteur"
-T[4739]="Viande de trotteur des plaines"
-T[4740]="Plume de trotteur des plaines"
-T[4742]="Peau de puma des montagnes"
-T[4751]="Serre de Furie-des-vents"
-T[4752]="Plume azur"
-T[4753]="Plume en bronze"
-T[4755]="Cruche d'eau"
-T[4757]="Coquilles d'oeuf brisées"
-T[4758]="Patte de loup des prairies"
-T[4759]="Serre de trotteur des plaines"
-T[4765]="Epée large en émail"
-T[4766]="Lame farouche"
-T[4769]="Plume de Rapace trophée"
-T[4770]="Ceinture de Dos-hirsute"
-T[4777]="Maillet en bois de fer"
-T[4778]="Lourde masse à pointes"
-T[4779]="Dent de kodo terne"
-T[4780]="Fragment de corne de kodo"
-T[4781]="Gilet des murmures"
-T[4782]="Robe du solstice"
-T[4786]="Ceinture de grand sage"
-T[4787]="Poix ardente"
-T[4788]="Bottes agiles"
-T[4789]="Bottes d'écurie"
-T[4790]="Cape d'Inferno"
-T[4791]="Eau enchantée"
-T[4792]="Cape spirituelle"
-T[4793]="Cape sylvestre"
-T[4794]="Brassards du loup"
-T[4795]="Brassards de l'ours"
-T[4796]="Brassards de la chouette"
-T[4797]="Cape flamboyante"
-T[4798]="Cape runique lourde"
-T[4799]="Cape antique"
-T[4800]="Pantalon en mailles de la puissance"
-T[4801]="Griffes de Traqueur"
-T[4802]="Griffes de puma"
-T[4803]="Dent d'Alpha des prairies"
-T[4804]="Coeur de loup des prairies"
-T[4805]="Fémur de puma des basses plaines"
-T[4806]="Ecaille de trotteur des plaines"
-T[4807]="Gésier de Rapace"
-T[4808]="Pierre de puits"
-T[4809]="Pomme de pin"
-T[4813]="Petit collier en cuir"
-T[4814]="Croc décoloré"
-T[4816]="Jambières de légionnaire"
-T[4817]="Claymore sacrée"
-T[4818]="Epée du bourreau"
-T[4819]="Ecritoire de Fizsprocket"
-T[4820]="Targe de gardien"
-T[4821]="Targe de l'ours"
-T[4822]="Disque de la chouette"
-T[4824]="Hache de confusion"
-T[4825]="Hache calleuse"
-T[4826]="Hache de maraudeur"
-T[4827]="Ceinture de sorcier"
-T[4828]="Ceinture du vent nocturne"
-T[4829]="Ceinture du rêveur"
-T[4830]="Jambières du sabre"
-T[4831]="Pantalon de traque"
-T[4832]="Sarong mystique"
-T[4833]="Epaulières glorieuses"
-T[4835]="Epaulières de soldat d'élite"
-T[4836]="Orbe ignifugé"
-T[4837]="Force de la volonté"
-T[4838]="Orbe de puissance"
-T[4841]="Corne d'Arra'chea"
-T[4843]="Pierre runique d'améthyste"
-T[4844]="Pierre runique d'opale"
-T[4845]="Pierre runique de diamant"
-T[4848]="Groin de sanglier de guerre"
-T[4849]="Flanc de sanglier de guerre"
-T[4851]="Carte couverte de poussière"
-T[4852]="Bombe éclairante"
-T[4854]="Cape griffée par les démons"
-T[4859]="Médaillon de la Lame ardente"
-T[4860]="Ecaille de furie scintillante"
-T[4862]="Queue de scorpide ouvrier"
-T[4863]="Outils gnomes"
-T[4864]="Crâne de Minshina"
-T[4865]="Peau détruite"
-T[4866]="Tête de Zalazane"
-T[4867]="Patte de scorpide brisée"
-T[4869]="Griffe de Fizzle"
-T[4870]="Morceaux de canevas"
-T[4871]="Collier brûlant"
-T[4872]="Oeil de scorpide sec"
-T[4873]="Bigorneaux secs durcis"
-T[4874]="Arêtes propres"
-T[4875]="Os visqueux"
-T[4876]="Bottes en cuir sanglantes"
-T[4877]="Tête de flèche en pierre"
-T[4878]="Arc brisé taché de sang"
-T[4879]="Carcasse de lapin écrasé"
-T[4880]="Lance brisée"
-T[4881]="Vieille enveloppe"
-T[4882]="Clé de Benedict"
-T[4886]="Glande à venin de queue-venin"
-T[4887]="Oeil de makrura intact"
-T[4888]="Mucus de clampant"
-T[4890]="Oeuf de fouette-queue"
-T[4891]="Amulette de Kron"
-T[4892]="Fourrure de tigre de Durotar"
-T[4893]="Canine de lion des savanes"
-T[4894]="Rognon de trotteur des plaines"
-T[4895]="Corne de lézard-tonnerre"
-T[4896]="Foie de kodo"
-T[4897]="Glande salivaire de faucon-tonnerre"
-T[4898]="Glande d'éclair"
-T[4903]="Oeil de l'ombre ardente"
-T[4905]="Pince abîmée de Sarkoth"
-T[4918]="Sac de ravitaillement"
-T[4926]="Tonneau vide de Chen"
-T[4951]="Ceinture du hurleur"
-T[5006]="Journal de Khazgorm"
-T[5012]="Spores fongiques"
-T[5017]="Nitroglycérine"
-T[5018]="Pulpe de bois"
-T[5019]="Nitrate de sodium"
-T[5020]="Clé du butin des Kolkar"
-T[5022]="Tête de Plaie-des-kodos"
-T[5025]="Tête d'Hezrul"
-T[5026]="Goudron de feu"
-T[5029]="Talisman du seigneur naga"
-T[5030]="Bracelets de centaure"
-T[5038]="Larme des lunes"
-T[5040]="Couteau de chasseur d'ombre"
-T[5042]="Papier d'emballage à ruban rouge"
-T[5048]="Papier d'emballage à ruban bleu"
-T[5050]="Clé de contact"
-T[5051]="Rat fouisseur"
-T[5052]="Rat fouisseur inconscient"
-T[5055]="Corne de raptor intacte"
-T[5056]="Echantillon de racines"
-T[5058]="Oeuf de silithide"
-T[5060]="Outils de voleur"
-T[5061]="Argent volé"
-T[5062]="Tête de raptor"
-T[5063]="Défense de Kreenig Grondegroin"
-T[5064]="Griffe d'Ensorçaile"
-T[5065]="Anneau de lieutenant harpie"
-T[5066]="Plante des crevasses"
-T[5067]="Tête de Serena"
-T[5072]="Crâne de Lok"
-T[5073]="Crâne de Nak"
-T[5074]="Crâne de Kuz"
-T[5075]="Joyau de sang"
-T[5076]="Cargaison de bottes"
-T[5077]="Lentille du télescope"
-T[5078]="Médaille de Theramore"
-T[5081]="Sac en peau de kodo"
-T[5082]="Cuir fin de kodo"
-T[5084]="Tête du baron de Longrivage"
-T[5085]="Défense de huran Dos-hirsute"
-T[5086]="Sabots de zhévra"
-T[5087]="Bec de trotteur des plaines"
-T[5089]="Clé de la console"
-T[5092]="Baguette Tranchecrin carbonisée"
-T[5093]="Poignard de Tranchecrin"
-T[5094]="Bouclier Tranchecrin"
-T[5095]="Thon arc-en-ciel"
-T[5096]="Griffe de Rôdeur"
-T[5097]="Emeraude oeil-de-chat"
-T[5098]="Carapace de Gueule d'acier altérée"
-T[5099]="Sabot de Lakota'mani"
-T[5102]="Epine caudale d'Owatanka"
-T[5103]="Plume de Washte Pawne"
-T[5104]="Coeur d'Isha Awak"
-T[5107]="Chemise de matelot"
-T[5108]="Cuir sombrefer"
-T[5109]="Haillons brisepierre"
-T[5110]="Robe de sorcier de Dalaran"
-T[5113]="Marque du Syndicat"
-T[5116]="Longue plume de queue"
-T[5117]="Plume vibrante"
-T[5118]="Grande dent plate"
-T[5119]="Fin cheveu flottant"
-T[5120]="Long poil de queue"
-T[5121]="Ecaille de kodo sale"
-T[5122]="Epais poil de kodo"
-T[5123]="Tête de flèche en acier"
-T[5124]="Petite dent de raptor"
-T[5125]="Ecaille chargée"
-T[5128]="Peau de lézard dépouillée"
-T[5133]="Gésier suintant"
-T[5134]="Petite patte en fourrure"
-T[5135]="Fine griffe noire"
-T[5136]="Oreille de fourrure déchirée"
-T[5137]="Globe oculaire brillant"
-T[5138]="Tête du moissonneur"
-T[5140]="Poudre éclipsante"
-T[5143]="Sang de lézard-tonnerre"
-T[5164]="Ailes de faucon-tonnerre"
-T[5165]="Plume solécaille"
-T[5166]="Glande à venin Tissebois"
-T[5167]="Oeuf d'araignée Tissebois"
-T[5168]="Graine de sylvain"
-T[5169]="Pousse de sylvain"
-T[5170]="Tumeur moussue"
-T[5173]="Herbe mortelle"
-T[5179]="Coeur moussu"
-T[5203]="Griffe de Rôdeur des basses plaines"
-T[5204]="Ceinture plumesang"
-T[5208]="Baguette de fonte"
-T[5209]="Baguette d'obscurité"
-T[5210]="Baguette ardente"
-T[5211]="Baguette de crépuscule"
-T[5221]="Tête de Melenas"
-T[5233]="Pierre de Relu"
-T[5234]="Fossile de Flagongut"
-T[5236]="Baguette de combustible"
-T[5237]="Poison de distraction mentale"
-T[5238]="Baguette de Pitchwood"
-T[5239]="Baguette de Blackbone"
-T[5263]="Compresse de poche"
-T[5268]="Cuirasse de silithide craquelée"
-T[5269]="Ichor de silithide"
-T[5270]="Amanite phalloïde"
-T[5271]="Pédoncule d'amanite"
-T[5273]="Relique de Mathystra"
-T[5319]="Espauliers de fracas"
-T[5329]="Figurine de chat"
-T[5334]="Porto vieux de 99 ans"
-T[5336]="Boucle d'oreille de grell"
-T[5338]="Ancien sceau de pierre de lune"
-T[5339]="Fleur de serpent"
-T[5347]="Baguette de pestilence"
-T[5348]="Parchemin déchiré"
-T[5352]="Livre : Les puissances d'en-bas"
-T[5359]="Manuscrit de Lorgalis"
-T[5360]="Relique de bien-Né"
-T[5366]="Gemme d'âme luminescente"
-T[5373]="Charme de chance"
-T[5375]="Bâton piquant"
-T[5376]="Miroir brisé"
-T[5382]="Pendentif d'Anaya"
-T[5383]="Tête d'Athrikus Narassin"
-T[5385]="Patte de clampant"
-T[5386]="Belle peau de traquelune"
-T[5388]="Crâne de Ran Dent-rouge"
-T[5397]="Poudre à canon de défias"
-T[5412]="Oeil de batteur"
-T[5413]="Croc de traquelune"
-T[5414]="Scalp vieilli"
-T[5424]="Ancienne statuette"
-T[5430]="Bijoux de pacotille"
-T[5432]="Pipe en noyer"
-T[5437]="Cheveu de Bathran"
-T[5439]="Petit carquois"
-T[5440]="Bouteille des maladies"
-T[5441]="Petite sacoche de poudre"
-T[5442]="Tête d'Arugal"
-T[5445]="Anneau de Zoram"
-T[5446]="Bracelet élémentaire rompu"
-T[5447]="Bracelet élémentaire endommagé"
-T[5448]="Bracelet élémentaire cassé"
-T[5451]="Bracelet élémentaire brisé"
-T[5461]="Branche de Cénarius"
-T[5463]="Gemme luminescente"
-T[5464]="Hampe en fer"
-T[5465]="Petite patte d'araignée"
-T[5466]="Dard de scorpide"
-T[5467]="Viande de kodo"
-T[5468]="Chair tendre de Furie"
-T[5469]="Viande de trotteur"
-T[5470]="Queue de lézard-tonnerre"
-T[5471]="Viande de cerf"
-T[5472]="Kébab d'araignée kaldorei"
-T[5473]="Surprise du scorpide"
-T[5474]="Viande de kodo rôtie"
-T[5475]="Clé en bois"
-T[5476]="Filet de furie"
-T[5477]="Brouet de trotteur"
-T[5478]="Brouet de rat"
-T[5479]="Queue de lézard croquante"
-T[5480]="Venaison dégraissée"
-T[5481]="Cornes de satyre"
-T[5483]="Recette : Surprise du scorpide"
-T[5484]="Recette : Viande de kodo rôtie"
-T[5485]="Recette : Filet de furie"
-T[5486]="Recette : Brouet de trotteur"
-T[5488]="Recette : Queue de lézard croquante"
-T[5489]="Recette : Venaison dégraissée"
-T[5490]="Tête d'Irequeue"
-T[5493]="Larme d'Elune"
-T[5494]="Poignée de poussière d'étoile"
-T[5498]="Petite perle satinée"
-T[5500]="Perle iridescente"
-T[5503]="Chair de palourde"
-T[5504]="Chair de palourde relevée"
-T[5505]="Journal de Teronis"
-T[5506]="Oeil perlé"
-T[5507]="Longue-vue ornée"
-T[5508]="Pierre de lune tombée"
-T[5516]="Croc de battrodon"
-T[5520]="Journal de Velinde"
-T[5523]="Petite palourde spiralée"
-T[5524]="Palourde à coque épaisse"
-T[5525]="Palourdes bouillies"
-T[5526]="Soupe de palourdes"
-T[5527]="Palourdes gobelines"
-T[5528]="Recette : Soupe de palourdes"
-T[5529]="Poussière tombale"
-T[5533]="Tome d'Ilkrud Magthrull"
-T[5535]="Compendium des Déchus"
-T[5536]="Mythologie des Titans"
-T[5537]="Tête de Sarilus Foulborne"
-T[5538]="Anneau de mariage de Vorrel"
-T[5540]="Dague à perles"
-T[5541]="Marteau iridescent"
-T[5542]="Cape brodée de perles"
-T[5544]="Crâne de Dal Griffesang"
-T[5565]="Pierre infernale"
-T[5566]="Ramure brisée"
-T[5567]="Crochet d'argent"
-T[5568]="Caillou lisse"
-T[5569]="Algue"
-T[5570]="Oeuf des mousses profondes"
-T[5582]="Sève des Serres-Rocheuses"
-T[5583]="Ecaille de dragon-faë"
-T[5584]="Moustache crépusculaire"
-T[5585]="Oeil de coursier"
-T[5601]="Sac d'oeuf éclos"
-T[5602]="Toile d'araignée collante"
-T[5620]="Fiole de sang d'innocent"
-T[5631]="Potion de Rage"
-T[5633]="Potion de Grande rage"
-T[5634]="Potion de libre action"
-T[5635]="Griffe aiguisée"
-T[5636]="Plume délicate"
-T[5637]="Grand croc"
-T[5640]="Recette : Potion de rage"
-T[5642]="Recette : Potion de libre action"
-T[5643]="Recette  : Potion de Grande rage"
-T[5655]="Bride de jument alezane"
-T[5656]="Bride de cheval bai"
-T[5659]="Braises ardentes"
-T[5664]="Shrapnel abîmé"
-T[5665]="Cor du loup redoutable"
-T[5668]="Cor du loup brun"
-T[5669]="Débris de Diable de poussière"
-T[5675]="Ecailles de cristal"
-T[5686]="Tête d'Ordanus"
-T[5687]="Clé du gardien"
-T[5689]="Clé du dormeur"
-T[5690]="Clé des griffes"
-T[5691]="Clé du refuge"
-T[5717]="Lettres de la KapitalRisk"
-T[5718]="Plans d'ingénieur de la KapitalRisk"
-T[5734]="Plan du Super-Découpeur 6000"
-T[5736]="Bras mécanique de Gerenzo"
-T[5739]="Harnais barbare"
-T[5740]="Fusée de feu d'artifice rouge"
-T[5741]="Morceau de rocher"
-T[5758]="Coffret en mithril"
-T[5759]="Coffret de thorium"
-T[5760]="Coffret d'éternium"
-T[5762]="Sac rouge en lin"
-T[5763]="Sac rouge en laine"
-T[5764]="Sac vert en soie"
-T[5765]="Sac noir en soie"
-T[5766]="Robe de sorcier inférieur"
-T[5767]="Robe violette"
-T[5770]="Robe d'Arcana"
-T[5771]="Patron : Sac rouge en lin"
-T[5772]="Patron : Sac rouge en laine"
-T[5775]="Patron : Sac noir en soie"
-T[5780]="Ceinture en écailles de murloc"
-T[5781]="Cuirasse en écailles de murloc"
-T[5782]="Armure épaisse de murloc"
-T[5783]="Brassards en écailles de murloc"
-T[5784]="Ecailles de murloc visqueuses"
-T[5785]="Ecailles de murloc épaisses"
-T[5786]="Patron : Ceinture en écailles de murloc"
-T[5787]="Patron : Cuirasse en écailles de murloc"
-T[5788]="Patron : Armure épaisse de murloc"
-T[5789]="Patron : Brassards en écailles de murloc"
-T[5791]="Journal d'Henrig Lonebrow"
-T[5792]="Médaillon de Trancheflanc"
-T[5793]="Coeur de Trancheflanc"
-T[5794]="Venin de scorpide acide"
-T[5795]="Carapace de tortue durcie"
-T[5796]="Nageoire incrustée"
-T[5797]="Flocon d'Indurium"
-T[5798]="Pièces de chariot explosif"
-T[5801]="Guano du kraal"
-T[5803]="Grain de poussière de rêve"
-T[5808]="Glande à venin d'Aile-fière"
-T[5809]="Glande à venin de Haut-perchoir"
-T[5810]="Carcasse fraîche"
-T[5824]="Tablette de volonté"
-T[5830]="Tête de Kenata"
-T[5831]="Tête de Fardel"
-T[5832]="Tête de Marcel"
-T[5833]="Minerai d'Indurium"
-T[5834]="Tabac de Mok'Morokk"
-T[5835]="Tafia de Mok'Morokk"
-T[5836]="Coffre de Mok'Morokk"
-T[5837]="Côte de Broie-l'acier"
-T[5839]="Page de journal"
-T[5840]="Langue d'incendiaire"
-T[5841]="Coeur d'incendiaire"
-T[5842]="Echantillon de minerai brut"
-T[5844]="Fragments de Rok'Alim"
-T[5847]="Tête d'Aileron boueux"
-T[5848]="Os creux de vautour"
-T[5851]="Clé de Cozzle"
-T[5852]="Plan de régulateur de fuel"
-T[5853]="Carapace de silithide intacte"
-T[5854]="Serre de silithide"
-T[5855]="Coeur de silithide"
-T[5860]="Héritage des Aspects"
-T[5861]="Naissance de la menace des morts-vivants"
-T[5862]="Lance-hydroglycérine"
-T[5864]="Bélier gris"
-T[5867]="Fiole d'eau forte"
-T[5869]="Sabot fendu"
-T[5871]="Grand sabot"
-T[5872]="Bélier brun"
-T[5873]="Bélier blanc"
-T[5876]="Racines de Feuillebleue"
-T[5877]="Carapace de silithide craquelée"
-T[5879]="Pendentif du crépuscule"
-T[5880]="Caisse percée"
-T[5881]="Tête de Kelris"
-T[5882]="Documents du capitaine"
-T[5883]="Langue fourchue de Rochefange"
-T[5884]="Oeil de Sombrebrume"
-T[5897]="Manuel d'utilisateur de Sniffetarin"
-T[5938]="Patte de clampant en parfait état"
-T[5942]="Pendentif serti"
-T[5945]="Dent de Mortebourbe"
-T[5947]="Registre des Défias"
-T[5952]="Souche de cerveau corrompu"
-T[5956]="Marteau de forgeron"
-T[5957]="Gilet en cuir cousu main"
-T[5958]="Pantalon élégant en cuir"
-T[5959]="Sac de venin acide"
-T[5961]="Pantalon noir en cuir"
-T[5962]="Pantalon de gardien"
-T[5963]="Jambières barbares"
-T[5964]="Epaulières barbares"
-T[5965]="Cape de gardien"
-T[5966]="Gants de gardien"
-T[5973]="Patron : Jambières barbares"
-T[5976]="Tabard de guilde"
-T[5996]="Breuvage de respiration aquatique"
-T[5997]="Elixir de défense mineure"
-T[6037]="Barre de vrai-argent"
-T[6038]="Ardeur de palourde géante"
-T[6039]="Recette : Ardeur de palourde géante"
-T[6040]="Brassards en écailles dorées"
-T[6041]="Dragonne en acier"
-T[6042]="Pointe de bouclier en fer"
-T[6043]="Contrepoids en fer"
-T[6047]="Plans : Camail en écailles dorées"
-T[6048]="Potion de protection contre l'Ombre"
-T[6049]="Potion de protection contre le Feu"
-T[6050]="Potion de protection contre le Givre"
-T[6051]="Potion de protection contre le Sacré"
-T[6052]="Potion de protection contre la Nature"
-T[6053]="Recette : Potion de protection contre le Sacré"
-T[6054]="Recette : Potion de protection contre l'Ombre"
-T[6055]="Recette : Potion de protection contre le Feu"
-T[6056]="Recette : Potion de protection contre le Givre"
-T[6057]="Recette : Potion de protection contre la Nature"
-T[6065]="Essais de Khadgar sur la convergence dimensionnelle"
-T[6066]="Tête du khan Dez'hepah"
-T[6068]="Recette : Huile des ténèbres"
-T[6069]="Viande grossièrement séchée"
-T[6071]="Cristal de draenéthyste"
-T[6072]="Tête du khan Jehn"
-T[6073]="Tête du khan Shaka"
-T[6074]="Embouchure de cor de guerre"
-T[6079]="Charme brut"
-T[6080]="Coeur de panthère des ombres"
-T[6081]="Champignon de Boueux"
-T[6082]="Tumeur d'Arpentefonds"
-T[6083]="Larmes brisées"
-T[6146]="Bois flotté séché au soleil"
-T[6147]="Vieille ceinture miteuse"
-T[6148]="Bottes poussiéreuses"
-T[6149]="Potion de mana supérieure"
-T[6166]="Mâchoire de coyote"
-T[6168]="Griffe de Mordeur Dents-de-scie"
-T[6169]="Flanc de Dents-de-scie non préparé"
-T[6170]="Composants pour les sorciers"
-T[6172]="Fournitures perdues"
-T[6175]="Artefact atal'ai"
-T[6181]="Fétiche d'Hakkar"
-T[6184]="Patte de clampant monstrueux"
-T[6190]="Fragment de draenéthyste"
-T[6196]="Gourdin de Noboru"
-T[6201]="Bottes souples"
-T[6202]="Mitaines blindées"
-T[6203]="Bouclier des nervis"
-T[6206]="Pioche"
-T[6211]="Recette : Elixir de Force d'ogre"
-T[6212]="Tête de Jammal'an"
-T[6214]="Grand maillet en cuivre"
-T[6217]="Bâtonnet en cuivre"
-T[6218]="Bâtonnet runique en cuivre"
-T[6219]="Clé plate"
-T[6238]="Robe marron en lin"
-T[6239]="Gilet rouge en lin"
-T[6240]="Gilet bleu en lin"
-T[6241]="Robe blanche en lin"
-T[6242]="Robe bleue en lin"
-T[6243]="Robe verte en laine"
-T[6245]="Sacoche de Karnitol"
-T[6246]="Griffe de Fielfurie"
-T[6247]="Corne de Fielfurie"
-T[6248]="Venin scorpashi"
-T[6249]="Peau de vieux kodo"
-T[6250]="Cervelle de gangrechien"
-T[6251]="Aile du Néant"
-T[6252]="Sang de garde funeste"
-T[6256]="Canne à pêche"
-T[6257]="Gésier de Roc"
-T[6258]="Foie de Ferpoil"
-T[6259]="Foie de Groddoc"
-T[6260]="Teinture bleue"
-T[6261]="Teinture orange"
-T[6263]="Salopette bleue"
-T[6264]="Robe d'adepte supérieur"
-T[6270]="Patron : Gilet bleu en lin"
-T[6272]="Patron : Robe bleue en lin"
-T[6274]="Patron : Salopette bleue"
-T[6275]="Patron : Robe d'adepte supérieur"
-T[6281]="Crâne de Cliquethorax"
-T[6283]="Le Livre d'Ur"
-T[6285]="Grimoire d'Egalin"
-T[6288]="Tablette atal'ai"
-T[6289]="Lutjan à longue mâchoire cru"
-T[6290]="Goujon brillant"
-T[6291]="Goujon brillant cru"
-T[6293]="Sang séché de chauve-souris"
-T[6296]="Poils de chauve-souris"
-T[6298]="Croc sanglant de chauve-souris"
-T[6302]="Aile d'insecte délicate"
-T[6303]="Maquereau ombré cru"
-T[6308]="Poisson-chat moustachu cru"
-T[6312]="Coeur de Dalin"
-T[6313]="Cœur de Corma"
-T[6316]="Délice de furie du loch"
-T[6317]="Furie du loch crue"
-T[6325]="Recette : Goujon brillant"
-T[6326]="Recette : Maquereau ombré"
-T[6328]="Recette : Lutjan à longue mâchoire"
-T[6329]="Recette : Délice de furie du loch"
-T[6330]="Recette : Poisson-chat moustachu"
-T[6338]="Bâtonnet en argent"
-T[6339]="Bâtonnet runique en argent"
-T[6342]="Formule : enchantement de plastron (Intelligence mineure)"
-T[6346]="Formule : enchantement de plastron (Intelligence inférieure)"
-T[6349]="Formule : Enchantement d'arme 2M (Intelligence inférieure)"
-T[6350]="Bottes grossières en bronze"
-T[6358]="Bouche-noire huileux"
-T[6359]="Lutjan de nagefeu"
-T[6361]="Thon arc-en-ciel cru"
-T[6362]="Morue rochécaille crue"
-T[6365]="Solide canne à pêche"
-T[6368]="Recette : Thon arc-en-ciel"
-T[6369]="Recette : Morue rochécaille"
-T[6370]="Huile de bouche-noire"
-T[6371]="Huile de feu"
-T[6372]="Potion de Nage rapide"
-T[6373]="Élixir de puissance du feu"
-T[6377]="Formule : Bottes enchantées (Agilité mineure)"
-T[6384]="Chemise bleue d'apparat"
-T[6385]="Chemise verte d'apparat"
-T[6401]="Patron : Chemise noire en soie"
-T[6441]="Scalp de Traqueur des ténèbres"
-T[6442]="Cristal d'oracle"
-T[6443]="Peau de déviant"
-T[6444]="Langue fourchue"
-T[6445]="Peau de mue"
-T[6450]="Bandage en soie"
-T[6451]="Bandage épais en soie"
-T[6452]="Anti-venin"
-T[6453]="Sérum anti-venin supérieur"
-T[6464]="Essence de lamentation"
-T[6466]="Cape en écailles de déviant"
-T[6467]="Gants en écailles de déviant"
-T[6468]="Ceinture en écailles de déviant"
-T[6470]="Ecaille de déviant"
-T[6471]="Ecaille de déviant parfaite"
-T[6474]="Patron : Cape en écailles de déviant"
-T[6475]="Patron : Gants en écailles de déviant"
-T[6486]="Ecaille roussie"
-T[6487]="Tête de Vil quasit"
-T[6508]="Cape d'infanterie"
-T[6520]="Cape de pionnier"
-T[6522]="Poisson déviant"
-T[6523]="Harnais à boucle"
-T[6524]="Harnais en cuir clouté"
-T[6525]="Harnais de grunt"
-T[6526]="Harnais de combat"
-T[6529]="Verroterie brillante"
-T[6530]="Asticots"
-T[6532]="Verroterie"
-T[6533]="Attracteur de poissons aquadynamique"
-T[6534]="Barres d'acier forgé"
-T[6535]="Tablette de Verga"
-T[6566]="Amict chatoyant"
-T[6579]="Spallières de défenseur"
-T[6634]="Baume rituel"
-T[6637]="Sapta d'eau"
-T[6640]="Sabot de traqueur corrompu"
-T[6652]="Bourse de réactifs"
-T[6655]="Braise rougeoyante"
-T[6657]="Délice de déviant"
-T[6662]="Elixir de Taille de géant"
-T[6684]="Bâton de commandement de Sniffetarin"
-T[6709]="Gilet Lueur-de-lune"
-T[6712]="Serrure d'entraînement"
-T[6714]="Dynamite Ev-Lan"
-T[6730]="Cotte d'anneaux de Forgefer"
-T[6731]="Cuirasse de Forgefer"
-T[6733]="Gantelets de Forgefer"
-T[6753]="Charme de plume"
-T[6767]="Pendentif de Tyranis"
-T[6782]="Plaque du maréchal Haggard"
-T[6783]="Clé de Dent-Morte"
-T[6785]="Puissance du Vide"
-T[6786]="Jupe simple"
-T[6787]="Robe blanche en laine"
-T[6795]="Chemise blanche de bretteur"
-T[6796]="Chemise rouge de bretteur"
-T[6799]="Tête de Vejrek"
-T[6800]="Minerai d'Umbral"
-T[6805]="Corne de Vorlus"
-T[6808]="Minerai d'Elunite"
-T[6809]="Médaillon d'Elura"
-T[6810]="Foulard de Surena"
-T[6826]="Ecaille brillante"
-T[6838]="Croc d'araignée brûlé"
-T[6839]="Corne carbonisée"
-T[6840]="Corne galvanisée"
-T[6841]="Fiole de Phlogiston"
-T[6844]="Sang ardent"
-T[6845]="Roc ardent"
-T[6846]="Script défias"
-T[6847]="Script sombrefer"
-T[6848]="Corail torride"
-T[6849]="Coquille brûlée par le soleil"
-T[6887]="Jaune-queue tacheté"
-T[6888]="Oeufs aux herbes"
-T[6889]="Petit oeuf"
-T[6890]="Viande d'ours fumée"
-T[6892]="Recette : Viande d'ours fumée"
-T[6893]="Clé d'atelier"
-T[6895]="Marteau de forge de Jordan"
-T[6912]="Coeur du bois"
-T[6914]="Fragment de Soran'ruk"
-T[6915]="Grand fragment de Soran'ruk"
-T[6930]="Bâtonnet de canalisation"
-T[6931]="Tome moisi"
-T[6947]="Poison instantané"
-T[6949]="Poison instantané II"
-T[6950]="Poison instantané III"
-T[6952]="Fourrure d'ours épaisse"
-T[6986]="Lotus cramoisi"
-T[6989]="Fiole de sang de Fielfurie"
-T[6990]="Pierre d'Infernal inférieure"
-T[6991]="Charbon ardent"
-T[6992]="Cargaison de minerai de Jordan"
-T[6994]="Bois de chêne de blanchepierre"
-T[6995]="Gemme de Kor corrompue"
-T[6997]="Manuscrit en lambeaux"
-T[7005]="Couteau à dépecer"
-T[7026]="Ceinture en lin"
-T[7027]="Bottes des ténèbres"
-T[7046]="Pantalon azur en soie"
-T[7047]="Mains des ténèbres"
-T[7048]="Chaperon azur en soie"
-T[7049]="Gants de vraie foi"
-T[7050]="Bandeau en soie"
-T[7051]="Gilet terrestre"
-T[7052]="Ceinture azur en soie"
-T[7053]="Cape azur en soie"
-T[7054]="Robe de puissance"
-T[7055]="Ceinture cramoisie en soie"
-T[7056]="Cape cramoisie en soie"
-T[7057]="Epaulières vertes en soie"
-T[7058]="Gilet cramoisi en soie"
-T[7059]="Epaulières cramoisies en soie"
-T[7060]="Epaulières azur"
-T[7061]="Ceinture terrestre en soie"
-T[7062]="Culotte cramoisie en soie"
-T[7063]="Robe cramoisie en soie"
-T[7064]="Gants cramoisis en soie"
-T[7065]="Armure verte en soie"
-T[7067]="Terre élémentaire"
-T[7068]="Feu élémentaire"
-T[7069]="Air élémentaire"
-T[7070]="Eau élémentaire"
-T[7071]="Boucle en fer"
-T[7072]="Ecaille de naga"
-T[7073]="Croc brisé"
-T[7074]="Griffes émoussées"
-T[7075]="Noyau de terre"
-T[7076]="Essence de terre"
-T[7077]="Coeur de feu"
-T[7078]="Essence de feu"
-T[7079]="Globe d'eau"
-T[7080]="Essence d'eau"
-T[7081]="Souffle de vent"
-T[7082]="Essence d'air"
-T[7087]="Patron : Cape cramoisie en soie"
-T[7088]="Patron : Robe cramoisie en soie"
-T[7089]="Patron : Cape azur en soie"
-T[7090]="Patron : Armure verte en soie"
-T[7094]="Branche de bois"
-T[7096]="Plume arrachée"
-T[7097]="Viande de mollet"
-T[7098]="Défense brisée"
-T[7099]="Pinces endommagées"
-T[7100]="Ichor gluant"
-T[7101]="Oeil de bestiole"
-T[7114]="Patron : Gants azur en soie"
-T[7119]="Antenne mobile"
-T[7126]="Lingot de fer cendré"
-T[7127]="Azurite en poudre"
-T[7128]="Sabot fendu de satyre"
-T[7131]="Tibia de Dragonmaw"
-T[7146]="La Clé écarlate"
-T[7148]="Défibrillateur gobelin"
-T[7166]="Dague en cuivre"
-T[7189]="Bottes-fusées gobelines"
-T[7191]="Câble avec fusible"
-T[7209]="Sacoche de Tazan"
-T[7226]="Bidulotron de youplala"
-T[7227]="Gueules-de-loup de Balnir"
-T[7228]="Glace à la fraise d’Aguilor"
-T[7231]="Lettre d'introduction d'Astor"
-T[7247]="Caisse de coffres de stockage"
-T[7249]="Gemme chargée de la faille"
-T[7266]="Traité d'Ur sur la Magie des Ombres"
-T[7267]="Soie d'araignée en parfait état"
-T[7270]="Cheveu de Soeur rieuse"
-T[7273]="Bâton totem de Witherbark"
-T[7274]="Rituels du Pouvoir"
-T[7276]="Cape en cuir cousu main"
-T[7277]="Brassards en cuir cousu main"
-T[7278]="Carquois en cuir léger"
-T[7279]="Petite giberne en cuir"
-T[7280]="Pantalon en cuir robuste"
-T[7281]="Brassards en cuir léger"
-T[7282]="Pantalon en cuir léger"
-T[7283]="Cape de dragonnet noir"
-T[7284]="Gants en cuir de dragonnet rouge"
-T[7285]="Gants d'agilité en cuir"
-T[7286]="Ecaille de dragonnet noir"
-T[7287]="Ecaille de dragonnet rouge"
-T[7289]="Patron : Cape de dragonnet noir"
-T[7290]="Patron : Gants en cuir de dragonnet rouge"
-T[7291]="Orbe infernal"
-T[7293]="Gemme de mana de Dalaran"
-T[7294]="Grand Livre d’Andron"
-T[7306]="Tête de Fenwick"
-T[7307]="Ver mangeur de chair"
-T[7308]="Chants de manifestation"
-T[7309]="Rapport de situation de Dalaran"
-T[7337]="Le Rocher"
-T[7338]="Anneau changeant"
-T[7339]="Anneau à minuscule diamant"
-T[7340]="Solitaire sans défaut"
-T[7341]="Anneau cubique de Zirconia"
-T[7342]="Anneau d'argent de Piffeny"
-T[7343]="Clé de Bingles"
-T[7345]="Tournevis de Bingles"
-T[7346]="Marteau de Bingles"
-T[7348]="Gants de fabricant d'arcs"
-T[7349]="Gants d'herboriste"
-T[7352]="Epaulières terrestres en cuir"
-T[7358]="Gants de chapardeur"
-T[7359]="Gants terrestres lourds"
-T[7361]="Patron : Gants d'herboriste"
-T[7362]="Patron : Epaulières terrestres en cuir"
-T[7365]="Indicateur Gnoam"
-T[7371]="Carquois lourd"
-T[7372]="Giberne en cuir lourd"
-T[7373]="Jambières en cuir mat"
-T[7374]="Armure en cuir mat"
-T[7375]="Armure de dragonnet vert"
-T[7376]="Capsuleur soufflant de Bingles"
-T[7377]="Cape de givre en cuir"
-T[7378]="Brassards mats"
-T[7386]="Brassards de dragonnet vert"
-T[7387]="Ceinture matte"
-T[7389]="Livre de comptes de la KapitalRisk"
-T[7390]="Bottes mattes"
-T[7391]="Bottes de rapidité"
-T[7392]="Ecaille de dragonnet vert"
-T[7428]="Peau de félin des ombres"
-T[7451]="Patron : Brassards de dragonnet vert"
-T[7498]="Clé supérieure de Gelkak"
-T[7499]="Clé médiane de Gelkak"
-T[7500]="Clé inférieure de Gelkak"
-T[7506]="Télécommande universelle gnome"
-T[7560]="Schéma : Télécommande universelle gnome"
-T[7561]="Schéma : Défibrillateur gobelin"
-T[7566]="Epée de la famille Agamand"
-T[7567]="Hache de la famille Agamand"
-T[7568]="Dague de la famille Agamand"
-T[7569]="Masse de la famille Agamand"
-T[7613]="Patron : Armure verte en cuir"
-T[7666]="Collier brisé"
-T[7669]="Rubis de collier brisé"
-T[7670]="Saphir de collier brisé"
-T[7671]="Topaze de collier brisé"
-T[7672]="Source d'énergie du collier brisé"
-T[7675]="Programme d'embarquement des Défias"
-T[7676]="Thé de chardon"
-T[7740]="Médaillon de Gni'kiv"
-T[7741]="La Hampe de Tsol"
-T[7742]="Schéma : Système d'occultation gnome"
-T[7806]="Sucette"
-T[7807]="Barre de chocolat"
-T[7808]="Carré de chocolat"
-T[7812]="Bracelets de manifestation corrompue"
-T[7846]="Croc de coyote des rochers"
-T[7847]="Gésier de busard"
-T[7848]="Fragment d'élémentaire de roche"
-T[7871]="Gage de voleur"
-T[7906]="Cornes de Nez'ra"
-T[7908]="Journal de Klaven Mortwake"
-T[7909]="Aigue-marine"
-T[7910]="Rubis étoilé"
-T[7911]="Minerai de vrai-argent"
-T[7912]="Pierre solide"
-T[7913]="Epaulières barbares en fer"
-T[7914]="Cuirasse barbare en fer"
-T[7915]="Casque barbare en fer"
-T[7916]="Bottes barbares en fer"
-T[7917]="Gants barbares en fer"
-T[7918]="Epaulières lourdes en mithril"
-T[7919]="Gantelets lourds en mithril"
-T[7920]="Jambières en plaques de mithril"
-T[7921]="Jambières lourdes en mithril"
-T[7922]="Heaume en plaques d'acier"
-T[7923]="Clé de la tour défias"
-T[7924]="Brassards en plaques de mithril"
-T[7925]="Gants en plaques de mithril"
-T[7926]="Jambières ornées en mithril"
-T[7927]="Gants ornés en mithril"
-T[7928]="Épaulières ornées en mithril"
-T[7929]="Jambières de guerre orques"
-T[7930]="Cuirasse lourde en mithril"
-T[7931]="Camail en mithril"
-T[7932]="Épaulières en plaques de mithril"
-T[7933]="Bottes lourdes en mithril"
-T[7934]="Heaume lourd en mithril"
-T[7935]="Cuirasse ornée en mithril"
-T[7936]="Bottes ornées en mithril"
-T[7937]="Heaume orné en mithril"
-T[7938]="Gantelets en vrai-argent"
-T[7939]="Cuirasse en vrai-argent"
-T[7941]="Hache lourde en mithril"
-T[7942]="Hache lumineuse bleue"
-T[7943]="Lame corrompue en mithril"
-T[7944]="Rapière éblouissante en mithril"
-T[7945]="Grande masse noire"
-T[7946]="Marteau runique en mithril"
-T[7947]="Kriss d'ébène"
-T[7954]="Le Briseur"
-T[7955]="Claymore en cuivre"
-T[7956]="Marteau de guerre en bronze"
-T[7957]="Epée de guerre en bronze"
-T[7958]="Hache de guerre en bronze"
-T[7959]="Corruptrice"
-T[7960]="Championne en vrai-argent"
-T[7961]="Lame fantôme"
-T[7963]="Cuirasse en acier"
-T[7964]="Pierre à aiguiser solide"
-T[7965]="Caillou solide"
-T[7966]="Silex à aiguiser solide"
-T[7967]="Pointe de bouclier en mithril"
-T[7969]="Eperons en mithril"
-T[7971]="Perle noire"
-T[7972]="Ichor de non-mort"
-T[7973]="Palourde à large bouche"
-T[7974]="Chair de palourde piquante"
-T[7990]="Plans : Heaume lourd en mithril"
-T[7995]="Plans : brassards en plaques de mithril"
-T[7997]="Masque rouge de Défias"
-T[8009]="Pierre de puissance Dentrium"
-T[8026]="Trésor de la famille Garrett"
-T[8027]="Trésor de Krom Stoutarm"
-T[8030]="Plans : Kriss d'ébène"
-T[8047]="Champignon magenta"
-T[8048]="Capturêve d'émeraude"
-T[8049]="Collier Pin-tordu"
-T[8052]="Pierre de puissance An'Alleum"
-T[8053]="Source d'énergie en obsidienne"
-T[8067]="Balle légère fabriquée"
-T[8068]="Balle lourde fabriquée"
-T[8069]="Balle dure fabriquée"
-T[8073]="Cache de mixture altérée de Zanzil"
-T[8074]="Tête de Gallywix"
-T[8080]="Plastron en plaques légères"
-T[8081]="Ceinture en plaques légères"
-T[8082]="Bottes en plaques légères"
-T[8083]="Brassards en plaques légères"
-T[8084]="Gantelets en plaques légères"
-T[8085]="Jambières en plaques légères"
-T[8086]="Protège-épaules en plaques légères"
-T[8088]="Ceinture de plates"
-T[8089]="Bottes de plates"
-T[8090]="Brassards de plates"
-T[8091]="Gants de plates"
-T[8092]="Heaume de plates"
-T[8093]="Jambières de plates"
-T[8094]="Armure de plates"
-T[8136]="Tumeur gargantuesque"
-T[8146]="Serre cruelle"
-T[8150]="Sel de Fonderoc"
-T[8151]="Flacon de mojo"
-T[8152]="Flacon de grand mojo"
-T[8153]="Sauvageonne"
-T[8154]="Ecaille de scorpide"
-T[8165]="Ecaille de dragon usée"
-T[8167]="Ecaille de tortue"
-T[8168]="Plume noire"
-T[8169]="Peau épaisse"
-T[8170]="Cuir robuste"
-T[8171]="Peau robuste"
-T[8172]="Peau épaisse traitée"
-T[8173]="Renfort d'armure épais"
-T[8174]="Chapeau de cuir confortable"
-T[8175]="Tunique de la nuit"
-T[8176]="Bandeau de la nuit"
-T[8185]="Jambières en écailles de tortue"
-T[8187]="Gants en écailles de tortue"
-T[8189]="Cuirasse en écailles de tortue"
-T[8191]="Casque en écailles de tortue"
-T[8192]="Epaulières de la nuit"
-T[8193]="Pantalon de la nuit"
-T[8195]="Cape de la nuit"
-T[8197]="Bottes de la nuit"
-T[8198]="Brassards en écailles de tortue"
-T[8200]="Robe du grand vaudou"
-T[8201]="Masque du grand vaudou"
-T[8202]="Pantalon du grand vaudou"
-T[8203]="Cuirasse armée du scorpide"
-T[8204]="Gants armés du scorpide"
-T[8205]="Brassards armés du scorpide"
-T[8206]="Jambières armées du scorpide"
-T[8207]="Epaulières armées du scorpide"
-T[8208]="Casque armé du scorpide"
-T[8209]="Bottes armées du scorpide"
-T[8210]="Epaulières en cuir sauvage"
-T[8211]="Gilet en cuir sauvage"
-T[8212]="Jambières en cuir sauvage"
-T[8213]="Bottes en cuir sauvage"
-T[8214]="Casque en cuir sauvage"
-T[8215]="Cape en cuir sauvage"
-T[8216]="Cape du grand vaudou"
-T[8217]="Carquois de tir rapide"
-T[8218]="Giberne en cuir épais"
-T[8244]="Sphère de draenéthyste sans défaut"
-T[8343]="Bobine de soie lourde"
-T[8344]="Filières d'argent"
-T[8345]="Casque tête-de-loup"
-T[8346]="Gantelets de la mer"
-T[8347]="Gantelets en écailles de dragon"
-T[8348]="Casque de feu"
-T[8349]="Cuirasse de plumes"
-T[8363]="Charme vaudou des chamans"
-T[8364]="Truite tête-mithril"
-T[8365]="Truite tête-mithril crue"
-T[8367]="Cuirasse en écailles de dragon"
-T[8368]="Peau de loup épaisse"
-T[8385]="Patron : Gants en écailles de tortue"
-T[8390]="Patron : Cape du grand vaudou"
-T[8391]="Joues de Raillecroc"
-T[8392]="Poumon de sanglier éclaté"
-T[8393]="Pince de scorpok"
-T[8394]="Cerveau de basilic"
-T[8395]="Patron : Cuirasse armée du scorpide"
-T[8396]="Gésier de vautour"
-T[8397]="Patron : Brassards armés du scorpide"
-T[8398]="Patron : Gants armés du scorpide"
-T[8399]="Patron : Bottes armées du scorpide"
-T[8400]="Patron : Epaulières armées du scorpide"
-T[8401]="Patron : Jambières armées du scorpide"
-T[8402]="Patron : Casque armé du scorpide"
-T[8409]="Patron : Epaulières de la nuit"
-T[8428]="Glande de rosée remplie"
-T[8429]="Glande de rosée éclatée"
-T[8430]="Glande de rosée vide"
-T[8431]="Bobine de fil de soie chartreuse"
-T[8443]="Ornement Gahz'ridian"
-T[8444]="Clé du bourreau"
-T[8463]="Ordres du chef de guerre"
-T[8483]="Outre de Bat-le-désert"
-T[8485]="Panier à chat (Bombay)"
-T[8486]="Panier à chat (Cornouailles)"
-T[8487]="Panier à chat (tigré orange)"
-T[8488]="Panier à chat (tigré argent)"
-T[8489]="Panier à chat (chaton blanc)"
-T[8490]="Panier à chat (Siamois)"
-T[8491]="Panier à chat (tigré noir)"
-T[8492]="Cage de perroquet (Macaw ailes vertes)"
-T[8495]="Cage de perroquet (Sénégal)"
-T[8496]="Cage de perroquet (Cockatiel)"
-T[8497]="Caisse de lapin (patte-blanche)"
-T[8500]="Grande chouette cornue"
-T[8501]="Chouette-faucon"
-T[8508]="Grand aileron"
-T[8523]="Trousse d'analyse de terrain"
-T[8526]="Tragan violet"
-T[8529]="Elixir Noggenfogger"
-T[8544]="Bandage en tisse-mage"
-T[8545]="Bandage épais en tisse-mage"
-T[8548]="Bâtonnet divino-matic"
-T[8563]="Mécanotrotteur rouge"
-T[8564]="Oeuf d'hippogryphe"
-T[8587]="Morceaux d'insecte Centipaar"
-T[8588]="Sifflet de raptor émeraude"
-T[8591]="Sifflet de raptor turquoise"
-T[8592]="Sifflet de raptor violet"
-T[8593]="Equipement d'analyse de Scrimshank"
-T[8595]="Mécanotrotteur bleu"
-T[8629]="Rênes de sabre-de-nuit rayé"
-T[8631]="Rênes de sabre-de-givre rayé"
-T[8632]="Rênes de sabre-de-givre tacheté"
-T[8683]="Pomme fraîche de Clara"
-T[8684]="Houle au miel des Hinterlands"
-T[8723]="Tête de Caliph Dard-de-scorpide"
-T[8748]="Camail doublentin"
-T[8752]="Diadème en écailles laminées"
-T[8753]="Casque en cuir lisse"
-T[8754]="Capuche sergée"
-T[8755]="Heaume en plaques légères"
-T[8766]="Soupe de rosée matinale"
-T[8827]="Breuvage de marche sur l’eau"
-T[8831]="Lotus pourpre"
-T[8836]="Larmes d'Arthas"
-T[8838]="Soleillette"
-T[8839]="Aveuglette"
-T[8845]="Champignon fantôme"
-T[8846]="Gromsang"
-T[8923]="Essence d'agonie"
-T[8924]="Poussière de détérioration"
-T[8925]="Fiole de cristal"
-T[8926]="Poison instantané IV"
-T[8927]="Poison instantané V"
-T[8928]="Poison instantané VI"
-T[8932]="Emmental d'Alterac"
-T[8948]="Cèpe des rois séché"
-T[8949]="Elixir d'Agilité"
-T[8950]="Tarte aux cerises maison"
-T[8951]="Élixir de défense"
-T[8952]="Poulet rôti"
-T[8953]="Bananes frites"
-T[8956]="Huile d'immolation"
-T[8957]="Flétan épineux"
-T[8959]="Flétan épineux cru"
-T[8973]="Peau de yéti épaisse"
-T[8984]="Poison mortel III"
-T[8985]="Poison mortel IV"
-T[9030]="Potion de restauration"
-T[9036]="Potion de résistance à la magie"
-T[9060]="Cylindre damasquiné en mithril"
-T[9061]="Carburant de fusée des gobelins"
-T[9088]="Don d'Arthas"
-T[9144]="Potion de sauvageonne"
-T[9149]="Pierre philosophale"
-T[9153]="Plan de plateforme"
-T[9154]="Breuvage de détection des morts-vivants"
-T[9155]="Elixir des arcanes"
-T[9172]="Potion d'invisibilité"
-T[9179]="Elixir d'Intelligence supérieure"
-T[9187]="Elixir d'Agilité supérieure"
-T[9189]="Cloche de Shay"
-T[9197]="Breuvage de vision de rêve"
-T[9206]="Élixir de Force supérieure"
-T[9210]="Teinture fantôme"
-T[9214]="Grimoire d'Inferno"
-T[9224]="Potion de tueur de démons"
-T[9233]="Breuvage de détection des démons"
-T[9234]="Tiare des abysses"
-T[9237]="Crinière de gnoll Griffebois"
-T[9238]="Carapace de scarabée intacte"
-T[9241]="Maillet sacré"
-T[9242]="Tablette antique"
-T[9244]="Chargement de Stoley"
-T[9246]="Tête de Barbe-en-feu"
-T[9247]="Ecaille de naga Hainecrête"
-T[9248]="Relique mystérieuse"
-T[9255]="Essence Lahassa"
-T[9256]="Essence Imbel"
-T[9257]="Essence Samha"
-T[9258]="Essence Byltan"
-T[9260]="Rhum explosif"
-T[9262]="Vitriol noir"
-T[9264]="Elixir de Puissance de l'ombre"
-T[9276]="Coffre de pirate"
-T[9277]="Mémoire de Techbot"
-T[9278]="Cerveau mécanique"
-T[9279]="Carte perforée blanche"
-T[9294]="Recette : Potion de sauvageonne"
-T[9299]="Combinaison du coffre de Thermaplugg"
-T[9300]="Recette : potion de tueur de démons"
-T[9301]="Recette : Elixir de Puissance de l'ombre"
-T[9302]="Recette : Teinture fantôme"
-T[9303]="Recette : Pierre philosophale"
-T[9304]="Recette : Transmutation du fer en or"
-T[9305]="Recette : Transmutation du mithril en vrai-argent"
-T[9308]="Objet sali"
-T[9309]="Entrailles mécaniques de robot"
-T[9312]="Fusée bleue"
-T[9313]="Fusée verte"
-T[9314]="Bouquet rouge"
-T[9315]="Fusée \"rose jaune\""
-T[9318]="Fusée rouge"
-T[9320]="Crâne de Witherbark"
-T[9322]="Glande à venin intacte"
-T[9326]="Anneau sali"
-T[9327]="Carte d'accès aux données niveau DELTA"
-T[9332]="Bandages incrustés"
-T[9333]="Collier d'argent terni"
-T[9334]="Pot craquelé"
-T[9335]="Gourdin brisé en obsidienne"
-T[9336]="Défense de troll plaquée or"
-T[9355]="Boucle d'oreille"
-T[9356]="Une jambe de bois"
-T[9357]="Un squelette de perroquet"
-T[9358]="Un bandeau de tête"
-T[9366]="Gantelets en écailles dorées"
-T[9369]="Aile iridescente de fée fléchetteuse"
-T[9370]="Parchemin Gordunni"
-T[9371]="Orbe Gordunni"
-T[9437]="Echantillon de basilic non testé"
-T[9439]="Echantillon de hyène non testé"
-T[9442]="Echantillon de scorpide non testé"
-T[9444]="Bouclier processeur de Techbot"
-T[9451]="Eau bouillonnante"
-T[9460]="Corne de Totem sinistre"
-T[9472]="Clé de Maléficia"
-T[9523]="Agent durcissant troll"
-T[9530]="Cor de Serrehaine"
-T[9589]="Minerais incrustés"
-T[9590]="Bûches fendues"
-T[9591]="Tendon résistant"
-T[9592]="Fragments métalliques"
-T[9719]="Lame des héros brisée"
-T[9738]="Gemme de Cobrahn"
-T[9739]="Gemme d'Anacondra"
-T[9740]="Gemme de Pythas"
-T[9741]="Gemme de Serpentis"
-T[9998]="Gilet noir en tisse-mage"
-T[9999]="Pantalon noir en tisse-mage"
-T[10000]="Corne de Margol"
-T[10001]="Robe noire en tisse-mage"
-T[10002]="Pantalon en tisse-ombre"
-T[10003]="Gants noirs en tisse-mage"
-T[10004]="Robe en tisse-ombre"
-T[10007]="Gilet rouge en tisse-mage"
-T[10008]="Masque blanc de bandit"
-T[10009]="Pantalon rouge en tisse-mage"
-T[10010]="Pantalon en étoffe-tempête"
-T[10011]="Gants en étoffe-tempête"
-T[10018]="Gants rouges en tisse-mage"
-T[10019]="Gants en tisse-rêve"
-T[10020]="Gilet en étoffe-tempête"
-T[10021]="Gilet en tisse-rêve"
-T[10023]="Gants en tisse-ombre"
-T[10024]="Bandeau noir en tisse-mage"
-T[10025]="Masque en tisse-ombre"
-T[10026]="Bottes noires en tisse-mage"
-T[10027]="Epaulières noires en tisse-mage"
-T[10028]="Epaulières en tisse-ombre"
-T[10029]="Epaulières rouges en tisse-mage"
-T[10030]="Bicorne d'amiral"
-T[10031]="Bottes en tisse-ombre"
-T[10032]="Bandeau en étoffe-tempête"
-T[10033]="Bandeau rouge en tisse-mage"
-T[10034]="Chemise de smoking"
-T[10035]="Pantalon de smoking"
-T[10036]="Veste de smoking"
-T[10038]="Epaulières en étoffe-tempête"
-T[10039]="Bottes en étoffe-tempête"
-T[10040]="Robe blanche de mariée"
-T[10041]="Diadème en tisse-rêve"
-T[10042]="Robe en étoffe cendrée"
-T[10044]="Bottes en étoffe cendrée"
-T[10045]="Pantalon en lin écru"
-T[10046]="Bottes en lin écru"
-T[10047]="Kilt simple"
-T[10048]="Kilt coloré"
-T[10050]="Sac en tisse-mage"
-T[10051]="Sac rouge en tisse-mage"
-T[10052]="Chemise orange martiale"
-T[10053]="Robe noire simple"
-T[10054]="Chemise lavande en tisse-mage"
-T[10055]="Chemise rose en tisse-mage"
-T[10056]="Chemise orange en tisse-mage"
-T[10249]="Cape de maître"
-T[10284]="Farine simple"
-T[10285]="Soie des ténèbres"
-T[10286]="Coeur de fauve"
-T[10290]="Teinture rose"
-T[10305]="Parchemin de Protection IV"
-T[10306]="Parchemin d'Esprit IV"
-T[10307]="Parchemin d'Endurance IV"
-T[10308]="Parchemin d'Intelligence IV"
-T[10309]="Parchemin d'Agilité IV"
-T[10310]="Parchemin de Force IV"
-T[10311]="Patron : Chemise orange martiale"
-T[10314]="Patron : Chemise lavande en tisse-mage"
-T[10317]="Patron : Chemise rose en tisse-mage"
-T[10318]="Patron : Bicorne d'amiral"
-T[10321]="Patron : Chemise de smoking"
-T[10323]="Patron : Pantalon de smoking"
-T[10325]="Patron : Robe blanche de mariée"
-T[10326]="Patron : Veste de smoking"
-T[10338]="Carcasse de zhévra fraîche"
-T[10360]="Cobra noir"
-T[10361]="Serpent brun"
-T[10392]="Serpent cramoisi"
-T[10393]="Cafard"
-T[10394]="Sifflet de chien de prairie"
-T[10420]="Crâne du Porte-froid"
-T[10421]="Haubergeon grossier en cuivre"
-T[10423]="Jambières en bronze argenté"
-T[10438]="Boîte de Felix"
-T[10442]="Artefact mystérieux"
-T[10446]="Coeur d'Obsidion"
-T[10450]="Plume d'hippogryphe sans défaut"
-T[10458]="Prière à Elune"
-T[10459]="Tête du chef Brochaigu Mantépine"
-T[10467]="Sacoche du marchand"
-T[10498]="Micro-ajusteur gyromatique"
-T[10499]="Lunettes d'oeil brillant"
-T[10500]="Lunettes de feu"
-T[10501]="Lunettes d'oeil de chat"
-T[10502]="Lunettes de fortification des sorts"
-T[10503]="Lunettes roses"
-T[10504]="Lentille verte"
-T[10505]="Poudre noire solide"
-T[10506]="Casque de scaphandrier"
-T[10507]="Dynamite solide"
-T[10508]="Tromblon en mithril"
-T[10509]="Coeur des flammes"
-T[10510]="Carabine de gros calibre en mithril"
-T[10511]="Huile de golem"
-T[10512]="Balles perçantes en mithril"
-T[10513]="Balle gyroscopique en mithril"
-T[10514]="Bombe explosive en mithril"
-T[10518]="Cape parachute"
-T[10538]="Tablette de Beth'Amara"
-T[10539]="Tablette de Jin'yael"
-T[10540]="Tablette de Markri"
-T[10541]="Tablette de Sael'hai"
-T[10542]="Casque de mineur gobelin"
-T[10543]="Casque de chantier gobelin"
-T[10545]="Lunettes gnomes"
-T[10546]="Lunette mortelle"
-T[10548]="Lunette de sniper"
-T[10551]="Dague plaquée en thorium"
-T[10552]="Symbole de Ragnaros"
-T[10556]="Cercle de pierres"
-T[10558]="Batterie en or"
-T[10559]="Tube en mithril"
-T[10560]="Déclencheur instable"
-T[10561]="Caisse en mithril"
-T[10562]="Bombe explosive"
-T[10563]="Reproduction : Rune de Beth'Amara"
-T[10564]="Reproduction : Rune de Jin'yael"
-T[10565]="Reproduction : Rune de Markri"
-T[10566]="Reproduction : Rune de Sael'hai"
-T[10576]="Petit dragon mécanique en mithril"
-T[10577]="Mortier des gobelins"
-T[10579]="Flèche explosive"
-T[10586]="Le Mastoc"
-T[10587]="Distributeur de bombes des gobelins"
-T[10588]="Heaume-fusée gobelin"
-T[10592]="Breuvage d’œil de chat"
-T[10598]="Tête ensanglantée d'Hetaera"
-T[10599]="Tête battue d'Hetaera"
-T[10600]="Tête meurtrie d'Hetaera"
-T[10601]="Schéma : Lunettes d'oeil brillant"
-T[10602]="Schéma : Lunette mortelle"
-T[10607]="Schéma : Casque de scaphandrier"
-T[10609]="Schéma : Petit dragon mécanique en mithril"
-T[10620]="Minerai de thorium"
-T[10621]="Parchemin runique"
-T[10639]="Champignon jacinthe"
-T[10640]="Ichor d'araignée Tissebois"
-T[10641]="Lys pétale de lune"
-T[10644]="Recette : Carburant de fusée des gobelins"
-T[10645]="Rayon mortel gnome"
-T[10646]="Charge de sapeur gobelin"
-T[10647]="Encre d'ingénieur"
-T[10648]="Parchemin vierge"
-T[10660]="Première tablette Mosh'aru"
-T[10661]="Deuxième tablette Mosh'Aru"
-T[10684]="Parachute colossal"
-T[10713]="Plans : Cylindre damasquiné en mithril"
-T[10714]="Azsharite cristallisée"
-T[10715]="Lunette de Kim'Jael"
-T[10716]="Rayon réducteur gnome"
-T[10717]="Boussole de Kim'Jael"
-T[10718]="Wizzlegoober de Kim'Jael"
-T[10719]="Alarme mobile"
-T[10720]="Lance-filet automatique gnome"
-T[10721]="Ceinture de prévention gnome"
-T[10722]="Poulet farci de Kim'Jael"
-T[10724]="Bottes-fusées gnomes"
-T[10725]="Coq de combat gnome"
-T[10726]="Coiffe de contrôle mental gnome"
-T[10727]="Fusil-dragon des gobelins"
-T[10728]="Patron : Chemise noire de bretteur"
-T[10752]="Coffre incrusté d'émeraudes"
-T[10753]="Amulette de Grol"
-T[10754]="Amulette de Sevine"
-T[10755]="Amulette d'Allistarj"
-T[10819]="Plume d'Indomptable"
-T[10839]="Note cristallisée"
-T[10840]="Note cristallisée"
-T[10841]="Thé de dorépine"
-T[10858]="Plans : Solide maillet en fer"
-T[10918]="Poison douloureux"
-T[10920]="Poison douloureux II"
-T[10921]="Poison douloureux III"
-T[10922]="Poison douloureux IV"
-T[10938]="Essence de magie inférieure"
-T[10939]="Essence de magie supérieure"
-T[10940]="Poussière étrange"
-T[10958]="Collier d'Hilary"
-T[10978]="Petit éclat scintillant"
-T[10998]="Essence astrale inférieure"
-T[10999]="Souillefer"
-T[11018]="Humus d'Un'Goro"
-T[11020]="Sacoche de printemps"
-T[11022]="Pochette de graines de Tharlendis"
-T[11023]="Coq d'Ancona"
-T[11026]="Boîte à Grenouille sylvestre"
-T[11027]="Boîte à Grenouille forestière"
-T[11039]="Formule : Enchantement de cape (Agilité mineure)"
-T[11040]="Fibre d'aurore"
-T[11058]="Anneau de nez de Sha'ni"
-T[11078]="Clé du coffret à relique"
-T[11080]="Tête coupée de Gor'tesh"
-T[11082]="Essence astrale supérieure"
-T[11083]="Poussière d'âme"
-T[11084]="Gros éclat scintillant"
-T[11101]="Formule : Enchantement de bracelets (Force inférieure)"
-T[11108]="Photographie décolorée"
-T[11109]="Nourriture spéciale pour poulet"
-T[11112]="Equipement de recherche"
-T[11113]="Caisse de nourriture"
-T[11114]="Os de dinosaure"
-T[11119]="Récolte de Milly"
-T[11126]="Tablette de Kurniya"
-T[11127]="Fournitures de récupération"
-T[11128]="Bâtonnet doré"
-T[11129]="Essence des éléments"
-T[11130]="Bâtonnet runique en or"
-T[11134]="Essence mystique inférieure"
-T[11135]="Essence mystique supérieure"
-T[11137]="Poussière de vision"
-T[11138]="Petit éclat luminescent"
-T[11139]="Gros éclat luminescent"
-T[11140]="Clé de la prison"
-T[11141]="Appât"
-T[11143]="Rondelle de métal"
-T[11144]="Bâtonnet en vrai-argent"
-T[11145]="Bâtonnet runique en vrai-argent"
-T[11147]="Couverture du manuel du Samophlange"
-T[11148]="Page du manuel du Samophlange"
-T[11150]="Formule : Enchantement de gants (Minage)"
-T[11151]="Formule : Enchantement de gants (Herboristerie)"
-T[11152]="Formule : Enchantement de gants (Pêche)"
-T[11163]="Formule : Enchantement de bracelets (Déviation inférieure)"
-T[11166]="Formule : Enchantement de gants (Dépeçage)"
-T[11172]="Griffes argentées"
-T[11173]="Coeur d'Arbrefer"
-T[11174]="Essence du néant inférieure"
-T[11175]="Essence du néant supérieure"
-T[11176]="Poussière de rêve"
-T[11177]="Petit éclat irradiant"
-T[11178]="Gros éclat irradiant"
-T[11179]="Flamme dorée"
-T[11184]="Cristal de puissance bleu"
-T[11185]="Cristal de puissance vert"
-T[11186]="Cristal de puissance rouge"
-T[11188]="Cristal de puissance jaune"
-T[11203]="Formule : Enchantement de gants (Minage avancé)"
-T[11205]="Formule : Enchantement de gants (Herboristerie avancée)"
-T[11206]="Formule : Enchantement de cape (Agilité inférieure)"
-T[11207]="Formule : Enchantement d'arme (Arme flamboyante)"
-T[11223]="Formule : Enchantement de bracelets (Déviation)"
-T[11225]="Formule : Enchantement de bracelets (Endurance supérieure)"
-T[11242]="Evoroot"
-T[11266]="Fragment d'élémentaire fracturé"
-T[11268]="Tête d'Argelmach"
-T[11269]="Noyau d'élémentaire intact"
-T[11284]="Balles de précision"
-T[11285]="Flèche barbelée"
-T[11287]="Baguette magique inférieure"
-T[11288]="Baguette magique supérieure"
-T[11289]="Baguette mystique inférieure"
-T[11291]="Bois d'étoile"
-T[11303]="Bon arc court"
-T[11304]="Bon arc long"
-T[11305]="Arc court dense"
-T[11306]="Arc long solide"
-T[11307]="Arc long de puissance"
-T[11308]="Arc court sylvestre"
-T[11309]="Le Coeur de la montagne"
-T[11313]="Tête de Ribbly"
-T[11316]="Pétale-de-sang"
-T[11318]="Brume atal'ai"
-T[11325]="Chope de bière sombrefer"
-T[11362]="Carquois moyen"
-T[11370]="Minerai de sombrefer"
-T[11371]="Barre de sombrefer"
-T[11382]="Sang de la montagne"
-T[11384]="Dents de basilic cassées"
-T[11385]="Ecaille de basilic"
-T[11386]="Oeil spongieux de basilic"
-T[11387]="Coeur de basilic"
-T[11388]="Venin de basilic"
-T[11389]="Peau de basilic étincelante"
-T[11390]="Croc brisé de chauve-souris"
-T[11391]="Aile de chauve-souris épineuse"
-T[11392]="Griffe brisée de chauve-souris"
-T[11393]="Petit crâne de chauve-souris"
-T[11394]="Coeur de chauve-souris"
-T[11395]="Oreille de chauve-souris"
-T[11402]="Peau lustrée de chauve-souris"
-T[11403]="Grand croc de chauve-souris"
-T[11404]="Oeil de chauve-souris maléfique"
-T[11405]="Veine d'argent de géant"
-T[11406]="Carcasse pourrie d'ours"
-T[11407]="Peau d'ours déchirée"
-T[11408]="Mâchoire d'ours"
-T[11409]="Flanc d'ours"
-T[11410]="Griffe d'ours sauvage"
-T[11411]="Grand os d'ours"
-T[11414]="Crinière grisonnante"
-T[11415]="Mélange de baies"
-T[11416]="Cage thoracique délicate"
-T[11419]="Oeuf mystérieux non-éclos"
-T[11420]="Outil élégant d'écriture"
-T[11444]="Sanglier du Sinistre dévoreur"
-T[11464]="Les informations égarées du maréchal Windsor"
-T[11465]="Les informations égarées du maréchal Windsor"
-T[11467]="Médaillon de Rochenoire"
-T[11468]="Sacoche sombrefer"
-T[11472]="Flanc de Traqueur Crins-d'argent"
-T[11476]="Peau d'U'cha"
-T[11477]="Griffe blanche de ravasaure"
-T[11478]="Peau de gorille d'Un'Goro"
-T[11479]="Peau de Marteleur d'Un'Goro"
-T[11480]="Peau de Foudroyeur d'Un'Goro"
-T[11503]="Ambre de sang"
-T[11504]="Morceau de carcasse d'un battrodon"
-T[11513]="Vitriol contaminé"
-T[11514]="Gangrimpante"
-T[11583]="Pomme de cactus"
-T[11590]="Trousse de réparation mécanique"
-T[11604]="Harnois en sombrefer"
-T[11605]="Epaulières en sombrefer"
-T[11606]="Cotte de mailles en sombrefer"
-T[11607]="Découpeuse en sombrefer"
-T[11608]="Pulvériseur en sombrefer"
-T[11611]="Plans : Découpeuse en sombrefer"
-T[11612]="Plans : Harnois en sombrefer"
-T[11614]="Plans : Cotte de mailles en sombrefer"
-T[11615]="Plans : Epaulières en sombrefer"
-T[11668]="Flûte de Xavaric"
-T[11674]="Lien maudit Jadefeu"
-T[11723]="Flamberge de Goodsteel"
-T[11724]="Paquet en retard de livraison"
-T[11725]="Patte cristalline solide"
-T[11727]="Livre de Goodsteel"
-T[11751]="Essence ardente"
-T[11752]="Sang noir du Tourmenté"
-T[11753]="Oeil de Kajal"
-T[11754]="Diamant noir"
-T[11813]="Formule : Coeur fumant de la montagne"
-T[11818]="Clé des toilettes de Crasseboue"
-T[11825]="Bombinette"
-T[11826]="Petit fumant"
-T[11827]="Schéma : Petit fumant"
-T[11828]="Schéma : Bombinette"
-T[11829]="Cendres d'Un'Goro"
-T[11830]="Ecaille étoilée de dimeurtrodon"
-T[11831]="Ecaille étoilée de pterreurdactyle"
-T[11834]="Goudron ultra collant"
-T[11837]="Glande olfactive Gorishi"
-T[11840]="Chemise de maître bâtisseur"
-T[11885]="Torche ombreforge"
-T[11937]="Gros sac de pièces"
-T[11938]="Sac de gemmes"
-T[11939]="Bracelets étincelants"
-T[11940]="Collier brillant"
-T[11941]="Faux documents"
-T[11942]="Documents légaux"
-T[11944]="Petit butin sombrefer"
-T[11945]="Anneau en sombrefer"
-T[11946]="Collier d'opale rougeoyante"
-T[11966]="Petit sac de pièces"
-T[12033]="Bijoux de la famille Thaurissan"
-T[12037]="Viande mystère"
-T[12162]="Plans : Epée courte en fer trempé"
-T[12163]="Plans : Epée d'acier lunaire"
-T[12164]="Plans : Gigantesque hache en fer"
-T[12184]="Chair de raptor"
-T[12190]="Potion de sommeil sans rêve"
-T[12191]="Coffret de l'Aube argentée"
-T[12192]="Coffret du Voile de brume"
-T[12202]="Viande de tigre"
-T[12203]="Viande de loup rouge"
-T[12204]="Viande de kodo épaisse"
-T[12205]="Viande d'araignée blanche"
-T[12206]="Viande de crabe tendre"
-T[12207]="Oeuf géant"
-T[12208]="Viande de loup tendre"
-T[12209]="Steak de loup"
-T[12210]="Rôti de raptor"
-T[12212]="Ragoût de la jungle"
-T[12213]="Tourte surprise"
-T[12214]="Ragoût mystère"
-T[12215]="Ragoût épais de kodo"
-T[12216]="Chili de crabe épicé"
-T[12217]="Chili de souffle de dragon"
-T[12218]="Omelette monstrueuse"
-T[12220]="Bracelets élémentaires intacts"
-T[12223]="Aile de chauve-souris charnue"
-T[12224]="Aile de chauve-souris croustillante"
-T[12226]="Recette : Aile de chauve-souris croustillante"
-T[12228]="Recette : Rôti de raptor"
-T[12229]="Recette : Côtes de loup épicées"
-T[12230]="Echantillon de Limon de Gangrebois"
-T[12231]="Recette : Ragoût de la jungle"
-T[12232]="Recette : Tourte surprise"
-T[12233]="Recette : Ragoût mystère"
-T[12235]="Echantillon de Limon d'Un'Goro"
-T[12237]="Belle chair de crabe"
-T[12239]="Recette : Chili de souffle de dragon"
-T[12240]="Recette : Ragoût épais de kodo"
-T[12242]="Os de créature marine"
-T[12247]="Couteau à lame large"
-T[12248]="Miséricorde audacieuse"
-T[12249]="Hache impitoyable"
-T[12250]="Hache de minuit"
-T[12251]="Grand bâton"
-T[12252]="Bâton de protection"
-T[12253]="Cape rouge brillante"
-T[12254]="Cape bien huilée"
-T[12255]="Jambières pâles"
-T[12256]="Jambières en étoffe cendrée"
-T[12257]="Ceinture lourde abimée"
-T[12259]="Dague d'acier luisante"
-T[12260]="Lame dorée flamboyante"
-T[12289]="Restes de tortue de mer"
-T[12334]="Eclats cognegivre"
-T[12335]="Gemme de Smolderthorn"
-T[12336]="Gemme de Pierre-du-pic"
-T[12337]="Gemme de Bloodaxe"
-T[12341]="Echantillon de fruit des Noirbois"
-T[12342]="Echantillon de céréales des Noirbois"
-T[12343]="Echantillon de noix des Noirbois"
-T[12345]="Affaires de Bijou"
-T[12352]="Fermoir de Doomrigger"
-T[12356]="Oeuf de wyverne de Haut-perchoir"
-T[12358]="Tablette de Darkstone"
-T[12359]="Barre de thorium"
-T[12360]="Barre d'arcanite"
-T[12361]="Saphir bleu"
-T[12363]="Cristal des arcanes"
-T[12364]="Énorme émeraude"
-T[12365]="Pierre dense"
-T[12366]="Fourrure épaisse de yéti"
-T[12367]="Corne de yéti en parfait état"
-T[12382]="Clé de la ville"
-T[12383]="Plume de Chouettard lunaire"
-T[12402]="Oeuf antique"
-T[12404]="Pierre à aiguiser dense"
-T[12405]="Armure en thorium"
-T[12406]="Ceinture en thorium"
-T[12408]="Brassards en thorium"
-T[12409]="Bottes en thorium"
-T[12410]="Heaume en thorium"
-T[12411]="Troisième Tablette Mosh'aru"
-T[12412]="Quatrième Tablette Mosh'aru"
-T[12414]="Jambières en thorium"
-T[12415]="Cuirasse radieuse"
-T[12416]="Ceinture radieuse"
-T[12417]="Diadème radieux"
-T[12418]="Gantelets radieux"
-T[12419]="Bottes radieuses"
-T[12420]="Jambières radieuses"
-T[12422]="Pansière impériale"
-T[12424]="Ceinture impériale en plaques"
-T[12425]="Brassards impériaux en plaques"
-T[12426]="Bottes impériales en plaques"
-T[12427]="Heaume impérial en plaques"
-T[12428]="Epaulières impériales en plaques"
-T[12429]="Jambières impériales en plaques"
-T[12430]="E'ko de sabre-de-givre"
-T[12431]="E'ko des Tombe-hiver"
-T[12432]="E'ko de Croc acéré"
-T[12433]="E'ko d'Indomptable"
-T[12434]="E'ko de Noroît"
-T[12435]="E'ko de Chardon de glace"
-T[12436]="E'ko de Cognegivre"
-T[12444]="Corne intacte de Noroît"
-T[12467]="Oeuf étrange"
-T[12524]="Amulette de la plume bleue"
-T[12525]="Fournitures de Jaron"
-T[12530]="Oeuf d'araignée du pic"
-T[12533]="Pique de fortune"
-T[12534]="Tête d'Omokk"
-T[12558]="Collier de plumes bleues"
-T[12562]="Importants documents de Rochenoire"
-T[12564]="Engagement d'assassin"
-T[12584]="Epée longue de connétable"
-T[12586]="Glande à venin immature"
-T[12607]="Ecaille chromatique brillante"
-T[12610]="Epaulières runiques en plaques"
-T[12611]="Bottes runiques en plaques"
-T[12612]="Heaume runique en plaques"
-T[12613]="Cuirasse runique"
-T[12614]="Jambières runiques en plaques"
-T[12618]="Cuirasse en thorium enchanté"
-T[12619]="Jambières en thorium enchanté"
-T[12620]="Heaume en thorium enchanté"
-T[12622]="Viande de Croc acéré"
-T[12623]="Viande de Noroît"
-T[12624]="Cotte de mailles Ronce-sauvage"
-T[12625]="Epaulières du point du jour"
-T[12631]="Gantelets en plaques de feu"
-T[12632]="Gantelets tempêtes"
-T[12633]="Heaume d'âme blanche"
-T[12636]="Heaume du grand chef"
-T[12638]="Montre d'Andorhal"
-T[12639]="Gantelets de la forteresse"
-T[12640]="Heaume Coeur-de-lion"
-T[12641]="Cotte de mailles invulnérable"
-T[12643]="Caillou dense"
-T[12644]="Silex à aiguiser dense"
-T[12645]="Pointe de bouclier en thorium"
-T[12655]="Barre de thorium enchanté"
-T[12662]="Rune démoniaque"
-T[12703]="Patron : gantelets tempêtes"
-T[12706]="Plans : Epaulières runiques en plaques"
-T[12707]="Plans : Bottes runiques en plaques"
-T[12708]="Caisses de ravitaillement de la Croisée"
-T[12714]="Plans : Heaume runique en plaques"
-T[12718]="Plans : Cuirasse runique"
-T[12719]="Plans : Jambières runiques en plaques"
-T[12722]="Autre demi-charme porte-bonheur"
-T[12728]="Patron : cotte de mailles invulnérable"
-T[12732]="Agave d’incendia"
-T[12733]="Viande de sabre-de-givre sacrée"
-T[12734]="Fil écarlate enchanté"
-T[12735]="Couture d'Abomination effilochée"
-T[12736]="Liquide d’embaumement de Murmegivre"
-T[12737]="Herbe des ténèbres"
-T[12738]="Clé des toilettes de Dalson"
-T[12740]="Cinquième tablette Mosh'aru"
-T[12741]="Sixième tablette Mosh'aru"
-T[12753]="Peau des ombres"
-T[12764]="Epée de guerre en thorium"
-T[12765]="Note secrète n°1"
-T[12766]="Note secrète n°2"
-T[12768]="Note secrète n°3"
-T[12769]="Bois morne taillé"
-T[12771]="Flacon d'eau de feu vide"
-T[12772]="Marteau damasquiné en thorium"
-T[12773]="Hachette ornée en thorium"
-T[12774]="Courroux de l'aube"
-T[12775]="Grande hache en thorium"
-T[12776]="Marteau de guerre enchanté"
-T[12777]="Rapière flamboyante"
-T[12780]="Ordres du général Drakkisath"
-T[12781]="Sérénité"
-T[12782]="Corruption"
-T[12783]="Crève-coeur"
-T[12784]="Déchireuse en arcanite"
-T[12790]="Championne en arcanite"
-T[12792]="Marteau volcanique"
-T[12794]="Marteau-tempête ouvragé"
-T[12795]="Serre de sang"
-T[12796]="Marteau des Titans"
-T[12797]="Gardienne de givre"
-T[12798]="Annihilateur"
-T[12799]="Grande opale"
-T[12800]="Diamant d'Azeroth"
-T[12802]="Lance noire"
-T[12803]="Essence de vie"
-T[12804]="Mojo puissant"
-T[12806]="Plastron couvert de runes inachevé"
-T[12808]="Essence de non-mort"
-T[12809]="Pierre de gardien"
-T[12810]="Cuir enchanté"
-T[12811]="Orbe de piété"
-T[12812]="Gantelets en plaques inachevés"
-T[12814]="Flammes en bouteille"
-T[12819]="Plans : Hachette ornée en thorium"
-T[12820]="Eau de feu des Tombe-hiver"
-T[12822]="Gouttelette d'Horreur toxique"
-T[12823]="Plans : Grande hache en thorium"
-T[12827]="Plans : Sérénité"
-T[12828]="Plans : Marteau volcanique"
-T[12829]="Caisse des Tombe-hiver"
-T[12830]="Plans : Corruption"
-T[12833]="Plans : Marteau des Titans"
-T[12834]="Plans : Championne en arcanite"
-T[12835]="Plans : Annihilateur"
-T[12836]="Plans : Gardienne de givre"
-T[12837]="Plans : Marteau-tempête ouvragé"
-T[12838]="Plans : Déchireuse en arcanite"
-T[12839]="Plans : Crève-coeur"
-T[12841]="Pierre du Fléau des envahisseurs"
-T[12842]="Journal mal écrit"
-T[12843]="Pierre du Fléau des corrupteurs"
-T[12845]="Médaillon de foi"
-T[12884]="Sabot d'Arnak"
-T[12886]="Tête de la poupée de Pamela"
-T[12887]="Flanc gauche de la poupée de Pamela"
-T[12888]="Flanc droit de la poupée de Pamela"
-T[12894]="Alliance de Joseph"
-T[12896]="Fragment de la première relique"
-T[12897]="Fragment de la deuxième relique"
-T[12898]="Fragment de la troisième relique"
-T[12899]="Fragment de la quatrième relique"
-T[12900]="Annales de Darrowshire"
-T[12924]="Bougie de rituel"
-T[12938]="Sang des héros"
-T[12946]="Hypercapaciteur bidulotron"
-T[12954]="Libram de Davil"
-T[12955]="Bouclier de Redpath"
-T[12956]="Crâne d'Horgus"
-T[12957]="Epée brisée de Marduk"
-T[12958]="Recette : Transmutation d'arcanite"
-T[12973]="Boulet de canon écarlate"
-T[12976]="Lame Ironpatch"
-T[12990]="Lacératrice"
-T[13086]="Rênes de sabre-de-givre de Berceau-de-l'Hiver"
-T[13140]="Clé rouge sang"
-T[13157]="Crâne fétide"
-T[13164]="Coeur de l'Ecaille"
-T[13174]="Echantillon de chair pestiférée"
-T[13176]="Donnée du Fléau"
-T[13180]="Eau sacrée de Stratholme"
-T[13207]="Tête du Seigneur des ténèbres Fel'dan"
-T[13251]="Tête du baron Rivendare"
-T[13287]="Patron : Harnais en peau de raptor"
-T[13288]="Patron : Ceinture en peau de raptor"
-T[13302]="Clé de la boîte à lettres de l'allée du Marché"
-T[13303]="Clé de la boîte à lettres de la place des Croisés"
-T[13304]="Clé de la boîte à lettres de l'allée du Festival"
-T[13305]="Clé de la boîte à lettres de la place des Anciens"
-T[13306]="Clé de la boîte à lettres de la place du Roi"
-T[13307]="Clé de la boîte à lettres d’Ezra Grimm"
-T[13308]="Schéma : Pare-glace"
-T[13309]="Schéma : Espingole amoureusement construite"
-T[13310]="Schéma : Lunette de précision"
-T[13311]="Schéma : Petit dragon mécanique"
-T[13313]="Textes sacrés des Bien-nés"
-T[13320]="Catalyseur des arcanes"
-T[13321]="Mécanotrotteur vert"
-T[13322]="Mécanotrotteur brut"
-T[13331]="Cheval squelette rouge"
-T[13332]="Cheval squelette bleu"
-T[13333]="Cheval squelette bai"
-T[13334]="Cheval de guerre squelette vert"
-T[13352]="Pierre du serpent de Vosh'gajin"
-T[13354]="Résonateur ectoplasmique"
-T[13356]="Intensificateur somatique"
-T[13357]="Agitateur osseux"
-T[13362]="Lettre du front"
-T[13363]="Proclamation municipale"
-T[13364]="Publicité d’Ezra Grimm"
-T[13365]="Convocation au conseil municipal"
-T[13366]="Jouet ingénieux"
-T[13367]="Cadeau emballé"
-T[13371]="Père des flammes"
-T[13422]="Anguille pierre-écaille"
-T[13423]="Huile de pierre-écaille"
-T[13442]="Potion de rage puissante"
-T[13443]="Potion de mana excellente"
-T[13444]="Potion de mana majeure"
-T[13445]="Élixir de défense supérieure"
-T[13446]="Potion de soins majeure"
-T[13447]="Elixir des Sages"
-T[13448]="Titre de propriété de Caer Darrow"
-T[13450]="Titre de propriété d’Austrivage"
-T[13451]="Titre de propriété de Moulin-de-Tarren"
-T[13452]="Elixir de la Mangouste"
-T[13453]="Elixir de Force de brute"
-T[13454]="Elixir des arcanes supérieur"
-T[13455]="Potion de Bouclier de pierre supérieure"
-T[13456]="Potion de protection contre le Givre supérieure"
-T[13457]="Potion de protection contre le Feu supérieure"
-T[13458]="Potion de protection contre la Nature supérieure"
-T[13459]="Potion de protection contre l'Ombre supérieure"
-T[13460]="Potion de protection contre le Sacré supérieure"
-T[13461]="Potion de protection contre les Arcanes supérieure"
-T[13462]="Potion de purification"
-T[13463]="Feuillerêve"
-T[13464]="Sansam doré"
-T[13465]="Sauge-argent des montagnes"
-T[13466]="Fleur de peste"
-T[13467]="Calot de glace"
-T[13468]="Lotus noir"
-T[13469]="Tête de Weldon Barov"
-T[13470]="Tête d'Alexi Barov"
-T[13471]="Titre de propriété de Brill"
-T[13476]="Recette : Potion de rage puissante"
-T[13477]="Recette : Potion de mana excellente"
-T[13478]="Recette : Elixir de Défense excellente"
-T[13479]="Recette : Elixir des Sages"
-T[13480]="Recette : Potion de Soins majeure"
-T[13482]="Recette : Transmutation de l'Air en Feu"
-T[13483]="Recette : Transmutation du Feu en Terre"
-T[13484]="Recette : Transmutation de la Terre en Eau"
-T[13485]="Recette : Transmutation de l'Eau en Air"
-T[13491]="Recette : Elixir de la Mangouste"
-T[13494]="Recette : Potion de protection contre le Feu supérieure"
-T[13495]="Recette : Potion de protection contre le Givre supérieure"
-T[13497]="Recette : Potion de protection contre les Arcanes supérieure"
-T[13501]="Recette : Potion de mana majeure"
-T[13503]="Pierre des alchimistes"
-T[13506]="Flacon de pétrification"
-T[13509]="Etreinte de prévoyance"
-T[13510]="Flacon des Titans"
-T[13511]="Flacon de sagesse distillée"
-T[13512]="Flacon de pouvoir suprême"
-T[13513]="Flacon de résistance chromatique"
-T[13519]="Recette : Flacon des Titans"
-T[13521]="Recette : Flacon de pouvoir suprême"
-T[13523]="Sang des innocents"
-T[13536]="Corne de l'éveil"
-T[13545]="Crustacé"
-T[13585]="Livre du souvenir"
-T[13626]="Tête humaine de Ras Murmegivre"
-T[13702]="Herbe maléfique"
-T[13703]="Os de kodo"
-T[13724]="Biscuit enrichi en manne"
-T[13725]="Sac des horreurs de Krastinov"
-T[13754]="Barracuda luisant cru"
-T[13755]="Calmar hivernal cru"
-T[13756]="Perche estivale crue"
-T[13758]="Rouget cru"
-T[13759]="Lutjan nagenuit cru"
-T[13760]="Saumon solécaille cru"
-T[13810]="Fruit solaire béni"
-T[13813]="Jus de Fruit solaire béni"
-T[13815]="Une rune"
-T[13816]="Epée longue fine"
-T[13817]="Grande épée effilée"
-T[13818]="Hache dentelée"
-T[13819]="Hache de guerre équilibrée"
-T[13820]="Masse récalcitrante"
-T[13821]="Maillet massif"
-T[13822]="Dague d'épines"
-T[13823]="Bâton de guerre massacreur"
-T[13824]="Arc long recourbé"
-T[13825]="Mousquet chargé"
-T[13850]="Munitions de Rumbleshot"
-T[13851]="Côtes de loup épicées"
-T[13853]="Chair de Ver putride"
-T[13856]="Ceinture en étoffe runique"
-T[13857]="Tunique en étoffe runique"
-T[13858]="Robe en étoffe runique"
-T[13860]="Cape en étoffe runique"
-T[13863]="Gants en étoffe runique"
-T[13864]="Bottes en étoffe runique"
-T[13865]="Pantalon en étoffe runique"
-T[13866]="Bandeau en étoffe runique"
-T[13867]="Epaulières en étoffe runique"
-T[13868]="Robe tisse-givre"
-T[13869]="Tunique tisse-givre"
-T[13870]="Gants tisse-givre"
-T[13871]="Pantalon tisse-givre"
-T[13872]="Fagot de bois"
-T[13873]="Clé de la Chambre des visions"
-T[13888]="Homard Pince-noire"
-T[13889]="Saumon Blanchécaille cru"
-T[13890]="Poisson cuirassé cru"
-T[13893]="Grand barracuda cru"
-T[13895]="Dangui de cérémonie"
-T[13896]="Hanbok nuptial vert foncé"
-T[13897]="Hanbok traditionnel blanc"
-T[13898]="Dangui royal"
-T[13899]="Hanbok traditionnel rouge"
-T[13900]="Hanbok nuptial vert"
-T[13920]="Ecaille de dragon luisante"
-T[13926]="Perle dorée"
-T[13927]="Barracuda luisant cuit"
-T[13928]="Calmar grillé"
-T[13929]="Perche fumée"
-T[13930]="Filet de rouget"
-T[13931]="Soupe de lutjan nagenuit"
-T[13932]="Saumon solécaille poché"
-T[13933]="Ragoût de homard"
-T[13934]="Steak de barracuda"
-T[13935]="Pain de saumon"
-T[13939]="Recette : Jaune-queue tacheté"
-T[13940]="Recette : Barracuda luisant cuit"
-T[13941]="Recette : Filet de rouget"
-T[13942]="Recette : Calmar grillé"
-T[13943]="Recette : Perche fumée"
-T[13945]="Recette : Soupe de lutjan nagenuit"
-T[13946]="Recette : Saumon solécaille poché"
-T[13947]="Recette : Ragoût de homard"
-T[13948]="Recette : Steak de barracuda"
-T[13949]="Recette : Pain de saumon"
-T[14042]="Gilet en étoffe cendrée"
-T[14043]="Gants en étoffe cendrée"
-T[14044]="Cape en étoffe cendrée"
-T[14045]="Pantalon en étoffe cendrée"
-T[14046]="Sac en étoffe runique"
-T[14047]="Etoffe runique"
-T[14048]="Rouleau d'étoffe runique"
-T[14100]="Robe en étoffe lumineuse"
-T[14101]="Gants en étoffe lumineuse"
-T[14103]="Cape en étoffe lumineuse"
-T[14104]="Pantalon en étoffe lumineuse"
-T[14106]="Robe en gangrétoffe"
-T[14107]="Pantalon en gangrétoffe"
-T[14108]="Bottes en gangrétoffe"
-T[14111]="Chaperon en gangrétoffe"
-T[14112]="Epaulières en gangrétoffe"
-T[14128]="Robe en tisse-sorcier"
-T[14130]="Turban en tisse-sorcier"
-T[14132]="Jambières en tisse-sorcier"
-T[14134]="Cape de feu"
-T[14136]="Robe de la nuit hivernale"
-T[14137]="Jambières en étoffe lunaire"
-T[14138]="Gilet en étoffe lunaire"
-T[14139]="Epaulières en étoffe lunaire"
-T[14140]="Diadème en étoffe lunaire"
-T[14141]="Gilet en tisse-fantôme"
-T[14142]="Gants en tisse-fantôme"
-T[14143]="Ceinture en tisse-fantôme"
-T[14144]="Pantalon en tisse-fantôme"
-T[14146]="Gants de maîtrise magique"
-T[14152]="Robe de l'archimage"
-T[14153]="Robe du Vide"
-T[14154]="Habit de vraie foi"
-T[14155]="Sac en étoffe lunaire"
-T[14156]="Sac sans fond"
-T[14157]="Mantelet païen"
-T[14227]="Soie d'araignée toilacier"
-T[14256]="Gangrétoffe"
-T[14341]="Fil runique"
-T[14342]="Etoffe lunaire"
-T[14343]="Petit éclat brillant"
-T[14344]="Grand éclat brillant"
-T[14395]="Sorts des Ombres"
-T[14396]="Incantations du Néant"
-T[14468]="Patron : Sac en étoffe runique"
-T[14469]="Patron : Robe en étoffe runique"
-T[14471]="Patron : Gilet en étoffe cendrée"
-T[14472]="Patron : Cape en étoffe runique"
-T[14476]="Patron : Gants en étoffe cendrée"
-T[14477]="Patron : Gants en tisse-fantôme"
-T[14481]="Patron : Gants en étoffe runique"
-T[14483]="Patron : Pantalon en gangrétoffe"
-T[14485]="Patron : Jambières en tisse-sorcier"
-T[14486]="Patron : Cape de Feu"
-T[14488]="Patron : Bottes en étoffe runique"
-T[14493]="Patron : Robe de la nuit hivernale"
-T[14495]="Patron : Pantalon en tisse-fantôme"
-T[14500]="Patron : Robe en tisse-sorcier"
-T[14505]="Patron : Turban en tisse-sorcier"
-T[14513]="Patron : Robe de l'archimage"
-T[14526]="Patron : Etoffe lunaire"
-T[14529]="Bandage en étoffe runique"
-T[14530]="Bandage épais en étoffe runique"
-T[14540]="Coeur de Taragaman l'Affameur"
-T[14544]="Insigne de lieutenant"
-T[14617]="Chemise du scieur d'os"
-T[14619]="Fragments de squelette"
-T[14625]="Symbole de l’honneur perdu"
-T[14627]="Patron : Chemise jaune vif"
-T[14630]="Patron : Capuche d'enchanteur"
-T[14634]="Recette : Huile glaciale"
-T[14635]="Patron : Ceinture en cuir cloutée de gemmes"
-T[14639]="Schéma : Recombobulateur mineur"
-T[14679]="De l'amour et de la famille"
-T[15043]="Termites des Maleterres"
-T[15045]="Cuirasse en écailles de dragon vert"
-T[15046]="Jambières en écailles de dragon vert"
-T[15047]="Cuirasse en écailles de dragon rouge"
-T[15048]="Cuirasse en écailles de dragon bleu"
-T[15049]="Epaulières en écailles de dragon bleu"
-T[15050]="Cuirasse en écailles de dragon noir"
-T[15051]="Epaulières en écailles de dragon noir"
-T[15052]="Jambières en écailles de dragon noir"
-T[15053]="Cuirasse volcanique"
-T[15054]="Jambières volcaniques"
-T[15055]="Epaulières volcaniques"
-T[15056]="Armure tempétueuse"
-T[15057]="Pantalon tempétueux"
-T[15058]="Epaulières tempétueuses"
-T[15059]="Cuirasse vivante"
-T[15060]="Jambières vivantes"
-T[15061]="Epaulières vivantes"
-T[15062]="Jambières diablosaures"
-T[15063]="Gantelets diablosaures"
-T[15064]="Harnais de l'ours de guerre"
-T[15065]="Jambières de l'ours de guerre"
-T[15066]="Cuirasse en plumacier"
-T[15067]="Epaulières en plumacier"
-T[15068]="Tunique de sabre-de-givre"
-T[15069]="Jambières de sabre-de-givre"
-T[15070]="Gants de sabre-de-givre"
-T[15071]="Bottes de sabre-de-givre"
-T[15072]="Jambières chimériques"
-T[15073]="Bottes chimériques"
-T[15074]="Gants chimériques"
-T[15075]="Gilet chimérique"
-T[15076]="Broigne en écailles de scorpide épaisses"
-T[15077]="Brassards en écailles de scorpide épaisses"
-T[15078]="Gantelets en écailles de scorpide épaisses"
-T[15079]="Jambières en écailles de scorpide épaisses"
-T[15080]="Casque en écailles de scorpide épaisses"
-T[15081]="Epaulières en écailles de scorpide épaisses"
-T[15082]="Ceinture en écailles de scorpide épaisses"
-T[15083]="Gantelets corrompus en cuir"
-T[15084]="Brassards corrompus en cuir"
-T[15085]="Armure corrompue en cuir"
-T[15086]="Bandeau corrompu en cuir"
-T[15087]="Pantalon corrompu en cuir"
-T[15088]="Ceinture corrompue en cuir"
-T[15090]="Armure runique en cuir"
-T[15091]="Gantelets runiques en cuir"
-T[15092]="Brassards runiques en cuir"
-T[15093]="Ceinture runique en cuir"
-T[15094]="Bandeau runique en cuir"
-T[15095]="Pantalon runique en cuir"
-T[15096]="Epaulières runiques en cuir"
-T[15138]="Cape en écailles d'Onyxia"
-T[15141]="Cuirasse en écailles d'Onyxia"
-T[15196]="Tabard de soldat"
-T[15197]="Tabard d'éclaireur"
-T[15198]="Couleurs de chevalier"
-T[15199]="Héraut du Garde de pierre"
-T[15200]="Insigne de sergent-chef"
-T[15277]="Kodo gris"
-T[15290]="Kodo brun"
-T[15313]="Protège-épaules farouches"
-T[15326]="Hache de lancer resplendissante"
-T[15327]="Dague de lancer corrompue"
-T[15407]="Peau robuste traitée"
-T[15408]="Ecaille de scorpide épaisse"
-T[15409]="Sel de Fonderoc raffiné"
-T[15410]="Ecaille d'Onyxia"
-T[15412]="Ecaille de dragon vert"
-T[15414]="Ecaille de dragon rouge"
-T[15415]="Ecaille de dragon bleu"
-T[15416]="Ecaille de dragon noir"
-T[15417]="Cuir de diablosaure"
-T[15419]="Cuir d'ours de guerre"
-T[15420]="Plumacier"
-T[15422]="Cuir de sabre-de-givre"
-T[15423]="Cuir de chimère"
-T[15447]="Pourriture vivante"
-T[15564]="Renfort d'armure robuste"
-T[15696]="Tome en pièces"
-T[15724]="Patron : Brassards en écailles de scorpide épaisses"
-T[15725]="Patron : Gantelets corrompus en cuir"
-T[15726]="Patron : Cuirasse en écailles de dragon vert"
-T[15727]="Patron : Broigne en écailles de scorpide épaisses"
-T[15728]="Patron : Brassards corrompus en cuir"
-T[15729]="Patron : Gants chimériques"
-T[15730]="Patron : Cuirasse en écailles de dragon rouge"
-T[15732]="Patron : Jambières volcaniques"
-T[15733]="Patron : Jambières en écailles de dragon vert"
-T[15734]="Patron : Epaulières vivantes"
-T[15735]="Patron : Epaulières en plumacier"
-T[15738]="Patron : Gantelets en écailles de scorpide épaisses"
-T[15739]="Patron : Brassards runiques en cuir"
-T[15740]="Patron : Bottes de sabre-de-givre"
-T[15741]="Patron : Pantalon tempétueux"
-T[15747]="Patron : Jambières de sabre-de-givre"
-T[15748]="Patron : Jambières en écailles de scorpide épaisses"
-T[15749]="Patron : Cuirasse volcanique"
-T[15750]="Sceptre de lumière"
-T[15751]="Patron : Cuirasse en écailles de dragon bleu"
-T[15752]="Patron : Jambières vivantes"
-T[15753]="Patron : Armure tempétueuse"
-T[15756]="Patron : Bandeau runique en cuir"
-T[15758]="Patron : Gantelets diablosaures"
-T[15759]="Patron : Cuirasse en écailles de dragon noir"
-T[15760]="Patron : Cuirasse en plumacier"
-T[15761]="Patron : Gants de sabre-de-givre"
-T[15762]="Patron : Heaume en écailles de scorpide épaisses"
-T[15763]="Patron : Epaulières en écailles de dragon bleu"
-T[15764]="Patron : Epaulières tempétueuses"
-T[15767]="Clé d'Hameya"
-T[15768]="Patron : Ceinture corrompue en cuir"
-T[15770]="Patron : Epaulières en écailles de dragon noir"
-T[15773]="Patron : Armure corrompue en cuir"
-T[15775]="Patron : Epaulières volcaniques"
-T[15776]="Patron : Armure runique en cuir"
-T[15779]="Patron : Tunique de sabre-de-givre"
-T[15781]="Patron : Jambières en écailles de dragon noir"
-T[15785]="Tête de Zaeldarr"
-T[15802]="Bottes en étoffe lunaire"
-T[15807]="Arbalète légère"
-T[15808]="Belle arbalète légère"
-T[15809]="Arbalète lourde"
-T[15810]="Lance courte"
-T[15811]="Lance lourde"
-T[15846]="Tamis à sel"
-T[15847]="Registre de Quel'Thalas"
-T[15850]="Touffe de fourrure de Crépuscaile"
-T[15851]="Champignon lunaire"
-T[15852]="Corne de kodo"
-T[15868]="Les ordres du Grand croisé"
-T[15869]="Passe-partout en argent"
-T[15870]="Passe-partout en or"
-T[15871]="Passe-partout en vrai-argent"
-T[15872]="Passe-partout en arcanite"
-T[15874]="Palourde"
-T[15877]="Colifichet du sanctuaire"
-T[15878]="Clé d'argent de Rackmore"
-T[15879]="Griffe du Seigneur Ror"
-T[15881]="Clé d'or de Rackmore"
-T[15882]="Demi-pendentif d'endurance aquatique"
-T[15883]="Demi-pendentif d'agilité aquatique"
-T[15884]="Livre de compte d'Augustus"
-T[15902]="Un sac miraculeux"
-T[15903]="Griffe de droitier"
-T[15904]="Lame de droitier"
-T[15905]="Coup de poing de droitier en laiton"
-T[15906]="Coup de poing de gaucher en laiton"
-T[15907]="Griffe de gaucher"
-T[15909]="Lame de gaucher"
-T[15924]="Chair de praire"
-T[15992]="Poudre d'explosion dense"
-T[15993]="Grenade en thorium"
-T[15994]="Rouage en thorium"
-T[15995]="Carabine en thorium"
-T[15996]="Crapaud mécanique"
-T[15997]="Obus en thorium"
-T[15999]="Lunettes de concentration extrême"
-T[16000]="Tube en thorium"
-T[16001]="Insigne du SI:7 (Fredo)"
-T[16002]="Insigne du SI:7 (Turyen)"
-T[16003]="Insigne du SI:7 (Rutger)"
-T[16004]="Carabine en sombrefer"
-T[16005]="Bombe en sombrefer"
-T[16006]="Convertisseur d'arcanite délicat"
-T[16007]="Carabine en arcanite sans défaut"
-T[16008]="Lunettes de maître ingénieur"
-T[16009]="Modulateur d'amplification vocale"
-T[16022]="Petit dragon en arcanite"
-T[16023]="Leurre ouvragé"
-T[16040]="Bombe des arcanes"
-T[16041]="Schéma : Grenade en thorium"
-T[16042]="Schéma : Rouages en thorium"
-T[16046]="Schéma : Leurre ouvragé"
-T[16047]="Schéma : Tube en thorium"
-T[16050]="Schéma : Convertisseur d'arcanite délicat"
-T[16051]="Schéma : Obus en thorium"
-T[16052]="Schéma : Modulateur d'amplification vocale"
-T[16059]="Chemise marron classique"
-T[16060]="Chemise blanche classique"
-T[16072]="Livre de cuisine pour expert"
-T[16083]="Expert pêcheur - Vous et la perche"
-T[16084]="Expert en premiers soins - Sous les pansements"
-T[16110]="Recette : Omelette monstrueuse"
-T[16111]="Recette : Chili de crabe épicé"
-T[16112]="Manuel : Bandage épais en soie"
-T[16113]="Manuel : Bandage en tisse-mage"
-T[16166]="Soupe de haricots"
-T[16167]="Friandise versicolore"
-T[16168]="Pêche céleste"
-T[16169]="Gâteau de riz sauvage"
-T[16170]="Mandu vapeur"
-T[16171]="Shinsollo"
-T[16190]="Cadavre de Déchiqueteuse Rougefurie"
-T[16192]="Croc de Besseleth"
-T[16202]="Essence éternelle inférieure"
-T[16203]="Essence éternelle supérieure"
-T[16204]="Poudre d'illusion"
-T[16205]="Graine de Gaea"
-T[16206]="Bâtonnet en arcanite"
-T[16207]="Bâtonnet runique en arcanite"
-T[16217]="Formule : Enchantement de bouclier (Endurance supérieure)"
-T[16220]="Formule : Enchantement de bottes (Esprit)"
-T[16221]="Formule : enchantement de plastron (Endurance majeure)"
-T[16224]="Formule : Enchantement de cape (Défense excellent)"
-T[16243]="Formule : Bâtonnet runique en arcanite"
-T[16244]="Formule : Enchantement de gants (Force supérieure)"
-T[16247]="Formule : Enchantement d'arme 2M - Impact excellent"
-T[16249]="Formule : Enchantement d'arme 2M (Intelligence majeure)"
-T[16250]="Formule : Enchantement d'arme (Frappe excellente)"
-T[16255]="Formule : Enchantement d'arme 2M (Esprit majeur)"
-T[16302]="Grimoire d'Eclair de feu (rang 2)"
-T[16303]="Patte d'Ursangous"
-T[16304]="Tête de Shadumbra"
-T[16305]="Griffe de Serres-tranchantes"
-T[16312]="Incendrites"
-T[16313]="Coffre de Felix"
-T[16314]="Seau de boulons de Felix"
-T[16316]="Grimoire d'Eclair de feu (rang 3)"
-T[16317]="Grimoire d'Eclair de feu (rang 4)"
-T[16318]="Grimoire d'Eclair de feu (rang 5)"
-T[16319]="Grimoire d'Eclair de feu (rang 6)"
-T[16320]="Grimoire d'Eclair de feu (rang 7)"
-T[16321]="Grimoire de Pacte de sang (rang 1)"
-T[16322]="Grimoire de Pacte de sang (rang 2)"
-T[16323]="Grimoire de Pacte de sang (rang 3)"
-T[16324]="Grimoire de Pacte de sang (rang 4)"
-T[16325]="Grimoire de Pacte de sang (rang 5)"
-T[16326]="Grimoire de Bouclier de feu (rang 1)"
-T[16327]="Grimoire de Bouclier de feu (rang 2)"
-T[16328]="Grimoire de Bouclier de feu (rang 3)"
-T[16329]="Grimoire de Bouclier de feu (rang 4)"
-T[16330]="Grimoire de Bouclier de feu (rang 5)"
-T[16331]="Grimoire de Changement de phase"
-T[16332]="Pioche de Thazz'ril"
-T[16333]="Cadavre de Samuel"
-T[16335]="Insigne de sergent-chef"
-T[16341]="Cape de sergent"
-T[16342]="Pèlerine de sergent"
-T[16345]="Lame de grand seigneur de guerre"
-T[16346]="Grimoire de Tourment (rang 2)"
-T[16347]="Grimoire de Tourment (rang 3)"
-T[16348]="Grimoire de Tourment (rang 4)"
-T[16349]="Grimoire de Tourment (rang 5)"
-T[16350]="Grimoire de Tourment (rang 6)"
-T[16351]="Grimoire de Sacrifice (rang 1)"
-T[16352]="Grimoire de Sacrifice (rang 2)"
-T[16353]="Grimoire de Sacrifice (rang 3)"
-T[16354]="Grimoire de Sacrifice (rang 4)"
-T[16355]="Grimoire de Sacrifice (rang 5)"
-T[16356]="Grimoire de Sacrifice (rang 6)"
-T[16357]="Grimoire de Consumer l’ombre (rang 1)"
-T[16358]="Grimoire de Consumer l’ombre (rang 2)"
-T[16359]="Grimoire de Consumer l’ombre (rang 3)"
-T[16360]="Grimoire de Consumer l’ombre (rang 4)"
-T[16361]="Grimoire de Consumer l’ombre (rang 5)"
-T[16362]="Grimoire de Consumer l’ombre (rang 6)"
-T[16363]="Grimoire de Souffrance (rang 1)"
-T[16364]="Grimoire de Souffrance (rang 2)"
-T[16365]="Grimoire de Souffrance (rang 3)"
-T[16366]="Grimoire de Souffrance (rang 4)"
-T[16368]="Grimoire de Fouet de la douleur (rang 2)"
-T[16371]="Grimoire de Fouet de la douleur (rang 3)"
-T[16372]="Grimoire de Fouet de la douleur (rang 4)"
-T[16373]="Grimoire de Fouet de la douleur (rang 5)"
-T[16374]="Grimoire de Fouet de la douleur (rang 6)"
-T[16375]="Grimoire de Baiser apaisant (rang 1)"
-T[16376]="Grimoire de Baiser apaisant (rang 2)"
-T[16377]="Grimoire de Baiser apaisant (rang 3)"
-T[16378]="Grimoire de Baiser apaisant (rang 4)"
-T[16379]="Grimoire de Séduction"
-T[16380]="Grimoire d'Invisibilité inférieure"
-T[16381]="Grimoire de Festin magique (rang 2)"
-T[16382]="Grimoire de Festin magique (rang 3)"
-T[16383]="Grimoire de Festin magique (rang 4)"
-T[16384]="Grimoire de Corruption sanguine (rang 1)"
-T[16385]="Grimoire de Corruption sanguine (rang 2)"
-T[16386]="Grimoire de Corruption sanguine (rang 3)"
-T[16387]="Grimoire de Corruption sanguine (rang 4)"
-T[16388]="Grimoire de Verrou magique (rang 1)"
-T[16389]="Grimoire de Verrou magique (rang 2)"
-T[16390]="Grimoire de Paranoïa"
-T[16408]="Globe d'eau souillée"
-T[16437]="Bottes de maréchal en soie"
-T[16440]="Gants de maréchal en soie"
-T[16441]="Cerclet de grand maréchal"
-T[16442]="Jambières de maréchal en soie"
-T[16443]="Habit de grand maréchal en soie"
-T[16444]="Spallières de grand maréchal en soie"
-T[16446]="Bottes de maréchal en cuir"
-T[16448]="Gantelets de maréchal en peau de dragon"
-T[16449]="Spallières de grand maréchal en peau de dragon"
-T[16450]="Jambières de maréchal en peau de dragon"
-T[16451]="Heaume de grand maréchal en peau de dragon"
-T[16452]="Cuirasse de grand maréchal en peau de dragon"
-T[16453]="Plastron de grand maréchal en cuir"
-T[16454]="Manicles de maréchal en cuir"
-T[16455]="Masque de grand maréchal en cuir"
-T[16456]="Jambières de maréchal en cuir"
-T[16457]="Epaulettes de grand maréchal en cuir"
-T[16459]="Bottes de maréchal en peau de dragon"
-T[16462]="Bottes de maréchal en anneaux"
-T[16463]="Poignes de maréchal en anneaux"
-T[16465]="Casque de grand maréchal en anneaux"
-T[16466]="Cuirasse de grand maréchal en anneaux"
-T[16467]="Jambières de maréchal en anneaux"
-T[16468]="Spallières de grand maréchal en anneaux"
-T[16471]="Gants lamellaires de maréchal"
-T[16472]="Bottes lamellaires de maréchal"
-T[16473]="Pansière lamellaire de grand maréchal"
-T[16474]="Casque lamellaire de grand maréchal"
-T[16475]="Jambières lamellaires de maréchal"
-T[16476]="Espauliers lamellaires de grand maréchal"
-T[16477]="Armure de plaques de grand maréchal"
-T[16478]="Casque de grand maréchal en plaques"
-T[16479]="Jambières de maréchal en plaques"
-T[16480]="Garde-épaules de grand maréchal en plaques"
-T[16483]="Bottes de maréchal en plaques"
-T[16484]="Gantelets de maréchal en plaques"
-T[16486]="Crispins d'adjudant en soie"
-T[16497]="Garde-bras d'adjudant en cuir"
-T[16532]="Garde-poignets d'adjudant en mailles"
-T[16533]="Capuche de seigneur de guerre en soie"
-T[16534]="Pantalon de général en soie"
-T[16535]="Grande tenue de seigneur de guerre en soie"
-T[16536]="Amict de seigneur de guerre en soie"
-T[16539]="Bottes de général en soie"
-T[16540]="Garde-mains de général en soie"
-T[16541]="Armure de plaques de seigneur de guerre"
-T[16542]="Heaume de seigneur de guerre en plaques"
-T[16543]="Jambières de général en plaques"
-T[16544]="Epaulières de seigneur de guerre en plaques"
-T[16545]="Bottes de général en plaques"
-T[16548]="Gantelets de général en plaques"
-T[16549]="Haubert de seigneur de guerre en peau de dragon"
-T[16550]="Casque de seigneur de guerre en peau de dragon"
-T[16551]="Epaulettes de seigneur de guerre en peau de dragon"
-T[16552]="Jambières de général en peau de dragon"
-T[16554]="Bottes de général en peau de dragon"
-T[16555]="Gants de général en peau de dragon"
-T[16558]="Bottes de général en cuir"
-T[16560]="Mitaines de général en cuir"
-T[16561]="Casque de seigneur de guerre en cuir"
-T[16562]="Spallières de seigneur de guerre en cuir"
-T[16563]="Cuirasse de seigneur de guerre en cuir"
-T[16564]="Jambières de général en cuir"
-T[16565]="Plastron de seigneur de guerre en anneaux"
-T[16566]="Heaume de seigneur de guerre en anneaux"
-T[16567]="Jambières de général en anneaux"
-T[16568]="Epaulières de seigneur de guerre en anneaux"
-T[16569]="Solerets de général en anneaux"
-T[16571]="Gants de général en anneaux"
-T[16573]="Bottes de général en mailles"
-T[16574]="Gantelets de général en mailles"
-T[16577]="Armure de seigneur de guerre en mailles"
-T[16578]="Heaume de seigneur de guerre en mailles"
-T[16579]="Jambières de général en mailles"
-T[16580]="Spallières de seigneur de guerre en mailles"
-T[16581]="Cristal de résonite"
-T[16583]="Figurine démoniaque"
-T[16602]="Charme troll"
-T[16645]="Manuel d'utilisation du Déchiqueteur - Page 1"
-T[16646]="Manuel d'utilisation du Déchiqueteur - Page 2"
-T[16647]="Manuel d'utilisation du Déchiqueteur - Page 3"
-T[16648]="Manuel d'utilisation du Déchiqueteur - Page 4"
-T[16649]="Manuel d'utilisation du Déchiqueteur - Page 5"
-T[16650]="Manuel d'utilisation du Déchiqueteur - Page 6"
-T[16651]="Manuel d'utilisation du Déchiqueteur - Page 7"
-T[16652]="Manuel d'utilisation du Déchiqueteur - Page 8"
-T[16653]="Manuel d'utilisation du Déchiqueteur - Page 9"
-T[16654]="Manuel d'utilisation du Déchiqueteur - Page 10"
-T[16655]="Manuel d'utilisation du Déchiqueteur - Page 11"
-T[16656]="Manuel d'utilisation du Déchiqueteur - Page 12"
-T[16663]="Sang du Champion des dragons noirs"
-T[16665]="Tome de Tir tranquillisant"
-T[16743]="Corde de bûcheron"
-T[16744]="Huile des Chanteguerres"
-T[16745]="Cargaison de haches des Chanteguerres"
-T[16762]="Noyau de la Brasse"
-T[16766]="Soupe de palourdes d'Undermine"
-T[16767]="Recette : Soupe de palourdes d'Undermine"
-T[16768]="Sac-médecine furbolg"
-T[16769]="Totem-médecine furbolg"
-T[16784]="Saphir d'Aku'Mai"
-T[16786]="Oeil de draconide noir"
-T[16790]="Note humide"
-T[16869]="Le crâne de Clairvoyant"
-T[16870]="Le crâne de Somnus"
-T[16871]="Le crâne de Chronalis"
-T[16872]="Le crâne d'Axtroz"
-T[16885]="Coffret lourd"
-T[16976]="Totem de Murgut"
-T[16979]="Gants Coeur-de-braise"
-T[16980]="Mantelet Coeur-de-braise"
-T[16982]="Bottes du Magma"
-T[16983]="Casque de la fournaise"
-T[16984]="Bottes en écailles de dragon noir"
-T[16988]="Epaulières en anneaux de feu"
-T[16989]="Ceinturon en anneaux de feu"
-T[17008]="Petit parchemin"
-T[17009]="Tête de l'Ambassadeur Malcin"
-T[17010]="Noyau de feu"
-T[17011]="Noyau de lave"
-T[17012]="Cuir du Magma"
-T[17013]="Jambières en sombrefer"
-T[17014]="Brassards en sombrefer"
-T[17015]="Déchireur en sombrefer"
-T[17016]="Destructeur en sombrefer"
-T[17017]="Patron : Mantelet Coeur-de-braise"
-T[17018]="Patron : Gants Coeur-de-braise"
-T[17020]="Poudre des arcanes"
-T[17021]="Baies sauvages"
-T[17022]="Patron : Bottes du Magma"
-T[17023]="Patron : Casque de la fournaise"
-T[17025]="Patron : Bottes en écailles de dragon noir"
-T[17026]="Ronceterre sauvage"
-T[17028]="Bougie sanctifiée"
-T[17029]="Bougie sacrée"
-T[17030]="Ankh"
-T[17031]="Rune de téléportation"
-T[17032]="Rune des portails"
-T[17033]="Symbole de divinité"
-T[17034]="Graine d'érable"
-T[17035]="Graine de strangleronce"
-T[17036]="Graine de frêne"
-T[17037]="Graine de charme"
-T[17038]="Graine de bois de fer"
-T[17049]="Plans : Ceinturon en anneaux de feu"
-T[17051]="Plans : Brassards en sombrefer"
-T[17052]="Plans : Jambières en sombrefer"
-T[17053]="Plans : Epaulières en anneaux de feu"
-T[17056]="Plume légère"
-T[17057]="Ecailles de poisson brillantes"
-T[17059]="Plans : Déchireur en sombrefer"
-T[17060]="Plans : Destructeur en sombrefer"
-T[17062]="Recette : Truite tête-mithril"
-T[17073]="Trembleterre"
-T[17111]="Médaillon Blazefury"
-T[17119]="Kébab de Rat des profondeurs"
-T[17183]="Targe abîmée"
-T[17184]="Petit bouclier"
-T[17185]="Targe ronde"
-T[17186]="Petite targe"
-T[17187]="Targe cerclée"
-T[17188]="Targe annelée"
-T[17189]="Targe en métal"
-T[17190]="Targe ornée"
-T[17192]="Targe renforcée"
-T[17193]="Marteau en sulfuron"
-T[17194]="Epices spéciales"
-T[17195]="Gui artificiel"
-T[17196]="Eau de vie spéciale"
-T[17197]="Biscuit de pain d'épice"
-T[17198]="Lait de poule"
-T[17200]="Recette : Biscuit de pain d'épice"
-T[17201]="Recette : Lait de poule"
-T[17202]="Boule de neige"
-T[17203]="Lingot de sulfuron"
-T[17222]="Saucisse d'araignée"
-T[17303]="Papier d'emballage à ruban bleu"
-T[17304]="Papier d'emballage à ruban vert"
-T[17307]="Papier d'emballage à ruban violet"
-T[17322]="Oeil du Prophète ardent"
-T[17329]="Main de Lucifron"
-T[17330]="Main de Sulfuron"
-T[17331]="Main de Gehennas"
-T[17332]="Main de Shazzrah"
-T[17344]="Sucre d'orge"
-T[17345]="Bave de silithide"
-T[17348]="Breuvage de soins majeur"
-T[17349]="Breuvage de soins excellent"
-T[17351]="Breuvage de mana majeur"
-T[17352]="Breuvage de mana excellent"
-T[17402]="Bière du Grandpère Hiver"
-T[17403]="Mousseux de Gentepression"
-T[17404]="Bière mélangée"
-T[17405]="Thé du jardin vert"
-T[17406]="Roue de fromage de fête"
-T[17407]="Tourte à la viande maison de Graccu"
-T[17408]="Brochette de Boeuf épicé"
-T[17411]="Scie à vapeur"
-T[17522]="Fournitures de Gouffrefer"
-T[17542]="Fournitures de Froide-dent"
-T[17578]="Couronne de grand maréchal"
-T[17579]="Jambières de maréchal en tisse-effroi"
-T[17580]="Epaulières de grand maréchal en tisse-effroi"
-T[17581]="Robe de grand maréchal en tisse-effroi"
-T[17583]="Bottes de maréchal en tisse-effroi"
-T[17584]="Gants de maréchal en tisse-effroi"
-T[17586]="Bottes de général en tisse-effroi"
-T[17588]="Gants de général en tisse-effroi"
-T[17590]="Mantelet de seigneur de guerre en tisse-effroi"
-T[17591]="Chaperon de seigneur de guerre en tisse-effroi"
-T[17592]="Robe de seigneur de guerre en tisse-effroi"
-T[17593]="Pantalon de général en tisse-effroi"
-T[17602]="Coiffure de grand maréchal"
-T[17603]="Pantalon de maréchal en satin"
-T[17604]="Mantelet de grand maréchal en satin"
-T[17605]="Habit de grand maréchal en satin"
-T[17607]="Sandales de maréchal en satin"
-T[17608]="Gants de maréchal en satin"
-T[17618]="Bottes de général en satin"
-T[17620]="Gants de général en satin"
-T[17622]="Mantelet de seigneur de guerre en satin"
-T[17623]="Capuche de seigneur de guerre en satin"
-T[17624]="Robe de seigneur de guerre en satin"
-T[17625]="Jambières de général en satin"
-T[17642]="Peau de bélier d'Alterac"
-T[17643]="Peau de loup des glaces"
-T[17662]="Friandises volées"
-T[17702]="Bâtonnet de Celebras"
-T[17703]="Diamant de Celebras"
-T[17704]="Lame de l'hiver"
-T[17708]="Elixir de Puissance du givre"
-T[17716]="Maître-neige 9000"
-T[17721]="Gants du Grandpère"
-T[17723]="Chemise verte de fête"
-T[17747]="Racine de Tranchefouet"
-T[17756]="Fragment Ombréclat"
-T[17757]="Amulette des esprits"
-T[17771]="Barre d'élémentium"
-T[17849]="Bannière Foudrepique"
-T[17850]="Bannière loup-de-givre"
-T[17962]="Sac de gemmes bleu"
-T[17963]="Sac de gemmes vert"
-T[17964]="Sac de gemmes gris"
-T[17965]="Sac de gemmes jaune"
-T[17966]="Sac à dos en cuir d'Onyxia"
-T[17967]="Ecaille d'Onyxia raffinée"
-T[17969]="Sac de gemmes rouge"
-T[18045]="Steak de loup tendre"
-T[18046]="Recette : Steak de loup tendre"
-T[18160]="Recette : Thé de chardon"
-T[18168]="Disque de force réactif"
-T[18169]="Mantelet de l'Aube de flammes"
-T[18170]="Mantelet de l'Aube de givre"
-T[18171]="Mantelet de l'Aube des arcanes"
-T[18172]="Mantelet de l'Aube de la nature"
-T[18173]="Mantelet de l'Aube de l'ombre"
-T[18182]="Mantelet de l'Aube chromatique"
-T[18222]="Vigne épineuse"
-T[18223]="Pétale dentelé"
-T[18224]="Racine flagellante"
-T[18225]="Chaussures de course usées"
-T[18227]="Tétine étêtée"
-T[18232]="Robot réparateur 74A"
-T[18233]="Mouchoir mouillé de larmes"
-T[18234]="Document de Carabine Imports"
-T[18236]="Jouet à mâcher gordok"
-T[18237]="Mâchoire de mastiff"
-T[18238]="Gants en peau d'ombre"
-T[18239]="Patron : Gants en peau d'ombre"
-T[18240]="Tanin ogre"
-T[18241]="Bride de palefroi de guerre noir"
-T[18242]="Rênes de tigre de guerre noir"
-T[18243]="Trotteur de bataille noir"
-T[18244]="Bélier de guerre noir"
-T[18245]="Cor du loup de guerre noir"
-T[18246]="Sifflet du raptor de guerre noir"
-T[18247]="Kodo de guerre noir"
-T[18248]="Cheval de guerre squelette rouge"
-T[18249]="Clé en croissant"
-T[18250]="Clé des menottes gordok"
-T[18251]="Renfort d'armure du Magma"
-T[18253]="Potion de régénération majeure"
-T[18254]="Courante-surprise"
-T[18255]="Racine de Courante"
-T[18256]="Fiole imprégnée"
-T[18258]="Tenue d'ogre gordok"
-T[18261]="Livre des Incantations"
-T[18262]="Pierre à aiguiser élémentaire"
-T[18263]="Couvre-bras Coeur-de-braise"
-T[18266]="Clé de la cour des Gordok"
-T[18267]="Recette : Courante-surprise"
-T[18268]="Clé de la porte intérieure des Gordok"
-T[18269]="Grog vert gordok"
-T[18282]="Carabine de tireur d'élite endurci"
-T[18283]="Hyperviseur Biznicks 247 x 128"
-T[18284]="Bière-massue de Kreeg"
-T[18285]="Eclat de mana cristallisé"
-T[18286]="Fragment de mana condensé"
-T[18287]="Bourbe"
-T[18288]="Eau-de-feu de mélasse"
-T[18294]="Breuvage de respiration aquatique supérieure"
-T[18297]="Graine d'épineux"
-T[18299]="Essence d'Hydrogénos"
-T[18332]="Libram de rapidité"
-T[18333]="Libram de focalisation"
-T[18334]="Libram de protection"
-T[18335]="Diamant noir parfait"
-T[18336]="Gantelet de puissance gordok"
-T[18356]="Garona : une étude en discrétion et en trahison"
-T[18357]="Le codex de défense"
-T[18358]="Les recettes de l’arcaniste"
-T[18359]="La lumière et comment l'altérer"
-T[18360]="Contrôler les ombres"
-T[18361]="La plus grande race de chasseurs"
-T[18362]="Sainte Bolognaise : Ce que la lumière ne vous dit pas"
-T[18363]="Le Horion de givre et vous"
-T[18364]="Le Rêve d'Emeraude"
-T[18365]="Une copie très fatiguée du \"Guide de la pêche extrême\", de Nat Pagle"
-T[18405]="Ceinture de l'archimage"
-T[18407]="Gants en gangrétoffe"
-T[18408]="Gants d'Inferno"
-T[18409]="Gants en étoffe lunaire"
-T[18412]="Fragment du Magma"
-T[18413]="Cape de sauvegarde"
-T[18414]="Patron : Ceinture de l'archimage"
-T[18415]="Patron : Gants en gangrétoffe"
-T[18416]="Patron : gants d'Inferno"
-T[18417]="Patron : Gants en étoffe lunaire"
-T[18418]="Patron : Cape de sauvegarde"
-T[18422]="Tête d'Onyxia"
-T[18423]="Tête d'Onyxia"
-T[18426]="Filet de Lethtendris"
-T[18427]="Cape de sergent"
-T[18428]="Insigne de sergent-chef"
-T[18429]="Brassards d'adjudant en plaques"
-T[18430]="Brassards d'adjudant en plaques"
-T[18432]="Garde-poignets d'adjudant en mailles"
-T[18434]="Garde-bras d'adjudant en cuir de dragon"
-T[18435]="Garde-bras d'adjudant en cuir"
-T[18436]="Garde-bras d'adjudant en cuir de dragon"
-T[18437]="Crispins d'adjudant en soie"
-T[18440]="Pèlerine de sergent"
-T[18441]="Pèlerine de sergent"
-T[18442]="Insigne de sergent-chef"
-T[18443]="Insigne de sergent-chef"
-T[18444]="Insigne de sergent-chef"
-T[18445]="Garde-poignets de sergent-major en plaques"
-T[18447]="Garde-poignets de sergent-major en plaques"
-T[18448]="Garde-bras de sergent-major en mailles"
-T[18449]="Garde-bras de sergent-major en mailles"
-T[18452]="Brachiales de sergent-major en cuir"
-T[18453]="Brachiales de sergent-major en cuir"
-T[18454]="Brachiales de sergent-major en cuir de dragon"
-T[18455]="Brachiales de sergent-major en cuir de dragon"
-T[18456]="Crispins de sergent-major en soie"
-T[18457]="Crispins de sergent-major en soie"
-T[18461]="Cape de sergent"
-T[18486]="Robe en étoffe lunaire"
-T[18487]="Patron : Robe en étoffe lunaire"
-T[18501]="Fragment de gangrevigne"
-T[18504]="Ceinturon de clairvoyance"
-T[18506]="Bottes de la mangouste"
-T[18508]="Brassards de vol rapide"
-T[18509]="Cape chromatique"
-T[18510]="Peau du Fauve"
-T[18511]="Cape changeante"
-T[18512]="Acide de larve"
-T[18514]="Patron : Ceinturon de clairvoyance"
-T[18515]="Patron : Bottes de la mangouste"
-T[18516]="Patron : Brassards de vol rapide"
-T[18517]="Patron : Cape chromatique"
-T[18518]="Patron : Peau du Fauve"
-T[18519]="Patron : Cape changeante"
-T[18543]="Anneau d'Entropie"
-T[18562]="Minerai d'élémentium"
-T[18563]="Liens du Cherchevent"
-T[18564]="Liens du Cherchevent"
-T[18567]="Catalyseur élémentaire"
-T[18587]="Défibrillateurs gobelins XL"
-T[18588]="Dynamite Ev-Lan II"
-T[18590]="Sang de bêtes enragées"
-T[18594]="Puissante charge d'hydroglycérine"
-T[18603]="Sang de satyre"
-T[18604]="Larmes de l'Hederine"
-T[18606]="Etendard de bataille de l'Alliance"
-T[18607]="Etendard de bataille de la Horde"
-T[18622]="Gangressence parfaite (Jaedenar)"
-T[18623]="Gangressence parfaite (Porte des ténèbres)"
-T[18624]="Gangressence parfaite (Azshara)"
-T[18625]="Noyau infernal de Kroshius"
-T[18629]="Magnétite noire"
-T[18631]="Altérateur de vrai-argent"
-T[18632]="Caramel de Ruisselune"
-T[18633]="Sucette amère de Styleen"
-T[18634]="Réflectoglace gyrogivre"
-T[18635]="Barre aux noisettes de Bellara"
-T[18637]="Recombobulateur majeur"
-T[18638]="Réflectoflamme hyper-radiant"
-T[18639]="Réflectombre ultra-flash"
-T[18640]="Caillou rigolo"
-T[18641]="Dynamite dense"
-T[18645]="Robot d'alarme gnome"
-T[18646]="L'Oeil de la divinité"
-T[18647]="Schéma : Fusée rouge"
-T[18648]="Schéma : Fusée verte"
-T[18649]="Schéma : Fusée bleue"
-T[18650]="Schéma : Dynamite Ev-Lan II"
-T[18651]="Schéma : Altérateur de vrai-argent"
-T[18652]="Schéma : Réflectoglace gyrogivre"
-T[18653]="Schéma : Défibrillateur gobelin XL"
-T[18655]="Schéma : Recombobulateur majeur"
-T[18656]="Schéma : Puissante charge d'hydroglycérine"
-T[18658]="Schéma : Réflectombre ultra-flash"
-T[18660]="Agrandisseur de monde"
-T[18662]="Balle en cuir lourd"
-T[18663]="Bocal de J'eevee"
-T[18664]="Un traité sur les grades"
-T[18665]="L'Oeil de l'ombre"
-T[18670]="Glyphes de Xoroth"
-T[18675]="Grades de la Horde & de l'Alliance"
-T[18687]="Poussière d'étoile xorothienne"
-T[18703]="Feuille ancienne pétrifiée"
-T[18704]="Tendon de dragon bleu adulte"
-T[18705]="Tendon de dragon noir adulte"
-T[18719]="Le Coeur du traître"
-T[18731]="Patron : Balle en cuir lourd"
-T[18746]="Clairvoyant"
-T[18760]="Anneau nécromantique"
-T[18766]="Rênes de sabre-de-givre rapide"
-T[18767]="Rênes de sabre-de-brume rapide"
-T[18772]="Mécanotrotteur vert rapide"
-T[18773]="Mécanotrotteur blanc rapide"
-T[18774]="Mécanotrotteur jaune rapide"
-T[18776]="Palomino rapide"
-T[18777]="Palefroi bai rapide"
-T[18778]="Palefroi blanc rapide"
-T[18779]="Moitié inférieure de La Forge d'armure pour les experts : volume I"
-T[18780]="Moitié supérieure de La Forge d'armure pour les experts : volume I"
-T[18782]="Moitié supérieure de La Forge d'armure pour les experts : volume II"
-T[18785]="Bélier blanc rapide"
-T[18786]="Bélier brun rapide"
-T[18787]="Bélier gris rapide"
-T[18788]="Raptor bleu rapide"
-T[18789]="Raptor vert olive rapide"
-T[18790]="Raptor orange rapide"
-T[18791]="Cheval de guerre squelette violet"
-T[18792]="Caparaçon en arcanite béni"
-T[18793]="Grand kodo blanc"
-T[18794]="Grand kodo brun"
-T[18795]="Grand kodo gris"
-T[18796]="Cor du loup brun rapide"
-T[18797]="Cor du loup des bois rapide"
-T[18798]="Cor du loup gris rapide"
-T[18802]="Potion des ténèbres"
-T[18820]="Talisman de pouvoir éphémère"
-T[18821]="Anneau de frappe rapide"
-T[18825]="Egide de connétable"
-T[18826]="Pavois de grand seigneur de guerre"
-T[18827]="Hachette de connétable"
-T[18828]="Fendoir de grand seigneur de guerre"
-T[18830]="Découpeuse de connétable"
-T[18831]="Hache de bataille de grand seigneur de guerre"
-T[18833]="Viseur de connétable"
-T[18834]="Insigne de la Horde"
-T[18835]="Arc courbe de grand seigneur de guerre"
-T[18836]="Arme à répétition de connétable"
-T[18837]="Arbalète de grand seigneur de guerre"
-T[18838]="Miséricorde de connétable"
-T[18839]="Potion de soins de combat"
-T[18840]="Rasoir de grand seigneur de guerre"
-T[18841]="Potion de mana de combat"
-T[18843]="Lame de connétable (main droite)"
-T[18844]="Griffe droite de grand seigneur de guerre"
-T[18845]="Insigne de la Horde"
-T[18846]="Insigne de la Horde"
-T[18847]="Lame de connétable (main gauche)"
-T[18848]="Griffe gauche de grand seigneur de guerre"
-T[18849]="Insigne de la Horde"
-T[18850]="Insigne de la Horde"
-T[18851]="Insigne de la Horde"
-T[18852]="Insigne de la Horde"
-T[18853]="Insigne de la Horde"
-T[18854]="Insigne de l'Alliance"
-T[18855]="Canon à main de connétable"
-T[18856]="Insigne de l'Alliance"
-T[18857]="Insigne de l'Alliance"
-T[18858]="Insigne de l'Alliance"
-T[18859]="Insigne de l'Alliance"
-T[18860]="Balayeur de rue de grand seigneur de guerre"
-T[18862]="Insigne de l'Alliance"
-T[18863]="Insigne de l'Alliance"
-T[18864]="Insigne de l'Alliance"
-T[18865]="Punisseur de connétable"
-T[18866]="Massue de grand seigneur de guerre"
-T[18867]="Marteau d'armes de connétable"
-T[18868]="Pulvériseur de seigneur de guerre"
-T[18869]="Vouge de connétable"
-T[18871]="Aiguillon de grand seigneur de guerre"
-T[18873]="Bâton de connétable"
-T[18874]="Bâton de guerre de grand seigneur de guerre"
-T[18876]="Claymore de connétable"
-T[18877]="Grande épée de grand seigneur de guerre"
-T[18879]="Anneau épais en sombrefer"
-T[18902]="Rênes de sabre-tempête rapide"
-T[18922]="Plans secrets : Flux embrasé"
-T[18943]="Oreiller sombrefer"
-T[18944]="Ecaille d'Incendosaure"
-T[18946]="Tête du surveillant Maltorius"
-T[18947]="Peau de yéti Griffe féroce"
-T[18948]="Brassards barbares"
-T[18949]="Patron : Brassards barbares"
-T[18958]="Noyau d'élémentaire d'eau"
-T[18959]="Tuyère de forge"
-T[18960]="Longue-vue de guetteur"
-T[18961]="Carapace de Zukk'ash"
-T[18962]="Glandes de Fouet-cuisant"
-T[18969]="Peau de yéti en parfait état"
-T[18972]="Peau de yéti parfaite"
-T[18984]="Déchiquetteur dimensionnel - Long-guet"
-T[18986]="Transporteur ultra-sécurisé : Gadgetzan"
-T[18987]="Instructions de Blackhand"
-T[19023]="Le meilleur appât de Katoom"
-T[19025]="Plume de Seigneur du ciel"
-T[19026]="Feu d'artifice \"Explosion serpentine\""
-T[19027]="Schéma : Feu d'artifice \"Explosion serpentine\""
-T[19029]="Cor du hurleur loup-de-givre"
-T[19030]="Destrier de bataille foudrepique"
-T[19031]="Tabard de bataille loup-de-givre"
-T[19032]="Tabard de bataille foudrepique"
-T[19033]="Outils perdus de Slagtree"
-T[19043]="Ceinture épaisse grumegueule"
-T[19044]="Pouvoir des Grumegueules"
-T[19045]="Etendard de bataille foudrepique"
-T[19046]="Etendard de bataille loup-de-givre"
-T[19047]="Sagesse des Grumegueules"
-T[19048]="Bottes lourdes grumegueule"
-T[19049]="Batailleurs grumegueules"
-T[19050]="Mantelet des Grumegueules"
-T[19051]="Ceinturon de l'Aube"
-T[19052]="Demi-bottes de l'aube"
-T[19056]="Bottes de l'Aube d'argent"
-T[19057]="Gants de l'Aube"
-T[19058]="Mantelet doré de l'Aube"
-T[19059]="Epaulières de l'Aube d'argent"
-T[19060]="Ration enrichie du goulet des Chanteguerres"
-T[19061]="Ration de fer du goulet des Chanteguerres"
-T[19062]="Ration de campagne du goulet des Chanteguerres"
-T[19064]="Clé des menottes"
-T[19066]="Bandage en étoffe runique du goulet des Chanteguerres"
-T[19067]="Bandage en tisse-mage du goulet des Chanteguerres"
-T[19068]="Bandage en soie du goulet des Chanteguerres"
-T[19069]="Crâne du veneur Malkhor"
-T[19070]="Os du veneur Malkhor"
-T[19071]="Calice de sang corrompu"
-T[19083]="Cape de légionnaire loup-de-givre"
-T[19084]="Cape de soldat foudrepique"
-T[19085]="Cape de conseiller loup-de-givre"
-T[19086]="Cape de sage foudrepique"
-T[19087]="Ceinture de plaques loup-de-givre"
-T[19088]="Ceinture de mailles loup-de-givre"
-T[19089]="Ceinture de cuir loup-de-givre"
-T[19090]="Ceinture de tissu loup-de-givre"
-T[19091]="Ceinturon foudrepique en plaques"
-T[19092]="Ceinturon foudrepique en mailles"
-T[19093]="Ceinturon foudrepique en cuir"
-T[19094]="Ceinturon foudrepique en tissu"
-T[19095]="Pendentif de légionnaire loup-de-givre"
-T[19096]="Pendentif de conseiller loup-de-givre"
-T[19097]="Pendentif de soldat foudrepique"
-T[19098]="Pendentif de sage foudrepique"
-T[19099]="Lame glaciale"
-T[19100]="Dague électrifiée"
-T[19101]="Bâton blanchi"
-T[19102]="Bâton crépitant"
-T[19103]="Frimaire"
-T[19104]="Marteau foudrepique"
-T[19140]="Anneau de cautérisation"
-T[19147]="Anneau de puissance de sort"
-T[19148]="Heaume en sombrefer"
-T[19149]="Ceinture de lave"
-T[19156]="Robe Coeur-de-braise"
-T[19157]="Gantelets chromatiques"
-T[19162]="Ceinture du Magma"
-T[19163]="Ceinture de la fournaise"
-T[19164]="Gantelets en sombrefer"
-T[19165]="Jambières Coeur-de-braise"
-T[19166]="Amnistie noire"
-T[19167]="Fureur noire"
-T[19168]="Garde noire"
-T[19169]="Crépuscule"
-T[19170]="Main d'ébène"
-T[19183]="Sable de sablier"
-T[19202]="Patron : ceinture épaisse grumegueule"
-T[19203]="Plans : Ceinturon de l'Aube"
-T[19204]="Patron : bottes lourdes grumegueules"
-T[19205]="Plans : Gants de l'Aube"
-T[19206]="Plans : Heaume en sombrefer"
-T[19207]="Plans : Gantelets en sombrefer"
-T[19208]="Plans : Amnistie noire"
-T[19209]="Plans : Fureur noire"
-T[19210]="Plans : Main d'ébène"
-T[19211]="Plans : Garde noire"
-T[19212]="Plans : Crépuscule"
-T[19215]="Patron : Sagesse des Grumegueules"
-T[19216]="Patron : Bottes de l'Aube d'argent"
-T[19217]="Patron : Epaulières de l'Aube d'argent"
-T[19218]="Patron : Mantelet des Grumegueules"
-T[19219]="Patron : Robe Coeur-de-braise"
-T[19220]="Patron : Jambières Coeur-de-braise"
-T[19221]="Réserve spéciale de Sombrelune"
-T[19222]="Bière bon marché"
-T[19223]="Casse-croûte de Sombrelune"
-T[19224]="Ailes de poulet pimentées"
-T[19225]="Confiserie grillée"
-T[19227]="As de Fauves"
-T[19258]="As de Seigneurs de guerre"
-T[19268]="As d'Elémentaires"
-T[19299]="Boisson gazeuse de la foire"
-T[19300]="Bouteille d'eau de Berceau-de-l'Hiver"
-T[19301]="Biscuit enrichi en manne d'Alterac"
-T[19302]="Anneau de Sombrelune"
-T[19303]="Collier de Sombrelune"
-T[19304]="Boeuf séché épicé"
-T[19305]="Pied de kodo mariné"
-T[19306]="Grenouille croustillante"
-T[19307]="Bandage épais en étoffe runique d'Alterac"
-T[19308]="Tome de domination des arcanes"
-T[19309]="Tome de force d'ombre"
-T[19310]="Tome du Seigneur de glace"
-T[19311]="Tome de l'arcane ardente"
-T[19312]="Lei du Donneur de vie"
-T[19315]="Toucher de Therazane"
-T[19316]="Flèche de glace"
-T[19317]="Balle de glace"
-T[19318]="Bouteille d'eau de source d'Alterac"
-T[19319]="Carquois en cuir de harpie"
-T[19320]="Cartouchière en peau de gnoll"
-T[19321]="L'Objet inébranlable"
-T[19323]="La Force irrésistible"
-T[19324]="Le Lobotomiseur"
-T[19325]="Anneau de Don Julio"
-T[19326]="Patron : Pouvoir des Grumegueules"
-T[19327]="Patron : Batailleurs grumegueules"
-T[19328]="Patron : Demi-bottes de l'aube"
-T[19329]="Patron : Mantelet doré de l'Aube"
-T[19330]="Patron : Ceinture de lave"
-T[19331]="Patron : Gantelets chromatiques"
-T[19332]="Patron : Ceinture du Magma"
-T[19333]="Patron : Ceinture de la fournaise"
-T[19336]="Gemme imprégnée d'arcanes"
-T[19337]="Le Livre noir"
-T[19339]="Gemme de vivacité d'esprit"
-T[19340]="Rune de transformation"
-T[19341]="Gemme donneuse de vie"
-T[19342]="Totem venimeux"
-T[19343]="Parchemin de lumière aveuglante"
-T[19344]="Cristal d'alignement sur la nature"
-T[19345]="Egide de préservation"
-T[19371]="Pendentif du dragon déchu"
-T[19395]="Gemme de récupération"
-T[19397]="Bague de Rochenoire"
-T[19403]="Anneau de Concentration forcée"
-T[19406]="Talisman croc-de-drake"
-T[19431]="Scarabée d'obstruction de Styleen"
-T[19432]="Cercle de la force appliquée"
-T[19434]="Anneau de sombre domination"
-T[19440]="Anti-venin puissant"
-T[19441]="Enorme glande à venin"
-T[19442]="Formule : Anti-venin puissant"
-T[19444]="Formule : Enchantement d'arme (Force)"
-T[19445]="Formule : Enchantement d'arme (Agilité)"
-T[19446]="Formule : Enchantement de bracelets (Régénération de mana)"
-T[19447]="Formule : Enchantement de bracelets (Soin)"
-T[19448]="Formule : Enchantement d'arme (Esprit renforcé)"
-T[19449]="Formule : Enchantement d'arme (Intelligence renforcée)"
-T[19483]="Peler l'oignon"
-T[19484]="L'artichaut loup-de-givre"
-T[19505]="Tabard de bataille chanteguerre"
-T[19506]="Tabard de bataille Aile-argent"
-T[19510]="Anneau de légionnaire"
-T[19511]="Anneau de légionnaire"
-T[19512]="Anneau de légionnaire"
-T[19513]="Anneau de légionnaire"
-T[19514]="Anneau de protecteur"
-T[19515]="Anneau de protecteur"
-T[19516]="Anneau de protecteur"
-T[19517]="Anneau de protecteur"
-T[19518]="Bague de conseiller"
-T[19519]="Bague de conseiller"
-T[19520]="Bague de conseiller"
-T[19521]="Bague de conseiller"
-T[19522]="Bague de gardien du savoir"
-T[19523]="Bague de gardien du savoir"
-T[19524]="Bague de gardien du savoir"
-T[19525]="Bague de gardien du savoir"
-T[19526]="Cape de soigneur de bataille"
-T[19527]="Cape de soigneur de bataille"
-T[19528]="Cape de soigneur de bataille"
-T[19529]="Cape de soigneur de bataille"
-T[19530]="Cape de conservateur"
-T[19531]="Cape de conservateur"
-T[19532]="Cape de conservateur"
-T[19533]="Cape de conservateur"
-T[19534]="Médaillon d'éclaireur"
-T[19535]="Médaillon d'éclaireur"
-T[19536]="Médaillon d'éclaireur"
-T[19537]="Médaillon d'éclaireur"
-T[19538]="Médaillon de sentinelle"
-T[19539]="Médaillon de sentinelle"
-T[19540]="Médaillon de sentinelle"
-T[19541]="Médaillon de sentinelle"
-T[19542]="Lame d'éclaireur"
-T[19543]="Lame d'éclaireur"
-T[19544]="Lame d'éclaireur"
-T[19545]="Lame d'éclaireur"
-T[19546]="Lame de sentinelle"
-T[19547]="Lame de sentinelle"
-T[19548]="Lame de sentinelle"
-T[19549]="Lame de sentinelle"
-T[19550]="Epée de légionnaire"
-T[19551]="Epée de légionnaire"
-T[19552]="Epée de légionnaire"
-T[19553]="Epée de légionnaire"
-T[19554]="Epée de protecteur"
-T[19555]="Epée de protecteur"
-T[19556]="Epée de protecteur"
-T[19557]="Epée de protecteur"
-T[19558]="Arc de voltigeur"
-T[19559]="Arc de voltigeur"
-T[19560]="Arc de voltigeur"
-T[19561]="Arc de voltigeur"
-T[19562]="Arc d'estafette"
-T[19563]="Arc d'estafette"
-T[19564]="Arc d'estafette"
-T[19565]="Arc d'estafette"
-T[19566]="Bâton noueux de conseiller"
-T[19567]="Bâton noueux de conseiller"
-T[19568]="Bâton noueux de conseiller"
-T[19569]="Bâton noueux de conseiller"
-T[19570]="Bâton de gardien du savoir"
-T[19571]="Bâton de gardien du savoir"
-T[19572]="Bâton de gardien du savoir"
-T[19573]="Bâton de gardien du savoir"
-T[19578]="Brassards de berserker"
-T[19580]="Brassards de berserker"
-T[19581]="Brassards de berserker"
-T[19582]="Garde-poignets de messager du vent"
-T[19583]="Garde-poignets de messager du vent"
-T[19584]="Garde-poignets de messager du vent"
-T[19587]="Brassards de traqueuse sylvestre"
-T[19589]="Brassards de traqueuse sylvestre"
-T[19590]="Brassards de traqueuse sylvestre"
-T[19595]="Manchettes de dryade"
-T[19596]="Manchettes de dryade"
-T[19597]="Manchettes de dryade"
-T[19682]="Gilet en vignesang"
-T[19683]="Jambières  en vignesang"
-T[19684]="Bottes en vignesang"
-T[19685]="Pourpoint en peau de chauve-souris primordiale"
-T[19686]="Gants en peau de chauve-souris primordiale"
-T[19687]="Brassards en peau de chauve-souris primordiale"
-T[19688]="Cuirasse du tigre-sang"
-T[19689]="Epaulières du tigre-sang"
-T[19690]="Cuirasse d'âmesang"
-T[19691]="Epaulières d'âmesang"
-T[19692]="Gantelets d'âmesang"
-T[19693]="Cuirasse de ténébrâme"
-T[19694]="Jambières de ténébrâme"
-T[19695]="Epaulières de ténébrâme"
-T[19716]="Manchettes primordiales hakkari"
-T[19717]="Brachiales primordiales hakkari"
-T[19718]="Etançon primordial hakkari"
-T[19719]="Ceinturon primordial hakkari"
-T[19720]="Echarpe primordiale hakkari"
-T[19721]="Châle primordial hakkari"
-T[19722]="Tabard primordial hakkari"
-T[19723]="Casaque primordiale hakkari"
-T[19724]="Egide primordiale hakkari"
-T[19726]="Vignesang"
-T[19727]="Faucille de sang"
-T[19764]="Patron : Gilet en vignesang"
-T[19765]="Patron : Jambières  en vignesang"
-T[19766]="Patron : Bottes en vignesang"
-T[19767]="Cuir de chauve-souris primordiale"
-T[19768]="Cuir de tigre primordial"
-T[19769]="Patron : Pourpoint en peau de chauve-souris primordiale"
-T[19770]="Patron : Gants en peau de chauve-souris primordiale"
-T[19771]="Patron : Brassards en peau de chauve-souris primordiale"
-T[19772]="Patron : Cuirasse du tigre-sang"
-T[19773]="Patron : Epaulières du tigre-sang"
-T[19774]="Âmarite"
-T[19776]="Plans : Cuirasse d'âmesang"
-T[19777]="Plans : Epaulières d'âmesang"
-T[19778]="Plans : Gantelets d'âmesang"
-T[19779]="Plans : Cuirasse de ténébrâme"
-T[19780]="Plans : Jambières de ténébrâme"
-T[19781]="Plans : Epaulières de ténébrâme"
-T[19802]="Coeur d'Hakkar"
-T[19807]="Courbine"
-T[19813]="Poupée vaudou percée"
-T[19814]="Poupée vaudou percée"
-T[19815]="Poupée vaudou percée"
-T[19816]="Poupée vaudou percée"
-T[19817]="Poupée vaudou percée"
-T[19818]="Poupée vaudou percée"
-T[19819]="Poupée vaudou percée"
-T[19820]="Poupée vaudou percée"
-T[19821]="Poupée vaudou percée"
-T[19872]="Raptor razzashi rapide"
-T[19881]="Tête du canaliste"
-T[19884]="Jugement de Jin'do"
-T[19902]="Tigre zulien rapide"
-T[19911]="Coeur d'herbe-fouet"
-T[19931]="Folie mojo des Gurubashi"
-T[19933]="Sang de scorpide luminescent"
-T[19934]="Grande griffe de scorpide"
-T[19935]="Glande à venin vide"
-T[19936]="Carapace de scorpide desséchée"
-T[19937]="Petite griffe de scorpide"
-T[19938]="Patte de scorpide épaisse"
-T[19943]="Mojo écrasant"
-T[19974]="Appât au Puant de vase"
-T[19975]="Puant de vase zulien"
-T[19994]="Fruit de la moisson"
-T[19995]="Sanglier de la moisson"
-T[19996]="Poisson de la moisson"
-T[19997]="Nectar de la moisson"
-T[19998]="Lentille en vignesang"
-T[19999]="Lunettes en vignesang"
-T[20000]="Schéma : Lunettes en vignesang"
-T[20001]="Schéma : Lentille en vignesang"
-T[20002]="Potion de sommeil sans rêve supérieure"
-T[20004]="Élixir de sang de Troll majeur"
-T[20007]="Elixir magesang"
-T[20008]="Potion de vive action"
-T[20011]="Recette : Elixir magesang"
-T[20012]="Recette : Sommeil sans rêve supérieur"
-T[20013]="Recette : Potion de vive action"
-T[20014]="Recette : élixir de sang de Troll majeur"
-T[20015]="Plumes d'Ancien raptor"
-T[20016]="Crâne trophée de raptor"
-T[20017]="Ramure de coursier parfaite"
-T[20019]="Dent de Morphaz"
-T[20022]="Clé azur"
-T[20023]="Fragment codé"
-T[20025]="Sang de Morphaz"
-T[20027]="Glande de coursier en bonne santé"
-T[20028]="Poussière lumineuse"
-T[20029]="Corail enchanté"
-T[20039]="Bottes en sombrefer"
-T[20040]="Plans : Bottes en sombrefer"
-T[20041]="Ceinturon des Hautes-terres en plaques"
-T[20042]="Ceinturon des Hautes-terres lamellaire"
-T[20043]="Ceinturon des Hautes-terres en anneaux"
-T[20044]="Ceinturon des Hautes-terres en mailles"
-T[20045]="Ceinturon des Hautes-terres en cuir"
-T[20046]="Ceinturon des Hautes-terres en cuir de lézard"
-T[20047]="Ceinturon des Hautes-terres en tissu"
-T[20048]="Grèves des Hautes-terres en plaques"
-T[20049]="Grèves des Hautes-terres lamellaires"
-T[20050]="Grèves des Hautes-terres en anneaux"
-T[20051]="Grèves des Hautes-terres en mailles"
-T[20052]="Bottes des Hautes-terres en cuir"
-T[20053]="Bottes des Hautes-terres en cuir de lézard"
-T[20054]="Bottes des Hautes-terres en tissu"
-T[20055]="Espauliers des Hautes-terres en anneaux"
-T[20056]="Espauliers des Hautes-terres en mailles"
-T[20057]="Spallières des Hautes-terres en plaques"
-T[20058]="Spallière des Hautes-terres lamellaire"
-T[20059]="Epaulières des Hautes-terres en cuir"
-T[20060]="Epaulières des Hautes-terres en cuir de lézard"
-T[20061]="Epaulettes des Hautes-terres"
-T[20068]="Cape de garde noir"
-T[20069]="Bâton d'écorcefer"
-T[20070]="Griffe du sage"
-T[20071]="Talisman d'Arathor"
-T[20072]="Talisman du Profanateur"
-T[20073]="Cape de la garde d'honneur"
-T[20074]="Ragoût épais de crocilisque"
-T[20075]="Recette : Ragoût épais de crocilisque"
-T[20085]="Fragment d'arcane"
-T[20087]="Ecailles de vandale des flots"
-T[20088]="Ceinturon des Hautes-terres en anneaux"
-T[20089]="Ceinturon des Hautes-terres en anneaux"
-T[20090]="Ceinturon des Hautes-terres en anneaux"
-T[20091]="Grèves des Hautes-terres en anneaux"
-T[20092]="Grèves des Hautes-terres en anneaux"
-T[20093]="Grèves des Hautes-terres en anneaux"
-T[20094]="Bottes des Hautes-terres en tissu"
-T[20095]="Bottes des Hautes-terres en tissu"
-T[20096]="Bottes des Hautes-terres en tissu"
-T[20097]="Ceinturon des Hautes-terres en tissu"
-T[20098]="Ceinturon des Hautes-terres en tissu"
-T[20099]="Ceinturon des Hautes-terres en tissu"
-T[20100]="Bottes des Hautes-terres en cuir de lézard"
-T[20101]="Bottes des Hautes-terres en cuir de lézard"
-T[20102]="Bottes des Hautes-terres en cuir de lézard"
-T[20103]="Ceinturon des Hautes-terres en cuir de lézard"
-T[20104]="Ceinturon des Hautes-terres en cuir de lézard"
-T[20105]="Ceinturon des Hautes-terres en cuir de lézard"
-T[20106]="Ceinturon des Hautes-terres lamellaire"
-T[20107]="Ceinturon des Hautes-terres lamellaire"
-T[20108]="Ceinturon des Hautes-terres lamellaire"
-T[20109]="Grèves des Hautes-terres lamellaires"
-T[20110]="Grèves des Hautes-terres lamellaires"
-T[20111]="Grèves des Hautes-terres lamellaires"
-T[20112]="Bottes des Hautes-terres en cuir"
-T[20113]="Bottes des Hautes-terres en cuir"
-T[20114]="Bottes des Hautes-terres en cuir"
-T[20115]="Ceinturon des Hautes-terres en cuir"
-T[20116]="Ceinturon des Hautes-terres en cuir"
-T[20117]="Ceinturon des Hautes-terres en cuir"
-T[20118]="Ceinturon des Hautes-terres en mailles"
-T[20119]="Ceinturon des Hautes-terres en mailles"
-T[20120]="Ceinturon des Hautes-terres en mailles"
-T[20121]="Grèves des Hautes-terres en mailles"
-T[20122]="Grèves des Hautes-terres en mailles"
-T[20123]="Grèves des Hautes-terres en mailles"
-T[20124]="Ceinturon des Hautes-terres en plaques"
-T[20125]="Ceinturon des Hautes-terres en plaques"
-T[20126]="Ceinturon des Hautes-terres en plaques"
-T[20127]="Grèves des Hautes-terres en plaques"
-T[20128]="Grèves des Hautes-terres en plaques"
-T[20129]="Grèves des Hautes-terres en plaques"
-T[20150]="Ceinturon de Profanateur en anneaux"
-T[20151]="Ceinturon de Profanateur en anneaux"
-T[20152]="Ceinturon de Profanateur en anneaux"
-T[20153]="Ceinturon de Profanateur en anneaux"
-T[20154]="Grèves de Profanateur en anneaux"
-T[20155]="Grèves de Profanateur en anneaux"
-T[20156]="Grèves de Profanateur en anneaux"
-T[20157]="Grèves de Profanateur en anneaux"
-T[20158]="Espauliers de Profanateur en anneaux"
-T[20159]="Bottes de Profanateur en tissu"
-T[20160]="Bottes de Profanateur en tissu"
-T[20161]="Bottes de Profanateur en tissu"
-T[20162]="Bottes de Profanateur en tissu"
-T[20163]="Ceinturon de Profanateur en tissu"
-T[20164]="Ceinturon de Profanateur en tissu"
-T[20165]="Ceinturon de Profanateur en tissu"
-T[20166]="Ceinturon de Profanateur en tissu"
-T[20167]="Bottes de Profanateur en cuir de lézard"
-T[20168]="Bottes de Profanateur en cuir de lézard"
-T[20169]="Bottes de Profanateur en cuir de lézard"
-T[20170]="Bottes de Profanateur en cuir de lézard"
-T[20171]="Ceinturon de Profanateur en cuir de lézard"
-T[20172]="Ceinturon de Profanateur en cuir de lézard"
-T[20173]="Ceinturon de Profanateur en cuir de lézard"
-T[20174]="Ceinturon de Profanateur en cuir de lézard"
-T[20175]="Epaulières de Profanateur en cuir de lézard"
-T[20176]="Epaulettes de Profanateur"
-T[20186]="Bottes de Profanateur en cuir"
-T[20187]="Bottes de Profanateur en cuir"
-T[20188]="Bottes de Profanateur en cuir"
-T[20189]="Bottes de Profanateur en cuir"
-T[20190]="Ceinturon de Profanateur en cuir"
-T[20191]="Ceinturon de Profanateur en cuir"
-T[20192]="Ceinturon de Profanateur en cuir"
-T[20193]="Ceinturon de Profanateur en cuir"
-T[20194]="Epaulières de Profanateur en cuir"
-T[20195]="Ceinturon de Profanateur en mailles"
-T[20196]="Ceinturon de Profanateur en mailles"
-T[20197]="Ceinturon de Profanateur en mailles"
-T[20198]="Ceinturon de Profanateur en mailles"
-T[20199]="Grèves de Profanateur en mailles"
-T[20200]="Grèves de Profanateur en mailles"
-T[20201]="Grèves de Profanateur en mailles"
-T[20202]="Grèves de Profanateur en mailles"
-T[20203]="Espauliers de Profanateur en mailles"
-T[20204]="Ceinturon de Profanateur en plaques"
-T[20205]="Ceinturon de Profanateur en plaques"
-T[20206]="Ceinturon de Profanateur en plaques"
-T[20207]="Ceinturon de Profanateur en plaques"
-T[20208]="Grèves de Profanateur en plaques"
-T[20209]="Grèves de Profanateur en plaques"
-T[20210]="Grèves de Profanateur en plaques"
-T[20211]="Grèves de Profanateur en plaques"
-T[20212]="Spallières de Profanateur en plaques"
-T[20214]="Croc de l'esprit"
-T[20220]="Bâton d'écorcefer"
-T[20222]="Ration enrichie de profanateur"
-T[20223]="Ration de campagne de profanateur"
-T[20224]="Ration de fer de profanateur"
-T[20225]="Ration enrichie des Hautes-terres"
-T[20226]="Ration de campagne des Hautes-terres"
-T[20227]="Ration de fer des Hautes-terres"
-T[20232]="Bandage en tisse-mage de profanateur"
-T[20234]="Bandage en étoffe runique de profanateur"
-T[20235]="Bandage en soie de profanateur"
-T[20237]="Bandage en tisse-mage des Hautes-terres"
-T[20243]="Bandage en étoffe runique des Hautes-terres"
-T[20244]="Bandage en soie des Hautes-terres"
-T[20253]="Patron : Harnais de l'ours de guerre"
-T[20254]="Patron : Jambières de l'ours de guerre"
-T[20295]="Jambières en écailles de dragon bleu"
-T[20296]="Gantelets en écailles de dragon vert"
-T[20310]="Peau de démon écorché"
-T[20373]="Dard de scorpide Cinglepierre"
-T[20374]="Dard de pinceur Cinglepierre"
-T[20375]="Dard d'écorcheur Cinglepierre"
-T[20376]="Croc de Glisseuse du sable"
-T[20377]="Croc de traqueuse des rochers"
-T[20378]="Fragment de la Tablette du crépuscule"
-T[20379]="Sacoche de Noggle"
-T[20380]="Cuirasse de rêvécaille"
-T[20381]="Rêvécaille"
-T[20382]="Patron : Cuirasse de rêvécaille"
-T[20383]="Tête du seigneur des couvées Lashlayer"
-T[20384]="Fragment de carapace de silithide"
-T[20385]="Pince de Poigne-de-mort"
-T[20387]="Paquet de boules puantes des Réprouvés"
-T[20394]="Lexique du crépuscule - Chapitre 1"
-T[20395]="Lexique du crépuscule - Chapitre 2"
-T[20396]="Lexique du crépuscule - Chapitre 3"
-T[20404]="Texte du crépuscule crypté"
-T[20406]="Mantelet de sectateur du crépuscule"
-T[20407]="Robe de sectateur du crépuscule"
-T[20408]="Capuche de sectateur du crépuscule"
-T[20424]="Chair de ver des sables"
-T[20425]="Bâton noueux de conseiller"
-T[20426]="Bague de conseiller"
-T[20427]="Cape de soigneur de bataille"
-T[20428]="Cape de conservateur"
-T[20429]="Anneau de légionnaire"
-T[20430]="Epée de légionnaire"
-T[20431]="Bague de gardien du savoir"
-T[20434]="Bâton de gardien du savoir"
-T[20437]="Arc de voltigeur"
-T[20438]="Arc d'estafette"
-T[20439]="Anneau de protecteur"
-T[20440]="Epée de protecteur"
-T[20441]="Lame d'éclaireur"
-T[20442]="Médaillon d'éclaireur"
-T[20443]="Lame de Sentinelle"
-T[20444]="Médaillon de Sentinelle"
-T[20451]="Anneau d'autorité de sectateur du crépuscule"
-T[20452]="Boulettes fumées du désert"
-T[20457]="Cerveau de silithide de la Ruche'Ashi"
-T[20458]="Cerveau de silithide de la Ruche'Zora"
-T[20459]="Cerveau de silithide de la Ruche'Regal"
-T[20461]="Lettre perdue de Brann Bronzebeard"
-T[20466]="Chevalière de Vyral"
-T[20476]="Brassards de traqueuse des sables"
-T[20477]="Gantelets de traqueuse des sables"
-T[20478]="Cuirasse de traqueuse des sables"
-T[20479]="Cuirasse de crache-feu"
-T[20480]="Gantelets de crache-feu"
-T[20481]="Brassards de crache-feu"
-T[20498]="Chitine de silithide"
-T[20499]="Chitine brisée de silithide"
-T[20500]="Carapace légère de silithide"
-T[20501]="Carapace lourde de silithide"
-T[20506]="Patron : Brassards de crache-feu"
-T[20507]="Patron : Gantelets de crache-feu"
-T[20508]="Patron : Cuirasse de crache-feu"
-T[20509]="Patron : Brassards de traqueuse des sables"
-T[20510]="Patron : Gantelets de traqueuse des sables"
-T[20511]="Patron : Cuirasse de traqueuse des sables"
-T[20516]="Pomme d'amour"
-T[20519]="Chapeau de pirate des Mers du sud"
-T[20520]="Rune ténébreuse"
-T[20537]="Bottes runiques ténébreuses"
-T[20538]="Jambières runiques ténébreuses"
-T[20539]="Ceinture runique ténébreuse"
-T[20549]="Gantelets de sombrerune"
-T[20550]="Cuirasse de sombrerune"
-T[20551]="Heaume de sombrerune"
-T[20557]="Bonbon à la citrouille de la Sanssaint"
-T[20575]="Tunique de dragonnet noir"
-T[20576]="Patron : Tunique de dragonnet noir"
-T[20606]="Plume vaudou ambre"
-T[20607]="Plume vaudou bleue"
-T[20608]="Plume vaudou verte"
-T[20610]="Oeil d'araignée injecté de sang"
-T[20611]="Griffe noire épaisse"
-T[20613]="Bois pourri"
-T[20614]="Essence de Vénéneuse"
-T[20708]="Malle soigneusement scellée"
-T[20709]="Rhum doux de Rumsey"
-T[20725]="Cristal de nexus"
-T[20726]="Formule : Enchantement de gants (Menace)"
-T[20727]="Formule : Enchantement de gants (Puissance de l'ombre)"
-T[20728]="Formule : Enchantement de gants (Puissance du givre)"
-T[20729]="Formule : Enchantement de gants (Puissance du feu)"
-T[20730]="Formule : Enchantement de gants (Pouvoir de guérison)"
-T[20731]="Formule : Enchantement de gants - Agilité excellente"
-T[20732]="Formule : Enchantement de cape (Résistance au feu supérieure)"
-T[20733]="Formule : Enchantement de cape (Résistance à la nature supérieure)"
-T[20734]="Formule : Enchantement de cape (Camouflage)"
-T[20735]="Formule : Enchantement de cape (Discrétion)"
-T[20736]="Formule : Enchantement de cape (Esquive)"
-T[20741]="Totem rituel mort-bois"
-T[20742]="Totem rituel tombe-hiver"
-T[20744]="Huile de sorcier mineure"
-T[20745]="Huile de mana mineure"
-T[20746]="Huile de sorcier inférieure"
-T[20747]="Huile de mana inférieure"
-T[20748]="Huile de mana brillante"
-T[20749]="Huile de sorcier brillante"
-T[20750]="Huile de sorcier"
-T[20752]="Formule : Huile de mana mineure"
-T[20753]="Formule : Huile de sorcier inférieure"
-T[20754]="Formule : Huile de mana inférieure"
-T[20755]="Formule : Huile de sorcier"
-T[20756]="Formule : Huile de sorcier brillante"
-T[20757]="Formule : Huile de mana brillante"
-T[20758]="Formule : Huile de sorcier mineure"
-T[20761]="Recette : Transmutation du feu élémentaire"
-T[20763]="Arme brisée"
-T[20766]="Sac visqueux"
-T[20767]="Sac couvert de crasse"
-T[20768]="Sac vaseux"
-T[20770]="Ichor vert bouillonnant"
-T[20803]="Ordres de bataille du Crépuscule"
-T[20844]="Poison mortel V"
-T[20866]="Idole azur"
-T[20867]="Idole d'onyx"
-T[20868]="Idole brillante"
-T[20869]="Idole d'ambre"
-T[20870]="Idole de jaspe"
-T[20871]="Idole en obsidienne"
-T[20872]="Idole vermillon"
-T[20873]="Idole d'albâtre"
-T[20874]="Idole du soleil"
-T[20875]="Idole de la nuit"
-T[20876]="Idole de la mort"
-T[20877]="Idole du sage"
-T[20878]="Idole de la renaissance"
-T[20879]="Idole de la vie"
-T[20881]="Idole de la lutte"
-T[20882]="Idole de la guerre"
-T[20884]="Anneau de magistrat qiraji"
-T[20885]="Drapé martial qiraji"
-T[20886]="Manche à pointes qiraji"
-T[20888]="Anneau de cérémonie qiraji"
-T[20889]="Drapé royal qiraji"
-T[20890]="Manche orné qiraji"
-T[20926]="Diadème de Vek'nilash"
-T[20928]="Manchettes de commandement qiraji"
-T[20929]="Carapace du Dieu très ancien"
-T[20930]="Diadème de Vek'lor"
-T[20932]="Manchettes de domination qiraji"
-T[20933]="Carcasse du Dieu très ancien"
-T[20944]="Briefing tactique IX"
-T[20951]="Lunettes de divination de Narain"
-T[21023]="Pyro-côtelettes de chimaerok à la Dirge"
-T[21024]="Filet de chimaerok"
-T[21027]="Carcasse de Lakmaeran"
-T[21030]="Tourte au kimchi de Darnassus"
-T[21031]="Kimchi de chou"
-T[21033]="Kimchi de radis"
-T[21038]="Boule de neige durcie"
-T[21071]="Sagerelle crue"
-T[21072]="Sagerelle fumée"
-T[21099]="Recette : Sagerelle fumée"
-T[21103]="Le draconique pour les nuls"
-T[21104]="Le draconique pour les nuls"
-T[21105]="Le draconique pour les nuls"
-T[21108]="Le draconique pour les nuls"
-T[21113]="Malle étanche"
-T[21114]="Rhum brun de Rumsey"
-T[21115]="Talisman de profanateur"
-T[21116]="Talisman de profanateur"
-T[21117]="Talisman d'Arathor"
-T[21118]="Talisman d'Arathor"
-T[21119]="Talisman d'Arathor"
-T[21120]="Talisman de profanateur"
-T[21126]="Aiguillon de la mort"
-T[21130]="Journal de Weavil"
-T[21134]="Sombre doloire de la démence"
-T[21146]="Fragment de la corruption du Cauchemar"
-T[21147]="Fragment de la corruption du Cauchemar"
-T[21148]="Fragment de la corruption du Cauchemar"
-T[21150]="Malle cerclée de fer"
-T[21151]="Rhum de Rumsey label noir"
-T[21153]="Grande sagerelle crue"
-T[21154]="Robe de fête"
-T[21156]="Sac de scarabées"
-T[21174]="Chope de fête vide"
-T[21177]="Symbole des rois"
-T[21211]="Bourse de poudre de renne"
-T[21214]="Tome d'Eclair de givre XI"
-T[21217]="Délice de sagerelle"
-T[21218]="Cristal de résonance qiraji bleu"
-T[21219]="Recette : Délice de sagerelle"
-T[21220]="Tête d'Ossirian l'Intouché"
-T[21221]="Oeil de C'Thun"
-T[21222]="Chitine cuirassée"
-T[21223]="Pierre noire"
-T[21224]="Fragment d'armure ancienne"
-T[21225]="Carcasse de silithide lourde"
-T[21226]="Pierre runique"
-T[21227]="Crâne d'ancien héros"
-T[21228]="Malle cerclée de mithril"
-T[21229]="Insigne de seigneur qiraji"
-T[21230]="Ancien artefact qiraji"
-T[21232]="Armes impériales qiraji"
-T[21237]="Tenue de parade impériale qiraji"
-T[21267]="Coupe de \"santé\""
-T[21277]="Yéti mécanique paisible"
-T[21278]="Gants tempétueux"
-T[21279]="Tome de Boule de feu XII"
-T[21280]="Tome de Projectile des arcanes VIII"
-T[21281]="Grimoire de Trait de l'ombre X"
-T[21282]="Grimoire d'immolation VIII"
-T[21283]="Grimoire de Corruption VII"
-T[21284]="Codex de Soins supérieurs V"
-T[21285]="Codex de Rénovation X"
-T[21287]="Codex de Prière de soins V"
-T[21288]="Libram : Bénédiction de sagesse VI"
-T[21289]="Libram : Bénédiction de puissance VII"
-T[21290]="Libram : Lumière sacrée IX"
-T[21291]="Tablette de Vague de soins X"
-T[21292]="Tablette de Totem de force de la terre V"
-T[21293]="Tablette de Totem de grâce aérienne III"
-T[21294]="Livre de Toucher guérisseur XI"
-T[21295]="Livre de Feu stellaire VII"
-T[21296]="Livre de Récupération XI"
-T[21297]="Manuel de Frappe héroïque IX"
-T[21298]="Manuel de Cri de guerre VII"
-T[21299]="Manuel de Vengeance VI"
-T[21300]="Recueil : Attaque sournoise IX"
-T[21302]="Recueil : Poison mortel V"
-T[21303]="Recueil : Feinte V"
-T[21304]="Guide : Flèches multiples V"
-T[21306]="Guide : Morsure du serpent IX"
-T[21307]="Guide : Aspect du faucon VII"
-T[21323]="Cristal de résonance qiraji vert"
-T[21324]="Cristal de résonance qiraji jaune"
-T[21340]="Bourse d'âme"
-T[21341]="Sac en gangrétoffe"
-T[21342]="Sac en gangrétoffe du Magma"
-T[21358]="Patron : Bourse d'âme"
-T[21377]="Coiffure de plumes mort-bois"
-T[21383]="Perles d'esprit tombe-hiver"
-T[21473]="Oeil de Moam"
-T[21477]="Anneau de fureur"
-T[21483]="Anneau des vents du désert"
-T[21488]="Fétiche d'épines chitineuses"
-T[21542]="Habit de fête"
-T[21546]="Élixir de puissance sacrée"
-T[21548]="Patron : Gants tempétueux"
-T[21552]="Jaune-queue rayé"
-T[21557]="Petite comète rouge"
-T[21558]="Petite comète bleue"
-T[21559]="Petite comète verte"
-T[21560]="Petite comète violette"
-T[21561]="Petite comète blanche"
-T[21562]="Petite comète jaune"
-T[21563]="Anneau de Don Rodrigue"
-T[21565]="Rune de perfection"
-T[21566]="Rune de perfection"
-T[21567]="Rune de devoir"
-T[21568]="Rune de devoir"
-T[21569]="Lanceur de fusée"
-T[21570]="Lanceur de chapelets"
-T[21571]="Chapelet de comètes bleues"
-T[21574]="Chapelet de comètes vertes"
-T[21575]="Chapelet de comètes violettes"
-T[21576]="Chapelet de comètes rouges"
-T[21577]="Chapelet de comètes blanche"
-T[21578]="Chapelet de comètes jaunes"
-T[21579]="Tentacule de C'Thun vaincu"
-T[21581]="Gantelets d'annihilation"
-T[21582]="Torsade  du Dieu très ancien"
-T[21583]="Cape de clarté"
-T[21585]="Gantelets du sombre orage"
-T[21586]="Ceinture d'agonie sans fin"
-T[21589]="Grande comète bleue"
-T[21590]="Grande comète verte"
-T[21591]="Grande comète violette"
-T[21592]="Grande comète rouge"
-T[21593]="Grande comète blanche"
-T[21595]="Grande comète jaune"
-T[21596]="Anneau du tueur de dieu"
-T[21597]="Sceptre royal de Vek'lor"
-T[21598]="Ceinture royale qiraji"
-T[21600]="Bottes de l'épiphanie"
-T[21601]="Anneau de l'empereur Vek'lor"
-T[21602]="Brassards d'exécution quiraji"
-T[21604]="Bracelets de rédemption royale"
-T[21605]="Gants du temple caché"
-T[21606]="Ceinture de l'empereur déchu"
-T[21607]="Torsade de l'empereur déchu"
-T[21608]="Amulette de Vek'nilash"
-T[21609]="Ceinture régénérante de Vek'nilash"
-T[21616]="Aiguillon d'Huhuran"
-T[21618]="Garde-poignets de profanateur de ruche"
-T[21619]="Gants du messie"
-T[21620]="Anneau du martyr"
-T[21622]="Fémur de silithide aiguisé"
-T[21623]="Gantelets du champion vertueux"
-T[21624]="Gantelets de Kalimdor"
-T[21625]="Broche scarabée"
-T[21645]="Bottes de tunnelière de la ruche"
-T[21647]="Fétiche du ravageur des sables"
-T[21648]="Bottes recomposées"
-T[21650]="Ancien éventreur qiraji"
-T[21663]="Robe du saint gardien"
-T[21664]="Collier barbelé"
-T[21665]="Mantelet de vengeance cruelle"
-T[21667]="Cuissards de lumière flamboyante"
-T[21669]="Casque des lianes rampantes"
-T[21670]="Insigne de garde-essaim"
-T[21672]="Gants de coercition"
-T[21674]="Gantelets de détermination inébranlable"
-T[21677]="Anneau de fureur qiraji"
-T[21678]="Collier de pureté"
-T[21681]="Anneau du dévoré"
-T[21685]="Scarabée pétrifié"
-T[21687]="Anneau de ténèbres d'Ukko"
-T[21690]="Charme d'Angelista"
-T[21693]="Semblance du dévoreur"
-T[21694]="Mantelet ternaire"
-T[21695]="Toucher d'Angelista"
-T[21700]="Pendentif du gardien qiraji"
-T[21702]="Amulette de vile sauvegarde"
-T[21707]="Anneau de pensée foisonnante"
-T[21714]="Chapelet de grandes comètes bleues"
-T[21716]="Chapelet de grandes comètes vertes"
-T[21717]="Chapelet de grandes comètes violettes"
-T[21718]="Chapelet de grandes comètes rouges"
-T[21719]="Chapelet de grandes comètes blanches"
-T[21720]="Chapelet de grandes comètes jaunes"
-T[21721]="Lueur de la lune"
-T[21747]="Pétards de fête"
-T[21761]="Clé de coffre de scarabées"
-T[21762]="Clé de coffre de scarabées supérieur"
-T[21809]="Fureur de l'essaim oublié"
-T[21815]="Gage d'amour"
-T[21829]="Flacon de parfum"
-T[21833]="Eau de Cologne"
-T[21839]="Sceptre du faux prophète"
-T[21928]="Echantillon de sang de Berceau-de-l'Hiver"
-T[21935]="Ectoplasme stable"
-T[21936]="Ectoplasme glacé"
-T[21937]="Ectoplasme brûlé"
-T[21938]="Coeur de magma"
-T[21939]="Bâtonnet élémentaire de corruption"
-T[21982]="Perle de guerre ogre"
-T[21987]="Incendicite d'Incendius"
-T[21988]="Braise du prophète ardent"
-T[22014]="Brasero béni"
-T[22048]="Amulette du seigneur Valthalak"
-T[22052]="Brasero de signal"
-T[22094]="Varech de sang"
-T[22191]="Tunique de mailles en obsidienne"
-T[22192]="Elixir d'esquive de varech de sang"
-T[22193]="Elixir de résistance de varech de sang"
-T[22194]="Emprise noire du Destructeur"
-T[22195]="Ceinture légère en obsidienne"
-T[22196]="Cuirasse épaisse en obsidienne"
-T[22197]="Ceinture lourde en obsidienne"
-T[22198]="Bouclier dentelé en obsidienne"
-T[22201]="Reliquaire de pureté"
-T[22202]="Petit éclat d'obsidienne"
-T[22203]="Grand éclat d'obsidienne"
-T[22206]="Bouquet de roses rouges"
-T[22209]="Plans : Ceinture lourde en obsidienne"
-T[22214]="Plans : Ceinture légère en obsidienne"
-T[22216]="Glande à venin de Venoxis"
-T[22217]="Glande à venin de Kurinnaxx"
-T[22220]="Plans : Emprise noire du Destructeur"
-T[22222]="Plans : Cuirasse épaisse en obsidienne"
-T[22224]="Essence de spectre railleur"
-T[22226]="Restes druidiques"
-T[22227]="Relique de Brise-stellaire"
-T[22228]="Epée brillante de fanatisme"
-T[22229]="Cendres d'âme de banni"
-T[22246]="Bourse enchantée en tisse-mage"
-T[22248]="Sac enchanté en étoffe runique"
-T[22249]="Grand sac d'enchantement"
-T[22250]="Bourse d'herbes"
-T[22251]="Sac d'herbes cénarien"
-T[22252]="Sacoche de Cénarius"
-T[22307]="Patron : Bourse enchantée en tisse-mage"
-T[22308]="Patron : Sac enchanté en étoffe runique"
-T[22309]="Patron : Grand sac d'enchantement"
-T[22310]="Patron : Sac d'herbes cénarien"
-T[22312]="Patron : Sacoche de Cénarius"
-T[22324]="Kimchi d'hiver"
-T[22338]="Cendre volcanique"
-T[22349]="Cuirasse désacralisée"
-T[22350]="Tunique désacralisée"
-T[22351]="Robe désacralisée"
-T[22352]="Cuissots désacralisés"
-T[22353]="Heaume désacralisé"
-T[22354]="Espauliers désacralisés"
-T[22355]="Brassards désacralisées"
-T[22356]="Sangle désacralisée"
-T[22357]="Gantelets désacralisés"
-T[22358]="Solerets désacralisés"
-T[22359]="Cuissards désacralisés"
-T[22360]="Couvre-chef désacralisé"
-T[22361]="Spallières désacralisées"
-T[22362]="Protège-poignets désacralisés"
-T[22363]="Ceinturon désacralisé"
-T[22364]="Garde-mains désacralisés"
-T[22365]="Bottes désacralisées"
-T[22366]="Jambières désacralisées"
-T[22367]="Diadème désacralisé"
-T[22368]="Protège-épaules désacralisés"
-T[22369]="Manchettes désacralisées"
-T[22370]="Ceinture désacralisée"
-T[22371]="Gants désacralisés"
-T[22372]="Sandales désacralisées"
-T[22381]="Echantillon de venin de Silithus"
-T[22383]="Lame feuille-de-saule"
-T[22384]="Eloquente"
-T[22385]="Jambières titanesques"
-T[22392]="Formule : Enchantd'arme 2M - Agilité"
-T[22396]="Totem de vie"
-T[22399]="Idole de santé"
-T[22402]="Libram de grâce"
-T[22434]="Chapeau de sang"
-T[22435]="Dard de Gorishi"
-T[22520]="Le phylactère of Kel'Thuzad"
-T[22525]="Morceaux de démon des cryptes"
-T[22526]="Fragments d'os"
-T[22527]="Noyau des éléments"
-T[22529]="Palme sauvage"
-T[22637]="Idole primordiale hakkari"
-T[22651]="Jambières de voltigeur en plaques"
-T[22652]="Gilet glaciaire"
-T[22654]="Gants glaciaires"
-T[22655]="Poignets glaciaires"
-T[22658]="Cape glaciaire"
-T[22660]="Etreinte de Gaïa"
-T[22661]="Tunique polaire"
-T[22662]="Gants polaires"
-T[22663]="Brassards polaires"
-T[22664]="Cuirasse glacécaille"
-T[22665]="Brassards glacécaille"
-T[22666]="Gantelets glacécaille"
-T[22669]="Cuirasse plaie-de-glace"
-T[22670]="Gantelets plaie-de-glace"
-T[22671]="Brassards plaie-de-glace"
-T[22672]="Cuissards de sentinelle en plaques"
-T[22673]="Jambières de voltigeur en anneaux"
-T[22676]="Jambières de voltigeur en mailles"
-T[22682]="Rune de givre"
-T[22683]="Patron : Etreinte de Gaïa"
-T[22726]="Fragment d'Atiesh"
-T[22728]="Commande de chariotte à vapeur"
-T[22732]="Marque de C'Thun"
-T[22733]="Tête d'Atiesh"
-T[22734]="Talon d'Atiesh"
-T[22740]="Pantalon de voltigeur en cuir"
-T[22741]="Pantalon de voltigeur en peau de lézard"
-T[22747]="Jambière de voltigeur en soie"
-T[22748]="Jambières de sentinelle en anneaux"
-T[22749]="Pantalon de sentinelle en cuir"
-T[22750]="Pantalon de sentinelle en peau de lézard"
-T[22752]="Jambières de sentinelle en soie"
-T[22753]="Cuissards de sentinelle lamellaires"
-T[22756]="Gilet sylvestre"
-T[22757]="Couronne sylvestre"
-T[22758]="Epaulières sylvestres"
-T[22759]="Casque de la ronceraie"
-T[22760]="Bottes de la ronceraie"
-T[22761]="Ceinture de la ronceraie"
-T[22766]="Plans : Cuirasse de vignefer"
-T[22767]="Plans : Gants de vignefer"
-T[22768]="Plans : Ceinture de vignefer"
-T[22769]="Patron : Ceinture de la ronceraie"
-T[22770]="Patron : Bottes de la ronceraie"
-T[22771]="Patron : Casque de la ronceraie"
-T[22772]="Patron : Epaulières sylvestres"
-T[22773]="Patron : Couronne sylvestre"
-T[22774]="Patron : Gilet sylvestre"
-T[22843]="Grèves de garde de sang en anneaux"
-T[22852]="Bottines de garde de sang en peau de dragon"
-T[22855]="Brodequins de garde de sang en tisse-effroi"
-T[22856]="Brodequins de garde de sang en cuir"
-T[22857]="Grèves de garde de sang en mailles"
-T[22858]="Grèves de garde de sang en plaques"
-T[22859]="Brodequins de garde de sang en satin"
-T[22860]="Brodequins de garde de sang en soie"
-T[22862]="Cestes de garde de sang en anneaux"
-T[22863]="Poignes de garde de sang en peau de dragon"
-T[22864]="Poignes de garde de sang en cuir"
-T[22865]="Protège-mains de garde de sang en tisse-effroi"
-T[22867]="Cestes de garde de sang en mailles"
-T[22868]="Gantelets de garde de sang en plaques"
-T[22869]="Protège-mains de garde de sang en satin"
-T[22870]="Protège-mains de garde de sang en soie"
-T[22872]="Armure de légionnaire en plaques"
-T[22873]="Jambières de légionnaire en plaques"
-T[22874]="Haubert de légionnaire en anneaux"
-T[22875]="Cuissards de légionnaire en anneaux"
-T[22876]="Haubert de légionnaire en mailles"
-T[22877]="Plastron de légionnaire en peau de dragon"
-T[22878]="Jambières de légionnaire en peau de dragon"
-T[22879]="Plastron de légionnaire en cuir"
-T[22880]="Cuissards de légionnaire en cuir"
-T[22881]="Cuissards de légionnaire en tisse-effroi"
-T[22882]="Cuissards de légionnaire en satin"
-T[22883]="Cuissards de légionnaire en soie"
-T[22884]="Tunique de légionnaire en tisse-effroi"
-T[22885]="Tunique de légionnaire en satin"
-T[22886]="Tunique de légionnaire en soie"
-T[22887]="Cuissards de légionnaire en mailles"
-T[22890]="Tome de Gardien de givre V"
-T[22892]="Pierre nécrotique pâle"
-T[22897]="Tome d'Invocation de nourriture VII"
-T[22935]="Larme de givre"
-T[22939]="Bague des prières inexaucées"
-T[22940]="Espauliers plaie-de-glace"
-T[22941]="Protège-épaules polaires"
-T[22943]="Pendentif de la pierre pernicieuse"
-T[22947]="Pendentif des noms oubliés"
-T[22954]="Baiser de l'araignée"
-T[22961]="Bague de réanimation"
-T[22967]="Spallières glacécaille"
-T[22968]="Mantelet glacial"
-T[22981]="Collier perdu de Gluth"
-T[23001]="Oeil de diminution"
-T[23004]="Idole de longévité"
-T[23005]="Totem de l'eau courante"
-T[23006]="Libram de lumière"
-T[23018]="Chevalière du défenseur déchu"
-T[23019]="Heaume plaie-de-glace"
-T[23020]="Casque polaire"
-T[23023]="Torque de sadique"
-T[23025]="Sceau des damnés"
-T[23027]="Cordialité du pardon"
-T[23028]="Bague du grêlon"
-T[23031]="Bague de l'inévitable"
-T[23032]="Coiffure glaciale"
-T[23033]="Camail glacécaille"
-T[23036]="Collier de nécropsie"
-T[23037]="Anneau de ferveur spirituelle"
-T[23038]="Bague des forces contre-nature"
-T[23042]="Reflet d'Horreb"
-T[23053]="Talisman bouillonnant de Stormrage"
-T[23055]="Mot de dégel"
-T[23057]="Gemme des innocents enchaînés"
-T[23059]="Anneau du cuirassier"
-T[23060]="Anneau de la faucheuse d'os"
-T[23061]="Anneau de foi"
-T[23062]="Anneau de givrefeu"
-T[23063]="Anneau de pestecoeur"
-T[23064]="Anneau de marcherêve"
-T[23065]="Anneau de Brise-terre"
-T[23066]="Anneau de rédemption"
-T[23067]="Anneau de traqueur des cryptes"
-T[23125]="Chaînes de la liche"
-T[23160]="Pain de l'amitié"
-T[23161]="Citronnade fraîchement pressée"
-T[23197]="Idole de la lune"
-T[23199]="Totem de l'orage"
-T[23203]="Libram de ferveur"
-T[23237]="Anneau de la flamme éternelle"
-T[23243]="Epaulières de champion en plaques"
-T[23244]="Casque de champion en plaques"
-T[23250]="Coquille prismatique"
-T[23251]="Casque de champion en anneaux"
-T[23252]="Epaulières de champion en anneaux"
-T[23253]="Protège-front de champion en peau de dragon"
-T[23254]="Epaulières de champion en peau de dragon"
-T[23255]="Capuche de champion en tisse-effroi"
-T[23256]="Spallières de champion en tisse-effroi"
-T[23257]="Casque de champion en cuir"
-T[23258]="Epaulières de champion en cuir"
-T[23259]="Protège-front de champion en mailles"
-T[23260]="Espauliers de champion en mailles"
-T[23261]="Chaperon de champion en satin"
-T[23262]="Mantelet de champion en satin"
-T[23263]="Capuche de champion en soie"
-T[23264]="Mantelet de champion en soie"
-T[23272]="Cuirasse lamellaire de chevalier-capitaine"
-T[23273]="Jambières lamellaires de chevalier-capitaine"
-T[23274]="Gantelets lamellaires de chevalier-capitaine"
-T[23275]="Solerets lamellaires de chevalier-capitaine"
-T[23276]="Protège-front lamellaire de lieutenant-commandant"
-T[23277]="Epaulières lamellaires de lieutenant-commandant"
-T[23278]="Grèves de chevalier-lieutenant en anneaux"
-T[23279]="Cestes de chevalier-lieutenant en anneaux"
-T[23280]="Poignes de chevalier-lieutenant en peau de dragon"
-T[23281]="Bottines de chevalier-lieutenant en peau de dragon"
-T[23282]="Protège-mains de chevalier-lieutenant en tisse-effroi"
-T[23283]="Brodequins de chevalier-lieutenant en tisse-effroi"
-T[23284]="Poignes de chevalier-lieutenant en cuir"
-T[23285]="Brodequins de chevalier-lieutenant en cuir"
-T[23286]="Gantelets de chevalier-lieutenant en plaques"
-T[23287]="Grèves de chevalier-lieutenant en plaques"
-T[23288]="Protège-mains de chevalier-lieutenant en satin"
-T[23289]="Brodequins de chevalier-lieutenant en satin"
-T[23290]="Protège-mains de chevalier-lieutenant en soie"
-T[23291]="Brodequins de chevalier-lieutenant en soie"
-T[23292]="Haubert de chevalier-capitaine en anneaux"
-T[23293]="Cuissards de chevalier-capitaine en anneaux"
-T[23294]="Plastron de chevalier-capitaine en peau de dragon"
-T[23295]="Jambières de chevalier-capitaine en peau de dragon"
-T[23296]="Cuissards de chevalier-capitaine en tisse-effroi"
-T[23297]="Tunique de chevalier-capitaine en tisse-effroi"
-T[23298]="Plastron de chevalier-capitaine en cuir"
-T[23299]="Cuissards de chevalier-capitaine en cuir"
-T[23300]="Haubert de chevalier-capitaine en plaques"
-T[23301]="Jambières de chevalier-capitaine en plaques"
-T[23302]="Cuissards de chevalier-capitaine en satin"
-T[23303]="Tunique de chevalier-capitaine en satin"
-T[23304]="Cuissards de chevalier-capitaine en soie"
-T[23305]="Tunique de chevalier-capitaine en soie"
-T[23306]="Casque de lieutenant-commandant en anneaux"
-T[23307]="Epaulières de lieutenant-commandant en anneaux"
-T[23308]="Protège-front de lieutenant-commandant en peau de dragon"
-T[23309]="Epaulières de lieutenant-commandant en peau de dragon"
-T[23310]="Capuche de lieutenant-commandant en tisse-effroi"
-T[23311]="Spallières de lieutenant-commandant en tisse-effroi"
-T[23312]="Casque de lieutenant-commandant en cuir"
-T[23313]="Epaulières de lieutenant-commandant en cuir"
-T[23314]="Heaume de lieutenant-commandant en plaques"
-T[23315]="Epaulières de lieutenant-commandant en plaques"
-T[23316]="Chaperon de lieutenant-commandant en satin"
-T[23317]="Mantelet de lieutenant-commandant en satin"
-T[23318]="Capuche de lieutenant-commandant en soie"
-T[23319]="Mantelet de lieutenant-commandant en soie"
-T[23320]="Tablette d'Horion de flammes VI"
-T[23451]="Magelame de connétable"
-T[23452]="Tome de puissance de connétable"
-T[23453]="Tome de restauration de connétable"
-T[23454]="Marteau de guerre de connétable"
-T[23455]="Démolisseur de connétable"
-T[23456]="Vivelame de connétable"
-T[23464]="Masse d'armes de grand seigneur de guerre"
-T[23465]="Destructeur de grand seigneur de guerre"
-T[23466]="Sorcelame de grand seigneur de guerre"
-T[23467]="Prestelame de seigneur de guerre"
-T[23468]="Tome de destruction de grand seigneur de guerre"
-T[23469]="Tome de guérison de grand seigneur"
-T[23567]="DEPRECATED ITEM"
-T[23684]="Bandage imprégné de cristaux"
-T[24101]="Livre de Morsure féroce V"
-T[24102]="Manuel d'Eviscération IX"
-T[34085]="Vêtements d’hiver rouge"
-T[34086]="Bottes d’hiver"
-T[34087]="Vêtements d’hiver vert"
-T[210147]="Unité d’autorecyclage de déchiqueteur"
-T[210781]="Bandages du phénix"
-T[215365]="Mantelet d’invocatrice"
-T[215366]="Corde d’invocatrice"
-T[217287]="Baguette mystique supérieure"
-T[220606]="Idole du Rêve"
-T[228175]="Libram de la sainte rapidité"
-T[228176]="Totem du tonnerre"
-T[232433]="Bandage épais en étoffe runique"
-T[241650]="Potion de soins majeure décolorée"
-T[246948]="Eau-de-feu distillée"
-T[247239]="Potion de soins inférieure décolorée"
-T[247240]="Potion de soins décolorée"
-T[247241]="Potion de soins supérieure décolorée"
-T[247242]="Potion de soins excellente décolorée"
-T[247754]="Élixir des arcanes mineur"
-T[247755]="Élixir de Force mineure"
-T[247786]="Granule de magie"
-T[247789]="Baguette d’entraînement de novice"
-T[248707]="Caisse détournée : composants de compagnon"
-T[248815]="Minerai de thorium lourd"
-T[248819]="Gangrecristal"
-T[248820]="Torbernite"
-T[248821]="Sauge démoniaque"
-T[248822]="Lotus mortifère"
-T[248823]="Hantefeuille"
-T[248824]="Gangrepeau"
-T[248825]="Gangrecuir"
-T[249144]="Baguette du Néant distordue"
-T[249232]="Baguette éternelle inférieure"
-T[249234]="Baguette branchonirique"
-T[249237]="Baguette éternelle supérieure"
-T[249274]="Stranglevigne"
-T[249385]="Baguette brillante"
-T[249391]="Pyrite"
-T[249392]="Bâton scintillant"
-T[249393]="Bâton des âmes"
-T[249394]="Orbe de clairvoyance mystique"
-T[249395]="Orbe des âmes"
-T[249396]="Champignon mystique"
-T[249397]="Doctrines de la Main d’argent"
-T[249398]="Icône en bois flotté poli"
-T[249399]="Lichen à volants"
-T[249409]="Teinture céruléenne"
-T[249410]="Acide sulfurique"
-T[249424]="Chaperose"
-T[249425]="Bauxite"
-T[249426]="Pechblende"
-T[249427]="Cuir immaculé"
-T[249428]="Peau immaculée"
-T[249429]="Écaille immaculée"
-T[249430]="Teinture magenta"
-T[249431]="Teinture viridienne"
-T[249432]="Papier de verre"
-T[249441]="Serres de la colère"
-T[249442]="Libram d’invocation"
-T[249443]="Totem de protection ancestrale"
-T[249453]="Bâton radieux"
-T[249454]="Bâton onirique"
-T[249455]="Conduit en vrai-argent"
-T[249456]="Jarre d’essence distordue"
-T[249469]="Cœur gelé de la montagne"
-T[249470]="Cœur brûlant de la montagne"
-T[249473]="Cœur dormant de la montagne"
-T[249726]="Barre d’azerothium"
-T[249796]="Baies d’Hyjal"
-T[249865]="Thé de sérénité"
-T[249866]="Thé royal"
-T[249867]="Thé aux racines"
-T[249868]="Thé de triage"
-T[249869]="Thé du soleil"
-T[249870]="Thé des sages"
-T[249871]="Frappé venimeux"
-T[249872]="Frappé gélatineux"
-T[249873]="Frppl mrrggl"
-T[249874]="Frappé calcifié"
-T[249875]="Frappé épicé"
-T[249876]="Frappé pernicieux"
-T[250065]="Mini-burgers de cerf savoureux"
-T[250066]="Pamplona d’envergure"
-T[250067]="Hachis de chauve-souris"
-T[250068]="Ragoût de tortue savoureux"
-T[250069]="Flanchet au poivre"
-T[250070]="Bruscitt d’ours"
-T[250071]="Steak de cerf fumant"
-T[250072]="Steak de frappe rapide"
-T[250073]="Côtelettes de raptor bouillantes"
-T[250074]="Poitrine d’ours"
-T[250075]="Effiloché de raptor préhistorique"
-T[250076]="Paupiette de raptor"
-T[250077]="Émincé de raptor aux deux épices"
-T[250078]="Œufs brouillés géants"
-T[250079]="Délicieuses bouchées au raptor"
-T[250080]="Omelette de petit déjeuner"
-T[250081]="Linguines aux palourdes"
-T[250327]="Potion de sens de prédateur"
-T[250328]="Élixir de ruse"
-T[250329]="Élixir de la phalange"
-T[250330]="Élixir des clercs mineur"
-T[250331]="Élixir des clercs inférieur"
-T[250332]="Élixir des clercs"
-T[250333]="Élixir des clercs supérieur"
-T[250334]="Élixir de robustesse"
-T[250335]="Élixir de robustesse supérieure"
-T[250336]="Élixir de régénération maudite"
-T[250337]="Élixir de la chouette"
-T[250338]="Élixir des sages"
-T[250339]="Élixir magesang mineur"
-T[250340]="Élixir magesang inférieur"
-T[250341]="Élixir magesang supérieur"
-T[250342]="Élixir des arcanes inférieur"
-T[250343]="Élixir de puissance de la nature"
-T[250344]="Élixir d’Esprit mineur"
-T[250345]="Élixir d’Esprit inférieur"
-T[250346]="Élixir d’Esprit"
-T[250347]="Élixir d’Esprit supérieur"
-T[250348]="Élixir de la baleine"
-T[250349]="Élixir de Force"
-T[250350]="Élixir de férocité"
-T[250351]="Élixir du grizzly"
-T[250353]="Élixir d’Intelligence inférieure"
-T[250354]="Élixir d’Intelligence"
-T[250482]="Bottes brillantes en cuivre"
-T[250483]="Bottes en argent fin"
-T[250484]="Jambières en argent fin"
-T[250485]="Gantelets en argent fin"
-T[250486]="Épaulières en argent fin"
-T[250487]="Cuirasse en argent fin"
-T[250488]="Cotte d’anneaux de vétéran"
-T[250489]="Cotte d’anneaux de garde"
-T[250490]="Cotte d’anneaux de protecteur"
-T[250491]="Cotte d’anneaux d’acolyte"
-T[250492]="Cotte d’anneaux de croisé"
-T[250493]="Jambières de vétéran en anneaux"
-T[250494]="Jambières de garde en anneaux"
-T[250495]="Jambières de protecteur en anneaux"
-T[250496]="Jambières d’acolyte en anneaux"
-T[250497]="Jambières de croisé en anneaux"
-T[250498]="Heaume de vétéran en anneaux"
-T[250499]="Heaume de garde en anneaux"
-T[250500]="Heaume de protecteur en anneaux"
-T[250501]="Heaume d’acolyte en anneaux"
-T[250502]="Heaume de croisé en anneaux"
-T[250503]="Bottes de vétéran"
-T[250504]="Bottes de garde"
-T[250505]="Bottes de protecteur"
-T[250506]="Bottes d’acolyte"
-T[250507]="Bottes de croisé"
-T[250508]="Gants de vétéran"
-T[250509]="Gants de garde"
-T[250510]="Gants de protecteur"
-T[250511]="Gants d’acolyte"
-T[250512]="Gants de croisé"
-T[250513]="Ceinture de vétéran en anneaux"
-T[250514]="Ceinture de garde en anneaux"
-T[250515]="Ceinture de protecteur en anneaux"
-T[250516]="Ceinture d’acolyte en anneaux"
-T[250517]="Ceinture de croisé en anneaux"
-T[250518]="Cotte d’anneaux argentés de vétéran"
-T[250519]="Cotte d’anneaux argentés de garde"
-T[250520]="Cotte d’anneaux argentés de protecteur"
-T[250521]="Cotte d’anneaux argentés d’acolyte"
-T[250522]="Cotte d’anneaux argentés de croisé"
-T[250523]="Jambières de vétéran en anneaux argentés"
-T[250524]="Jambières de garde en anneaux argentés"
-T[250525]="Jambières de protecteur en anneaux argentés"
-T[250526]="Jambières d’acolyte en anneaux argentés"
-T[250527]="Jambières de croisé en anneaux argentés"
-T[250528]="Heaume de vétéran en anneaux argentés"
-T[250529]="Heaume de garde en anneaux argentés"
-T[250530]="Heaume de protecteur en anneaux argentés"
-T[250531]="Heaume d’acolyte en anneaux argentés"
-T[250532]="Heaume de croisé en anneaux argentés"
-T[250533]="Thorax doré dur"
-T[250534]="Bottes dorées dures"
-T[250535]="Brassards dorés durs"
-T[250536]="Jambières dorées dures"
-T[250537]="Camail doré dur"
-T[250538]="Gantelets dorés durs"
-T[250539]="Espauliers dorés durs"
-T[250540]="Cuirasse brillante en mithril"
-T[250541]="Espauliers brillants en mithril"
-T[250542]="Bottes brillantes en mithril"
-T[250543]="Heaume brillant en mithril"
-T[250544]="Pantalon brillant en mithril"
-T[250545]="Gantelets brillants en mithril"
-T[250546]="Bottes d’officier"
-T[250547]="Bottes de sentinelle"
-T[250548]="Bottes de grand gardien"
-T[250549]="Bottes de préfet"
-T[250550]="Bottes de justicier"
-T[250551]="Gants d’officier"
-T[250552]="Gants de sentinelle"
-T[250553]="Gants de grand gardien"
-T[250554]="Gants de préfet"
-T[250555]="Gants de justicier"
-T[250556]="Ceinture d’officier"
-T[250557]="Ceinture de sentinelle"
-T[250558]="Ceinture de grand gardien"
-T[250559]="Ceinture de préfet"
-T[250560]="Ceinture de justicier"
-T[250561]="Solerets d’officier"
-T[250562]="Solerets de sentinelle"
-T[250563]="Solerets de grand gardien"
-T[250564]="Solerets de préfet"
-T[250565]="Solerets de justicier"
-T[250566]="Gantelets d’officier"
-T[250567]="Gantelets de sentinelle"
-T[250568]="Gantelets de grand gardien"
-T[250569]="Gantelets de préfet"
-T[250570]="Gantelets de justicier"
-T[250571]="Sangle d’officier"
-T[250572]="Sangle de sentinelle"
-T[250573]="Sangle de grand gardien"
-T[250574]="Sangle de préfet"
-T[250575]="Sangle de justicier"
-T[250576]="Espauliers d’officier"
-T[250577]="Espauliers de sentinelle"
-T[250578]="Espauliers de grand gardien"
-T[250579]="Espauliers de préfet"
-T[250580]="Espauliers de justicier"
-T[250581]="Garde-poignets d’officier"
-T[250582]="Garde-poignets de sentinelle"
-T[250583]="Garde-poignets de grand gardien"
-T[250584]="Garde-poignets de préfet"
-T[250585]="Garde-poignets de justicier"
-T[250586]="Espauliers bénis en plaques"
-T[250587]="Bottes bénies en plaques"
-T[250588]="Gantelets bénis en plaques"
-T[250589]="Gantelets impériaux en plaques"
-T[250590]="Brassards bénis en plaques"
-T[250591]="Jambières bénies en plaques"
-T[250592]="Ceinture bénie en plaques"
-T[250593]="Heaume béni en plaques"
-T[250594]="Plastron béni en plaques"
-T[250595]="Cuirasse en thorium enrichi"
-T[250596]="Jambières en thorium enrichi"
-T[250597]="Heaume en thorium enrichi"
-T[250598]="Cuissards de champion"
-T[250599]="Heaume infrangible"
-T[250600]="Cuissards de martyr"
-T[250601]="Cuirasse du salut"
-T[250602]="Coup de poing en laiton"
-T[250603]="Dory en bronze"
-T[250604]="Poings de fer"
-T[250605]="Lance en acier"
-T[250606]="Étoile du matin en fer"
-T[250607]="Épée courte en mithril"
-T[250608]="Marteau de guerre en mithril"
-T[250609]="Griffes en mithril"
-T[250610]="Claymore en mithril"
-T[250611]="Stylet en mithril"
-T[250612]="Hache d’armes chargée en mithril"
-T[250613]="Plombée en thorium"
-T[250614]="Ceste en thorium"
-T[250615]="Hache d’hast en thorium"
-T[250616]="Miséricorde audacieuse"
-T[250617]="Grave-Tempête"
-T[250618]="Bagh Nakh"
-T[250619]="Glaive en légionite"
-T[250620]="Bottes ornées en cuivre"
-T[250621]="Bottes étranges en cuivre"
-T[250932]="Potion d’explosion de sorts mineure"
-T[250933]="Potion d’explosion de sorts inférieure"
-T[250934]="Potion d’explosion de sorts"
-T[250935]="Potion d’explosion de sorts supérieure"
-T[250936]="Potion d’explosion de sorts excellente"
-T[250937]="Potion d’explosion de sorts majeure"
-T[250938]="Potion de frénésie mineure"
-T[250939]="Potion de frénésie inférieure"
-T[250940]="Potion de frénésie"
-T[250941]="Potion de frénésie supérieure"
-T[250942]="Potion de frénésie excellente"
-T[250943]="Potion de frénésie majeure"
-T[250944]="Potion de soigneur mineure"
-T[250945]="Potion de soigneur inférieure"
-T[250946]="Potion de soigneur"
-T[250947]="Potion de soigneur supérieure"
-T[250948]="Potion de soigneur excellente"
-T[250949]="Potion de soigneur majeure"
-T[250950]="Potion de sang envenimé"
-T[250951]="Potion de brume caustique"
-T[250953]="Potion de feu draconique"
-T[250954]="Potion de purge d’élémentaires"
-T[250955]="Potion de tueur de bêtes"
-T[251290]="Barre de légionite"
-T[251291]="Barre de thorium lourd"
-T[251524]="Fantaileron"
-T[251525]="Délice de fantaileron"
-T[252424]="Mules de dragonnet noir"
-T[252425]="Bottes noires en cuir"
-T[252426]="Chaussures en écailles de Murloc"
-T[252427]="Bottes lueur-de-lune"
-T[252428]="Ceinture de bagarreur en cuir"
-T[252429]="Ceinture de trappeur en cuir"
-T[252430]="Ceinture de défenseur en cuir"
-T[252431]="Ceinture totémique en cuir"
-T[252432]="Ceinture de chevaucheur de tempête en cuir"
-T[252433]="Ceinture de sagesse en cuir"
-T[252434]="Armure de défenseur en cuir"
-T[252435]="Armure totémique en cuir"
-T[252436]="Renfort d’armure moyen mystique"
-T[252437]="Renfort d’armure moyen énergique"
-T[252439]="Bottes de bagarreur en cuir"
-T[252440]="Bottes de trappeur en cuir"
-T[252441]="Bottes de défenseur en cuir"
-T[252442]="Bottes totémiques en cuir"
-T[252443]="Bottes de chevaucheur de tempête en cuir"
-T[252444]="Bottes de sagesse en cuir"
-T[252445]="Pantalon de défenseur en cuir"
-T[252446]="Pantalon totémique en cuir"
-T[252447]="Chaperon de défenseur en cuir"
-T[252448]="Chaperon totémique en cuir"
-T[252449]="Bottes d’homme des collines en cuir"
-T[252450]="Tunique de défenseur en cuir"
-T[252451]="Tunique totémique en cuir"
-T[252452]="Renfort d’armure lourd mystique"
-T[252453]="Renfort d’armure lourd énergique"
-T[252455]="Casque de défenseur en cuir"
-T[252456]="Casque totémique en cuir"
-T[252457]="Kilt de défenseur en cuir"
-T[252458]="Jambières totémiques en cuir"
-T[252459]="Ceinture de rôdeur en cuir"
-T[252460]="Ceinture de garde en cuir"
-T[252461]="Ceinture d’escarmouche en cuir"
-T[252462]="Renfort d’armure épais mystique"
-T[252463]="Renfort d’armure épais énergique"
-T[252465]="Chaussures de rôdeur en cuir"
-T[252466]="Chaussures de garde en cuir"
-T[252467]="Chaussures en suédine bleue"
-T[252468]="Bottes de rôdeur en cuir"
-T[252469]="Bottes de furtivité en cuir"
-T[252470]="Bottes de garde en cuir"
-T[252471]="Bottes de mande-ciel en cuir"
-T[252472]="Bottes de soigneur en cuir"
-T[252473]="Sangle de rôdeur en cuir"
-T[252474]="Sangle de furtivité en cuir"
-T[252475]="Sangle de garde en cuir"
-T[252476]="Sangle de mande-ciel en cuir"
-T[252477]="Sangle de soigneur en cuir"
-T[252478]="Pantalon en suédine bleue"
-T[252479]="Bottes corrompues en cuir"
-T[252480]="Armure en suédine bleue"
-T[252481]="Ceinture en suédine bleue"
-T[252482]="Chapeau en suédine bleue"
-T[252483]="Armure de l’aube"
-T[252484]="Tunique grumegueule"
-T[252485]="Heaume de l’ours de guerre"
-T[252486]="Jambières en plumacier"
-T[252487]="Renfort d’armure robuste mystique"
-T[252488]="Renfort d’armure robuste énergique"
-T[252490]="Armure de bagarreur en cuir"
-T[252491]="Armure de trappeur en cuir"
-T[252492]="Armure de chevaucheur de tempête en cuir"
-T[252493]="Armure de sagesse en cuir"
-T[252494]="Gants de bagarreur en cuir"
-T[252495]="Gants de trappeur en cuir"
-T[252496]="Gants de défenseur en cuir"
-T[252497]="Gants totémiques en cuir"
-T[252498]="Gants de chevaucheur de tempête en cuir"
-T[252499]="Gants de sagesse en cuir"
-T[252500]="Pantalon de bagarreur en cuir"
-T[252501]="Pantalon de trappeur en cuir"
-T[252502]="Pantalon de chevaucheur de tempête en cuir"
-T[252503]="Pantalon de sagesse en cuir"
-T[252504]="Chaperon de bagarreur en cuir"
-T[252505]="Chaperon de trappeur en cuir"
-T[252506]="Chaperon de chevaucheur de tempête en cuir"
-T[252507]="Chaperon de sagesse en cuir"
-T[252508]="Tunique de bagarreur en cuir"
-T[252509]="Tunique de trappeur en cuir"
-T[252510]="Tunique de chevaucheur de tempête en cuir"
-T[252511]="Tunique de sagesse en cuir"
-T[252512]="Casque de bagarreur en cuir"
-T[252513]="Casque de trappeur en cuir"
-T[252514]="Casque de chevaucheur de tempête en cuir"
-T[252515]="Casque de sagesse en cuir"
-T[252516]="Garde-jambes de bagarreur en cuir"
-T[252517]="Garde-jambes de trappeur en cuir"
-T[252518]="Kilt de chevaucheur de tempête en cuir"
-T[252519]="Jambières de sagesse en cuir"
-T[252520]="Ceinture de furtivité en cuir"
-T[252521]="Ceinture de traqueur en cuir"
-T[252522]="Ceinture de mande-ciel en cuir"
-T[252523]="Ceinture de soigneur en cuir"
-T[252524]="Gants de rôdeur en cuir"
-T[252525]="Gants de furtivité en cuir"
-T[252526]="Gants de traqueur en cuir"
-T[252527]="Gants de garde en cuir"
-T[252528]="Gants d’escarmouche en cuir"
-T[252529]="Gants de mande-ciel en cuir"
-T[252530]="Gants de soigneur en cuir"
-T[252531]="Chaussures de furtivité en cuir"
-T[252532]="Chaussures de mande-ciel en cuir"
-T[252533]="Chaussures de soigneur en cuir"
-T[252534]="Épaulières de rôdeur en cuir"
-T[252535]="Épaulières de furtivité en cuir"
-T[252536]="Épaulières de garde en cuir"
-T[252537]="Épaulières de mande-ciel en cuir"
-T[252538]="Épaulières de soigneur en cuir"
-T[252539]="Brassards de rôdeur en cuir"
-T[252540]="Brassards de furtivité en cuir"
-T[252541]="Brassards de garde en cuir"
-T[252542]="Brassards de mande-ciel en cuir"
-T[252543]="Brassards de soigneur en cuir"
-T[252544]="Ceinture ouvragée en cuir"
-T[252545]="Bottes ouvragées en cuir"
-T[252546]="Gants en suédine bleue"
-T[252547]="Gantelets de rôdeur en cuir"
-T[252548]="Gantelets de furtivité en cuir"
-T[252549]="Gantelets de garde en cuir"
-T[252550]="Gantelets de mande-ciel en cuir"
-T[252551]="Gantelets de soigneur en cuir"
-T[252552]="Armure ouvragée en cuir"
-T[252553]="Gantelets ouvragés en cuir"
-T[252554]="Épaulières en suédine bleue"
-T[252555]="Couronne ouvragée en cuir"
-T[252556]="Épaulières corrompues en cuir"
-T[252557]="Brassards ouvragés en cuir"
-T[252558]="Épaulettes ouvragées en cuir"
-T[252559]="Brassards en suédine bleue"
-T[252560]="Pantalon ouvragé en cuir"
-T[252561]="Couronne vivante"
-T[252562]="Bottes de traqueur en mailles"
-T[252563]="Bottes de mande-ciel en mailles"
-T[252564]="Bottes d’escarmouche en mailles"
-T[252565]="Bottes de soigneur en mailles"
-T[252566]="Épaulières de traqueur en mailles"
-T[252567]="Épaulières de mande-ciel en mailles"
-T[252568]="Épaulières d’escarmouche en mailles"
-T[252569]="Épaulières de soigneur en mailles"
-T[252570]="Brassards de traqueur en mailles"
-T[252571]="Brassards de mande-ciel en mailles"
-T[252572]="Brassards d’escarmouche en mailles"
-T[252573]="Brassards de soigneur en mailles"
-T[252574]="Bottes en écailles de scorpide souples"
-T[252575]="Ceinture en écailles de scorpide chargées"
-T[252576]="Solerets de traqueur en mailles"
-T[252577]="Solerets de mande-ciel en mailles"
-T[252578]="Solerets d’escarmouche en mailles"
-T[252579]="Solerets de soigneur en mailles"
-T[252580]="Jambières en écailles de scorpide souples"
-T[252581]="Heaume en écailles de scorpide chargées"
-T[252582]="Brassards en écailles de scorpide souples"
-T[252583]="Épaulières en écailles de scorpide chargées"
-T[252584]="Gantelets de traqueur en mailles"
-T[252585]="Gantelets de mande-ciel en mailles"
-T[252586]="Gantelets d’escarmouche en mailles"
-T[252587]="Gantelets de soigneur en mailles"
-T[252588]="Ceinture de traqueur en mailles"
-T[252589]="Ceinture de mande-ciel en mailles"
-T[252590]="Ceinture d’escarmouche en mailles"
-T[252591]="Ceinture de soigneur en mailles"
-T[252592]="Épaulières en écailles de scorpide souples"
-T[252593]="Brassards en écailles de scorpide chargées"
-T[252594]="Bottes en écailles de scorpide épaisses"
-T[252595]="Ceinture en écailles de scorpide souples"
-T[252596]="Gantelets en écailles de scorpide chargées"
-T[252597]="Heaume en écailles de scorpide souples"
-T[252598]="Gilet en écailles de scorpide chargées"
-T[252599]="Gilet en écailles de scorpide souples"
-T[252600]="Jambières en écailles de scorpide chargées"
-T[252601]="Solerets en écailles de scorpide souples"
-T[252602]="Bottes en écailles de scorpide chargées"
-T[252603]="Jambières en écailles de dragon rouge"
-T[252604]="Heaume en écailles de dragon bleu"
-T[252605]="Heaume en écailles de dragon noir"
-T[252606]="Jambières en écailles de scorpide immaculées"
-T[253664]="Sac de composants en lin"
-T[253667]="Sac de composants en laine"
-T[253885]="Écharpe d’arcaniste novice"
-T[253887]="Écharpe ardente de novice"
-T[253889]="Bottes immaculées"
-T[253891]="Bottes soyeuses"
-T[253893]="Bottes des flammes"
-T[253895]="Bottes ombreuses"
-T[253897]="Bottes nacrées"
-T[253899]="Bottes brillantes"
-T[253901]="Robe immaculée filigranée"
-T[253903]="Robe soyeuse filigranée"
-T[253905]="Robe des flammes filigranée"
-T[253907]="Robe ombreuse filigranée"
-T[253909]="Robe nacrée filigranée"
-T[253911]="Robe brillante filigranée"
-T[253913]="Gants immaculés"
-T[253915]="Gants soyeux"
-T[253917]="Gants des flammes"
-T[253919]="Gants ombreux"
-T[253921]="Gants nacrés"
-T[253923]="Gants brillants"
-T[253925]="Écharpe immaculée"
-T[253927]="Écharpe soyeuse"
-T[253929]="Écharpe des flammes"
-T[253931]="Écharpe ombreuse"
-T[253933]="Écharpe nacrée"
-T[253935]="Écharpe brillante"
-T[253937]="Jambières immaculées filigranées"
-T[253939]="Jambières soyeuses filigranées"
-T[253941]="Jambières des flammes filigranées"
-T[253943]="Jambières ombreuses filigranées"
-T[253945]="Jambières nacrées filigranées"
-T[253947]="Jambières brillantes filigranées"
-T[253949]="Diadème immaculé"
-T[253951]="Diadème soyeux"
-T[253953]="Diadème des flammes"
-T[253955]="Diadème ombreux"
-T[253957]="Diadème nacré"
-T[253959]="Diadème brillant"
-T[253961]="Robe immaculée"
-T[253963]="Robe soyeuse"
-T[253965]="Robe des flammes"
-T[253967]="Robe ombreuse"
-T[253969]="Robe nacrée"
-T[253971]="Robe brillante"
-T[253973]="Sac de composants en soie"
-T[253975]="Diadème immaculé filigrané"
-T[253977]="Diadème soyeux filigrané"
-T[253979]="Diadème des flammes filigrané"
-T[253981]="Diadème ombreux filigrané"
-T[253983]="Diadème nacré filigrané"
-T[253985]="Diadème brillant filigrané"
-T[253987]="Jambières immaculées"
-T[253989]="Jambières soyeuses"
-T[253991]="Jambières des flammes"
-T[253993]="Jambières ombreuses"
-T[253995]="Jambières nacrées"
-T[253997]="Jambières brillantes"
-T[253999]="Jambières terrestres"
-T[254001]="Mules ambrées"
-T[254003]="Mules écumeuses"
-T[254005]="Mules embrasées"
-T[254007]="Mules noires"
-T[254009]="Mules dorées"
-T[254011]="Mules radieuses"
-T[254013]="Mules terrestres en soie"
-T[254015]="Chaperon terrestre en soie"
-T[254017]="Gants terrestres en soie"
-T[254019]="Crispins terrestres en soie"
-T[254021]="Protège-mains ambrés"
-T[254023]="Protège-mains écumeux"
-T[254025]="Protège-mains embrasés"
-T[254027]="Protège-mains noirs"
-T[254029]="Protège-mains dorés"
-T[254031]="Protège-mains radieux"
-T[254033]="Épaulières terrestres en soie"
-T[254035]="Sac de composants en tisse-mage"
-T[254037]="Corde ambrée"
-T[254039]="Corde écumeuse"
-T[254041]="Corde embrasée"
-T[254043]="Corde noire"
-T[254045]="Corde dorée"
-T[254047]="Corde radieuse"
-T[254049]="Épaulières d’or-du-Néant"
-T[254051]="Épaulières d’écume-du-Néant"
-T[254053]="Épaulières de flamme-du-Néant"
-T[254055]="Épaulières de perle-du-Néant"
-T[254057]="Épaulières d’éclat-du-Néant"
-T[254059]="Épaulières de lumière-du-Néant"
-T[254061]="Crispins d’or-du-Néant"
-T[254063]="Crispins d’écume-du-Néant"
-T[254065]="Crispins de flamme-du-Néant"
-T[254067]="Crispins de perle-du-Néant"
-T[254069]="Crispins d’éclat-du-Néant"
-T[254071]="Crispins de lumière-du-Néant"
-T[254073]="Corde en tisse-fantôme"
-T[254075]="Gants en tisse-terrestre"
-T[254077]="Corde en tisse-terrestre"
-T[254079]="Sac de composants en étoffe runique"
-T[254081]="Corde cintrée ambrée"
-T[254083]="Corde cintrée écumeuse"
-T[254085]="Corde cintrée embrasée"
-T[254087]="Corde cintrée noire"
-T[254089]="Corde cintrée dorée"
-T[254091]="Corde cintrée radieuse"
-T[254093]="Bottes en tisse-terrestre"
-T[254095]="Gants ambrés"
-T[254097]="Gants écumeux"
-T[254099]="Gants embrasés"
-T[254101]="Gants noirs"
-T[254103]="Gants dorés"
-T[254105]="Gants radieux"
-T[254107]="Sandales ambrées"
-T[254109]="Sandales écumeuses"
-T[254111]="Sandales embrasées"
-T[254113]="Sandales noires"
-T[254115]="Sandales dorées"
-T[254117]="Sandales radieuses"
-T[254119]="Mantelet en tisse-terrestre"
-T[254121]="Gilet en tisse-terrestre"
-T[254123]="Crispins en étoffe runique"
-T[254125]="Jambières en tisse-terrestre"
-T[254127]="Mantelet en tisse-fantôme"
-T[254129]="Bottes en tisse-fantôme"
-T[254131]="Crispins en tisse-terrestre"
-T[254133]="Sac de composants en étoffe lunaire"
-T[254135]="Chaperon en tisse-fantôme"
-T[254137]="Couronne en tisse-terrestre"
-T[254139]="Sac de composants sans fond"
-T[255007]="Isoressort de golem"
-T[255645]="Glande à venin enflée"
-T[255715]="Anti-venin efficace"
-T[255716]="Cataplasme simple"
-T[255717]="Cataplasme rusé"
-T[255718]="Cataplasme excellent"
-T[255719]="Cataplasme puissant"
-T[255720]="Garrot en laine"
-T[255721]="Garrot en cuir"
-T[255722]="Garrot chirurgical"
-T[260784]="Languette SUR-T"
-T[260792]="Dynamite SUR-T"
-T[260793]="Bombe en cuivre SUR-T"
-T[260794]="Emballage Ev-Lan"
-T[260795]="Bombe en cuivre XL Ev-Lan"
-T[260796]="Rembourrage antidérapant SUR-T"
-T[260797]="Bombe en bronze SUR-T"
-T[260798]="Dynamite géante SUR-T"
-T[260799]="Cloche SUR-T"
-T[260800]="Mouton de sécurité"
-T[260801]="Mèche ignifugée Ev-Lan"
-T[260802]="Mortier en bronze Ev-Lan"
-T[260803]="Grenade Ev-Lan"
-T[260804]="Coque SUR-T"
-T[260805]="Bombe SUR-T"
-T[260806]="Cape d’urgence de terrain"
-T[260807]="Porte-créature compact"
-T[260808]="EZ-Thro Tru-Trigger"
-T[260809]="Bombe explosive VRÉ-clencheur"
-T[260810]="Parachute jetable SUR-T"
-T[260811]="Couteau de l’armée gnome"
-T[260812]="Plumerang"
-T[260813]="Tube SUR-T"
-T[260814]="Dynamite futée SUR-T"
-T[260815]="Obus Ev-Lan"
-T[260816]="Grenade en thorium Ev-Lan"
-T[260817]="Bombe ténébreuse Ev-Lan"
-T[260818]="Bombe de mana Ev-Lan"
-T[260819]="Transporteur de terrain Ev-Lan vers Gadgetzan"
-T[260820]="Déchiqueteur d’urgence SUR-T – Long-Guet"
-T[260821]="Transporteur de terrain SUR-VLAN vers le mont Hyjal"
-T[260822]="Batterie rechargeable super sûre"
-T[260823]="Transporteur dimensionnel vers le mont Hyjal"
-T[260824]="Pouletisateur gnome"
-T[260825]="Planeur gobelin ultraléger"
-T[260826]="Gnomish Weather Machine NYI"
-T[260827]="Camoufleur 52"
-T[260828]="Nitro-survolteurs SUR-T"
-T[260829]="Piston magnétique Ev-Lan"
-T[260830]="Téléporteur SUR-T"
-T[262888]="Commission de compagnon scellée"
-T[262889]="Commission d’expert scellée"
-T[262890]="Commission d’artisan scellée"
-T[263509]="Soufflé de Mur-Céleste"
-T[263512]="Bouchées à la chair de pinces"
-T[267341]="Confiture patte-douce"
-T[269900]="Dispositif de déploiement de bannière centaure"
-T[269902]="Pédale en forme de sabot"
-T[270866]="Relique des Titans"
-T[272403]="Sangle des vaillants"
-T[272941]="Bûches épaisses"
-T[273125]="Index de liche"
-T[273127]="Cœur de golem"
-T[273128]="Étincelle d’invention"
-T[273129]="Essence d’anarchie"
-T[273130]="Moteur de la non-mort"
-T[273131]="Cris en bouteille"
-T[273295]="Filets de poisson de saison"
-T[274030]="Essence malléable de la nature"
-T[274273]="Flacon de justesse naturelle"
-T[274274]="Flacon d’agression naturelle"
-T[274275]="Flacon de précision naturelle"
-T[274276]="Flacon de rapidité naturelle"
-T[274387]="Flèche plumevive"
-T[274388]="Munitions de frappe rapide"
-T[274971]="Ragoût de fruits de mer saumâtre"
-T[274976]="Bonne vieille viande de brochepâle"
-T[275604]="Gants de crache-venin"
-T[275605]="Corde de crache-venin"
-T[275606]="Souliers de crache-venin"
-T[275607]="Gants de couve-colonie"
-T[275608]="Corde de couve-colonie"
-T[275609]="Souliers de couve-colonie"
-T[275610]="Griffes de cloque-bilieuse"
-T[275611]="Ceinturon de cloque-bilieuse"
-T[275612]="Bottes de cloque-bilieuse"
-T[275613]="Griffes de saccage-essaim"
-T[275614]="Ceinturon de saccage-essaim"
-T[275615]="Bottes de saccage-essaim"
-T[275616]="Agrippeurs de tripécaille"
-T[275617]="Ceinture de tripécaille"
-T[275618]="Bottines de tripécaille"
-T[275619]="Agrippeurs de garde-couvée"
-T[275620]="Ceinture de garde-couvée"
-T[275621]="Bottines de garde-couvée"
-T[275622]="Poignes de sangtaille"
-T[275623]="Support de sangtaille"
-T[275624]="Croquenots de sangtaille"
-T[275625]="Poignes de couverain"
-T[275626]="Support de couverain"
-T[275627]="Croquenots de couverain"
-T[275968]="Chevalière de férocité d’initiation"
-T[275969]="Chevalière de clairvoyance d’initiation"
-T[275970]="Chevalière de détermination d’initiation"
-T[275971]="Chevalière de vigilance d’initiation"
-T[276538]="Kilt de mande-esprit"
-T[276539]="Gants de mande-esprit"
-T[276540]="Mantelet de mande-esprit"
-T[276541]="Bottes de mande-esprit"
-T[276992]="Cotte de mailles forge-ciel nuageuse"
-T[276993]="Garde-poignets forge-ciel nuageux"
-T[276994]="Gantelets forge-ciel nuageux"
-T[276995]="Chaîne forge-ciel nuageuse"
-T[276996]="Garde-jambes forge-ciel nuageux"
-T[276997]="Grèves forge-ciel nuageuses"
-T[276998]="Harnais tisse-souffle nuageux"
-T[276999]="Brassards tisse-souffle nuageux"
-T[277000]="Gants tisse-souffle nuageux"
-T[277001]="Ceinture tisse-souffle nuageuse"
-T[277002]="Chausses tisse-souffle nuageuses"
-T[277003]="Bottes tisse-souffle nuageuses"
-T[277004]="Pourpoint mêle-vent nuageux"
-T[277005]="Garde-bras mêle-vent nuageux"
-T[277006]="Mitaines mêle-vent nuageuses"
-T[277007]="Lanière mêle-vent nuageuse"
-T[277008]="Pantalon mêle-vent nuageux"
-T[277009]="Bottillons mêle-vent nuageux"
-T[277010]="Gilet fil-tempête nuageux"
-T[277011]="Crispins fil-tempête nuageux"
-T[277012]="Protège-mains fil-tempête nuageux"
-T[277013]="Corde fil-tempête nuageuse"
-T[277014]="Jambières fil-tempête nuageuses"
-T[277015]="Chaussures fil-tempête nuageuses"
-T[277016]="Cotte de mailles forge-ciel azur"
-T[277017]="Garde-poignets forge-ciel azur"
-T[277018]="Gantelets forge-ciel azur"
-T[277019]="Chaîne forge-ciel azur"
-T[277020]="Garde-jambes forge-ciel azur"
-T[277021]="Grèves forge-ciel azur"
-T[277022]="Harnais tisse-souffle azur"
-T[277023]="Brassards tisse-souffle azur"
-T[277024]="Gants tisse-souffle azur"
-T[277025]="Ceinture tisse-souffle azur"
-T[277026]="Chausses tisse-souffle azur"
-T[277027]="Bottes tisse-souffle azur"
-T[277028]="Pourpoint mêle-vent azur"
-T[277029]="Garde-bras mêle-vent azur"
-T[277030]="Mitaines mêle-vent azur"
-T[277031]="Lanière mêle-vent azur"
-T[277032]="Pantalon mêle-vent azur"
-T[277033]="Bottillons mêle-vent azur"
-T[277034]="Gilet fil-tempête azur"
-T[277035]="Crispins fil-tempête azur"
-T[277036]="Protège-mains fil-tempête azur"
-T[277037]="Corde fil-tempête azur"
-T[277038]="Jambières fil-tempête azur"
-T[277039]="Chaussures fil-tempête azur"
-T[277040]="Heaume forge-ciel nuageux"
-T[277041]="Espauliers forge-ciel nuageux"
-T[277042]="Chaperon tisse-souffle nuageux"
-T[277043]="Spallières tisse-souffle nuageuses"
-T[277044]="Couvre-chef mêle-vent nuageux"
-T[277045]="Drapé mêle-vent nuageux"
-T[277046]="Capuche fil-tempête nuageuse"
-T[277047]="Épaulettes fil-tempête nuageuses"
-T[277048]="Heaume forge-ciel azur"
-T[277049]="Espauliers forge-ciel azur"
-T[277050]="Chaperon tisse-souffle azur"
-T[277051]="Spallières tisse-souffle azur"
-T[277052]="Couvre-chef mêle-vent azur"
-T[277053]="Drapé mêle-vent azur"
-T[277054]="Capuche fil-tempête azur"
-T[277055]="Épaulettes fil-tempête azur"
-T[277132]="Lanceur de signal de supplanteur de moissonneur"
-T[277672]="Bottes grossières en anneaux de cuivre"
-T[277715]="Sac de composants en cuir léger"
-T[279246]="Torche de lumière"
-T[279247]="Libram inébranlable"
-T[279248]="Libram d’imprégnation"
-T[279249]="Totem d’urgence"
-T[279250]="Idole de rapidité"
-T[279251]="Idole des ours jumeaux"
-T[279252]="Corde cintrée de Sylvancienne"
-T[279253]="Collerette de hors-la-loi"
-T[279254]="Pantalon de Sylvancienne"
-T[279255]="Espauliers d’éternité"
-T[279256]="Garde-poignets de tranquillité"
-T[279257]="Garde-mains endeuillés"
-T[279258]="Renfort d’armure en cuir fauve"
-T[279259]="Lame en bois-de-fer"
-T[279260]="Hache de défense de la forêt"
-T[279261]="Vertmartel"
-T[279262]="Bouclier sempervirent"
-T[279263]="Solerets en thorium appauvri"
-T[279264]="Gantelets lourds en thorium"
-T[279265]="Cuissards en azerothium"
-T[279266]="Robe de dévastation ardente"
-T[279267]="Corde imprégnée de mana"
-T[279268]="Bottes incrustées de givre"
-T[279269]="Pèlerine gangrenée"
-T[279270]="Cape de la terre et du ciel"
-T[279271]="Sac d’âme gangresang"
-T[279272]="Lunettes d’ultra-précision SUR-T"
-T[279273]="Carabine de précision hyper luxe Mod. XVII"
-T[279938]="Établi de trappeur"
-T[279940]="Étude des toxines"
-T[279941]="Râtelier de tannage"
-T[279943]="Rouet"
-T[279944]="Meule à aiguiser"
-T[279945]="Machine à coudre"
-T[279947]="Hybrideur de graines"
-T[279948]="Jardin de pierres"
-T[279949]="Robot réparateur"
-T[279950]="Robot vendeur de composants"
-T[279951]="Laboratoire de médecin de peste"
-T[279952]="Fonderie en fusion"
-T[279955]="Forge magistrale"
-T[279956]="Puits de mana"
-T[279957]="Festin de Macaron"
-T[279959]="Métier à tisser"
-T[279960]="Magnétite"
-T[279961]="Kit de feu de camp de compagnon"
-T[279962]="Bougie d’encens"
-T[279964]="Serre"
-T[279965]="Râtelier de pêche"
-T[279966]="Hutte de pêche"
-T[279967]="Bocal à poisson"
-T[279968]="Trousse de premiers soins"
-T[279969]="Guide de terrain"
-T[279970]="Fermenteur"
-T[279972]="Bannière de faction"
-T[279973]="Bannière de faction"
-T[279974]="Kit de feu de camp de spécialiste"
-T[279976]="Luth enchanté"
-T[279978]="Tente du camp"
-T[279979]="Chaise du camp"
-T[279981]="Kit de feu de camp basique"
-T[279982]="Four en fer"
-T[279985]="Récupérateur arcanique"
-T[279987]="Forge arcanique"
-T[279988]="Enclume"
-T[279989]="Établi d’anarchiste"
-T[279990]="Laboratoire d’alchimie"
-T[280306]="Baudrier fantaisiste"
-T[280307]="Ceinturon à gadgets"
-T[280308]="Corde cliquetante"
-T[280310]="Lunettes molles"
-T[280311]="Lunettes tordues"
-T[280312]="Lunettes à bouton cassé"
-T[280313]="Lunettes cabossées"
-T[284869]="Grenade non sanctifiée"
-T[285275]="Sacoche de bombes en cuivre"
-T[285276]="Sacoche de bombes en bronze"
-T[285277]="Sacoche de bombes en fer"
-T[285278]="Sacoche de bombes en sombrefer"
-T[285279]="Marteau de forgeron fêlé"
-T[285280]="Marteau de forgeron en mithril"
-T[285281]="Marteau de forgeron en arcanite"
-T[285872]="Mantelet du Grand croisé"
-T[285873]="Espaulier brisé de Vaillefendre"
-T[285960]="Échantillon de permagivre"
-T[285962]="Chevalière de Gandling"
-T[286152]="Poisson cuirassé"
-T[291005]="Appât de campeur"
-T = BayzUI_Data._Table("Names-frFR", "npc")
-T[3]="Dévoreur"
-T[6]="Vermine kobold"
-T[30]="Araignée forestière"
-T[36]="Golem des moissons"
-T[38]="Nervi défias"
-T[40]="Mineur kobold"
-T[43]="Araignée minière"
-T[48]="Guerrier squelette"
-T[54]="Corina Steele"
-T[60]="Ruklar le trappeur"
-T[61]="Thuros Doigts-agiles"
-T[66]="Tharynn Bouden"
-T[68]="Guet de Hurlevent"
-T[69]="Loup des bois malade"
-T[74]="Kurran Steele"
-T[78]="Janos Maillepogne"
-T[79]="Narg le Sous-chef"
-T[80]="Travailleur kobold"
-T[92]="Elémentaire de roche"
-T[94]="Vide-gousset défias"
-T[95]="Contrebandier défias"
-T[98]="Sous-chef Rivepatte"
-T[99]="Morgaine la rusée"
-T[100]="Gruff Mord-vite"
-T[103]="Garrick Ladétrousse"
-T[113]="Sanglier Brocheroc"
-T[114]="Gardien des moissons"
-T[115]="Moissonneur"
-T[116]="Bandit défias"
-T[117]="Gnoll Rivepatte"
-T[118]="Rôdeur"
-T[119]="Longroin"
-T[121]="Eclaireur défias"
-T[122]="Malandrin défias"
-T[123]="Bâtard Rivepatte"
-T[124]="Brute Rivepatte"
-T[125]="Surveillant Rivepatte"
-T[126]="Cours-la-côte murloc"
-T[127]="Chasse-marée murloc"
-T[151]="Brog Lacouenne"
-T[152]="Frère Danil"
-T[154]="Grand déchireur"
-T[157]="Broche-tripes"
-T[167]="Morhan Langue-de-cuivre"
-T[171]="Guerrier murloc"
-T[190]="Dermot Johns"
-T[193]="Draconide bleu"
-T[196]="Eagan Tannepeau"
-T[197]="Maréchal McBride"
-T[198]="Khelden Bremen"
-T[199]="Jeune déchireur"
-T[202]="Squelette infernal"
-T[203]="Mage squelette"
-T[205]="Messager Plaie-de-nuit"
-T[206]="Croc noir Plaie-de-nuit"
-T[210]="Mâcheur d'os"
-T[212]="Guerrier Brisepoing"
-T[213]="Loup redoutable affamé"
-T[215]="Cours-la-nuit défias"
-T[217]="Araignée Tisse-venin"
-T[218]="Pilleur de tombes"
-T[222]="Nillen Andemar"
-T[223]="Dan Golthas"
-T[225]="Gavin Boinoueux"
-T[226]="Morg Boinoueux"
-T[227]="Mabel Solaj"
-T[228]="Avette Boichu"
-T[232]="Ray le fermier"
-T[233]="Saldean le fermier"
-T[234]="Gryan Roidemantel"
-T[235]="Salma Saldean"
-T[237]="Fermier Froncebouille"
-T[238]="Verna Froncebouille"
-T[239]="Tristevin Tonnebière"
-T[240]="Maréchal Dughan"
-T[241]="Remy « Deux fois »"
-T[244]="Maman Champierreux"
-T[246]="« Tatie » Bernice Champierreux"
-T[247]="Billy Maclure"
-T[248]="Mamie Champierreux"
-T[250]="Pa Maclure"
-T[251]="Maybell Maclure"
-T[252]="Tommy Joe Champierreux"
-T[253]="William Pilon"
-T[255]="Gerard Tiller"
-T[257]="Ouvrier kobold"
-T[258]="Joshua Maclure"
-T[261]="Garde Thomas"
-T[263]="Seigneur Ello Bouclenoire"
-T[264]="Commandant Althea Bouclenoire"
-T[265]="Madame Eva"
-T[266]="Wiley le noir"
-T[267]="Greffier Daltry"
-T[268]="Sirra Von'Indi"
-T[269]="Role Dreuger"
-T[270]="Conseiller Millstipe"
-T[271]="Ambassadeur Berrybuck"
-T[272]="Chef Grual"
-T[273]="Smitts l'aubergiste"
-T[274]="Hann le tavernier"
-T[275]="Whit Wantmal"
-T[276]="Viktori Prism'Antras"
-T[277]="Roberto Pupellyverbos"
-T[278]="Sara Timberlain"
-T[279]="Morgan Pilon"
-T[285]="Murloc"
-T[288]="La Tremblote"
-T[289]="Abercrombie"
-T[294]="Maréchal Haggard"
-T[295]="Aubergiste Farley"
-T[297]="Conservateur Folsom"
-T[299]="Jeune loup malade"
-T[300]="Zzarc' Vul"
-T[302]="Marie l'aveugle"
-T[311]="Sven Yorgen"
-T[313]="Theocritus"
-T[315]="Stalvan Mantebrume"
-T[325]="Hogan Ference"
-T[327]="Dent-d'or"
-T[328]="Zaldimar Wefhellt"
-T[330]="Princesse"
-T[331]="Maginor Dumas"
-T[332]="Maître Mathias Shaw"
-T[334]="Gath'Ilzogg"
-T[335]="Roussi"
-T[338]="Mazen Mac'Nadir"
-T[340]="Kendor Kabonka"
-T[341]="Contremaître Oslow"
-T[342]="Martie Jainrose"
-T[343]="Chef Breanna"
-T[344]="Magistrat Salomon"
-T[345]="Fouailleventre"
-T[346]="Tavernier Daniels"
-T[347]="Grison Demi-crin"
-T[348]="Zem Leeward"
-T[349]="Caporal Keeshan"
-T[352]="Dungar Grangodet"
-T[372]="Karm Plume-de-fer"
-T[374]="Rouage Clinquetourne"
-T[375]="Prêtresse Anetta"
-T[376]="Grande prêtresse Laurena"
-T[377]="Prêtresse Josetta"
-T[379]="Darcy"
-T[381]="Chef des docks Baren"
-T[382]="Maréchal Marris"
-T[383]="Jason Mathers"
-T[384]="Katie Hunter"
-T[385]="Cheval"
-T[390]="Entourage porcin"
-T[391]="Vieux Troubloeil"
-T[392]="Capitaine Grayson"
-T[395]="Markus"
-T[397]="Morganth"
-T[415]="Verner Bongoulot"
-T[423]="Bâtard des Carmines"
-T[424]="Braconnier des Carmines"
-T[426]="Brute des Carmines"
-T[428]="Condor redoutable"
-T[429]="Tisseur d'ombre Sombrepoil"
-T[430]="Mystique des Carmines"
-T[431]="Pourfendeur Sombrepoil"
-T[432]="Brute Sombrepoil"
-T[433]="Gnoll Sombrepoil"
-T[434]="Gnoll Sombrepoil enragé"
-T[435]="Champion Rochenoire"
-T[436]="Exhalombre Rochenoire"
-T[437]="Renégat Rochenoire"
-T[440]="Grunt Rochenoire"
-T[441]="Dragonnet noir"
-T[442]="Tarentule"
-T[445]="Alpha des Carmines"
-T[446]="Cogneur des Carmines"
-T[448]="Lardeur"
-T[449]="Truand défias"
-T[450]="Mage renégat défias"
-T[452]="Bandit Rivepatte"
-T[453]="Mystique Rivepatte"
-T[454]="Jeune Broche-tripes"
-T[456]="Oracle mineur murloc"
-T[458]="Chasseur murloc"
-T[459]="Drusilla La Salle"
-T[460]="Alamar Grimm"
-T[461]="Demisette Cloyce"
-T[462]="Vultros"
-T[464]="Garde Parker"
-T[465]="Dobbins le tavernier"
-T[466]="Général Marcus Jonathan"
-T[467]="Le traître défias"
-T[468]="Crieur public"
-T[469]="Lieutenant Doren"
-T[471]="Mère Croc"
-T[472]="Fenouillard"
-T[473]="Morgan le collecteur"
-T[474]="Sorcier-voleur défias"
-T[475]="Tunnelier kobold"
-T[476]="Géomancien kobold"
-T[480]="Golem des moissons rouillé"
-T[481]="Détrousseur défias"
-T[482]="Elling Trias"
-T[483]="Elaine Trias"
-T[485]="Estafette Rochenoire"
-T[486]="Tharil'zun"
-T[487]="Protecteur Bialon"
-T[488]="Protecteur Weaver"
-T[489]="Protecteur Dutfield"
-T[490]="Protecteur Gariel"
-T[491]="Intendant Lewis"
-T[494]="Gardienne Bukouris"
-T[495]="Gardienne Keefer"
-T[499]="Gardienne Paige"
-T[500]="Eclaireur Rivepatte"
-T[501]="Herboriste Rivepatte"
-T[502]="Benny Blaanco"
-T[503]="Seigneur Malathrom"
-T[504]="Trappeur défias"
-T[505]="Grande tarentule"
-T[506]="Sergent Promptegriffe"
-T[507]="Fenros"
-T[511]="Goule folle"
-T[513]="Lanceur de filet murloc"
-T[514]="Argus le forgeron"
-T[515]="Ecumeur murloc"
-T[517]="Oracle murloc"
-T[518]="Couineur"
-T[519]="Slark"
-T[520]="Brack"
-T[521]="Lupos"
-T[522]="Mor'Ladim"
-T[523]="Thor"
-T[524]="Sanglier Rochecuir"
-T[525]="Loup galeux"
-T[531]="Démon squelette"
-T[533]="Tisseur d'ombre Plaie-de-nuit"
-T[534]="Nefaru"
-T[539]="Araignée Tisse-venin pygmée"
-T[543]="Nalesette Portefauve"
-T[544]="Marcheur de l'ombre murloc"
-T[547]="Grand Broche-tripes"
-T[550]="Messager défias"
-T[565]="Loup redoutable enragé"
-T[568]="Guerrier Sombrepoil"
-T[569]="Solitaire verte"
-T[570]="Mangeur de cervelle"
-T[572]="Leprithus"
-T[573]="Découpeur 4000"
-T[574]="Naraxis"
-T[576]="Gardienne Ladimore"
-T[579]="Assassin Sombrepoil"
-T[580]="Manouvrier des Carmines"
-T[582]="Vieille Blanchette"
-T[584]="Kazon"
-T[587]="Guerrier Scalp-rouge"
-T[588]="Eclaireur Scalp-rouge"
-T[589]="Pilleur défias"
-T[590]="Pillard défias"
-T[594]="Malfrat défias"
-T[595]="Chasseur Scalp-rouge"
-T[596]="Noble manipulé"
-T[597]="Berserker Scalp-rouge"
-T[598]="Mineur défias"
-T[599]="Marisa du'Paige"
-T[603]="Mâchinistre"
-T[604]="Répandeur de peste"
-T[615]="Pisteur Rochenoire"
-T[616]="Cliqueteuse"
-T[619]="Adjurateur défias"
-T[620]="Poulet"
-T[622]="Ingénieur gobelin"
-T[628]="Ravageur noir"
-T[633]="Elaine Carevin"
-T[634]="Surveillant défias"
-T[636]="Canaille défias"
-T[639]="Edwin VanCleef"
-T[641]="Sculpteur gobelin"
-T[642]="Déchiqueteur de Sneed"
-T[644]="Rhahk'Zor"
-T[645]="Macaron"
-T[646]="M. Châtiment"
-T[647]="Capitaine Vertepeau"
-T[656]="Wilder Crispechardon"
-T[657]="Pirate défias"
-T[658]="Sten Rudebras"
-T[660]="Sorcier-docteur Scalp-rouge"
-T[661]="Jonathan Carevin"
-T[663]="Calor"
-T[664]="Benjamin Carevin"
-T[669]="Chasseur Casse-crâne"
-T[670]="Sorcier-docteur Casse-crâne"
-T[671]="Chasseur de têtes Scalp-rouge"
-T[672]="Chasseur d’esprit Casse-crâne"
-T[674]="Carrier de la KapitalRisk"
-T[675]="Contremaître de la KapitalRisk"
-T[676]="Géomètre de la KapitalRisk"
-T[677]="Bricoleur de la KapitalRisk"
-T[678]="Marteleur Mosh'Ogg"
-T[679]="Chaman Mosh'Ogg"
-T[680]="Seigneur Mosh'Ogg"
-T[681]="Jeune tigre de Strangleronce"
-T[683]="Jeune panthère"
-T[685]="Raptor de Strangleronce"
-T[686]="Raptor flagellant"
-T[687]="Traqueur de la jungle"
-T[688]="Basilic de pierre"
-T[689]="Basilic de cristal"
-T[690]="Basilic Oeil-de-glace"
-T[691]="Elémentaire d'eau inférieur"
-T[694]="Lanceur de haches Scalp-rouge"
-T[697]="Chaman Scalp-rouge"
-T[699]="Belluaire Scalp-rouge"
-T[701]="Mystique Scalp-rouge"
-T[702]="Charognard Scalp-rouge"
-T[703]="Lieutenant Tripecroc"
-T[704]="Loup des bois décharné"
-T[705]="Jeune loup décharné"
-T[706]="Jeune troll Crins-de-givre"
-T[707]="Trogg Mâcheroc"
-T[708]="Petit sanglier des rochers"
-T[709]="Combattant Mosh'Ogg"
-T[710]="Magicien Mosh'Ogg"
-T[711]="Ardo Crassepatte"
-T[712]="Vandale des Carmines"
-T[713]="Balir Martel-de-givre"
-T[714]="Talin Oeil-perçant"
-T[715]="Hemet Nesingwary Jr."
-T[716]="Barnil Potepierre"
-T[717]="Ajeck Rouack"
-T[718]="Sire S. J. Erlgadin"
-T[721]="Lapin"
-T[723]="Boucher Mosh'Ogg"
-T[724]="Trogg Mâcheroc mastoc"
-T[727]="Montagnard de Forgefer"
-T[728]="Bhag'thera"
-T[729]="Sin'Dall"
-T[730]="Téthis"
-T[731]="Roi Bangalash"
-T[733]="Sergent Yohwa"
-T[734]="Caporal Bluth"
-T[735]="Ruisselier murloc"
-T[737]="Kebok"
-T[738]="Soldat Thorsen"
-T[739]="Frère Nimetz"
-T[740]="Jeune dragonnet"
-T[741]="Dragonnet rêveur"
-T[742]="Wyrmide vert"
-T[743]="Marcherêve wyrmide"
-T[744]="Plaiedécaille vert"
-T[745]="Capitaine Plaiedécaille"
-T[746]="Ancien draconien"
-T[747]="Murloc des marais"
-T[750]="Cracheur des marais"
-T[751]="Dévoreur des marais"
-T[752]="Oracle des marais"
-T[754]="Sentinelle rebelle"
-T[755]="Rôdeboue Perdu"
-T[757]="Pêcheur Perdu"
-T[759]="Chasseur Perdu"
-T[760]="Marche-boue Perdu"
-T[763]="Chef Perdu"
-T[764]="Maraistreur"
-T[765]="Ancien Maraistreur"
-T[766]="Horreur enchevêtrée"
-T[767]="Jaguar du marécage"
-T[768]="Panthère des ombres"
-T[769]="Tarentule mortelle"
-T[770]="Caporal Kaleb"
-T[771]="Commandant Gangretrombe"
-T[773]="Krazek"
-T[777]="Amy Davenport"
-T[781]="Chasseur de têtes Casse-crâne"
-T[782]="Eclaireur Casse-crâne"
-T[783]="Berserker Casse-crâne"
-T[784]="Belluaire Casse-crâne"
-T[785]="Gardien squelette"
-T[786]="Grelin Blanchebarbe"
-T[787]="Soigneur squelette"
-T[789]="Kimberly Hiett"
-T[790]="Karen Taylor"
-T[791]="Lindsay Bouclebise"
-T[793]="Kara Adams"
-T[794]="Matt"
-T[795]="Mark"
-T[796]="Joshua"
-T[797]="Bo"
-T[798]="Salomon"
-T[799]="Kevin"
-T[800]="Kyle"
-T[801]="Eric"
-T[802]="Jay"
-T[804]="Dana"
-T[805]="Cameron"
-T[806]="John"
-T[807]="Lisa"
-T[808]="Grik'nir le Froid"
-T[810]="Aaron"
-T[811]="Jose"
-T[812]="Alma Jainrose"
-T[813]="Colonel Kurzen"
-T[814]="Sergent Malthus"
-T[815]="Hérode la Paperasse"
-T[818]="Mai'Zoth"
-T[819]="Serviteur d’Ilgalar"
-T[820]="Eclaireur Riell"
-T[821]="Capitaine Danuvin"
-T[822]="Jeune ours des forêts"
-T[823]="Adjoint Willem"
-T[824]="Terrassier défias"
-T[826]="Gardien Jan"
-T[827]="Gardien Mocarski"
-T[828]="Gardien Petras"
-T[829]="Adlin Fièroblique"
-T[830]="Clampant des sables"
-T[831]="Clampant des mers"
-T[832]="Diable de poussière"
-T[833]="Chef de meute coyote"
-T[834]="Coyote"
-T[836]="Durnan Coupefourrure"
-T[837]="Branstock Khalder"
-T[840]="Gardien Backus"
-T[842]="Bûcheron"
-T[843]="Gina MacGregor"
-T[844]="Antonio Perelli"
-T[846]="Goule pourrie"
-T[847]="Nathan"
-T[848]="Madison"
-T[849]="Rachel"
-T[850]="Erin"
-T[851]="Hannah"
-T[853]="Montagnard des Frigères"
-T[854]="Jeune Traqueur de la jungle"
-T[855]="Jeune raptor de Strangleronce"
-T[856]="Jeune raptor flagellant"
-T[857]="Donal Bongoulot"
-T[858]="Tisseuse des pleurs"
-T[859]="Garde Berton"
-T[861]="Eclaireur de Pierrêche"
-T[862]="Explorateur de Pierrêche"
-T[863]="Chasseur de Pierrêche"
-T[864]="Orc de Pierrêche"
-T[865]="Pisteur de Pierrêche"
-T[866]="Grunt de Pierrêche"
-T[867]="Cartographe de Pierrêche"
-T[868]="Chaman de Pierrêche"
-T[869]="Protecteur Dorana"
-T[870]="Protecteur Deni"
-T[871]="Guerrier Selécaille"
-T[873]="Oracle Selécaille"
-T[874]="Protecteur Korelor"
-T[875]="Seigneur des marées Selécaille"
-T[876]="Protecteur Leick"
-T[877]="Fourrageur Selécaille"
-T[878]="Eclaireur Galiaan"
-T[879]="Chasseur Selécaille"
-T[880]="Erlan Trimelande"
-T[881]="Surena Caledon"
-T[883]="Daim"
-T[885]="Gardien Keller"
-T[886]="Gardien Hartin"
-T[887]="Gardien Jordan"
-T[888]="Gardien Dodds"
-T[889]="Ogre Brisepoing"
-T[890]="Faon"
-T[892]="Sous-chef Brisepoing"
-T[893]="Lars"
-T[894]="Homer Champierreux"
-T[895]="Thorgas Grimson"
-T[896]="Veldan Pied-léger"
-T[898]="Worgen Plaie-de-nuit"
-T[900]="Bailli Conacher"
-T[903]="Garde Howe"
-T[905]="Trancheur frénétique"
-T[906]="Maximillian Crowe"
-T[907]="Keras Cœur-de-loup"
-T[908]="Flora Vent-argent"
-T[909]="Lame nocturne défias"
-T[910]="Enchanteur défias"
-T[911]="Llane Beshere"
-T[912]="Thran Khorman"
-T[913]="Lyria Du Lac"
-T[914]="Ander Germaine"
-T[915]="Jorik Kerridan"
-T[916]="Solm Hargrin"
-T[917]="Keryn Sylvius"
-T[918]="Osborne l'homme de la nuit"
-T[920]="Contaminé Plaie-de-nuit"
-T[921]="Bûcheron de la KapitalRisk"
-T[922]="Clampant des vases"
-T[923]="Jeune Ravageur noir"
-T[925]="Frère Sammuel"
-T[926]="Bromos Grummneur"
-T[927]="Frère Wilhelm"
-T[928]="Seigneur Grayson Brisombre"
-T[930]="Jeune veuve noire"
-T[931]="Ariena Plumorage"
-T[932]="Garde Bouclebise"
-T[933]="Garde Hiett"
-T[934]="Garde Clarke"
-T[935]="Garde Pearce"
-T[936]="Garde Adams"
-T[937]="Guerrier de la jungle de Kurzen"
-T[938]="Commando de Kurzen"
-T[939]="Troupe d'élite de Kurzen"
-T[940]="Guérisseur de Kurzen"
-T[941]="Réducteur de tête de Kurzen"
-T[942]="Sorcier-docteur de Kurzen"
-T[943]="Fracasseur de Kurzen"
-T[944]="Marryk Nurribit"
-T[945]="Rybrad Rivefroide"
-T[946]="Novice Crins-de-givre"
-T[947]="Rohh le silencieux"
-T[948]="Pourri"
-T[949]="Solitaire putride"
-T[950]="Parleur des marécages"
-T[951]="Frère Paxton"
-T[952]="Frère Neals"
-T[954]="Kat Sampson"
-T[955]="Sergent De Vries"
-T[956]="Dorin Lame-chantante"
-T[957]="Dane Lindgren"
-T[958]="Aurore Brillétoile"
-T[959]="Morley Eberlein"
-T[960]="Gunder Brousseronce"
-T[963]="Adjoint Rainer"
-T[976]="Tigre de guerre de Kurzen"
-T[977]="Panthère de guerre de Kurzen"
-T[978]="Lieutenant de Kurzen"
-T[979]="Chasseur des ombres de Kurzen"
-T[980]="Grimnal"
-T[981]="Hartash"
-T[982]="Thultash"
-T[983]="Thultazor"
-T[984]="Thralosh"
-T[985]="Malosh"
-T[986]="Haromm"
-T[987]="Ogromm"
-T[988]="Kartosh"
-T[989]="Banalash"
-T[999]="Gardienne Royce"
-T[1007]="Gnoll Poil-moussu"
-T[1008]="Bâtard Poil-moussu"
-T[1009]="Tisseur de brumes Poil-moussu"
-T[1010]="Paludier Poil-moussu"
-T[1011]="Trappeur Poil-moussu"
-T[1012]="Brute Poil-moussu"
-T[1013]="Mystique Poil-moussu"
-T[1014]="Alpha Poil-moussu"
-T[1015]="Raptor des hautes-terres"
-T[1016]="Flagellant des hautes-terres"
-T[1017]="Faucheur des hautes-terres"
-T[1018]="Tranchegueule des hautes-terres"
-T[1019]="Ancien tranchegueule"
-T[1020]="Raptor tacheté"
-T[1021]="Hurleur tacheté"
-T[1022]="Faucheur tacheté"
-T[1023]="Tranchegueule tacheté"
-T[1024]="Murloc Branchie-bleue"
-T[1025]="Bondisseur Branchie-bleue"
-T[1026]="Fourrageur Branchie-bleue"
-T[1027]="Guerrier Branchie-bleue"
-T[1028]="Marche-boue Branchie-bleue"
-T[1029]="Oracle Branchie-bleue"
-T[1030]="Gelée noire"
-T[1031]="Limon cramoisi"
-T[1032]="Limon noir"
-T[1033]="Limon monstrueux"
-T[1034]="Ecumeur Gueule-de-dragon"
-T[1035]="Arpenteur Gueule-de-dragon"
-T[1036]="Centurion Gueule-de-dragon"
-T[1037]="Maître de guerre Gueule-de-dragon"
-T[1038]="Veilleur des ombres Gueule-de-dragon"
-T[1039]="Créature des tourbières"
-T[1040]="Rampant des tourbières"
-T[1041]="Seigneur des tourbières"
-T[1042]="Dragonnet rouge"
-T[1043]="Dragonnet égaré"
-T[1044]="Dragonnet crache-flammes"
-T[1045]="Draconide rouge"
-T[1046]="Wyrmide rouge"
-T[1047]="Plaiedécaille rouge"
-T[1048]="Lieutenant Plaiedécaille"
-T[1049]="Wyrmide de braise"
-T[1050]="Garde royal Plaiedécaille"
-T[1051]="Nain Sombrefer"
-T[1052]="Saboteur Sombrefer"
-T[1053]="Tunnelier Sombrefer"
-T[1054]="Démolisseur Sombrefer"
-T[1057]="Gardien Gueule-de-dragon"
-T[1059]="Ana'thek le Cruel"
-T[1060]="Mogh l'Immortel"
-T[1061]="Gan'zulah"
-T[1062]="Nezzliok le Redoutable"
-T[1063]="Jade"
-T[1064]="Grunt de Grom'gol"
-T[1065]="Chaman Rivepatte"
-T[1068]="Gorn"
-T[1069]="Dragonnet cramoisi"
-T[1070]="Adjoint Feldon"
-T[1071]="Tresse-longue le Macabre"
-T[1072]="Roggo Harletertre"
-T[1073]="Ashlan Rictus-de-pierre"
-T[1074]="Motley Garmaçon"
-T[1075]="Rhag Garmaçon"
-T[1076]="Merrin Tisseroche"
-T[1077]="Prospecteur Whelgar"
-T[1078]="Ormer Tressefer"
-T[1081]="Seigneur du bourbier"
-T[1082]="Crocilisque Dents-de-scie"
-T[1083]="Guerrier des rivages murloc"
-T[1084]="Jeune crocilisque Dents-de-scie"
-T[1085]="Ancien tigre de Strangleronce"
-T[1087]="Mordeur Dents-de-scie"
-T[1088]="Clampant monstrueux"
-T[1089]="Montagnard Pave-silex"
-T[1090]="Montagnard Cognemur"
-T[1091]="Montagnard Gravegalle"
-T[1092]="Capitaine Rudagite"
-T[1093]="Ingénieur en chef Hinderweir VII"
-T[1094]="Mineur de la KapitalRisk"
-T[1095]="Régisseur de la KapitalRisk"
-T[1096]="Géologue de la KapitalRisk"
-T[1097]="Mécanicien de la KapitalRisk"
-T[1103]="Eldrin"
-T[1104]="Grundel Harkin"
-T[1105]="Jern Casque-à-cornes"
-T[1106]="Cuisinier perdu"
-T[1108]="Gorille de Valbrume"
-T[1109]="Déchireur"
-T[1110]="Ecumeur squelette"
-T[1111]="Traqueuse sanguine"
-T[1112]="Veuve sanguine"
-T[1114]="Foudroyeur de la Jungle"
-T[1115]="Brise-crâne Mâcheroc"
-T[1116]="Embusqué Mâcheroc"
-T[1117]="Briseur d’os Mâcheroc"
-T[1118]="Brise-dos Mâcheroc"
-T[1119]="Martelléchine"
-T[1120]="Troll Crins-de-givre"
-T[1121]="Marche-neige Crins-de-givre"
-T[1122]="Ecorcheur Crins-de-givre"
-T[1123]="Chasseur de têtes Crins-de-givre"
-T[1124]="Exhalombre Crins-de-givre"
-T[1125]="Sanglier des rochers"
-T[1126]="Grand sanglier des rochers"
-T[1127]="Ancien sanglier des rochers"
-T[1128]="Jeune ours noir"
-T[1129]="Ours noir"
-T[1130]="Bjarn"
-T[1131]="Loup blanc"
-T[1132]="Grumeux"
-T[1133]="Loup blanc affamé"
-T[1134]="Jeune wendigo"
-T[1135]="Wendigo"
-T[1137]="Edan le Hurleur"
-T[1138]="Loup pisteur des neiges"
-T[1139]="Magistrat Courtnez"
-T[1140]="Matriarche tranchegueules"
-T[1141]="Angus Stern"
-T[1146]="Vharr"
-T[1147]="Hragran"
-T[1148]="Nerrist"
-T[1149]="Uthok"
-T[1150]="Crocilisque des rivières"
-T[1151]="Crocilisque marin"
-T[1152]="Crocilisque Gueule d'acier"
-T[1153]="Torren Gueule-carrée"
-T[1154]="Marek Cœur-de-fer"
-T[1155]="Kelt Thomasin"
-T[1156]="Vyrin Vent-vif"
-T[1157]="Marin maudit"
-T[1158]="Soldat de marine maudit"
-T[1159]="Premier officier Snellig"
-T[1160]="Capitaine Halyndor"
-T[1161]="Trogg Brisepierre"
-T[1162]="Eclaireur Brisepierre"
-T[1163]="Brise-crâne Brisepierre"
-T[1164]="Briseur d’os Brisepierre"
-T[1165]="Géomancien Brisepierre"
-T[1166]="Prophète Brisepierre"
-T[1167]="Terrassier Brisepierre"
-T[1169]="Insurgé Sombrefer"
-T[1172]="Vermine Rat des tunnels"
-T[1173]="Eclaireur Rat des tunnels"
-T[1176]="Fourrageur Rat des tunnels"
-T[1178]="Ogre Mo'grosh"
-T[1179]="Massacreur Mo'grosh"
-T[1180]="Brute Mo'grosh"
-T[1181]="Chaman Mo'grosh"
-T[1182]="Frère Anton"
-T[1183]="Mystique Mo'grosh"
-T[1184]="Rôdeuse des falaises"
-T[1185]="Rôdeuse des bois"
-T[1186]="Ancien ours noir"
-T[1187]="Daryl le Jeune"
-T[1188]="Vieil ours noir"
-T[1189]="Patriarche ours noir"
-T[1190]="Sanglier des montagnes"
-T[1191]="Sanglier des montagnes galeux"
-T[1192]="Ancien sanglier des montagnes"
-T[1193]="Furie du loch"
-T[1194]="Busard des montagnes"
-T[1195]="Rôdeuse des forêts"
-T[1196]="Ours Griffeglace"
-T[1197]="Chaman Brisepierre"
-T[1198]="Rallic Finn"
-T[1199]="Jeune Léopard des neiges"
-T[1200]="Morbent Lagangrène"
-T[1201]="Léopard des neiges"
-T[1202]="Kobold Rat des tunnels"
-T[1205]="Grawmug"
-T[1206]="Grinceur"
-T[1207]="Bagarreur"
-T[1210]="Chok'sul"
-T[1211]="Gnome lépreux"
-T[1212]="Evêque Farthing"
-T[1213]="Godric Rothgar"
-T[1214]="Aldren Cordon"
-T[1215]="Alchimiste Mallory"
-T[1216]="Clampant du rivage"
-T[1217]="Glorin Front-d'acier"
-T[1218]="Herboriste Pomeroy"
-T[1222]="Sapeur Sombrefer"
-T[1224]="Jeune Battrodon"
-T[1225]="Vieux Noiraud"
-T[1226]="Maxan Anvol"
-T[1228]="Magis Mantincelle"
-T[1229]="Granis Vivehache"
-T[1231]="Grif Cœur-sauvage"
-T[1232]="Azar Fortmartel"
-T[1234]="Hogral Bakkan"
-T[1236]="Terrassier kobold"
-T[1237]="Kazan Mogosh"
-T[1238]="Gamili Givrepeau"
-T[1239]="Premier officier Fitzsimmons"
-T[1240]="Boran Tintefer"
-T[1241]="Tognus Flammesilex"
-T[1242]="Karl Boran"
-T[1243]="Hegnar Grondetrait"
-T[1244]="Rethiel le Gouverneur vert"
-T[1245]="Kogan Pierreforge"
-T[1246]="Vosur Brakthel"
-T[1247]="Belm l'aubergiste"
-T[1249]="Intendant Hudson"
-T[1250]="Drake Lindgren"
-T[1251]="Incendiaire Brisepoing"
-T[1252]="Senir Blanchebarbe"
-T[1253]="Père Gavin"
-T[1254]="Contremaître Front-de-pierre"
-T[1255]="Prospecteur Gehn"
-T[1256]="Responsable Thesten"
-T[1257]="Keldric Boucher"
-T[1258]="Dogue Ravageur noir"
-T[1259]="Enfourneur"
-T[1260]="Grand-père Arctikus"
-T[1261]="Veron Distillambre"
-T[1263]="Yarlyn Distillambre"
-T[1265]="Rudra Distillambre"
-T[1266]="Tundra MacGrann"
-T[1267]="Ragnar Tonnebière"
-T[1268]="Ozzie Virevolt"
-T[1269]="Esbrouf Fulgurouage"
-T[1270]="Cadavre fétide"
-T[1271]="Vieux Barbeglace"
-T[1273]="Grawn Thromwyn"
-T[1274]="Sénateur Barin Rougepierre"
-T[1275]="Kyra Boucher"
-T[1276]="Montagnard Brokk"
-T[1277]="Montagnard Ganin"
-T[1278]="Montagnard Stenn"
-T[1279]="Montagnard Silex"
-T[1280]="Montagnard Droken"
-T[1281]="Montagnarde Zaren"
-T[1282]="Montagnard Veek"
-T[1283]="Montagnarde Kalmir"
-T[1284]="Archevêque Benedictus"
-T[1285]="Thurman Mullby"
-T[1286]="Edna Mullby"
-T[1287]="Marda Weller"
-T[1289]="Gunther Weller"
-T[1291]="Carla Granger"
-T[1292]="Maris Granger"
-T[1294]="Aldric Moore"
-T[1295]="Lara Moore"
-T[1296]="Felder Stover"
-T[1297]="Lina Stover"
-T[1298]="Frederick Stover"
-T[1299]="Lisbeth Schneider"
-T[1300]="Lawrence Schneider"
-T[1301]="Julia Gallina"
-T[1302]="Bernard Gump"
-T[1303]="Felicia Gump"
-T[1304]="Darian Singh"
-T[1305]="Jarel Moor"
-T[1307]="Charys Yserian"
-T[1308]="Owen Vaughn"
-T[1309]="Wynne Larson"
-T[1310]="Evan Larson"
-T[1311]="Joachim Brenlow"
-T[1312]="Ardwyn Cailen"
-T[1313]="Maria Lumere"
-T[1314]="Duncan Cullen"
-T[1315]="Allan Hafgan"
-T[1316]="Adair Gilroy"
-T[1317]="Lucan Cordell"
-T[1318]="Jessara Cordell"
-T[1319]="Bryan Lacroix"
-T[1320]="Seoman Griffith"
-T[1321]="Alyssa Griffith"
-T[1322]="Maxton Strang"
-T[1323]="Osric Strang"
-T[1324]="Heinrich Stone"
-T[1325]="Jasper Lagangrène"
-T[1326]="Sloan McCoy"
-T[1327]="Reese Langston"
-T[1328]="Elly Langston"
-T[1329]="Montagnard Naarth"
-T[1330]="Montagnard Tyraw"
-T[1331]="Montagnard Luxst"
-T[1332]="Montagnarde Morran"
-T[1333]="Gerik Koen"
-T[1334]="Montagnard Tombemartel"
-T[1335]="Montagnarde Yuttha"
-T[1336]="Montagnard Zwarn"
-T[1337]="Montagnarde Gwarth"
-T[1338]="Montagnard Dalk"
-T[1339]="Mayda Thane"
-T[1340]="Montagnard Kadrell"
-T[1341]="Wilhelm Strang"
-T[1342]="Montagnard Rochegar"
-T[1343]="Montagnard Foudrepique"
-T[1344]="Prospecteur Baguefer"
-T[1345]="Magmar Tombebranche"
-T[1346]="Georgio Bolero"
-T[1347]="Alexandra Bolero"
-T[1348]="Gregory Ardus"
-T[1349]="Agustus Moulaine"
-T[1350]="Theresa Moulaine"
-T[1351]="Frère Cassius"
-T[1352]="Tout-doux"
-T[1353]="Grondecroc"
-T[1354]="Apprenti Soren"
-T[1355]="Cuisinier Ghilm"
-T[1356]="Prospecteur Foudrepique"
-T[1358]="Mineur Grothor"
-T[1360]="Mineur Grumnal"
-T[1362]="Gothor Brumn"
-T[1365]="Goli Krumn"
-T[1366]="Adam"
-T[1367]="Billy"
-T[1368]="Justin"
-T[1370]="Brandon"
-T[1371]="Roman"
-T[1373]="Jarven Tonnebière"
-T[1374]="Rejold Brasselorge"
-T[1375]="Marleth Brasselorge"
-T[1376]="Beldin Grillacier"
-T[1377]="Pilote Engrepierre"
-T[1378]="Pilote Claquesoufflet"
-T[1379]="Miran"
-T[1380]="Saean"
-T[1381]="Krakk"
-T[1382]="Mudduk"
-T[1383]="Grond"
-T[1385]="Muscu"
-T[1386]="Rogvar"
-T[1387]="Thysta"
-T[1388]="Vagash"
-T[1393]="Trogg berserk"
-T[1395]="Vieux Beasley"
-T[1397]="Prophète Crins-de-givre"
-T[1398]="Boss Galgosh"
-T[1399]="Magosh"
-T[1400]="Crocilisque des Paluns"
-T[1402]="Topper McNabb"
-T[1404]="Kragg"
-T[1405]="Morris Lawry"
-T[1407]="Sranda"
-T[1411]="Ian Strom"
-T[1412]="Ecureuil"
-T[1413]="Janey Anship"
-T[1414]="Lisan Pierce"
-T[1415]="Suzanne"
-T[1416]="Grimand Elmore"
-T[1417]="Jeune crocilisque des Paluns"
-T[1418]="Ecumeur Branchie-bleue"
-T[1419]="Flopp"
-T[1420]="Crapaud"
-T[1421]="Soldat Merle"
-T[1422]="Caporal Sethman"
-T[1423]="Garde de Hurlevent"
-T[1424]="Maître Terrassier"
-T[1426]="Mineur Rivepatte"
-T[1427]="Harlan Bagley"
-T[1428]="Rema Schneider"
-T[1429]="Thurman Schneider"
-T[1430]="Tomas"
-T[1431]="Suzetta Gallina"
-T[1432]="Renato Gallina"
-T[1434]="Sentinelle de Menethil"
-T[1435]="Zardeth de la Griffe noire"
-T[1437]="Thomas Booker"
-T[1439]="Seigneur Baurles K. Wishock"
-T[1440]="Milton Sheaf"
-T[1441]="Brak Durnad"
-T[1442]="Helgrum l'Agile"
-T[1443]="Fel'zerul"
-T[1444]="Frère Kristoff"
-T[1445]="Jesse Halloran"
-T[1446]="Regina Halloran"
-T[1447]="Gimlok Rumdnul"
-T[1448]="Neal Allen"
-T[1449]="Sorcier-docteur Unbagwa"
-T[1450]="Brahnmar"
-T[1451]="Camerick le Jongleur"
-T[1452]="Gruham Rumdnul"
-T[1453]="Dewin Scintillaube"
-T[1454]="Jennabink Doublepiqûre"
-T[1456]="Kersok Prond"
-T[1457]="Samor Festivus"
-T[1458]="Telurinon Lunombre"
-T[1459]="Naela Trance"
-T[1460]="Unger Statforth"
-T[1461]="Murndan Derth"
-T[1462]="Edwina Monzor"
-T[1463]="Falkan Armonis"
-T[1464]="Helbrek l'aubergiste"
-T[1465]="Drac Taillebrute"
-T[1466]="Gretta Finfuseau"
-T[1469]="Vrok Tromblexplose"
-T[1470]="Ghak Touchesoins"
-T[1471]="Jannos Volonté-de-fer"
-T[1472]="Morgg Trait-tempête"
-T[1473]="Kali Touchesoins"
-T[1474]="Rann Tisseflamme"
-T[1476]="Hargin Mundar"
-T[1477]="Christoph Faral"
-T[1478]="Aedis Brom"
-T[1479]="Timothy Clark"
-T[1480]="Caitlin Grassman"
-T[1481]="Bart Aiguemer"
-T[1482]="Andrea Halloran"
-T[1483]="Murphy West"
-T[1484]="Derina Rumdnul"
-T[1488]="Zombie Zanzil"
-T[1489]="Chasseur Zanzil"
-T[1490]="Sorcier-docteur Zanzil"
-T[1491]="Naga Zanzil"
-T[1492]="Gorlash"
-T[1493]="Mok'rash"
-T[1495]="Nécrogarde Linnea"
-T[1496]="Nécrogarde Dillinger"
-T[1497]="Gunther Arcanus"
-T[1498]="Bethor Glacéclat"
-T[1499]="Magistrat Sevren"
-T[1500]="Coleman Farthing"
-T[1501]="Zombie décérébré"
-T[1502]="Zombie décharné"
-T[1504]="Jeune Tisse-nuit"
-T[1505]="Araignée Tisse-nuit"
-T[1508]="Jeune charognard"
-T[1509]="Charognard pouilleux"
-T[1512]="Chauve-souris du crépuscule"
-T[1513]="Chauve-souris du crépuscule galeuse"
-T[1515]="Exécuteur Zygand"
-T[1518]="Apothicaire Johaan"
-T[1519]="Nécrogarde Simmer"
-T[1520]="Soldat Cliquethorax"
-T[1521]="Gretchen Dedmar"
-T[1522]="Ossomancien Sombroeil"
-T[1523]="Soldat Squelette"
-T[1525]="Mort pourrissant"
-T[1526]="Cadavre décomposé"
-T[1527]="Mort affamé"
-T[1528]="Horreur titubante"
-T[1529]="Horreur sanguinolente"
-T[1530]="Ancêtre pourrissant"
-T[1531]="Ame égarée"
-T[1532]="Esprit vagabond"
-T[1533]="Esprit tourmenté"
-T[1534]="Ancêtre gémissante"
-T[1535]="Guerrier écarlate"
-T[1536]="Missionnaire écarlate"
-T[1537]="Zélote écarlate"
-T[1538]="Frère écarlate"
-T[1539]="Néophyte écarlate"
-T[1540]="Avant-garde écarlate"
-T[1543]="Bondisseur Aileron noir"
-T[1544]="Oracle mineur Aileron noir"
-T[1545]="Marche-boue Aileron noir"
-T[1547]="Sombredogue décrépit"
-T[1548]="Sombredogue maudit"
-T[1549]="Sombredogue vorace"
-T[1550]="Basilic flagelleur"
-T[1551]="Basilic gueule-de-fer"
-T[1552]="Ventrécaille"
-T[1553]="Grande chauve-souris du crépuscule"
-T[1554]="Chauve-souris du crépuscule vampirique"
-T[1555]="Tisse-nuit vicieuse"
-T[1557]="Ancien gorille de Valbrume"
-T[1558]="Patriarche Dos argenté"
-T[1559]="Roi Mukla"
-T[1560]="Yvette Farthing"
-T[1561]="Ecumeur de la Voile sanglante"
-T[1562]="Mage de la Voile sanglante"
-T[1563]="Bretteur de la Voile sanglante"
-T[1564]="Démoniste de la Voile sanglante"
-T[1565]="Loup de mer de la Voile sanglante"
-T[1568]="Fossoyeur Mordo"
-T[1569]="Prêtre des ombres Sarvis"
-T[1570]="Exécuteur Arren"
-T[1571]="Shellei Brondir"
-T[1572]="Thorgrum Borrelson"
-T[1573]="Gryth Thurden"
-T[1632]="Adele Fielder"
-T[1642]="Garde de Comté-du-nord"
-T[1645]="Intendant Hicks"
-T[1646]="Baros Alexston"
-T[1650]="Terry Palin"
-T[1651]="Lee Brown"
-T[1652]="Nécrogarde Burgess"
-T[1653]="Ancien magus de la Voile sanglante"
-T[1654]="Gregor Agamand"
-T[1655]="Nissa Agamand"
-T[1656]="Thurman Agamand"
-T[1657]="Devlin Agamand"
-T[1658]="Capitaine Dargol"
-T[1660]="Garde du corps écarlate"
-T[1661]="Novice Elreth"
-T[1662]="Capitaine Perrine"
-T[1663]="Dextren Ward"
-T[1664]="Capitaine Vachon"
-T[1665]="Capitaine Melrache"
-T[1666]="Kam Furie-du-fond"
-T[1667]="Meven Korgal"
-T[1668]="William MacGregor"
-T[1669]="Profiteur défias"
-T[1670]="Mike Miller"
-T[1671]="Lamar Veisilli"
-T[1672]="Lohgan Eva"
-T[1673]="Alyssa Eva"
-T[1674]="Gnoll Poil-Putride"
-T[1675]="Bâtard Poil-Putride"
-T[1676]="Finbus Grincebraquet"
-T[1678]="Vernon Hale"
-T[1679]="Avarus Kharag"
-T[1680]="Matthew Hooper"
-T[1681]="Brock Cherchepierre"
-T[1682]="Yanni Rudecoeur"
-T[1683]="Warg Eau-profonde"
-T[1684]="Khara Eau-profonde"
-T[1685]="Xandar Bonnebarbe"
-T[1686]="Irene Coup-sûr"
-T[1687]="Cliff Hadin"
-T[1688]="Matriarche Tisse-nuit"
-T[1689]="Sanglier des rochers balafré"
-T[1690]="Thrawn Boltar"
-T[1691]="Kreg Bilmn"
-T[1692]="Golorn Barbe-de-givre"
-T[1693]="Crocilisque du loch"
-T[1694]="Loslor Rudge"
-T[1695]="Rendow"
-T[1696]="Targorr le Terrifiant"
-T[1697]="Keeg Gibn"
-T[1698]="Frast Dokner"
-T[1699]="Gremlock Pilsnor"
-T[1700]="Paxton Ganter"
-T[1701]="Dank Coupebruine"
-T[1702]="Bronk Bâfrengin"
-T[1703]="Uthrar Threx"
-T[1713]="Ancienne panthère Ombregueule"
-T[1715]="Insurgé défias"
-T[1716]="Bazil Thredd"
-T[1717]="Hamhock"
-T[1718]="Ecumeur Mâcheroc"
-T[1719]="Gardien Thelwater"
-T[1720]="Bruegal Poing-de-fer"
-T[1721]="Nikova Raskol"
-T[1725]="Sentinelle défias"
-T[1727]="Ouvrier défias"
-T[1729]="Evocateur défias"
-T[1731]="Artisan gobelin"
-T[1732]="Forme-grain défias"
-T[1733]="Zggi"
-T[1735]="Nécrogarde Abraham"
-T[1736]="Nécrogarde Randolph"
-T[1737]="Nécrogarde Oliver"
-T[1738]="Nécrogarde Terrence"
-T[1739]="Nécrogarde Phillip"
-T[1740]="Nécrogarde Saltain"
-T[1741]="Nécrogarde Bartrand"
-T[1742]="Nécrogarde Bartholomew"
-T[1743]="Nécrogarde Lawrence"
-T[1744]="Nécrogarde Morth"
-T[1745]="Nécrogarde Morris"
-T[1746]="Nécrogarde Cyrus"
-T[1747]="Anduin Wrynn"
-T[1748]="Généralissime Bolvar Fordragon"
-T[1749]="Dame Katrana Prestor"
-T[1750]="Grand amiral Jes-Tereth"
-T[1751]="Mithras Colline-de-fer"
-T[1752]="Caledra Bisedelaube"
-T[1753]="Œil-de-ver"
-T[1754]="Seigneur Gregor Lescovar"
-T[1756]="Garde royal de Hurlevent"
-T[1763]="Gilnid"
-T[1765]="Worg"
-T[1766]="Worg chamarré"
-T[1767]="Déchiqueteur Aileron noir"
-T[1768]="Chasse-marée Aileron noir"
-T[1769]="Poil-blanc Ragelune"
-T[1770]="Coureur sombre Ragelune"
-T[1772]="Coureur des champs Poil-Putride"
-T[1773]="Mystique Poil-Putride"
-T[1775]="Zun'dartha"
-T[1776]="Magtoor"
-T[1777]="Dakk Tromblexplose"
-T[1778]="Vieil ours féroce"
-T[1779]="Glouton Ragelune"
-T[1780]="Traqueuse des mousses"
-T[1781]="Rampant des brumes"
-T[1782]="Ténébreux Ragelune"
-T[1783]="Ecorcheur Squelette"
-T[1784]="Ensorceleur squelette"
-T[1785]="Terreur Squelette"
-T[1787]="Bourreau Squelette"
-T[1788]="Chef de guerre Squelette"
-T[1789]="Acolyte Squelette"
-T[1791]="Goule écumante"
-T[1793]="Goule purulente"
-T[1794]="Goule dévastée"
-T[1795]="Goule incendiaire"
-T[1796]="Goule glaciale"
-T[1797]="Vieil ours géant"
-T[1802]="Ame en peine affamée"
-T[1804]="Morte gémissante"
-T[1805]="Golem de chair"
-T[1806]="Gelée maléfique"
-T[1808]="Limon dévorant"
-T[1809]="Vautour putride"
-T[1812]="Béhémoth pourrissant"
-T[1813]="Horreur décomposée"
-T[1815]="Ours noir malade"
-T[1822]="Rôdeuse venimeuse des brumes"
-T[1826]="Mage écarlate"
-T[1827]="Sentinelle écarlate"
-T[1831]="Chasseur écarlate"
-T[1832]="Magus écarlate"
-T[1833]="Chevalier écarlate"
-T[1834]="Paladin écarlate"
-T[1835]="Invocateur écarlate"
-T[1836]="Cavalier écarlate"
-T[1837]="Juge écarlate"
-T[1838]="Inquisiteur écarlate"
-T[1839]="Grand prêtre écarlate"
-T[1841]="Bourreau écarlate"
-T[1842]="Généralissime Taelan Fordring"
-T[1843]="Contremaître Jerris"
-T[1844]="Contremaître Marcrid"
-T[1845]="Haut Protecteur Tarsen"
-T[1846]="Haut Protecteur Lorik"
-T[1847]="Vilcrin"
-T[1848]="Seigneur Maldazzar"
-T[1850]="Putridius"
-T[1851]="La Bogue"
-T[1852]="Araj l'Invocateur"
-T[1854]="Grand prêtre Thel'danis"
-T[1855]="Tirion Fordring"
-T[1865]="Ecumeur Serres-de-corbeau"
-T[1866]="Esclave Serres-de-corbeau"
-T[1867]="Apprenti de Dalaran"
-T[1868]="Serviteur Serres-de-corbeau"
-T[1869]="Champion Serres-de-corbeau"
-T[1870]="Main de Serres-de-corbeau"
-T[1872]="Tharek Noirepierre"
-T[1883]="Ouvrier écarlate"
-T[1884]="Bûcheron écarlate"
-T[1885]="Forgeron écarlate"
-T[1888]="Guetteur de Dalaran"
-T[1889]="Sorcier de Dalaran"
-T[1890]="Squelette Cliquethorax"
-T[1891]="Gardien de Bois-du-Bûcher"
-T[1894]="Sentinelle de Bois-du-Bûcher"
-T[1895]="Ancien de Bois-du-Bûcher"
-T[1901]="Kelstrum Brise-pierres"
-T[1907]="Explorateur naga"
-T[1908]="Oracle Aileron noir"
-T[1909]="Rôdeur lacustre Aileron noir"
-T[1910]="Muad"
-T[1911]="Deeb"
-T[1912]="Protecteur de Dalaran"
-T[1913]="Garde de Dalaran"
-T[1914]="Mage de Dalaran"
-T[1915]="Conjurateur de Dalaran"
-T[1916]="Stephen Bhartec"
-T[1917]="Daniel Ulfman"
-T[1918]="Karrel Grayves"
-T[1919]="Samuel Fipps"
-T[1920]="Copiste de Dalaran"
-T[1922]="Loup forestier gris"
-T[1923]="Flaire-sang worg"
-T[1924]="Hurle-sang Ragelune"
-T[1931]="Zélote écarlate capturé"
-T[1933]="Mouton"
-T[1934]="Fermier de Tirisfal"
-T[1935]="Journalier de Tirisfal"
-T[1936]="Fermier de Solliden"
-T[1937]="Apothicaire Renferrel"
-T[1938]="Dalar Tisselaube"
-T[1939]="Brute Poil-Putride"
-T[1940]="Pestilentiel Poil-Putride"
-T[1941]="Profanateur Poil-Putride"
-T[1942]="Sauvage Poil-Putride"
-T[1943]="Déchaîné Poil-Putride"
-T[1944]="Cogneur Poil-Putride"
-T[1947]="Thule Serres-de-corbeau"
-T[1948]="Grondecrin"
-T[1949]="Serviteur d’Azora"
-T[1950]="Rane Yorick"
-T[1951]="Quinn Yorick"
-T[1952]="Grand exécuteur Hadrec"
-T[1953]="Furtif lacustre"
-T[1954]="Ancien Furtif lacustre"
-T[1955]="Rampant lacustre"
-T[1956]="Ancien Rampant lacustre"
-T[1957]="Rampeur des rives Aileron noir"
-T[1958]="Maître des flots Aileron noir"
-T[1959]="Montagnard Brasselorge"
-T[1960]="Pilote Martèlepied"
-T[1961]="Griffe galeuse"
-T[1963]="Vidra Poêlâtre"
-T[1965]="Montagnard Thalos"
-T[1971]="Ivar l'Infect"
-T[1972]="Grimson le Pâle"
-T[1973]="Gardien Serres-de-corbeau"
-T[1974]="Manouvrier Serres-de-corbeau"
-T[1975]="Bûcheron du Val d'est"
-T[1976]="Patrouilleur de Hurlevent"
-T[1977]="Sénateur Mehr Sacrepierre"
-T[1978]="Nécrotraqueur Erland"
-T[1984]="Jeune sanglier des chardons"
-T[1985]="Sanglier des chardons"
-T[1986]="Araignée Tissebois"
-T[1988]="Grell"
-T[1989]="Grellide"
-T[1992]="Tarindrella"
-T[1993]="Patte-verte"
-T[1994]="Githyiss la Vile"
-T[1995]="Hibou Strigid"
-T[1996]="Hurleur Strigid"
-T[1997]="Chasseur Strigid"
-T[1998]="Rôdeuse Tissebois"
-T[1999]="Croc-venin Tissebois"
-T[2000]="Tisse-soie Tissebois"
-T[2001]="Araignée Tissebois géante"
-T[2002]="Fée maudite"
-T[2003]="Fée des ombres"
-T[2004]="Fée sombre"
-T[2005]="Grell vicieux"
-T[2006]="Ursa Pin-tordu"
-T[2007]="Jardinier Pin-tordu"
-T[2008]="Guerrier Pin-tordu"
-T[2009]="Chaman Pin-tordu"
-T[2010]="Défenseur Pin-tordu"
-T[2011]="Augure Pin-tordu"
-T[2012]="Guide Pin-tordu"
-T[2013]="Vengeur Pin-tordu"
-T[2014]="Totémique Pin-tordu"
-T[2015]="Harpie Plumesang"
-T[2017]="Voleuse Plumesang"
-T[2018]="Ensorceleuse Plumesang"
-T[2019]="Furie Plumesang"
-T[2020]="Sorcière du vent Plumesang"
-T[2021]="Matriarche Plumesang"
-T[2022]="Sylvain"
-T[2025]="Ecorceur sylvain"
-T[2027]="Piétineur sylvain"
-T[2029]="Boueux sylvain"
-T[2030]="Ancien sylvain"
-T[2031]="Jeune sabre-de-nuit"
-T[2032]="Sabre-de-nuit galeux"
-T[2033]="Ancien sabre-de-nuit"
-T[2034]="Sabre-de-nuit farouche"
-T[2038]="Seigneur Melenas"
-T[2039]="Ursal le Marteleur"
-T[2041]="Ancien protecteur"
-T[2042]="Sabre-de-nuit"
-T[2043]="Rôdeur sabre-de-nuit"
-T[2046]="Andrew Krighton"
-T[2050]="Raleigh Andrean"
-T[2053]="Réfugié hâve"
-T[2054]="Réfugié malade"
-T[2055]="Maître apothicaire Faranell"
-T[2057]="Huldar"
-T[2058]="Nécrotraqueur Faerleia"
-T[2069]="Traquelune"
-T[2070]="Traquelune chétif"
-T[2071]="Matriarche traquelune"
-T[2077]="Melithar Forteramure"
-T[2078]="Athridas Mantelours"
-T[2079]="Conservateur Ilthalaine"
-T[2080]="Denalan"
-T[2081]="Sentinelle Kyra Chantétoile"
-T[2082]="Gilshalan Marche-vent"
-T[2083]="Syral Feuillelame"
-T[2084]="Natheril Mande-pluie"
-T[2086]="Valstag Gueule-de-fer"
-T[2089]="Crocilisque géant des Paluns"
-T[2090]="Ma'ruk Wyrmécaille"
-T[2091]="Chef Nek'rosh"
-T[2092]="Pilote Barbe-longue"
-T[2093]="Einar Poignepierre"
-T[2094]="James Halloran"
-T[2096]="Tarrel Tisseroche"
-T[2097]="Harlo Barnaby"
-T[2098]="Bélier"
-T[2099]="Matelot de la Jeune Vierge"
-T[2102]="Grunt Gueule-de-dragon"
-T[2103]="Eclaireur Gueule-de-dragon"
-T[2104]="Capitaine Rudepoing"
-T[2105]="Montagnard Dokkin"
-T[2106]="Apothicaire Berard"
-T[2107]="Gaerolas Talvethren"
-T[2108]="Garneg Grille-crâne"
-T[2110]="Rat noir"
-T[2111]="Sidonie"
-T[2112]="Farrin Daris"
-T[2113]="Archibald Kava"
-T[2114]="Faruza"
-T[2115]="Joshua Kien"
-T[2116]="Forgeron Rand"
-T[2117]="Harold Raims"
-T[2118]="Abigail Shiel"
-T[2119]="Dannal Stern"
-T[2120]="Archimage Ataeric"
-T[2121]="Prêtre des ombres Allister"
-T[2122]="David Trias"
-T[2123]="Sombre clerc Duesten"
-T[2124]="Isabella"
-T[2126]="Maximillion"
-T[2127]="Rupert Boch"
-T[2128]="Cain Chantefeu"
-T[2129]="Sombre clerc Beryl"
-T[2130]="Marion Call"
-T[2131]="Austil de Mon"
-T[2132]="Carolai Anise"
-T[2134]="Mme Winters"
-T[2135]="Abe Winters"
-T[2136]="Oliver Dwor"
-T[2137]="Eliza Callen"
-T[2140]="Edwin Harly"
-T[2142]="Gardien Callahan"
-T[2150]="Zenn Vilsabot"
-T[2151]="Prêtresse de la lune Amara"
-T[2152]="Embusqué Pin-tordu"
-T[2153]="Terl Arakor"
-T[2155]="Sentinelle Shayla Noctebrise"
-T[2156]="Golem lézardé"
-T[2157]="Béhémoth de pierre"
-T[2162]="Agal"
-T[2163]="Ours des chardons"
-T[2164]="Ours des chardons enragé"
-T[2165]="Vieil ours des chardons"
-T[2166]="Froncechêne"
-T[2167]="Guide Noirbois"
-T[2168]="Guerrier Noirbois"
-T[2169]="Totémique Noirbois"
-T[2170]="Ursa Noirbois"
-T[2171]="Chaman Noirbois"
-T[2172]="Matriarche trotteuse"
-T[2173]="Furie des récifs"
-T[2174]="Furie côtière"
-T[2175]="Ombregriffe"
-T[2176]="Bien-née maudite"
-T[2177]="Bien-né frémissant"
-T[2178]="Bien-née gémissante"
-T[2179]="Chevaucheur des vagues Tempécaille"
-T[2180]="Sirène Tempécaille"
-T[2181]="Myrmidon Tempécaille"
-T[2182]="Ensorceleuse Tempécaille"
-T[2183]="Guerrier Tempécaille"
-T[2184]="Dame Mirelune"
-T[2185]="Batteur de Sombrivage"
-T[2186]="Carnivous le Casseur"
-T[2187]="Ancien Batteur de Sombrivage"
-T[2189]="Fée vile"
-T[2190]="Grell sauvage"
-T[2191]="Licillin"
-T[2192]="Mandefeu Radison"
-T[2198]="Crieur Goodman"
-T[2201]="Ecumeur Grisebrume"
-T[2202]="Cours-la-côte Grisebrume"
-T[2203]="Prophète Grisebrume"
-T[2204]="Pêcheur Grisebrume"
-T[2205]="Guerrier Grisebrume"
-T[2206]="Chasseur Grisebrume"
-T[2207]="Oracle Grisebrume"
-T[2208]="Chasse-marée Grisebrume"
-T[2209]="Nécrogarde Gavin"
-T[2210]="Nécrogarde Royann"
-T[2211]="Montagnard capturé"
-T[2212]="Satyre Deth'ryll"
-T[2214]="Nécrotraqueur Lesh"
-T[2215]="Grande exécutrice Darthalia"
-T[2216]="Apothicaire Lydon"
-T[2225]="Zora Guthrek"
-T[2226]="Karos Razok"
-T[2227]="Sharlindra"
-T[2228]="Lieutenant Farren Orinelle"
-T[2229]="Krusk"
-T[2230]="Umpi"
-T[2231]="Clampant des marées pygmée"
-T[2232]="Clampant des marées"
-T[2233]="Clampant des marées incrusté"
-T[2234]="Jeune clampant des récifs"
-T[2235]="Clampant des récifs"
-T[2236]="Clampant des récifs déchaîné"
-T[2237]="Géniteur traquelune"
-T[2238]="Tog'thar"
-T[2239]="Drull"
-T[2240]="Détrousseur du Syndicat"
-T[2241]="Larron du Syndicat"
-T[2242]="Espion du Syndicat"
-T[2243]="Sentinelle du Syndicat"
-T[2244]="Mage de l'ombre du Syndicat"
-T[2245]="Saboteur du Syndicat"
-T[2246]="Assassin du Syndicat"
-T[2247]="Massacreur du Syndicat"
-T[2248]="Yéti des grottes"
-T[2249]="Yéti féroce"
-T[2250]="Yéti des montagnes"
-T[2251]="Yéti géant"
-T[2252]="Ogre Cassecrête"
-T[2253]="Brute Cassecrête"
-T[2254]="Marteleur Cassecrête"
-T[2255]="Mage Cassecrête"
-T[2256]="Massacreur Cassecrête"
-T[2257]="Mug'thol"
-T[2258]="Furie-de-pierre"
-T[2260]="Voleur du Syndicat"
-T[2261]="Sentinelle du Syndicat"
-T[2263]="Maréchal Senterouge"
-T[2264]="Tailleur de Hautebrande"
-T[2265]="Apprenti forgeron de Hautebrande"
-T[2266]="Fermier de Hautebrande"
-T[2267]="Paysan de Hautebrande"
-T[2268]="Fantassin de Hautebrande"
-T[2269]="Mineur de Hautebrande"
-T[2270]="Sentinelle de Hautebrande"
-T[2271]="Garde du bouclier de Dalaran"
-T[2272]="Théurge de Dalaran"
-T[2274]="Stanley"
-T[2276]="Magistrat Henry Maleb"
-T[2277]="Maître des traditions Dibbs"
-T[2278]="Melisara"
-T[2283]="Régent Serres-de-corbeau"
-T[2284]="Fermier capturé"
-T[2285]="Comte Remington Bellornière"
-T[2287]="Combattant Cassecrête"
-T[2299]="Borgus Rudebras"
-T[2302]="Aethalas"
-T[2303]="Lyranne Chanteplume"
-T[2304]="Capitaine Colline-de-fer"
-T[2305]="Contremaître Bonds"
-T[2306]="Baron Vardus"
-T[2307]="Fossoyeur Caice"
-T[2308]="Andrew Brownell"
-T[2309]="Thomas Arlento"
-T[2310]="Jamie Nore"
-T[2311]="Doreen Beltis"
-T[2314]="Sahvan Ombresang"
-T[2315]="Maquell Boidébène"
-T[2316]="Gol'dir"
-T[2317]="Elysa"
-T[2318]="Mage de l'ombre d'Argus"
-T[2319]="Sorcier du Syndicat"
-T[2320]="Nagaz"
-T[2321]="Jeune trotteur des forêts"
-T[2322]="Trotteur des forêts"
-T[2323]="Trotteur des forêts géant"
-T[2324]="Messager du Vent Noirbois"
-T[2326]="Thamner Pol"
-T[2327]="Shaina Fuller"
-T[2329]="Michelle Belle"
-T[2330]="Karlee Chaddis"
-T[2331]="Paige Chaddis"
-T[2332]="Valdred Moray"
-T[2333]="Valik le malfrat"
-T[2334]="Générateur d’événement 001"
-T[2335]="Magistrat Burnside"
-T[2336]="Fanatique de la Rive noire"
-T[2337]="Implorateur du Vide de la Rive noire"
-T[2338]="Disciple du crépuscule"
-T[2339]="Nervi du crépuscule"
-T[2344]="Montagnard de Dun Garok"
-T[2345]="Fusilier de Dun Garok"
-T[2346]="Prêtre de Dun Garok"
-T[2347]="Griffon sauvage"
-T[2348]="Ancienne Rampemousse"
-T[2349]="Rampemousse géante"
-T[2350]="Rampemousse forestière"
-T[2351]="Ours gris"
-T[2352]="Anderson l'aubergiste"
-T[2354]="Ours gris vicieux"
-T[2356]="Vieil ours gris"
-T[2357]="Merideth Carlson"
-T[2358]="Invocateur de Dalaran"
-T[2359]="Elémentaire asservi"
-T[2360]="Ouvrier agricole de Hautebrande"
-T[2361]="Tamara Armstrong"
-T[2362]="Hemmit Armstrong"
-T[2363]="Apprenti Miellepuits"
-T[2364]="Neema"
-T[2365]="Bront Taillefroid"
-T[2366]="Kelly le serveur"
-T[2367]="Donald Rabonne"
-T[2368]="Rôdeur du rivage Daguéchine"
-T[2369]="Chasseur du rivage Daguéchine"
-T[2370]="Hurleuse Daguéchine"
-T[2371]="Sirène Daguéchine"
-T[2372]="Gnoll Fangemufle"
-T[2373]="Chaman Fangemufle"
-T[2374]="Marche-boue Aileron déchiré"
-T[2375]="Cours-la-côte Aileron déchiré"
-T[2376]="Oracle Aileron déchiré"
-T[2377]="Chasse-marée Aileron déchiré"
-T[2378]="Kundric Zanden"
-T[2379]="Fossoyeur Smithers"
-T[2380]="Nandar Branson"
-T[2381]="Micha Yance"
-T[2382]="Darren Malvew"
-T[2383]="Lindea Rabonne"
-T[2384]="Lion des montagnes affamé"
-T[2385]="Lion des montagnes farouche"
-T[2386]="Garde d’Austrivage"
-T[2387]="Conseiller de Hautebrande"
-T[2388]="Shay l'aubergiste"
-T[2389]="Zarise"
-T[2390]="Aranae Sangvenime"
-T[2391]="Serge Hinott"
-T[2392]="Delia Verana"
-T[2393]="Christoph Jeffcoat"
-T[2394]="Mallen Legallant"
-T[2395]="Vinna Wayne"
-T[2396]="Hans Zandin"
-T[2397]="Derak Crépuscule"
-T[2398]="Tara Mirefroid"
-T[2399]="Daryl Stack"
-T[2400]="Craig Hewitt"
-T[2401]="Kayren Sanctesuie"
-T[2402]="Shara Blazen"
-T[2403]="Getz le fermier"
-T[2404]="Forgeron Verringtan"
-T[2405]="Nécrogarde de Moulin-de-Tarren"
-T[2406]="Lion des montagnes"
-T[2407]="Lion des montagnes massif"
-T[2408]="Gueule d'acier"
-T[2409]="Felicia Maline"
-T[2410]="Magus Wordeen Toisevide"
-T[2411]="Ricter"
-T[2412]="Alina"
-T[2413]="Dermot"
-T[2414]="Kegan Darkmar"
-T[2415]="Gardienne Belamoore"
-T[2416]="Pilleur Cassecrête"
-T[2417]="Grel'borg l'Avare"
-T[2418]="Nécrogarde Samsa"
-T[2419]="Nécrogarde Humbert"
-T[2420]="Targ"
-T[2421]="Fouilleboue"
-T[2422]="Glommus"
-T[2423]="Seigneur Aliden Perenolde"
-T[2425]="Varimathras"
-T[2427]="Geôlier Eston"
-T[2428]="Geôlier Marlgen"
-T[2429]="Novice Thaivand"
-T[2430]="Chef Jessen"
-T[2431]="Geôlier Borhuin"
-T[2432]="Darla Harris"
-T[2436]="Kent le fermier"
-T[2437]="Gardien Bel'varil"
-T[2438]="Bartolo Ginsetti"
-T[2439]="Major Samuelson"
-T[2440]="Détrousseur ivre"
-T[2442]="Vache"
-T[2447]="Narillasanz"
-T[2448]="Greffier Horrace Blancheval"
-T[2449]="Citoyen Wilkes"
-T[2450]="Mineur Hackett"
-T[2451]="Kalaba la fermière"
-T[2452]="Grybou"
-T[2453]="Lo'Grosh"
-T[2455]="Olivia Burnside"
-T[2456]="Newton Burnside"
-T[2457]="John Burnside"
-T[2458]="Randolph Montague"
-T[2459]="Mortimer Montague"
-T[2460]="Barnum Mantepierre"
-T[2461]="Bailey Mantepierre"
-T[2464]="Commandant Aggro'gosh"
-T[2465]="Prophète Mok'thardin"
-T[2466]="Montagnard Grugelm"
-T[2468]="Montagnard Thar"
-T[2469]="Montagnard Rharen"
-T[2470]="Gardien Fraizer"
-T[2473]="Granistad"
-T[2474]="Kurdros"
-T[2476]="Grand crocilisque du loch"
-T[2477]="Gradok"
-T[2478]="Haren Sabot-agile"
-T[2480]="Fra'kas"
-T[2481]="Bliztik"
-T[2482]="Zarena Cromwind"
-T[2483]="Jaquilina Dramet"
-T[2485]="Larimaine Purdue"
-T[2486]="Fin Bulboucan"
-T[2487]="Amiral Corne-de-mer"
-T[2488]="Deeg"
-T[2489]="Milituus Cyclonoeil"
-T[2490]="Premier officier Crazz"
-T[2491]="Whiskey Slim"
-T[2492]="Lexington Mortaim"
-T[2493]="Dizzy le Borgne"
-T[2494]="Corsaire Bloads"
-T[2495]="Drizzlik"
-T[2496]="Baron Revilgaz"
-T[2497]="Nimboya"
-T[2498]="Grincheux Bullévente"
-T[2499]="Markel Smythe"
-T[2500]="Capitaine Hecklebury Smotts"
-T[2501]="MacKinley « Loup des mers »"
-T[2502]="Phillippe le Chancelant"
-T[2503]="Contremaître de Hautebrande"
-T[2504]="Donyal Tovald"
-T[2505]="Gueule d'acier des mers"
-T[2506]="Montagnard Harn"
-T[2507]="Montagnard Uthan"
-T[2508]="Montagnard Wuar"
-T[2509]="Montagnard Cragg"
-T[2510]="Montagnard Ozmok"
-T[2511]="Montagnard Bludd"
-T[2512]="Montagnard Roghan"
-T[2513]="Montagnarde Janha"
-T[2514]="Montagnard Modax"
-T[2515]="Montagnard Fazgard"
-T[2516]="Montagnard Kamdar"
-T[2517]="Montagnard Langarr"
-T[2518]="Montagnard Basan"
-T[2519]="Kin'weelay"
-T[2521]="Gorille Crins-de-ciel"
-T[2522]="Traqueur jaguero"
-T[2524]="Montagnard Haggis"
-T[2525]="Montagnard Barn"
-T[2526]="Montagnard Morlic"
-T[2527]="Montagnard Angst"
-T[2528]="Montagnard Haggil"
-T[2529]="Fils d'Arugal"
-T[2530]="Yenniku"
-T[2532]="Donna"
-T[2533]="William"
-T[2534]="Zanzil le Paria"
-T[2535]="Maury « Pied bot » Wilkins"
-T[2536]="Jon-Jon le Corbeau"
-T[2537]="Chucky « Dix pouces »"
-T[2541]="Seigneur Sakrasis"
-T[2542]="Catelyn la Lame"
-T[2543]="Archimage Ansirem Tisserune"
-T[2544]="Clampant des sables du sud"
-T[2545]="Duncan « le Beau garçon »"
-T[2546]="Amiral Firallon"
-T[2547]="Oeil-de-fer"
-T[2548]="Capitaine Soulaquille"
-T[2549]="Garr Sabot-de-sel"
-T[2550]="Capitaine Eau-plate"
-T[2551]="Brutus"
-T[2552]="Troll Fânécorce"
-T[2553]="Exhalombre Fânécorce"
-T[2554]="Lanceur de haches Fânécorce"
-T[2555]="Sorcier-docteur Fânécorce"
-T[2556]="Chasseur de têtes Fânécorce"
-T[2557]="Chasseur des ombres Fânécorce"
-T[2558]="Berserker Fânécorce"
-T[2559]="Arpenteur des hautes-terres"
-T[2560]="Vandale des hautes-terres"
-T[2561]="Charognard des hautes-terres"
-T[2562]="Ogre Rochepoing"
-T[2563]="Rampant des plaines"
-T[2564]="Massacreur Rochepoing"
-T[2565]="Rampant des plaines géant"
-T[2566]="Brute Rochepoing"
-T[2567]="Magus Rochepoing"
-T[2569]="Marteleur Rochepoing"
-T[2570]="Chaman Rochepoing"
-T[2571]="Seigneur Rochepoing"
-T[2572]="Kobold Sèche-moustache"
-T[2573]="Géomètre Sèche-moustache"
-T[2574]="Terrassier Sèche-moustache"
-T[2575]="Fournisseur Sombrefer"
-T[2577]="Exhalombre Sombrefer"
-T[2578]="Jeune busard des mésas"
-T[2579]="Busard des mésas"
-T[2580]="Ancien busard des mésas"
-T[2581]="Milice des Dabyrie"
-T[2582]="Travailleur des Dabyrie"
-T[2583]="Chasseur de trolls de Stromgarde"
-T[2584]="Défenseur de Stromgarde"
-T[2585]="Redresseur de torts de Stromgarde"
-T[2586]="Malandrin du Syndicat"
-T[2587]="Eclaireur du Syndicat"
-T[2588]="Rôdeur du Syndicat"
-T[2589]="Mercenaire du Syndicat"
-T[2590]="Conjurateur du Syndicat"
-T[2591]="Magus du Syndicat"
-T[2592]="Exilé grondant"
-T[2594]="Bizutard"
-T[2595]="Ecumeur Daguéchine"
-T[2596]="Sorcière Daguéchine"
-T[2597]="Seigneur Lépervier"
-T[2598]="Darbel Montrose"
-T[2599]="Otto"
-T[2600]="Singer"
-T[2601]="Souillebedon"
-T[2602]="Ruul Unepierre"
-T[2603]="Kovork"
-T[2604]="Molok l’Anéantisseur"
-T[2605]="Zalas Fânécorce"
-T[2606]="Nimar le Pourfendeur"
-T[2607]="Prince Galen Trollemort"
-T[2608]="Commandant Amaren"
-T[2609]="Géomancien Dague-de-silex"
-T[2610]="Shakes O'Breen"
-T[2611]="Fozruk"
-T[2612]="Lieutenant Vaillehuche"
-T[2616]="Corsaire Groy"
-T[2618]="Péon de Trépas-d'Orgrim"
-T[2619]="Grunt de Trépas-d'Orgrim"
-T[2620]="Chien de prairie"
-T[2621]="Gardien de Trépas-d'Orgrim"
-T[2622]="Garrett le Matois"
-T[2624]="Gazban"
-T[2625]="Viznik Fouinelor"
-T[2626]="Vieil Heming"
-T[2627]="Grarnik Beaupiqué"
-T[2628]="Ouvrier de Dalaran"
-T[2634]="Princesse Poobah"
-T[2635]="Ancien crocilisque marin"
-T[2636]="Matelot des Flots noirs"
-T[2639]="Lanceur de haches Vilebranche"
-T[2640]="Sorcier-docteur Vilebranche"
-T[2641]="Chasseur de têtes Vilebranche"
-T[2642]="Exhalombre Vilebranche"
-T[2643]="Berserker Vilebranche"
-T[2644]="Ecorcheur Vilebranche"
-T[2645]="Chasseur des ombres Vilebranche"
-T[2646]="Sanguinaire Vilebranche"
-T[2647]="Mangeur d’âmes Vilebranche"
-T[2648]="Garde Aman'zasi Vilebranche"
-T[2649]="Scalpeur Fânécorce"
-T[2650]="Zélote Fânécorce"
-T[2651]="Ecorcheur Fânécorce"
-T[2652]="Sang-venin Fânécorce"
-T[2653]="Sadique Fânécorce"
-T[2654]="Implorateur Fânécorce"
-T[2655]="Limace verte"
-T[2656]="Limon de jade"
-T[2657]="Bec-rasoir apprivoisé"
-T[2658]="Griffon Bec-rasoir"
-T[2659]="Seigneur du ciel Bec-rasoir"
-T[2663]="Narkk"
-T[2664]="Kelsey Yance"
-T[2668]="Danielle Vivaiguille"
-T[2669]="Sheri Vivaiguille"
-T[2670]="Xizk Beaupiqué"
-T[2672]="Crosby la Trouille"
-T[2679]="Wenna Barbe-de-soie"
-T[2680]="Louveteau Vilebranche"
-T[2681]="Loup d'attaque Vilebranche"
-T[2682]="Fradd Vifembraye"
-T[2683]="Namdo Ventaperte"
-T[2684]="Rizz Court-boulon"
-T[2685]="Mazk Tiraubut"
-T[2686]="Garde du clan Fânécorce"
-T[2687]="Gnaz Bourdeflamme"
-T[2688]="Ruppo Filebobine"
-T[2691]="Estafette du Haut-val"
-T[2692]="Eclaireur du Haut-val"
-T[2693]="Tireur d'élite du Haut-val"
-T[2694]="Forestier du Haut-val"
-T[2695]="Sara Balloo"
-T[2696]="Foggy MacKreel"
-T[2697]="Clyde Ranthal"
-T[2698]="George Candarte"
-T[2699]="Rikqiz"
-T[2700]="Capitaine Nials"
-T[2701]="Ogre Crache-poussières"
-T[2703]="Zengu"
-T[2704]="Hanashi"
-T[2705]="Brasseur Sentine"
-T[2706]="Tor'gan"
-T[2708]="Archimage Malin"
-T[2711]="Phin Odelic"
-T[2712]="Quae"
-T[2713]="Kinelory"
-T[2714]="Messagère des Réprouvés"
-T[2715]="Brute Crache-poussières"
-T[2716]="Chasseur de wyrm Crache-poussières"
-T[2717]="Marteleur Crache-poussières"
-T[2718]="Chaman Crache-poussières"
-T[2719]="Seigneur Crache-poussières"
-T[2720]="Ogre-mage Crache-poussières"
-T[2721]="Garde du corps réprouvé"
-T[2723]="Golem de pierre"
-T[2725]="Dragonnet flamboyant"
-T[2726]="Gardien des terres brûlées"
-T[2727]="Coyote des rochers"
-T[2728]="Coyote farouche des rochers"
-T[2729]="Ancien coyote des rochers"
-T[2730]="Coyote des rochers enragé"
-T[2731]="Traqueur des crêtes"
-T[2732]="Chasseresse des crêtes"
-T[2733]="Apothicaire Jorell"
-T[2734]="Patriarche traqueur des crêtes"
-T[2735]="Elémentaire de roche inférieur"
-T[2736]="Elémentaire de roche supérieur"
-T[2737]="Durtham Greldon"
-T[2738]="Cavalier de Stromgarde"
-T[2739]="Tunnelier Ombreforge"
-T[2740]="Tisseur d’ombre Ombreforge"
-T[2742]="Psalmodieur Ombreforge"
-T[2743]="Guerrier Ombreforge"
-T[2744]="Commandant Ombreforge"
-T[2745]="Ambassadeur Infernus"
-T[2748]="Archaedas"
-T[2749]="Golem de siège"
-T[2751]="Golem de guerre"
-T[2752]="Grondeur"
-T[2753]="Barnabus"
-T[2754]="Anathemus"
-T[2760]="Exilé ardent"
-T[2761]="Exilé grimpeur"
-T[2762]="Exilé foudroyant"
-T[2764]="Sleeby"
-T[2765]="Znort"
-T[2766]="Lolo le Guetteur"
-T[2767]="Second Nilzlix"
-T[2768]="Professeur Phloppenthrope"
-T[2769]="Capitaine Tripacier"
-T[2770]="Suif"
-T[2771]="Drum Lagangrène"
-T[2772]="Korin Lagangrène"
-T[2773]="Or'Kalar"
-T[2774]="Docteur Draunessieu"
-T[2778]="Matelot Moishe"
-T[2779]="Prince Nazjak"
-T[2780]="Conservateur Nevlin"
-T[2781]="Conservateur Weston"
-T[2782]="Conservateur Alaric"
-T[2783]="Marez Capuche"
-T[2784]="Roi Magni Barbe-de-bronze"
-T[2785]="Theldurin l’Egaré"
-T[2786]="Gerrig Poigne-d'os"
-T[2787]="Zaruk"
-T[2788]="Apprenti Kryten"
-T[2789]="Skuerto"
-T[2790]="Maître-maçon Marbresten"
-T[2791]="Elémentaire de roche enragé"
-T[2792]="Gor'mul"
-T[2793]="Kor'gresh Froiderage"
-T[2795]="Lenny « Doigté » McCoy"
-T[2796]="Faelyssa"
-T[2798]="Pand Lieur-de-pierre"
-T[2799]="Lucian Fenner"
-T[2802]="Susan Tillinghast"
-T[2803]="Malygen"
-T[2804]="Kurden Griffe-de-sang"
-T[2805]="Deneb Walker"
-T[2806]="Bale"
-T[2808]="Vikki Lonsav"
-T[2810]="Hammon Karwn"
-T[2812]="Drovnar Fortebière"
-T[2814]="Narj Tranchefond"
-T[2816]="Androd Fadran"
-T[2817]="Rigglefuzz"
-T[2818]="Slagg"
-T[2819]="Tunkk"
-T[2820]="Graud"
-T[2821]="Keena"
-T[2829]="Busard affamé"
-T[2830]="Busard"
-T[2831]="Busard géant"
-T[2832]="Nixxrax Razlebock"
-T[2834]="Myizz Belleprise"
-T[2835]="Cedrik Prose"
-T[2836]="Brikk Belouvrage"
-T[2837]="Jaxin Chong"
-T[2838]="Crazk Escarbilles"
-T[2839]="Haren Kanmae"
-T[2840]="Kizz Kontondant"
-T[2842]="Wigcik"
-T[2843]="Jutak"
-T[2844]="Hurklor"
-T[2845]="Fargon Mortalak"
-T[2846]="Blixrez Beaupiqué"
-T[2847]="Jansen Sousbois"
-T[2848]="Glyx Bonbouilleur"
-T[2849]="Qixdi Beaupiqué"
-T[2850]="Brèchedent"
-T[2851]="Urda"
-T[2852]="Druide de la Serre asservi"
-T[2855]="Snang"
-T[2856]="Angrun"
-T[2857]="Thund"
-T[2858]="Gringer"
-T[2859]="Gyll"
-T[2860]="Sigrun Taillefer"
-T[2861]="Gorrik"
-T[2878]="Peria Lamenur"
-T[2879]="Karrina Mekenda"
-T[2888]="Garek"
-T[2892]="Prophète Cavepierre"
-T[2893]="Briseur d’os Cavepierre"
-T[2894]="Chaman Cavepierre"
-T[2906]="Guerrier Crache-poussières"
-T[2907]="Mystique Crache-poussières"
-T[2908]="Grawl"
-T[2909]="Martèlorteil Grez"
-T[2910]="Prospecteur Ryedol"
-T[2911]="Archéologue Outrepanse"
-T[2912]="Chef archéologue Grisemoustache"
-T[2913]="Archéologue Hollee"
-T[2914]="Serpent"
-T[2916]="Historien Karnik"
-T[2917]="Prospecteur Songerrance"
-T[2918]="Conseiller Belgrum"
-T[2920]="Lucien Torsaclef"
-T[2921]="Lotwil Veriatus"
-T[2922]="Servo"
-T[2923]="Crins-d'argent galeux"
-T[2924]="Loup Crins-d'argent"
-T[2925]="Hurleur Crins-d'argent"
-T[2926]="Traqueur Crins-d'argent"
-T[2927]="Chouettard vicieux"
-T[2928]="Chouettard primitif"
-T[2929]="Chouettard sauvage"
-T[2930]="Sentinelle Glynda Nal'Shea"
-T[2931]="Zaricotl"
-T[2932]="Magregan Fondombre"
-T[2934]="Gardien Bel'dugur"
-T[2941]="Lanie Roseau"
-T[2943]="Ransin Donner"
-T[2944]="Boss Tho'grun"
-T[2945]="Murdaloc"
-T[2947]="Harken Totem-de-vent"
-T[2948]="Mull Corne-tonnerre"
-T[2949]="Tanneur crin-pâle"
-T[2950]="Ecorcheur crin-pâle"
-T[2951]="Braconnier crin-pâle"
-T[2952]="Huran Dos-hirsute"
-T[2953]="Chaman Dos-hirsute"
-T[2954]="Sanglier de guerre Dos-hirsute"
-T[2955]="Trotteur des plaines"
-T[2956]="Trotteur des plaines adulte"
-T[2957]="Vieux trotteur des plaines"
-T[2958]="Loup des prairies"
-T[2959]="Traqueur des prairies"
-T[2960]="Loup Alpha des prairies"
-T[2961]="Puma des montagnes"
-T[2962]="Harpie Furie-des-vents"
-T[2963]="Sorcière du vent Furie-des-vents"
-T[2964]="Ensorceleuse Furie-des-vents"
-T[2965]="Matriarche Furie-des-vents"
-T[2966]="Sanglier de guerre"
-T[2969]="Rapace nerveux"
-T[2970]="Rapace"
-T[2971]="Rapace acéré"
-T[2975]="Journalier de la KapitalRisk"
-T[2976]="Travailleur de la KapitalRisk"
-T[2977]="Sous-chef de la KapitalRisk"
-T[2978]="Ouvrier de la KapitalRisk"
-T[2979]="Superviseur de la KapitalRisk"
-T[2980]="Grull Vent-du-faucon"
-T[2981]="Chef Vent-du-faucon"
-T[2982]="Voyant Langue-grise"
-T[2984]="Prophète Cours-avec-sagesse"
-T[2985]="Ruul Serre-d’aigle"
-T[2986]="Dorn Traqueur-des-plaines"
-T[2987]="Eyahn Serre-d’aigle"
-T[2988]="Morin Traqueur-de-nuage"
-T[2989]="Terrassier de Bael'dun"
-T[2990]="Expert de Bael'dun"
-T[2991]="Grande-mère Vent-du-faucon"
-T[2993]="Baine Sabot-de-sang"
-T[2994]="Esprit ancestral"
-T[2995]="Tal"
-T[2996]="Torn"
-T[2997]="Jyn Sabot-de-pierre"
-T[2998]="Karn Sabot-de-pierre"
-T[2999]="Taur Sabot-de-pierre"
-T[3000]="Gibbert"
-T[3001]="Brek Sabot-de-pierre"
-T[3002]="Kurm Sabot-de-pierre"
-T[3003]="Fyr Cours-la-brume"
-T[3004]="Tepa"
-T[3005]="Mahu"
-T[3007]="Una"
-T[3008]="Mak"
-T[3009]="Bena Sabot-d'hiver"
-T[3010]="Mani Sabot-d'hiver"
-T[3011]="Teg Aube-glorieuse"
-T[3012]="Nata Aube-glorieuse"
-T[3013]="Komin Sabot-d'hiver"
-T[3014]="Nida Sabot-d'hiver"
-T[3015]="Kuna Corne-tonnerre"
-T[3016]="Tand"
-T[3017]="Nan Cours-la-brume"
-T[3018]="Hogor Sabot-tonnerre"
-T[3019]="Delgo Totem-de-rage"
-T[3020]="Etu Totem-de-rage"
-T[3021]="Kard Totem-de-rage"
-T[3022]="Sunn Totem-de-rage"
-T[3023]="Sura Crin-sauvage"
-T[3024]="Tah Sabot-d'hiver"
-T[3025]="Kaga Cours-la-brume"
-T[3026]="Aska Cours-la-brume"
-T[3027]="Naal Cours-la-brume"
-T[3028]="Kah Cours-la-brume"
-T[3029]="Sewa Cours-la-brume"
-T[3030]="Siln Chasse-le-ciel"
-T[3031]="Tigor Chasse-le-ciel"
-T[3032]="Beram Chasse-le-ciel"
-T[3033]="Turak Totem-runique"
-T[3034]="Sheal Totem-runique"
-T[3035]="Puma des basses plaines"
-T[3036]="Kym Crin-sauvage"
-T[3037]="Sheza Crin-sauvage"
-T[3038]="Kary Corne-tonnerre"
-T[3039]="Holt Corne-tonnerre"
-T[3040]="Urek Corne-tonnerre"
-T[3041]="Torm Totem-de-rage"
-T[3042]="Sark Totem-de-rage"
-T[3043]="Ker Totem-de-rage"
-T[3044]="Miles Welsh"
-T[3045]="Malakai Lacroix"
-T[3046]="Père Cobb"
-T[3047]="Archimage Shymm"
-T[3048]="Ursyn Ghull"
-T[3049]="Thurston Xane"
-T[3050]="Veren Haut-trotteur"
-T[3051]="Superviseur Vibrouage"
-T[3052]="Skorn Nuage-blanc"
-T[3053]="Synge"
-T[3054]="Zarlman Deux-Lunes"
-T[3055]="Maur Mande-pluie"
-T[3056]="Hurleur fantomatique"
-T[3057]="Cairne Sabot-de-sang"
-T[3058]="Arra'chea"
-T[3059]="Harutt Corne-tonnerre"
-T[3060]="Gart Cours-la-brume"
-T[3061]="Lanka Vise-loin"
-T[3062]="Meela Aube-glorieuse"
-T[3063]="Krang Sabot-de-pierre"
-T[3064]="Gennia Totem-runique"
-T[3065]="Yaw Crin-tranchant"
-T[3066]="Narm Chasse-le-ciel"
-T[3067]="Pyall Sabots-feutrés"
-T[3068]="Mazzranache"
-T[3069]="Chaw Cuir-solide"
-T[3072]="Kawnie Douce-brise"
-T[3073]="Marjak Lame-fougueuse"
-T[3074]="Varia Cuir-coriace"
-T[3075]="Bronk Rage-d'acier"
-T[3076]="Moorat Long-pas"
-T[3077]="Mahnott Rude-blessure"
-T[3078]="Kennah Oeil-des-faucons"
-T[3079]="Varg Murmure-du-vent"
-T[3080]="Harant Poigne-de-fer"
-T[3081]="Wunna Sombre-crin"
-T[3083]="Garde d’honneur"
-T[3084]="Gardien des Hauts"
-T[3085]="Gloria Femmel"
-T[3086]="Gretchen Vogel"
-T[3087]="Crystal Lerameau"
-T[3088]="Henry Chapal"
-T[3089]="Sherman Femmel"
-T[3090]="Gerald Crawley"
-T[3091]="Franklin Hamar"
-T[3092]="Tagain"
-T[3093]="Grod"
-T[3094]="Invisible"
-T[3095]="Fela"
-T[3096]="Serviteur d’Azora capturé"
-T[3097]="Bernard Brubaker"
-T[3098]="Sanglier tacheté"
-T[3099]="Sanglier tacheté redoutable"
-T[3100]="Ancien sanglier tacheté"
-T[3101]="Vil quasit"
-T[3102]="Traqueur gangrené"
-T[3103]="Claqueur makrura"
-T[3104]="Coquillard makrura"
-T[3105]="Makrura claque-pinces"
-T[3106]="Clampant de l'écume pygmée"
-T[3107]="Clampant de l'écume"
-T[3108]="Clampant de l'écume incrusté"
-T[3110]="Crocilisque Gueule-d'effroi"
-T[3111]="Huran Tranchecrin"
-T[3112]="Eclaireur Tranchecrin"
-T[3113]="Lève-poussière Tranchecrin"
-T[3114]="Garde de guerre Tranchecrin"
-T[3115]="Harpie Terrevent"
-T[3116]="Pilleuse Terrevent"
-T[3117]="Terrevent sauvage"
-T[3118]="Sorcière des tempêtes Terrevent"
-T[3119]="Manoeuvre kolkar"
-T[3120]="Estafette kolkar"
-T[3121]="Tigre de Durotar"
-T[3122]="Fouette-queue Griffesang"
-T[3123]="Tranche-gueule Griffesang"
-T[3124]="Scorpide ouvrier"
-T[3125]="Scorpide cliquetant"
-T[3126]="Scorpide blindé"
-T[3127]="Scorpide queue-venin"
-T[3128]="Marin de Kul Tiras"
-T[3129]="Soldat de marine de Kul Tiras"
-T[3130]="Lézard-tonnerre"
-T[3131]="Foudroyant"
-T[3133]="Herbel Brimborion"
-T[3134]="Kzixx"
-T[3135]="Malissa"
-T[3136]="Clarise Boinoueux"
-T[3137]="Matt Johnson"
-T[3138]="Scott Carevin"
-T[3139]="Gar'Thok"
-T[3140]="Lar Fouinebroche"
-T[3141]="Ancien makrura"
-T[3142]="Orgnil Marque-l'âme"
-T[3143]="Gornek"
-T[3144]="Eitrigg"
-T[3145]="Zureetha Mireloin"
-T[3147]="Furl Morguefront"
-T[3149]="Nez'raz"
-T[3150]="Hin Denburg"
-T[3153]="Frang"
-T[3154]="Jen'shan"
-T[3155]="Rwag"
-T[3156]="Nartok"
-T[3157]="Shikrik"
-T[3158]="Duokna"
-T[3159]="Kzan Trancheronce"
-T[3160]="Huklah"
-T[3161]="Rarc"
-T[3162]="Burdrak Hargleheaume"
-T[3163]="Uhgar"
-T[3164]="Jark"
-T[3165]="Ghrawt"
-T[3166]="Cutac"
-T[3167]="Wuark"
-T[3168]="Flakk"
-T[3169]="Tarshaw Salbalafre"
-T[3170]="Kaplak"
-T[3171]="Thotar"
-T[3172]="Dhugru Soif-de-carnage"
-T[3173]="Swart"
-T[3174]="Dwukk"
-T[3175]="Krunn"
-T[3177]="Turuk Distillambre"
-T[3178]="Stuart Fleming"
-T[3179]="Harold Riggs"
-T[3180]="Entrepreneur Sombrefer"
-T[3181]="Fremal Bidutruc"
-T[3182]="Junder Brokk"
-T[3183]="Yarrog Plaie-d'ombre"
-T[3184]="Miao'zan"
-T[3185]="Mishiki"
-T[3186]="K'waii"
-T[3187]="Tai'tasi"
-T[3188]="Maître Gadrin"
-T[3189]="Kor'ghan"
-T[3190]="Rhinag"
-T[3191]="Cuisinier Torka"
-T[3192]="Lieutenant Benedict"
-T[3193]="Misha Tor'kren"
-T[3194]="Vel'rin Croc"
-T[3195]="Nervi de la Lame ardente"
-T[3196]="Néophyte de la Lame ardente"
-T[3197]="Fanatique de la Lame ardente"
-T[3198]="Apprenti de la Lame ardente"
-T[3199]="Sectateur de la Lame ardente"
-T[3203]="Féplouf Sombrorage"
-T[3204]="Gazz'uz"
-T[3205]="Zalazane"
-T[3206]="Troll vaudou"
-T[3207]="Troll maléficié"
-T[3208]="Margoz"
-T[3209]="Brave Plume-des-vents"
-T[3210]="Brave Mufle-fier"
-T[3211]="Brave Corne-de-foudre"
-T[3212]="Brave Corne-de-fer"
-T[3213]="Brave Cours-comme-le-loup"
-T[3214]="Brave Grand-sabot"
-T[3215]="Brave Frappe-fort"
-T[3216]="Neeru Lamefeu"
-T[3217]="Brave Aigle-de-l’aube"
-T[3218]="Brave Vent-vif"
-T[3219]="Brave Biche-bondissante"
-T[3220]="Brave Sombre-ciel"
-T[3221]="Brave Corne-de-roc"
-T[3222]="Brave Course-sauvage"
-T[3223]="Brave Chasseuse-de-pluie"
-T[3224]="Brave Crin-de-nuage"
-T[3225]="Sanglier tacheté corrompu"
-T[3226]="Scorpide corrompu"
-T[3227]="Tranche-gueule Griffesang corrompu"
-T[3228]="Clampant de l'écume corrompu"
-T[3229]="\"Mouchard\" Mantépine"
-T[3230]="Nazgrel"
-T[3231]="Crocilisque Gueule-d'effroi corrompu"
-T[3232]="Intrus Dos-hirsute"
-T[3233]="Gardien du savoir Totem-de-pluie"
-T[3234]="Kodo égaré des Tarides"
-T[3236]="Kodo des Tarides"
-T[3238]="Orageux"
-T[3239]="Tête-tonnerre"
-T[3240]="Groin-tempête"
-T[3241]="Patriarche des savanes"
-T[3242]="Messager zhévra"
-T[3243]="Grande crinière des savanes"
-T[3244]="Grand trotteur des plaines"
-T[3245]="Trotteur des plaines hargneux"
-T[3246]="Trotteur des plaines fugitif"
-T[3247]="Jeune faucon-tonnerre"
-T[3248]="Girafe des Tarides"
-T[3249]="Grand faucon-tonnerre"
-T[3250]="Rampant silithide"
-T[3251]="Larve silithide"
-T[3252]="Grouillant silithide"
-T[3253]="Moissonneur silithide"
-T[3254]="Flagellant solécaille"
-T[3255]="Hurleur solécaille"
-T[3256]="Faucheur solécaille"
-T[3258]="Chasseur Dos-hirsute"
-T[3260]="Sourcier Dos-hirsute"
-T[3261]="Tisseur d’épines Dos-hirsute"
-T[3263]="Géomancienne Dos-hirsute"
-T[3265]="Chasseur Tranchecrin"
-T[3266]="Défenseur Tranchecrin"
-T[3267]="Sourcier Tranchecrin"
-T[3268]="Tisseuse d’épines Tranchecrin"
-T[3269]="Géomancienne Tranchecrin"
-T[3270]="Ancienne mystique Tranchegroin"
-T[3271]="Mystique Tranchecrin"
-T[3272]="Querelleur kolkar"
-T[3273]="Légion-tempête kolkar"
-T[3274]="Coursier kolkar"
-T[3275]="Maraudeur kolkar"
-T[3276]="Harpie Ensorçaile"
-T[3277]="Volplume Ensorçaile"
-T[3278]="Tueuse Ensorçaile"
-T[3279]="Embusquée Ensorçaile"
-T[3280]="Imploratrice céleste Ensorçaile"
-T[3281]="Sarkoth"
-T[3282]="Mercenaire de la KapitalRisk"
-T[3283]="Massacreur de la KapitalRisk"
-T[3284]="Manouvrier de la KapitalRisk"
-T[3285]="Péon de la KapitalRisk"
-T[3286]="Surveillant de la KapitalRisk"
-T[3287]="Hana'zua"
-T[3290]="Deek Perlavente"
-T[3291]="Greishan Poêlefer"
-T[3292]="Brasseur Drohn"
-T[3293]="Rezlak"
-T[3294]="Ophek"
-T[3295]="Limace bestiale"
-T[3296]="Grunt d’Orgrimmar"
-T[3297]="Protecteur de Sen'jin"
-T[3298]="Gabrielle Chase"
-T[3300]="Aspic"
-T[3304]="Maître Vornal"
-T[3305]="Grisha"
-T[3306]="Keldas"
-T[3309]="Karus"
-T[3310]="Doras"
-T[3312]="Olvia"
-T[3313]="Trak'gen"
-T[3314]="Urtharo"
-T[3315]="Tor'phan"
-T[3316]="Handor"
-T[3317]="Ollanus"
-T[3318]="Koma"
-T[3319]="Sana"
-T[3320]="Soran"
-T[3321]="Morgum"
-T[3322]="Kaja"
-T[3323]="Horthus"
-T[3324]="Grol'dar"
-T[3325]="Mirket"
-T[3326]="Zevrost"
-T[3327]="Gest"
-T[3328]="Ormok"
-T[3329]="Kor'jus"
-T[3330]="Muragus"
-T[3331]="Kareth"
-T[3332]="Lumak"
-T[3333]="Shankys"
-T[3334]="Rekkul"
-T[3335]="Hagrus"
-T[3336]="Takrin Cherchevoie"
-T[3337]="Kargal Balafre-glorieuse"
-T[3338]="Sergra Sombreronce"
-T[3339]="Capitaine Thalo'thas Brillesoleil"
-T[3341]="Gann Cime-de-pierre"
-T[3342]="Shan'ti"
-T[3343]="Grelkor"
-T[3344]="Kardris Cherche-rêve"
-T[3345]="Godan"
-T[3346]="Kithas"
-T[3347]="Yelmak"
-T[3348]="Kor'geld"
-T[3349]="Ukra'nor"
-T[3350]="Asoran"
-T[3351]="Magenius"
-T[3352]="Ormak Trait-sinistre"
-T[3353]="Grezz Ragepoing"
-T[3354]="Sorek"
-T[3355]="Saru Furie-d'acier"
-T[3356]="Sumi"
-T[3357]="Makaru"
-T[3358]="Gorina"
-T[3359]="Kiro"
-T[3360]="Koru"
-T[3361]="Shoma"
-T[3362]="Ogunaro Mène-loup"
-T[3363]="Magar"
-T[3364]="Borya"
-T[3365]="Karolek"
-T[3366]="Tamar"
-T[3367]="Felika"
-T[3368]="Borstan"
-T[3369]="Gotri"
-T[3370]="Urtrun Porte-clan"
-T[3371]="Tamaro"
-T[3372]="Sarlek"
-T[3373]="Arnok"
-T[3374]="Excavateur de Bael'dun"
-T[3375]="Contremaître de Bael'dun"
-T[3376]="Soldat de Bael'dun"
-T[3377]="Fusilier de Bael'dun"
-T[3378]="Officier de Bael'dun"
-T[3379]="Cogneur de la Lame ardente"
-T[3380]="Acolyte de la Lame ardente"
-T[3381]="Brigand des mers du Sud"
-T[3382]="Canonnier des mers du Sud"
-T[3383]="Coupe-gorge des mers du Sud"
-T[3384]="Corsaire des mers du Sud"
-T[3385]="Soldat de marine de Theramore"
-T[3386]="Protectrice de Theramore"
-T[3387]="Jorn Oeil-des-cieux"
-T[3388]="Mahren Oeil-des-cieux"
-T[3389]="Regthar Seuil-de-mort"
-T[3390]="Apothicaire Helbrim"
-T[3391]="Gazleu"
-T[3392]="Prospecteur Khazgorm"
-T[3393]="Capitaine Beaumont"
-T[3394]="Barak Plaie-des-kodos"
-T[3396]="Hezrul Marque-de-sang"
-T[3397]="Sanguinaire kolkar"
-T[3398]="Gesharahan"
-T[3399]="Zamja"
-T[3400]="Xen'to"
-T[3401]="Shenthul"
-T[3402]="Zando'zan"
-T[3403]="Sian'tsu"
-T[3404]="Jandi"
-T[3405]="Zeal'aya"
-T[3406]="Xor'juul"
-T[3407]="Sian'dur"
-T[3408]="Zel'mak"
-T[3409]="Zendo'jian"
-T[3410]="Jin'sora"
-T[3411]="Denni'ka"
-T[3412]="Nogg"
-T[3413]="Sovik"
-T[3414]="Général Doublenattes"
-T[3415]="Chasseresse des savanes"
-T[3416]="Matriarche des savanes"
-T[3418]="Kirge Corne-sévère"
-T[3419]="Apothicaire Zamah"
-T[3421]="Feegly l’Exilé"
-T[3424]="Faucon-tonnerre des nuages"
-T[3425]="Rôdeur des savanes"
-T[3426]="Etalon zhévra"
-T[3428]="Korran"
-T[3429]="Thork"
-T[3430]="Mutiledent"
-T[3431]="Grenthar"
-T[3432]="Mankrik"
-T[3433]="Tatternack Forgacier"
-T[3434]="Nak"
-T[3435]="Lok Plaie-des-orcs"
-T[3436]="Kuz"
-T[3438]="Kreenig Grondegroin"
-T[3439]="Déchiqueteur de Crackelevier"
-T[3441]="Melor Sabot-de-pierre"
-T[3442]="Krachevalve"
-T[3443]="Boustiff'"
-T[3444]="Rat fouisseur"
-T[3445]="Superviseur Trimballast"
-T[3446]="Mebok Mizzyrix"
-T[3447]="Pawe Cours-la-brume"
-T[3448]="Tonga Totem-runique"
-T[3449]="Darsok Vivedague"
-T[3452]="Serena Plumesang"
-T[3453]="Maître des quais Tournoupette"
-T[3454]="Canonnier Smythe"
-T[3455]="Canonnier Whessan"
-T[3456]="Guide Tranchecrin"
-T[3457]="Traqueur Tranchecrin"
-T[3458]="Prophète Tranchecrin"
-T[3459]="Frénétique Tranchecrin"
-T[3461]="Gueule d'acier des oasis"
-T[3463]="Girafe errante des Tarides"
-T[3464]="Gazrog"
-T[3465]="Gilthares Ramefeu"
-T[3466]="Coursier zhévra"
-T[3467]="Baron de Longrivage"
-T[3468]="Ancien du savoir"
-T[3469]="Ancien de la guerre"
-T[3470]="Rathorian"
-T[3471]="Bricoleur Brokarde"
-T[3472]="Washte Pawne"
-T[3473]="Owatanka"
-T[3474]="Lakota'mani"
-T[3476]="Isha Awak"
-T[3477]="Hraq"
-T[3478]="Traugh"
-T[3479]="Nargal Oeil-de-mort"
-T[3480]="Moorane Blé-du-foyer"
-T[3481]="Barg"
-T[3482]="Tari'qa"
-T[3483]="Jahan Aile-de-faucon"
-T[3484]="Kil'hala"
-T[3485]="Wrahk"
-T[3486]="Halija Rôdeur-blanc"
-T[3487]="Kalyimah Kumulus"
-T[3488]="Uthrok"
-T[3489]="Zargh"
-T[3490]="Hula'mahi"
-T[3491]="Ferronzar"
-T[3492]="Fusquenouille"
-T[3493]="Grazlix"
-T[3494]="Brikol'as"
-T[3495]="Muserouage"
-T[3496]="Plipluche"
-T[3497]="Kilxx"
-T[3498]="Jazzik"
-T[3499]="Ranik"
-T[3500]="Tarhus"
-T[3501]="Garde de la Horde"
-T[3502]="Cogneur de Cabestan"
-T[3503]="Protecteur silithide"
-T[3504]="Gil"
-T[3505]="Pat"
-T[3507]="Andi"
-T[3508]="Mikey"
-T[3509]="Geoff"
-T[3510]="Twain"
-T[3511]="Steven"
-T[3512]="Jimmy"
-T[3513]="Mademoiselle Danna"
-T[3514]="Tenaron Poignorage"
-T[3515]="Corithras Ragelune"
-T[3516]="Archidruide Fandral Forteramure"
-T[3517]="Rellian Vertecime"
-T[3518]="Thomas Miller"
-T[3519]="Sentinelle Arynia Eclairciel"
-T[3520]="La vieille Emma"
-T[3521]="Ak'Zeloth"
-T[3522]="Constance Brisboise"
-T[3523]="Bowen Brisboise"
-T[3528]="Armurier de Bois-du-Bûcher"
-T[3530]="Tailleur de Bois-du-Bûcher"
-T[3532]="Travailleur du cuir de Bois-du-Bûcher"
-T[3534]="Wallace l’aveugle"
-T[3535]="Noiremousse le Fétide"
-T[3536]="Kris Legace"
-T[3537]="Zixil"
-T[3538]="Vigilant modèle 1"
-T[3539]="Ott"
-T[3540]="Hal McAllister"
-T[3541]="Sarah Raycroft"
-T[3542]="Jaysin Lanyda"
-T[3543]="Robert Aebischer"
-T[3544]="Jason Lemieux"
-T[3545]="Claude Erksine"
-T[3546]="Bernie Heisten"
-T[3547]="Hamlin Atkins"
-T[3548]="Selina Weston"
-T[3549]="Shelene Rhobart"
-T[3550]="Martine Tramblay"
-T[3551]="Patricia Dwyer"
-T[3552]="Alexandra Lefevre"
-T[3553]="Sebastian Meloche"
-T[3554]="Andrea Boynton"
-T[3555]="Johan Focht"
-T[3556]="Andrew Hilbert"
-T[3557]="Guillemette Sorouy"
-T[3561]="Kyrai"
-T[3562]="Alaindia"
-T[3566]="Rôdeur des basses plaines"
-T[3567]="Tallonkai Viveracine"
-T[3568]="Brume"
-T[3571]="Sentinelle de Teldrassil"
-T[3572]="Zizzek"
-T[3577]="Brasseur de Dalaran"
-T[3578]="Mineur de Dalaran"
-T[3581]="Bête des égouts"
-T[3583]="Barithras Lunombrage"
-T[3584]="Therylune"
-T[3585]="Therysil"
-T[3586]="Mineur Johnson"
-T[3587]="Lyrai"
-T[3588]="Khardan Fièrelame"
-T[3589]="Keina"
-T[3590]="Janna Brillelune"
-T[3591]="Freja Ailenuit"
-T[3592]="Andiss"
-T[3593]="Alyissia"
-T[3594]="Frahun Murmombre"
-T[3595]="Shanda"
-T[3596]="Ayanna Vassanfin"
-T[3597]="Mardant Chênefort"
-T[3598]="Kyra Lamevent"
-T[3599]="Jannok Chantebrise"
-T[3600]="Laurna Clairematin"
-T[3601]="Dazalar"
-T[3602]="Kal"
-T[3603]="Cyndra Murmegent"
-T[3604]="Malorne Feuillelame"
-T[3605]="Nadyia Tissecrin"
-T[3606]="Alanna Oeil-de-corbeau"
-T[3607]="Androl Chênemain"
-T[3608]="Aldia"
-T[3609]="Shalomon"
-T[3610]="Jeena Archeplume"
-T[3611]="Brannol Aiglelune"
-T[3612]="Sinda"
-T[3613]="Meri Tisse-fer"
-T[3614]="Narret Bosquombre"
-T[3615]="Devrak"
-T[3616]="Onu"
-T[3617]="Citoyen de Lordaeron"
-T[3620]="Harruk"
-T[3621]="Kurll"
-T[3622]="Grokor"
-T[3624]="Zudd"
-T[3625]="Rarck"
-T[3626]="Jenn Langston"
-T[3627]="Erich Lohan"
-T[3628]="Steven Lohan"
-T[3629]="David Langston"
-T[3630]="Embobineur déviant"
-T[3631]="Aiguillonneur déviant"
-end)
+if not (BayzUI_Data and BayzUI_Data._WantLocale and BayzUI_Data._WantLocale("frFR") and BayzUI_Data._RegisterPacked) then return end
+BayzUI_Data._RegisterPacked("Names-frFR", "sv", "item", [=[
+85	Gilet en cuir sale
+117	Viande séchée coriace
+118	Potion de soins mineure
+159	Eau de source
+182	Tête de Garrick
+193	Gilet en étoffe rapiécée
+194	Pantalon en étoffe rapiécé
+195	Bottes en étoffe rapiécées
+200	Gilet en étoffe épaisse
+201	Pantalon en étoffe épaisse
+202	Chaussures en étoffe épaisse
+203	Gants en étoffe épaisse
+209	Pantalon en cuir sale
+210	Bottes en cuir sale
+236	Armure en cuir traité
+237	Pantalon en cuir traité
+238	Bottes en cuir traité
+239	Gants en cuir traité
+285	Haubergeon d'écailles
+286	Pantalon en écailles
+287	Bottes en écailles
+414	Dalaran piquant
+422	Caprice des nains
+537	Ecaille de Furie terne
+555	Plumes de vautour
+556	Bec de busard
+711	Gants en étoffe rapiécés
+714	Gants en cuir sale
+718	Gants en écailles
+723	Foie de Broche-tripes
+724	Tourte au foie de Broche-tripes
+725	Patte de gnoll
+728	Recette : Ragoût de la marche de l'Ouest
+729	Viande filandreuse de vautour
+730	Oeil de murloc
+731	Groin de Broche-tripes
+732	Okra
+733	Ragoût de la marche de l'Ouest
+735	Médaillons de Rolf et Malakai
+737	Eau de la source sacrée
+738	Sac d’orge
+739	Sac de maïs
+740	Sac de seigle
+742	Une branche de sycomore
+743	Fagot de chêne
+750	Viande de loup coriace
+752	Masque rouge
+755	Bougie fondue
+763	Brassards couverts de glace
+765	Feuillargent
+769	Morceau de viande de sanglier
+770	Croc pointu de crocilisque
+771	Défense ébréchée de sanglier
+772	Grande bougie
+773	Poussière d'or
+774	Malachite
+777	Dent de Rôdeur
+778	Pioche de kobold
+779	Coquillage luisant
+780	Aileron de murloc déchiré
+781	Marteau en pierre de gnoll
+782	Brassard peint de gnoll
+783	Peau légère
+785	Mage royal
+787	Maquereau ombré
+792	Sandales tricotées
+793	Gants tricotés
+794	Pantalon tricoté
+795	Tunique tricotée
+796	Bottes en cuir grossier
+797	Gants en cuir grossier
+798	Pantalon en cuir grossier
+799	Gilet en cuir grossier
+814	Flasque d'huile
+818	Oeil de tigre
+829	Masque en cuir rouge
+837	Armure en toile renforcée
+838	Pantalon en toile renforcée
+839	Gants en toile renforcée
+840	Chaussures en toile renforcée
+841	Montre de Froncebouille
+843	Bottes en cuir tanné
+844	Gants en cuir tanné
+845	Pantalon en cuir tanné
+846	Pourpoint en cuir tanné
+847	Cotte de mailles
+848	Pantalon en mailles
+849	Bottes en mailles
+850	Gants en mailles
+851	Coutelas
+852	Masse
+853	Hachette
+854	Bâton
+858	Potion de soins inférieure
+878	Petite filière
+884	Côte de goule
+887	Morceau de chair
+893	Croc de loup redoutable
+910	Une vieille lettre
+915	Masque rouge en soie
+921	Une vieille page de journal
+922	Faux dace
+923	Epée longue
+924	Maillet
+925	Fléau
+926	Hache de bataille
+927	Hache double
+928	Grand bâton
+929	Potion de soins
+933	Grand sac à dos
+935	Epée de veilleur
+954	Parchemin de force
+955	Parchemin d'intelligence
+981	Collier de Bernice
+1006	Collier de cuivre
+1013	Vis en fer
+1015	Steak de loup
+1017	Kébab de loup assaisonné
+1019	Masque rouge en lin
+1075	Pendentif sombrepoil
+1080	Viande de condor coriace
+1081	Chair croustillante d'araignée
+1082	Goulash des Carmines
+1129	Croc de goule
+1130	Fiole de venin d'araignée
+1132	Cor du loup des bois
+1175	Une dent en or
+1177	Huile d'Olaf
+1179	Lait glacé
+1180	Parchemin d'endurance
+1181	Parchemin d'esprit
+1187	Collier clouté
+1194	Bâtarde
+1195	Pelle de kobold
+1196	Tabard
+1197	Masse géante
+1198	Claymore
+1200	Grand bouclier en bois
+1201	Ecu terne
+1202	Pavois
+1205	Jus de melon
+1206	Agate mousse
+1210	Oeil ténébreux
+1212	Bave de gnoll
+1221	Ecaille ventrale de jeune dragon
+1251	Bandage en lin
+1256	Feuille de Varech cristallin
+1260	Tête de Tharil'zun
+1261	Orbe de minuit
+1274	Houblon
+1288	Grande glande à venin
+1307	Plan de route du Collecteur
+1309	Boîte d'outils d'Oslow
+1349	Caisse d'Abercrombie
+1364	Gilet rapiécé en cuir
+1366	Pantalon rapiécé en cuir
+1367	Bottes rapiécées en cuir
+1368	Gants rapiécés en cuir
+1369	Ceinture rapiécée en cuir
+1370	Brassards rapiécés en cuir
+1372	Cape déchirée
+1374	Chaussures râpées
+1376	Cape râpée
+1377	Gants râpés
+1378	Pantalon râpé
+1380	Robe râpée
+1381	Un message mystérieux
+1384	Lame terne
+1389	Marteau de mine kobold
+1399	Bougie magique
+1401	Feuille de Thé vert
+1411	Vieux bâton usé
+1412	Bâtarde rudimentaire
+1413	Epée médiocre
+1414	Masse craquelée
+1415	Marteau de charpentier
+1416	Hachette rouillée
+1417	Hache de guerre oxydée
+1418	Ceinture usée en cuir
+1419	Bottes usées en cuir
+1420	Brassards usés en cuir
+1421	Cape usée en peau
+1422	Gants usés en cuir
+1423	Pantalon usé en cuir
+1425	Gilet usé en cuir
+1427	Bottes en patchwork
+1429	Cape en patchwork
+1430	Gants en patchwork
+1431	Pantalon en patchwork
+1433	Armure en patchwork
+1445	Espauliers rochenoires
+1464	Serre de busard
+1467	Poisson-lune
+1468	Aileron de murloc
+1470	Sac en peau de murloc
+1475	Petite glande à venin
+1476	Patte d'araignée brisée
+1477	Parchemin d'Agilité II
+1478	Parchemin de Protection II
+1485	Fourche
+1519	Oreille de Bloodscalp
+1524	Défense de Skullsplitter
+1528	Poignée d'avoine
+1529	Jade
+1532	Tête réduite
+1598	Racine pourrie
+1630	Electro-lanterne cassée
+1645	Jus de baie lunaire
+1686	Moustache à poil dur
+1687	Griffe rétractile
+1688	Longue queue soyeuse
+1696	Griffe de raptor
+1697	Dent de raptor
+1701	Griffe de basilic
+1702	Epine dorsale intacte de basilic
+1703	Queue de basilic de cristal
+1705	Pierre de lune inférieure
+1706	Eclats de Profondazur
+1707	Brie de Hurlevent
+1708	Nectar sucré
+1710	Potion de soins supérieure
+1711	Parchemin d'Endurance II
+1712	Parchemin d'Esprit II
+1725	Grand sac à dos
+1738	Ceinture en mailles entrelacées
+1739	Bottes en mailles entrelacées
+1740	Brassards en mailles entrelacées
+1741	Cape lacée
+1742	Gants en mailles entrelacées
+1743	Pantalon en mailles entrelacées
+1744	Protège-épaules en mailles entrelacées
+1745	Haubergeon entrelacé
+1754	Ceinture en anneaux renforcés
+1755	Bottes en anneaux renforcés
+1756	Brassards en anneaux renforcés
+1757	Cape en anneaux renforcés
+1758	Gants en anneaux renforcés
+1759	Pantalon en anneaux renforcés
+1760	Protège-épaules en anneaux renforcés
+1761	Lorica renforcée
+1764	Chaussures en canevas
+1766	Cape en canevas
+1767	Gants en canevas
+1768	Pantalon en canevas
+1769	Protège-épaules en canevas
+1770	Gilet en canevas
+1780	Sandales à couture croisée
+1782	Cape à couture croisée
+1783	Gants à couture croisée
+1784	Pantalon à couture croisée
+1785	Protège-épaules à couture croisée
+1786	Gilet à couture croisée
+1787	Ceinture raccommodée en cuir
+1788	Bottes raccommodées en cuir
+1789	Brassards raccommodés en cuir
+1790	Cape raccommodée
+1791	Gants raccommodés en cuir
+1792	Pantalon raccommodé en cuir
+1793	Protège-épaules raccommodés en cuir
+1794	Pourpoint raccommodé en cuir
+1803	Ceinture en cuir armé
+1804	Bottes en cuir armé
+1805	Brassards en cuir armé
+1806	Cape en cuir armé
+1807	Gants en cuir armé
+1808	Pantalon en cuir armé
+1809	Protège-épaules en cuir armé
+1810	Armure en cuir armé
+1811	Claymore émoussée
+1812	Hachette de guerre
+1813	Bâton de guerre fendu
+1814	Maillet endommagé
+1815	Masse ornementale
+1816	Hache déséquilibrée
+1817	Epée courte militaire
+1825	Grand fracasseur
+1826	Brise-roc
+1827	Fendoir à viande
+1828	Hache de guerre du roc
+1829	Coutelas court
+1830	Bâtarde longue
+1831	Bâton de guerre en chêne
+1835	Ceinture en cuir sale
+1836	Brassards en cuir sale
+1839	Ceinture en cuir grossier
+1840	Brassards en cuir grossier
+1843	Ceinture en cuir tanné
+1844	Brassards en cuir tanné
+1845	Ceinture en mailles
+1846	Brassards en mailles
+1849	Ceinture en cuir traité
+1850	Brassards en cuir traité
+1852	Brassards en écailles
+1853	Ceinture en écailles
+1875	Plaque de Crispechardon
+1894	Carte du syndicat des mineurs
+1913	Masse cloutée
+1923	Sacoche de l'Ambassadeur
+1931	Grande griffe de gnoll
+1939	Outre de rhum doux
+1941	Tonneau de merlot
+1942	Bouteille de tord-boyaux
+1946	Miroir de Marie
+1962	Pendentif sombrepoil luminescent
+1968	Monocle d'ogre
+1972	Titre de propriété de la marche de l'Ouest
+1993	Anneau de concentration
+2004	Journal de Grelin Whitebeard
+2005	La première légende des trolls
+2006	La deuxième légende des trolls
+2007	La troisième légende des trolls
+2008	La quatrième légende des trolls
+2024	Espadon
+2025	Hache ébarbée
+2026	Marteau en pierre
+2027	Cimeterre
+2028	Marteau
+2029	Fendoir
+2030	Bâton noueux
+2054	Hache trogg
+2055	Petit marteau en bois
+2064	Gourdin trogg
+2065	Lame mâcheroc
+2066	Hachette mâcheroc
+2067	Bâton des froideurs
+2070	Bleu de Darnassus
+2085	Morceau de chair
+2091	Poussière magique
+2101	Carquois léger
+2102	Petite giberne
+2112	Pourpoint de bûcheron
+2114	Robe neigeuse
+2117	Chaussures en étoffe légère
+2119	Gants en étoffe légère
+2120	Pantalon en étoffe légère
+2121	Jacque en étoffe légère
+2122	Ceinture en cuir craquelé
+2123	Bottes en cuir craquelé
+2124	Brassards en cuir craquelé
+2125	Gants en cuir craquelé
+2126	Pantalon en cuir craquelé
+2127	Gilet en cuir craquelé
+2129	Grand bouclier rond
+2130	Gourdin
+2131	Epée courte
+2132	Bâton court
+2134	Hache courte
+2138	Dague aiguisée
+2139	Miséricorde
+2141	Gilet en cuir bouilli
+2142	Ceinture en cuir bouilli
+2143	Bottes en cuir bouilli
+2144	Brassards en cuir bouilli
+2145	Gants en cuir bouilli
+2146	Pantalon en cuir bouilli
+2148	Ceinture en écailles polies
+2149	Bottes en écailles polies
+2150	Brassards en écailles polies
+2151	Gants en écailles polies
+2152	Jambières en écailles polies
+2153	Broigne polie
+2156	Bottes matelassées
+2158	Gants matelassés
+2159	Pantalon matelassé
+2160	Gambison
+2207	Jambiya
+2208	Poignard
+2209	Kris
+2210	Targe endommagée
+2211	Grand bouclier endommagé
+2212	Targe craquelée
+2213	Grand bouclier usé
+2216	Targe simple
+2217	Bouclier rectangulaire
+2221	Petite targe
+2222	Pavois
+2239	Anneau du Collecteur
+2251	Patte d'araignée fondante
+2257	Bâton frostmane
+2258	Epée courte frostmane
+2259	Gourdin frostmane
+2260	Hachette frostmane
+2268	Lame brisepierre
+2282	Epée courte Rodentia
+2287	Cuissot
+2289	Parchemin de Force II
+2290	Parchemin d'Intelligence II
+2295	Grande défense de sanglier
+2296	Groin de grand Broche-tripes
+2300	Gilet en cuir estampé
+2302	Bottes en cuir cousu main
+2303	Pantalon en cuir cousu main
+2304	Renfort d'armure léger
+2307	Bottes élégantes en cuir
+2308	Cape élégante en cuir
+2309	Bottes en cuir estampé
+2310	Cape en cuir estampé
+2311	Pourpoint blanc en cuir
+2312	Gants élégants en cuir
+2313	Renfort d'armure moyen
+2314	Armure en cuir raffermi
+2315	Bottes en cuir gris
+2316	Cape noire en cuir
+2317	Tunique noire en cuir
+2318	Cuir léger
+2319	Cuir moyen
+2320	Bobine de fil grossier
+2321	Bobine de fil raffiné
+2324	Décolorant
+2325	Teinture noire
+2327	Brassards solides en cuir
+2364	Gilet tissé
+2366	Pantalon tissé
+2367	Bottes tissées
+2369	Gants tissés
+2370	Harnais endommagé en cuir
+2371	Ceinture endommagée en cuir
+2372	Pantalon endommagé en cuir
+2373	Bottes endommagées en cuir
+2374	Brassards endommagés en cuir
+2375	Gants endommagés en cuir
+2376	Vieil écu
+2378	Doigt de squelette
+2379	Lorica ternie
+2380	Ceinture en anneaux ternis
+2381	Jambières en anneaux ternis
+2383	Bottes en anneaux ternis
+2384	Brassards en anneaux ternis
+2385	Gants en anneaux ternis
+2386	Lorica rouillée
+2387	Ceinture en anneaux rouillés
+2388	Jambières en anneaux rouillés
+2389	Bottes en anneaux rouillés
+2390	Brassards en anneaux rouillés
+2391	Gants en anneaux rouillés
+2392	Cotte de mailles légère
+2393	Ceinture en mailles légères
+2394	Jambières en mailles légères
+2395	Bottes en mailles légères
+2396	Brassards en mailles légères
+2397	Gants en mailles légères
+2398	Cotte d'anneaux légère
+2399	Ceinture en anneaux légers
+2400	Jambières en anneaux légers
+2401	Bottes en anneaux légers
+2402	Brassards en anneaux légers
+2403	Gants en anneaux légers
+2411	Bride d'étalon noir
+2414	Bride de pinto
+2417	Lorica doublée
+2418	Jambières en anneaux doublés
+2419	Ceinture en anneaux doublés
+2420	Bottes en anneaux doublés
+2421	Brassards en anneaux doublés
+2422	Gants en anneaux doublés
+2423	Brigandine
+2424	Ceinture brigandine
+2425	Jambières brigandines
+2426	Bottes brigandines
+2427	Brassards brigandines
+2428	Gants brigandines
+2429	Gilet brun-roux
+2431	Pantalon brun-roux
+2432	Bottes brun-roux
+2434	Gants brun-roux
+2435	Gilet brodé
+2437	Pantalon brodé
+2438	Bottes brodées
+2440	Gants brodés
+2445	Grand bouclier en métal
+2446	Grand pavois
+2447	Pacifique
+2448	Pavois lourd
+2449	Terrestrine
+2450	Eglantine
+2451	Ecu noble
+2452	Chardonnier
+2453	Doulourante
+2454	Élixir de Force mineure
+2455	Potion de mana mineure
+2456	Potion de régénération mineure
+2457	Elixir d'Agilité mineure
+2458	Elixir de Robustesse mineure
+2459	Potion de rapidité
+2463	Doublet en cuir clouté
+2464	Ceinture en cuir clouté
+2465	Pantalon en cuir clouté
+2466	Fétiche Skullsplitter
+2467	Bottes en cuir clouté
+2468	Brassards en cuir clouté
+2469	Gants en cuir clouté
+2470	Gilet en cuir renforcé
+2471	Ceinture en cuir renforcé
+2472	Pantalon en cuir renforcé
+2473	Bottes en cuir renforcé
+2474	Brassards en cuir renforcé
+2475	Gants en cuir renforcé
+2476	Cuissot de basilic glacé
+2479	Hache large
+2480	Grand gourdin
+2488	Glaive
+2489	Epée à deux mains
+2490	Tomahawk
+2491	Hache lourde
+2492	Trique
+2493	Maillet en bois
+2494	Stylet
+2495	Bâton de marche
+2504	Vieil arc court
+2505	Arc court poli
+2506	Arc courbe en bois de corne
+2507	Arc courbe composite
+2508	Vieux tromblon
+2509	Tromblon orné
+2510	Tromblon solide
+2511	Espingole de chasseur
+2512	Flèche grossière
+2515	Flèche pointue
+2516	Balle légère
+2519	Balle lourde
+2520	Epée large
+2521	Flamberge
+2522	Croissant
+2523	Bullova
+2524	Matraque
+2525	Marteau de guerre
+2526	Main gauche
+2527	Bâton de combat
+2528	Falchion
+2529	Zweihander
+2530	Francisque
+2531	Grande hache
+2532	Etoile du matin
+2533	Maillet de guerre
+2534	Rondache
+2535	Bâton de guerre
+2536	Dent de pierre de trogg
+2546	Ceinturon royal Frostmane
+2561	Tête de Chok'sul
+2568	Gilet marron en lin
+2569	Bottes en lin
+2570	Cape en lin
+2572	Robe rouge en lin
+2575	Chemise rouge en lin
+2576	Chemise blanche en lin
+2577	Chemise bleue en lin
+2578	Gilet barbare en lin
+2579	Chemise verte en lin
+2580	Cape en lin renforcé
+2581	Bandage épais en lin
+2582	Gilet vert en laine
+2583	Bottes en laine
+2584	Cape en laine
+2585	Robe grise en laine
+2587	Chemise grise en laine
+2589	Etoffe de lin
+2590	Toile d'araignée des bois
+2591	Etoffe trogg sale
+2592	Etoffe de laine
+2593	Flacon de Tawny de Hurlevent
+2594	Cruche d’hydromiel nain
+2595	Bidon de bourbon des terres Ingrates
+2596	Outre de bière naine
+2604	Teinture rouge
+2605	Teinture verte
+2606	Venin de rôdeuse
+2607	Cristal Mo'grosh
+2608	Ambre gris de battrodon
+2611	Silex brut
+2612	Robe sobre
+2613	Robe à double couture
+2614	Robe d'apprentissage
+2615	Robe chromatique
+2616	Robe chatoyante en soie
+2617	Robe ardente
+2618	Robe argentée
+2629	Clé du coffre de l'Intrépide
+2633	Remède tropical
+2634	Extraits de fougère vénéneuse
+2635	Ceinture en anneaux distendus
+2636	Idole de pierre sculptée
+2640	Equipement de mineur
+2642	Bottes en anneaux distendus
+2643	Brassards en anneaux distendus
+2644	Cape en anneaux distendus
+2645	Gants en anneaux distendus
+2646	Pantalon en anneaux distendus
+2648	Lorica distendue
+2649	Ceinture en anneaux fins
+2650	Bottes en anneaux fins
+2651	Brassards en anneaux fins
+2652	Cape en anneaux fins
+2653	Gants en anneaux fins
+2654	Pantalon en anneaux fins
+2656	Lorica fine
+2658	Fragment Ados
+2659	Fragment Modr
+2660	Fragment Golm
+2661	Fragment Neru
+2665	Herbes aromatiques de Hurlevent
+2667	Viande séchée de MacGrann
+2671	Peau de wendigo
+2672	Viande de loup maigre
+2673	Viande de coyote
+2674	Chair de clampant
+2675	Pince de clampant
+2676	Chatoyante
+2677	Côtes de sanglier
+2678	Epices douces
+2679	Viande de loup grillée
+2680	Viande de loup épicée
+2681	Viande de sanglier rôtie
+2682	Pince de crabe farcie
+2683	Beignet de crabe
+2684	Steak de coyote
+2685	Côtes de porc aux herbes
+2686	Thunder Ale
+2687	Côtes de porc séchées
+2692	Epices fortes
+2697	Recette : Tourte au foie de Broche-tripes
+2698	Recette : Pince de crabe farcie
+2699	Recette : Goulash des Carmines
+2700	Recette : Côtes de porc aux herbes
+2701	Recette : Kébab de loup assaisonné
+2702	Lingot de sancteforge
+2713	Tête du vieux Noiraud
+2723	Bouteille de Dalaran noir
+2764	Petite dague
+2766	Stylet rapide
+2770	Minerai de cuivre
+2771	Minerai d'étain
+2772	Minerai de fer
+2773	Arc court craquelé
+2774	Tromblon couvert de rouille
+2775	Minerai d'argent
+2776	Minerai d'or
+2779	Larme de Tilloa
+2780	Arc de chasse léger
+2781	Tromblon sale
+2783	Tromblon de mauvaise qualité
+2784	Racine de Musquash
+2785	Arc à double courbure rigide
+2786	Tromblon huilé
+2797	Coeur de Mokk
+2798	Minerai de rethban
+2799	Croc de gorille
+2828	Cadavre de Nissa
+2829	Cadavre de Gregor
+2830	Cadavre de Thurman
+2831	Cadavre de Devlin
+2833	Le Grimoire de la Liche
+2834	Ichor d'embaumement
+2835	Pierre brute
+2836	Pierre grossière
+2838	Pierre lourde
+2839	Une lettre pour Yvette
+2840	Barre de cuivre
+2841	Barre de bronze
+2842	Barre d'argent
+2843	Articulation sale
+2844	Masse en cuivre
+2845	Hache en cuivre
+2846	Potiron de Tirisfal
+2847	Epée courte en cuivre
+2848	Masse en bronze
+2849	Hache en bronze
+2850	Epée courte en bronze
+2851	Ceinture en anneaux de cuivre
+2852	Pantalon en anneaux de cuivre
+2853	Brassards en cuivre
+2854	Brassards runiques en cuivre
+2855	Griffe putride
+2856	Clou en fer
+2857	Ceinture runique en cuivre
+2858	Sang de sombredogue
+2859	Ecaille d'Aileron noir
+2862	Pierre à aiguiser brute
+2863	Pierre à aiguiser grossière
+2864	Cuirasse runique en cuivre
+2865	Jambières grossières en bronze
+2866	Cuirasse grossière en bronze
+2867	Brassards grossiers en bronze
+2868	Brassards guillochés en bronze
+2869	Cuirasse en bronze argenté
+2870	Cuirasse en argent lumineux
+2871	Pierre à aiguiser lourde
+2872	Venin de Tisse-nuit vicieuse
+2874	Une lettre qui n'a pas été envoyée.
+2875	Anneau de la Croisade écarlate
+2876	Peau de chauve-souris du crépuscule
+2880	Catalyseur léger
+2885	Documents de la Croisade écarlate
+2886	Côtes de sanglier des rochers
+2888	Côtes de sanglier à la bière
+2889	Recette : Côtes de sanglier à la bière
+2892	Poison mortel
+2893	Poison mortel II
+2894	Bière au malt Rhapsody
+2898	Plastron de montagnard
+2901	Pioche de mineur
+2909	Foulard en laine rouge
+2924	Viande de crocilisque
+2925	Peau de crocilisque
+2926	Tête de Bazil Thredd
+2928	Poudre de délabrement
+2930	Essence de douleur
+2934	Lanières de cuir déchirées
+2939	Larme de crocilisque
+2940	Patte d'ours sanglante
+2946	Dague de lancer équilibrée
+2947	Petit couteau de lancer
+2996	Rouleau d'étoffe en lin
+2997	Rouleau d'étoffe de laine
+2998	Une simple boussole
+3008	Cape en fourrure de wendigo
+3010	Sable fin
+3012	Parchemin d'Agilité
+3013	Parchemin de Protection
+3014	Hache détériorée
+3023	Tromblon de gros calibre
+3024	BKP 2700 "Massacreur"
+3025	BKP 42 "Ultra"
+3026	Arc renforcé
+3027	Arc courbe lourd
+3030	Flèche rasoir
+3033	Balle dure
+3080	Bougie de signal
+3082	Crâne de Dargol
+3083	Rouage de rééquilibrage
+3084	Engrenage gyromécanique
+3107	Couteau de lancer perçant
+3108	Couteau de lancer lourd
+3110	Oreille de Rat des tunnels
+3111	Hache de lancer grossière
+3131	Hache de lancer équilibrée
+3135	Hache de lancer aiguisée
+3137	Hache de lancer mortelle
+3155	Remède d'Arugal
+3156	Bracelet de Glouton
+3157	Bracelet de Ténébreux
+3162	Côtes ébréchées
+3163	Crâne noirci
+3164	Coeur de worg décoloré
+3167	Poil d'araignée épais
+3169	Dent d'ours abîmée
+3170	Grand croc d'ours
+3171	Défense de sanglier cassée
+3172	Tripes de sanglier
+3173	Viande d'ours
+3174	Ichor d'araignée
+3175	Peau de dragon déchirée
+3176	Petite griffe
+3177	Petit croc
+3179	Ecaille de dragon craquelée
+3180	Ecaille de raptor tacheté
+3181	Viande partiellement digérée
+3182	Soie d'araignée
+3183	Griffe galeuse
+3218	Chaîne de Bois-du-Bûcher
+3220	Boudin
+3224	Brassards bordés d'argent
+3225	Couteau taché de sang
+3233	Sac en peau de gnoll
+3236	Ichor de Poil-putride
+3239	Caillou brut
+3240	Caillou grossier
+3241	Caillou lourd
+3253	Coeur de vieil ours
+3254	Sang du Grouillement
+3255	Journal de Berard
+3256	Mousse de Furtif du lac
+3257	Mousse de Rampant du lac
+3258	Tumeur durcie
+3261	Cape entoilée
+3264	Aile de chauve-souris du crépuscule
+3265	Patte de charognard
+3266	Bracelets écarlates
+3277	Bâton du Bourreau
+3295	Lame du mort
+3297	Gangremousse
+3299	Canine cassée
+3300	Patte de lapin
+3301	Canine pointue
+3311	Bottines de cérémonie en cuir
+3317	Une tête qui parle
+3319	Sabre court
+3321	Bottines en fourrure grise
+3322	Cape légère
+3323	Brassards fantomatiques
+3325	Hache de guerre Aileron noir
+3327	Bâton d'Oracle Aileron noir
+3328	Robe toile d'araignée
+3329	Planche cloutée
+3331	Cape de Melrache
+3332	Bottes de Perrine
+3335	Balai de fermier
+3337	Etendard de guerre Dragonmaw
+3339	Combustible nain
+3340	Minerai d'incendicite
+3348	Peau de crocilisque géant
+3349	Sac de Sidonie
+3354	Pendentif de Dalaran
+3355	Aciérite sauvage
+3356	Sang-royal
+3357	Vietérule
+3358	Moustache de Khadgar
+3363	Ceinture râpée
+3365	Brassards râpés
+3369	Tombeline
+3370	Ceinture en patchwork
+3371	Fiole vide
+3372	Fiole plombée
+3373	Brassards en patchwork
+3376	Ceinture en canevas
+3377	Brassards en canevas
+3380	Ceinture à couture croisée
+3381	Brassards à couture croisée
+3382	Élixir de sang de Troll mineur
+3383	Elixir de Sagesse
+3384	Potion de résistance à la magie mineure
+3385	Potion de mana inférieure
+3386	Potion de purification du poison
+3387	Potion d'invulnérabilité limitée
+3388	Élixir de sang de Troll inférieur
+3389	Élixir de défense inférieure
+3390	Elixir d'Agilité inférieur
+3391	Élixir de force d’ogre
+3397	Peau de jeune crocilisque
+3399	Serre de vautour
+3401	Ecaille de crocilisque grossière
+3402	Touffe de fourrure douce
+3403	Défense de sanglier en ivoire
+3404	Aile de busard
+3405	Talisman de la griffe du Corbeau
+3406	Plume noire
+3407	Saphir des cieux
+3408	Rune de nidification
+3409	Croc de Sabre-de-nuit
+3411	Plume de Hibou Strigid
+3412	Soie d'araignée Tissebois
+3418	Gangrenoix
+3419	Rose rouge
+3420	Rose noire
+3421	Fleurs sauvages simples
+3422	Belles fleurs sauvages
+3423	Bouquet de roses blanches
+3424	Bouquet de roses noires
+3426	Chemise jaune soutenu
+3427	Chemise noire d'apparat
+3428	Chemise grise classique
+3466	Catalyseur puissant
+3467	Clé en fer terne
+3469	Bottes en anneaux de cuivre
+3470	Silex à aiguiser brut
+3471	Lorica en cuivre
+3472	Gantelets runiques en cuivre
+3473	Pantalon runique en cuivre
+3474	Gantelets ornementés en cuivre
+3476	Langue d'ours gris
+3477	Ichor de Rampant
+3478	Silex à aiguiser grossier
+3480	Epaulières grossières en bronze
+3481	Epaulières en bronze argenté
+3482	Bottes en bronze argenté
+3483	Gantelets en bronze argenté
+3484	Bottes en fer émeraude
+3485	Gantelets en fer émeraude
+3486	Silex à aiguiser lourd
+3487	Lourde épée large en cuivre
+3488	Hache de guerre en cuivre
+3489	Hache de guerre lourde
+3490	Poignard mortel en bronze
+3491	Masse lourde en bronze
+3492	Puissant marteau en fer
+3496	Sang de lion des montagnes
+3499	Clé en or bruni
+3502	Fleurs de fangemufle
+3505	Chevalière d'Alterac
+3509	Ecaille de Daguéchine
+3510	Oeil d'Aileron déchiré
+3514	Crâne de Mor'Ladim
+3515	Bâton d'Ataeric
+3517	Tonneau de Shindigger
+3530	Bandage en laine
+3531	Bandage épais en laine
+3550	Tête de Targ
+3551	Tête de Fouilleboue
+3552	Tête de Glommus
+3553	Tête de Mug'thol
+3554	Couronne de Volonté
+3564	Chargement de fer
+3575	Barre de fer
+3576	Barre d'étain
+3577	Barre d'or
+3587	Ceinture brodée
+3588	Brassards brodés
+3589	Ceinture en toile renforcée
+3590	Brassards en toile renforcée
+3591	Ceinture matelassée
+3592	Brassards matelassés
+3593	Ceinture brun-roux
+3594	Brassards brun-roux
+3595	Ceinture en étoffe rapiécée
+3596	Brassards en étoffe rapiécés
+3597	Ceinture en étoffe épaisse
+3598	Brassards en étoffe épaisse
+3599	Ceinture en étoffe légère
+3600	Brassards en étoffe légère
+3601	Missive du Syndicat
+3602	Ceinture tricotée
+3603	Brassards tricotés
+3606	Ceinture tissée
+3607	Brassards tissés
+3613	Mains de Valdred
+3614	Patte de Couineur
+3615	Tête de Kurzen
+3616	Vue de l'esprit
+3617	Pendentif des ombres
+3618	Tête d'Enfourneur
+3619	Tabatière de Snellig
+3621	Tête d'Ivar
+3623	Tête de Thule
+3625	Tête de Nek'rosh
+3626	Tête du baron Vardus
+3627	Croc de Vagash
+3628	Main de Dextren Ward
+3629	Chevalière des Mistmantle
+3630	Tête de Targorr
+3631	Défense de Fouailleventre
+3632	Patte de Fangore
+3633	Tête de Gath'Ilzogg
+3634	Tête de Grimson
+3635	Patte d'Oeil-de-ver
+3636	Ecaille du Vieux Troubloeil
+3637	Tête de VanCleef
+3638	Serre de Grondecroc
+3639	Oreille de Balgaras
+3640	Tête de Deepfury
+3657	Registre municipal d'Hillsbrad
+3658	Tome retrouvé
+3659	Livre de cuir usé
+3662	Steak de crocilisque
+3663	Soupe aux ailerons de murloc
+3664	Gombo de crocilisque
+3665	Omelette au goût étrange
+3666	Tourte d'araignée fondante
+3667	Viande de crocilisque tendre
+3669	Bave gélatineuse
+3672	Tête de Nagaz
+3676	Ichor visqueux
+3678	Recette : Steak de crocilisque
+3679	Recette : Boudin
+3680	Recette : Soupe aux ailerons de murloc
+3681	Recette : Gombo de crocilisque
+3682	Recette : Omelette au goût étrange
+3683	Recette : Tourte d'araignée fondante
+3684	Tiare de Perenolde
+3685	Oeuf de raptor
+3688	Pierre de sang ovale
+3689	Pierre de sang marbrée
+3690	Eclat de pierre de sang
+3691	Coeur de pierre de sang
+3693	Epée d'Humbert
+3702	Vésicule biliaire d'ours
+3703	Bière d’Austrivage
+3704	Clé rouillée en fer
+3706	Parchemin ensorcelé
+3708	Bâtonnet d'Helcular
+3711	Journal de recherche de Belamoore
+3712	Viande de tortue
+3713	Epices apaisantes
+3714	Rune gravée usée
+3715	Brassards de liaison de terre
+3716	Tête de murloc
+3719	Cape d'homme des collines
+3720	Fourrure de yéti
+3722	Peau de quasit
+3723	Croc de quasit
+3724	Griffe de quasit
+3725	Corne de quasit
+3726	Steak de grand ours
+3727	Côtelettes de lion épicées
+3728	Délicieux steak de lion
+3729	Bisque de tortue apaisante
+3730	Viande de grand ours
+3731	Viande de lion
+3734	Recette : Steak de grand ours
+3735	Recette : Côtelettes de lion épicées
+3745	Rune d'ouverture
+3766	Plume de gryphon
+3767	Fin parchemin
+3769	Baguette brisée
+3770	Côtelette de mouton
+3771	Jarret de cochon sauvage
+3775	Poison affaiblissant
+3777	Poudre léthargique
+3778	Arc composite de sarcasme
+3779	Hache de guerre impitoyable
+3780	Mousquet à canon long
+3781	Claymore large
+3782	Grand gourdin de guerre
+3818	Pâlerette
+3819	Hivernale
+3820	Etouffante
+3821	Dorépine
+3823	Potion d'Invisibilité inférieure
+3824	Huile des ténèbres
+3825	Élixir de robustesse inférieure
+3826	Élixir de sang de Troll
+3827	Potion de mana
+3828	Breuvage de détection de l’invisibilité inférieure
+3829	Huile glaciale
+3835	Brassards en fer émeraude
+3836	Heaume en fer émeraude
+3837	Camail en écailles dorées
+3838	Griffe d'Ombregueule
+3839	Croc de tigresse en parfait état
+3840	Epaulières en fer émeraude
+3841	Epaulières en écailles dorées
+3842	Jambières en fer émeraude
+3843	Jambières en écailles dorées
+3844	Haubert en fer émeraude
+3845	Cuirasse en écailles dorées
+3846	Bottes en acier poli
+3847	Bottes en écailles dorées
+3848	Grand couteau en bronze
+3849	Epée courte en fer trempé
+3850	Serpentine de jade
+3851	Solide maillet en fer
+3852	Destructeur en fer doré
+3853	Epée d'acier lunaire
+3854	Tigresse glaciale
+3855	Gigantesque hache en fer
+3856	Croissant des ombres
+3857	Charbon
+3858	Minerai de mithril
+3859	Barre d'acier
+3860	Barre de mithril
+3862	Tendon d'ancien gorille
+3863	Plume de Traqueur de la jungle
+3864	Citrine
+3876	Croc de Bhag'thera
+3877	Serre de Téthis
+3879	Patte de Sin'Dall
+3880	Tête de Bangalash
+3882	Plume de busard
+3889	Chapeau brun-roux
+3890	Chapeau en cuir clouté
+3891	Casque en anneaux doublés
+3892	Chapeau brodé
+3893	Coiffe en cuir renforcé
+3894	Casque brigandine
+3897	Oeil de Dizzy
+3900	Porto Pupellyverbos
+3901	Défense de Bloodscalp
+3904	Tête de Gan'zulah
+3905	Tête de Nezzliok
+3906	Trophée Balia'mah
+3907	Trophée Ziata'jai
+3908	Trophée Zul'Mamwe
+3909	Armure brisée d'Ana'thek
+3910	Tabac à priser
+3911	Eclat bleu vibrant
+3914	Sac à dos de compagnon
+3915	Collier d'os sanglant
+3916	Collier d'os brisés
+3917	Cristal bleu chantant
+3918	Eclat de cristal chantant
+3919	Abats de Valbrume
+3920	Cartes de la Voile sanglante
+3921	Ordres de la Voile sanglante
+3923	Bracelets d'élémentaire d'eau
+3924	Fléau de Maury
+3925	Longue-vue dorée de Jon-Jon
+3926	Grand anneau de Chucky
+3927	Cheddar affiné
+3928	Potion de soins excellente
+3930	Clé de Maury
+3931	Croc d'araignée empoisonné
+3932	Coffre de Smotts
+3944	Ceinture sergée
+3945	Bottes sergées
+3946	Brassards sergés
+3947	Cape sergée
+3948	Gants sergés
+3949	Pantalon sergé
+3950	Protège-épaules sergés
+3951	Gilet sergé
+3969	Ceinture en cuir lisse
+3970	Bottes en cuir lisse
+3971	Brassards en cuir lisse
+3972	Cape lisse
+3973	Gants en cuir lisse
+3974	Pantalon en cuir lisse
+3975	Protège-épaules en cuir lisse
+3976	Armure en cuir lisse
+3987	Pavois déflecteur
+3990	Targe noble
+3992	Ceinture en écailles laminées
+3993	Bottes en écailles laminées
+3994	Brassards en écailles laminées
+3995	Cape en écailles laminées
+3996	Gants en écailles laminées
+3997	Pantalon en écailles laminées
+3998	Protège-épaules en écailles laminées
+3999	Broigne laminée
+4016	Mixture de Zanzil
+4022	Maillet fracassant
+4027	Lame de Catelyn
+4029	Roseau akiris
+4034	Pierre des Marées
+4053	Grande peau de crocilisque des rivières
+4056	Devinette de Cortello
+4092	Ecaille de basilic prismatique
+4093	Grande queue de basilic
+4094	Eclat de tablette
+4096	Poil de gorille grossier
+4097	Croc de gorille ébréché
+4098	Une note soigneusement pliée
+4099	Touffe de poils de gorille
+4100	Note chiffonnée
+4101	Note en morceaux
+4102	Note déchirée
+4103	Clé de chaîne
+4104	Peau de Gueule d'acier
+4105	Peau d'ancien crocilisque
+4106	Cristal réduit
+4213	Grimoire de Malédiction
+4231	Peau légère traitée
+4232	Peau moyenne
+4233	Peau moyenne traitée
+4234	Cuir lourd
+4235	Peau lourde
+4236	Peau lourde traitée
+4237	Ceinture en cuir cousu main
+4238	Sac en lin
+4239	Gants en cuir estampé
+4240	Sac en laine
+4241	Sac vert en laine
+4242	Pantalon en cuir estampé
+4243	Tunique élégante en cuir
+4244	Gilet d'homme des collines en cuir
+4245	Petit sac en soie
+4246	Ceinture élégante en cuir
+4247	Gants d'homme des collines en cuir
+4248	Gants noirs en cuir
+4249	Ceinture noire en cuir
+4250	Ceinture d'homme des collines
+4251	Epaulières d'homme des collines
+4252	Epaulières noires en cuir
+4253	Gants en cuir raffermi
+4254	Gants barbares
+4255	Armure verte en cuir
+4256	Armure de gardien
+4257	Ceinture verte en cuir
+4258	Ceinture de gardien
+4259	Brassards verts en cuir
+4260	Brassards de gardien en cuir
+4261	Pantalon de Solliden
+4262	Ceinture en cuir clouté de gemmes
+4263	Bouclier militaire
+4264	Ceinture barbare
+4265	Renfort d'armure lourd
+4278	Minerai de pierre de sang inférieur
+4289	Sel
+4291	Bobine de soie
+4302	Petite dague verte
+4304	Cuir épais
+4305	Rouleau d'étoffe de soie
+4306	Etoffe de soie
+4307	Gants en lin épais
+4308	Brassards verts en lin
+4309	Culottes en lin cousu main
+4310	Gants en laine épaisse
+4311	Cape en laine épaisse
+4312	Bottes en lin à semelle souple
+4313	Bottes rouges en laine
+4314	Épaulières à double couture en laine
+4315	Epaulières renforcées en laine
+4316	Pantalon en laine épaisse
+4317	Pantalon du phénix
+4318	Gants de méditation
+4319	Gants azur en soie
+4320	Bottes en soie d'araignée
+4321	Mules en soie d'araignée
+4322	Capuche d'enchanteur
+4323	Chaperon des ombres
+4324	Gilet azur en soie
+4325	Bottes de l'enchanteur
+4326	Longue cape en soie
+4327	Cape glaciale
+4328	Ceinture de l'araignée
+4329	Ceinture de l'étoile
+4330	Chemise rouge d'apparat
+4331	Gants du phénix
+4332	Chemise jaune éclatant
+4333	Chemise noire en soie
+4334	Chemise blanche habillée
+4335	Riche chemise violette en soie
+4336	Chemise noire de bretteur
+4337	Soie d'araignée épaisse
+4338	Etoffe de tisse-mage
+4339	Rouleau de tisse-mage
+4340	Teinture grise
+4341	Teinture jaune
+4342	Teinture pourpre
+4343	Pantalon marron en lin
+4344	Chemise marron en lin
+4350	Patron : Mules en soie d'araignée
+4355	Patron : Cape glaciale
+4357	Poudre d'explosion basique
+4358	Dynamite basique
+4359	Poignée de boulons en cuivre
+4360	Bombe grossière en cuivre
+4361	Tube en cuivre
+4362	Espingole grossière
+4363	Modulateur en cuivre
+4364	Poudre d'explosion grossière
+4365	Dynamite grossière
+4366	Leurre
+4367	Petite charge d'hydroglycérine
+4368	Lunettes de tigre volant
+4369	Tromblon mortel
+4370	Grande bombe en cuivre
+4371	Tube en bronze
+4372	Espingole amoureusement construite
+4373	Lunettes des ombres
+4374	Petite bombe en bronze
+4375	Bidule bourdonnant en bronze
+4376	Pare-flammes
+4377	Poudre d'explosion majeure
+4378	Dynamite puissante
+4379	Fusil plaqué argent
+4380	Grande bombe en bronze
+4381	Recombobulateur mineur
+4382	Structure en bronze
+4383	Carabine vise-lune
+4384	Mouton explosif
+4385	Lunettes teintées vertes
+4386	Pare-glace
+4387	Contrefiche en fer
+4388	Rayon discombobulateur
+4389	Gyrochronatome
+4390	Grenade en fer
+4391	Kit de moissonneur compact
+4392	Leurre perfectionné
+4393	Monocle d'artisan
+4394	Grande bombe en fer
+4395	Mine gobeline
+4396	Petit dragon mécanique
+4397	Système d'occultation gnome
+4398	Grande charge d'hydroglycérine
+4399	Crosse en bois
+4400	Crosse lourde
+4401	Caisse d'Ecureuil mécanique
+4402	Petit sac de flammes
+4403	Mortier portable en bronze
+4404	Contact en argent
+4405	Lunette basique
+4406	Lunette standard
+4407	Lunette de précision
+4411	Schéma : Pare-flammes
+4413	Schéma : Rayon discombobulateur
+4415	Schéma : Monocle de l'artisan
+4419	Parchemin d'intelligence III
+4421	Parchemin de Protection III
+4422	Parchemin d'Endurance III
+4424	Parchemin d'Esprit III
+4425	Parchemin d'Agilité III
+4426	Parchemin de force III
+4428	Palpe d'araignée
+4433	Enveloppe détrempée
+4435	Poussières de Myzrael
+4440	Glyphe de Strom
+4450	Fragment de glyphe
+4455	Harnais en peau de raptor
+4456	Ceinture en peau de raptor
+4457	Aile de busard grillée
+4458	Glyphe d'Arathor
+4459	Fragile os de dragon
+4461	Peau de raptor
+4466	Glyphe de Trollbane
+4469	Bâtonnet de l'ordre
+4470	Bois simple
+4471	Silex et amadou
+4479	Charme ardent
+4480	Charme de tonnerre
+4481	Charme armorié
+4482	Documents scellés
+4483	Clé ardente
+4484	Clé armoriée
+4485	Clé de tonnerre
+4487	Cartes de la Folie de la Vierge
+4488	Cartes de l'Esprit des Pins argentés
+4489	Journal de la Folie de la Vierge
+4490	Journal de l'Esprit des Pins argentés
+4492	Gemme elfique
+4495	Amulette de pierre de sang
+4496	Petite sacoche marron
+4497	Sac lourd marron
+4498	Sacoche marron en cuir
+4499	Grand sac brun
+4500	Sac à dos de voyageur
+4503	Défense de Witherbark
+4506	Insigne de Stromgarde
+4510	Orbe de pierre de sang souillé
+4512	Oeil de raptor des hautes-terres
+4513	Coeur de raptor
+4515	Tête de Marez
+4516	Tête d'Otto
+4517	Tête de Falconcrest
+4518	Fragment de parchemin déchiré
+4519	Fragment de parchemin fripé
+4520	Fragment de parchemin noirci
+4521	Granit d'Alterac
+4522	Bourse-médecine Witherbark
+4525	Baguette d'invocation de Trelane
+4527	Agate azur
+4530	Phylactère de Trelane
+4531	Orbe de Trelane
+4532	Agate de braise de Trelane
+4536	Pomme rouge brillante
+4537	Banane de Tel'Abim
+4538	Pastèque claquevigne
+4539	Pomme dorette
+4540	Morceau de pain rassis
+4541	Pain sorti du four
+4542	Pain de maïs moelleux
+4544	Pain épicé de Mulgore
+4551	Tête d'Or'Kalar
+4553	Morceau de pierre délabré
+4555	Epaisse queue écailleuse
+4556	Fragment de carapace moucheté
+4558	Tonneau vide
+4580	Croc de Dents de sabre
+4581	Touffe de fourrure fine
+4582	Queue fournie soyeuse
+4583	Epaisse crinière
+4585	Mandibule d'araignée visqueuse
+4586	Peau lisse de raptor
+4587	Plumes de raptor tribales
+4588	Crâne de raptor en parfait état
+4589	Longue plume élégante
+4590	Bec jaune incurvé
+4591	Oeil d'aigle
+4592	Lutjan à longue mâchoire
+4593	Poisson-chat moustachu
+4594	Morue rochécaille
+4595	Vin de Junglevine
+4596	Potion de soins mineure décolorée
+4599	Jambonneau traité
+4600	Grog à la cerise
+4601	Pain de banane doux
+4602	Citrouille lunaire
+4603	Jaune-queue tacheté cru
+4604	Tête de champignon sylvestre
+4605	Champignon à pois rouges
+4606	Morilles spongieuses
+4607	Délicieux humus des grottes
+4608	Truffe noire brute
+4609	Recette : Aile de busard grillée
+4610	Urne de pierre gravée
+4611	Perle bleue
+4612	Coeur de drake noir
+4616	Piolet porte-bonheur de Ryedol
+4621	Bracelets de l'ambassadeur Infernus
+4623	Potion de Bouclier de pierre inférieure
+4625	Fleur de feu
+4626	Petit éclat de pierre
+4627	Grand bloc de pierre
+4628	Brassards de Liaison de pierre
+4629	Caisse de fournitures
+4630	Morceaux de métal
+4631	Tablette de Ryun'eh
+4632	Coffret orné en bronze
+4633	Coffret lourd en bronze
+4635	Amulette de Hammertoe
+4637	Coffret d'acier
+4638	Coffret d'acier renforcé
+4639	Varech enchanté
+4640	Signe de la Terre
+4644	Le Coeur de l'héritage
+4646	Etoile de Xil'yeh
+4655	Chair de palourde géante
+4656	Petite citrouille
+4702	Piolet de prospecteur
+4739	Viande de trotteur des plaines
+4740	Plume de trotteur des plaines
+4742	Peau de puma des montagnes
+4751	Serre de Furie-des-vents
+4752	Plume azur
+4753	Plume en bronze
+4755	Cruche d'eau
+4757	Coquilles d'oeuf brisées
+4758	Patte de loup des prairies
+4759	Serre de trotteur des plaines
+4765	Epée large en émail
+4766	Lame farouche
+4769	Plume de Rapace trophée
+4770	Ceinture de Dos-hirsute
+4777	Maillet en bois de fer
+4778	Lourde masse à pointes
+4779	Dent de kodo terne
+4780	Fragment de corne de kodo
+4781	Gilet des murmures
+4782	Robe du solstice
+4786	Ceinture de grand sage
+4787	Poix ardente
+4788	Bottes agiles
+4789	Bottes d'écurie
+4790	Cape d'Inferno
+4791	Eau enchantée
+4792	Cape spirituelle
+4793	Cape sylvestre
+4794	Brassards du loup
+4795	Brassards de l'ours
+4796	Brassards de la chouette
+4797	Cape flamboyante
+4798	Cape runique lourde
+4799	Cape antique
+4800	Pantalon en mailles de la puissance
+4801	Griffes de Traqueur
+4802	Griffes de puma
+4803	Dent d'Alpha des prairies
+4804	Coeur de loup des prairies
+4805	Fémur de puma des basses plaines
+4806	Ecaille de trotteur des plaines
+4807	Gésier de Rapace
+4808	Pierre de puits
+4809	Pomme de pin
+4813	Petit collier en cuir
+4814	Croc décoloré
+4816	Jambières de légionnaire
+4817	Claymore sacrée
+4818	Epée du bourreau
+4819	Ecritoire de Fizsprocket
+4820	Targe de gardien
+4821	Targe de l'ours
+4822	Disque de la chouette
+4824	Hache de confusion
+4825	Hache calleuse
+4826	Hache de maraudeur
+4827	Ceinture de sorcier
+4828	Ceinture du vent nocturne
+4829	Ceinture du rêveur
+4830	Jambières du sabre
+4831	Pantalon de traque
+4832	Sarong mystique
+4833	Epaulières glorieuses
+4835	Epaulières de soldat d'élite
+4836	Orbe ignifugé
+4837	Force de la volonté
+4838	Orbe de puissance
+4841	Corne d'Arra'chea
+4843	Pierre runique d'améthyste
+4844	Pierre runique d'opale
+4845	Pierre runique de diamant
+4848	Groin de sanglier de guerre
+4849	Flanc de sanglier de guerre
+4851	Carte couverte de poussière
+4852	Bombe éclairante
+4854	Cape griffée par les démons
+4859	Médaillon de la Lame ardente
+4860	Ecaille de furie scintillante
+4862	Queue de scorpide ouvrier
+4863	Outils gnomes
+4864	Crâne de Minshina
+4865	Peau détruite
+4866	Tête de Zalazane
+4867	Patte de scorpide brisée
+4869	Griffe de Fizzle
+4870	Morceaux de canevas
+4871	Collier brûlant
+4872	Oeil de scorpide sec
+4873	Bigorneaux secs durcis
+4874	Arêtes propres
+4875	Os visqueux
+4876	Bottes en cuir sanglantes
+4877	Tête de flèche en pierre
+4878	Arc brisé taché de sang
+4879	Carcasse de lapin écrasé
+4880	Lance brisée
+4881	Vieille enveloppe
+4882	Clé de Benedict
+4886	Glande à venin de queue-venin
+4887	Oeil de makrura intact
+4888	Mucus de clampant
+4890	Oeuf de fouette-queue
+4891	Amulette de Kron
+4892	Fourrure de tigre de Durotar
+4893	Canine de lion des savanes
+4894	Rognon de trotteur des plaines
+4895	Corne de lézard-tonnerre
+4896	Foie de kodo
+4897	Glande salivaire de faucon-tonnerre
+4898	Glande d'éclair
+4903	Oeil de l'ombre ardente
+4905	Pince abîmée de Sarkoth
+4918	Sac de ravitaillement
+4926	Tonneau vide de Chen
+4951	Ceinture du hurleur
+5006	Journal de Khazgorm
+5012	Spores fongiques
+5017	Nitroglycérine
+5018	Pulpe de bois
+5019	Nitrate de sodium
+5020	Clé du butin des Kolkar
+5022	Tête de Plaie-des-kodos
+5025	Tête d'Hezrul
+5026	Goudron de feu
+5029	Talisman du seigneur naga
+5030	Bracelets de centaure
+5038	Larme des lunes
+5040	Couteau de chasseur d'ombre
+5042	Papier d'emballage à ruban rouge
+5048	Papier d'emballage à ruban bleu
+5050	Clé de contact
+5051	Rat fouisseur
+5052	Rat fouisseur inconscient
+5055	Corne de raptor intacte
+5056	Echantillon de racines
+5058	Oeuf de silithide
+5060	Outils de voleur
+5061	Argent volé
+5062	Tête de raptor
+5063	Défense de Kreenig Grondegroin
+5064	Griffe d'Ensorçaile
+5065	Anneau de lieutenant harpie
+5066	Plante des crevasses
+5067	Tête de Serena
+5072	Crâne de Lok
+5073	Crâne de Nak
+5074	Crâne de Kuz
+5075	Joyau de sang
+5076	Cargaison de bottes
+5077	Lentille du télescope
+5078	Médaille de Theramore
+5081	Sac en peau de kodo
+5082	Cuir fin de kodo
+5084	Tête du baron de Longrivage
+5085	Défense de huran Dos-hirsute
+5086	Sabots de zhévra
+5087	Bec de trotteur des plaines
+5089	Clé de la console
+5092	Baguette Tranchecrin carbonisée
+5093	Poignard de Tranchecrin
+5094	Bouclier Tranchecrin
+5095	Thon arc-en-ciel
+5096	Griffe de Rôdeur
+5097	Emeraude oeil-de-chat
+5098	Carapace de Gueule d'acier altérée
+5099	Sabot de Lakota'mani
+5102	Epine caudale d'Owatanka
+5103	Plume de Washte Pawne
+5104	Coeur d'Isha Awak
+5107	Chemise de matelot
+5108	Cuir sombrefer
+5109	Haillons brisepierre
+5110	Robe de sorcier de Dalaran
+5113	Marque du Syndicat
+5116	Longue plume de queue
+5117	Plume vibrante
+5118	Grande dent plate
+5119	Fin cheveu flottant
+5120	Long poil de queue
+5121	Ecaille de kodo sale
+5122	Epais poil de kodo
+5123	Tête de flèche en acier
+5124	Petite dent de raptor
+5125	Ecaille chargée
+5128	Peau de lézard dépouillée
+5133	Gésier suintant
+5134	Petite patte en fourrure
+5135	Fine griffe noire
+5136	Oreille de fourrure déchirée
+5137	Globe oculaire brillant
+5138	Tête du moissonneur
+5140	Poudre éclipsante
+5143	Sang de lézard-tonnerre
+5164	Ailes de faucon-tonnerre
+5165	Plume solécaille
+5166	Glande à venin Tissebois
+5167	Oeuf d'araignée Tissebois
+5168	Graine de sylvain
+5169	Pousse de sylvain
+5170	Tumeur moussue
+5173	Herbe mortelle
+5179	Coeur moussu
+5203	Griffe de Rôdeur des basses plaines
+5204	Ceinture plumesang
+5208	Baguette de fonte
+5209	Baguette d'obscurité
+5210	Baguette ardente
+5211	Baguette de crépuscule
+5221	Tête de Melenas
+5233	Pierre de Relu
+5234	Fossile de Flagongut
+5236	Baguette de combustible
+5237	Poison de distraction mentale
+5238	Baguette de Pitchwood
+5239	Baguette de Blackbone
+5263	Compresse de poche
+5268	Cuirasse de silithide craquelée
+5269	Ichor de silithide
+5270	Amanite phalloïde
+5271	Pédoncule d'amanite
+5273	Relique de Mathystra
+5319	Espauliers de fracas
+5329	Figurine de chat
+5334	Porto vieux de 99 ans
+5336	Boucle d'oreille de grell
+5338	Ancien sceau de pierre de lune
+5339	Fleur de serpent
+5347	Baguette de pestilence
+5348	Parchemin déchiré
+5352	Livre : Les puissances d'en-bas
+5359	Manuscrit de Lorgalis
+5360	Relique de bien-Né
+5366	Gemme d'âme luminescente
+5373	Charme de chance
+5375	Bâton piquant
+5376	Miroir brisé
+5382	Pendentif d'Anaya
+5383	Tête d'Athrikus Narassin
+5385	Patte de clampant
+5386	Belle peau de traquelune
+5388	Crâne de Ran Dent-rouge
+5397	Poudre à canon de défias
+5412	Oeil de batteur
+5413	Croc de traquelune
+5414	Scalp vieilli
+5424	Ancienne statuette
+5430	Bijoux de pacotille
+5432	Pipe en noyer
+5437	Cheveu de Bathran
+5439	Petit carquois
+5440	Bouteille des maladies
+5441	Petite sacoche de poudre
+5442	Tête d'Arugal
+5445	Anneau de Zoram
+5446	Bracelet élémentaire rompu
+5447	Bracelet élémentaire endommagé
+5448	Bracelet élémentaire cassé
+5451	Bracelet élémentaire brisé
+5461	Branche de Cénarius
+5463	Gemme luminescente
+5464	Hampe en fer
+5465	Petite patte d'araignée
+5466	Dard de scorpide
+5467	Viande de kodo
+5468	Chair tendre de Furie
+5469	Viande de trotteur
+5470	Queue de lézard-tonnerre
+5471	Viande de cerf
+5472	Kébab d'araignée kaldorei
+5473	Surprise du scorpide
+5474	Viande de kodo rôtie
+5475	Clé en bois
+5476	Filet de furie
+5477	Brouet de trotteur
+5478	Brouet de rat
+5479	Queue de lézard croquante
+5480	Venaison dégraissée
+5481	Cornes de satyre
+5483	Recette : Surprise du scorpide
+5484	Recette : Viande de kodo rôtie
+5485	Recette : Filet de furie
+5486	Recette : Brouet de trotteur
+5488	Recette : Queue de lézard croquante
+5489	Recette : Venaison dégraissée
+5490	Tête d'Irequeue
+5493	Larme d'Elune
+5494	Poignée de poussière d'étoile
+5498	Petite perle satinée
+5500	Perle iridescente
+5503	Chair de palourde
+5504	Chair de palourde relevée
+5505	Journal de Teronis
+5506	Oeil perlé
+5507	Longue-vue ornée
+5508	Pierre de lune tombée
+5516	Croc de battrodon
+5520	Journal de Velinde
+5523	Petite palourde spiralée
+5524	Palourde à coque épaisse
+5525	Palourdes bouillies
+5526	Soupe de palourdes
+5527	Palourdes gobelines
+5528	Recette : Soupe de palourdes
+5529	Poussière tombale
+5533	Tome d'Ilkrud Magthrull
+5535	Compendium des Déchus
+5536	Mythologie des Titans
+5537	Tête de Sarilus Foulborne
+5538	Anneau de mariage de Vorrel
+5540	Dague à perles
+5541	Marteau iridescent
+5542	Cape brodée de perles
+5544	Crâne de Dal Griffesang
+5565	Pierre infernale
+5566	Ramure brisée
+5567	Crochet d'argent
+5568	Caillou lisse
+5569	Algue
+5570	Oeuf des mousses profondes
+5582	Sève des Serres-Rocheuses
+5583	Ecaille de dragon-faë
+5584	Moustache crépusculaire
+5585	Oeil de coursier
+5601	Sac d'oeuf éclos
+5602	Toile d'araignée collante
+5620	Fiole de sang d'innocent
+5631	Potion de Rage
+5633	Potion de Grande rage
+5634	Potion de libre action
+5635	Griffe aiguisée
+5636	Plume délicate
+5637	Grand croc
+5640	Recette : Potion de rage
+5642	Recette : Potion de libre action
+5643	Recette  : Potion de Grande rage
+5655	Bride de jument alezane
+5656	Bride de cheval bai
+5659	Braises ardentes
+5664	Shrapnel abîmé
+5665	Cor du loup redoutable
+5668	Cor du loup brun
+5669	Débris de Diable de poussière
+5675	Ecailles de cristal
+5686	Tête d'Ordanus
+5687	Clé du gardien
+5689	Clé du dormeur
+5690	Clé des griffes
+5691	Clé du refuge
+5717	Lettres de la KapitalRisk
+5718	Plans d'ingénieur de la KapitalRisk
+5734	Plan du Super-Découpeur 6000
+5736	Bras mécanique de Gerenzo
+5739	Harnais barbare
+5740	Fusée de feu d'artifice rouge
+5741	Morceau de rocher
+5758	Coffret en mithril
+5759	Coffret de thorium
+5760	Coffret d'éternium
+5762	Sac rouge en lin
+5763	Sac rouge en laine
+5764	Sac vert en soie
+5765	Sac noir en soie
+5766	Robe de sorcier inférieur
+5767	Robe violette
+5770	Robe d'Arcana
+5771	Patron : Sac rouge en lin
+5772	Patron : Sac rouge en laine
+5775	Patron : Sac noir en soie
+5780	Ceinture en écailles de murloc
+5781	Cuirasse en écailles de murloc
+5782	Armure épaisse de murloc
+5783	Brassards en écailles de murloc
+5784	Ecailles de murloc visqueuses
+5785	Ecailles de murloc épaisses
+5786	Patron : Ceinture en écailles de murloc
+5787	Patron : Cuirasse en écailles de murloc
+5788	Patron : Armure épaisse de murloc
+5789	Patron : Brassards en écailles de murloc
+5791	Journal d'Henrig Lonebrow
+5792	Médaillon de Trancheflanc
+5793	Coeur de Trancheflanc
+5794	Venin de scorpide acide
+5795	Carapace de tortue durcie
+5796	Nageoire incrustée
+5797	Flocon d'Indurium
+5798	Pièces de chariot explosif
+5801	Guano du kraal
+5803	Grain de poussière de rêve
+5808	Glande à venin d'Aile-fière
+5809	Glande à venin de Haut-perchoir
+5810	Carcasse fraîche
+5824	Tablette de volonté
+5830	Tête de Kenata
+5831	Tête de Fardel
+5832	Tête de Marcel
+5833	Minerai d'Indurium
+5834	Tabac de Mok'Morokk
+5835	Tafia de Mok'Morokk
+5836	Coffre de Mok'Morokk
+5837	Côte de Broie-l'acier
+5839	Page de journal
+5840	Langue d'incendiaire
+5841	Coeur d'incendiaire
+5842	Echantillon de minerai brut
+5844	Fragments de Rok'Alim
+5847	Tête d'Aileron boueux
+5848	Os creux de vautour
+5851	Clé de Cozzle
+5852	Plan de régulateur de fuel
+5853	Carapace de silithide intacte
+5854	Serre de silithide
+5855	Coeur de silithide
+5860	Héritage des Aspects
+5861	Naissance de la menace des morts-vivants
+5862	Lance-hydroglycérine
+5864	Bélier gris
+5867	Fiole d'eau forte
+5869	Sabot fendu
+5871	Grand sabot
+5872	Bélier brun
+5873	Bélier blanc
+5876	Racines de Feuillebleue
+5877	Carapace de silithide craquelée
+5879	Pendentif du crépuscule
+5880	Caisse percée
+5881	Tête de Kelris
+5882	Documents du capitaine
+5883	Langue fourchue de Rochefange
+5884	Oeil de Sombrebrume
+5897	Manuel d'utilisateur de Sniffetarin
+5938	Patte de clampant en parfait état
+5942	Pendentif serti
+5945	Dent de Mortebourbe
+5947	Registre des Défias
+5952	Souche de cerveau corrompu
+5956	Marteau de forgeron
+5957	Gilet en cuir cousu main
+5958	Pantalon élégant en cuir
+5959	Sac de venin acide
+5961	Pantalon noir en cuir
+5962	Pantalon de gardien
+5963	Jambières barbares
+5964	Epaulières barbares
+5965	Cape de gardien
+5966	Gants de gardien
+5973	Patron : Jambières barbares
+5976	Tabard de guilde
+5996	Breuvage de respiration aquatique
+5997	Elixir de défense mineure
+6037	Barre de vrai-argent
+6038	Ardeur de palourde géante
+6039	Recette : Ardeur de palourde géante
+6040	Brassards en écailles dorées
+6041	Dragonne en acier
+6042	Pointe de bouclier en fer
+6043	Contrepoids en fer
+6047	Plans : Camail en écailles dorées
+6048	Potion de protection contre l'Ombre
+6049	Potion de protection contre le Feu
+6050	Potion de protection contre le Givre
+6051	Potion de protection contre le Sacré
+6052	Potion de protection contre la Nature
+6053	Recette : Potion de protection contre le Sacré
+6054	Recette : Potion de protection contre l'Ombre
+6055	Recette : Potion de protection contre le Feu
+6056	Recette : Potion de protection contre le Givre
+6057	Recette : Potion de protection contre la Nature
+6065	Essais de Khadgar sur la convergence dimensionnelle
+6066	Tête du khan Dez'hepah
+6068	Recette : Huile des ténèbres
+6069	Viande grossièrement séchée
+6071	Cristal de draenéthyste
+6072	Tête du khan Jehn
+6073	Tête du khan Shaka
+6074	Embouchure de cor de guerre
+6079	Charme brut
+6080	Coeur de panthère des ombres
+6081	Champignon de Boueux
+6082	Tumeur d'Arpentefonds
+6083	Larmes brisées
+6146	Bois flotté séché au soleil
+6147	Vieille ceinture miteuse
+6148	Bottes poussiéreuses
+6149	Potion de mana supérieure
+6166	Mâchoire de coyote
+6168	Griffe de Mordeur Dents-de-scie
+6169	Flanc de Dents-de-scie non préparé
+6170	Composants pour les sorciers
+6172	Fournitures perdues
+6175	Artefact atal'ai
+6181	Fétiche d'Hakkar
+6184	Patte de clampant monstrueux
+6190	Fragment de draenéthyste
+6196	Gourdin de Noboru
+6201	Bottes souples
+6202	Mitaines blindées
+6203	Bouclier des nervis
+6206	Pioche
+6211	Recette : Elixir de Force d'ogre
+6212	Tête de Jammal'an
+6214	Grand maillet en cuivre
+6217	Bâtonnet en cuivre
+6218	Bâtonnet runique en cuivre
+6219	Clé plate
+6238	Robe marron en lin
+6239	Gilet rouge en lin
+6240	Gilet bleu en lin
+6241	Robe blanche en lin
+6242	Robe bleue en lin
+6243	Robe verte en laine
+6245	Sacoche de Karnitol
+6246	Griffe de Fielfurie
+6247	Corne de Fielfurie
+6248	Venin scorpashi
+6249	Peau de vieux kodo
+6250	Cervelle de gangrechien
+6251	Aile du Néant
+6252	Sang de garde funeste
+6256	Canne à pêche
+6257	Gésier de Roc
+6258	Foie de Ferpoil
+6259	Foie de Groddoc
+6260	Teinture bleue
+6261	Teinture orange
+6263	Salopette bleue
+6264	Robe d'adepte supérieur
+6270	Patron : Gilet bleu en lin
+6272	Patron : Robe bleue en lin
+6274	Patron : Salopette bleue
+6275	Patron : Robe d'adepte supérieur
+6281	Crâne de Cliquethorax
+6283	Le Livre d'Ur
+6285	Grimoire d'Egalin
+6288	Tablette atal'ai
+6289	Lutjan à longue mâchoire cru
+6290	Goujon brillant
+6291	Goujon brillant cru
+6293	Sang séché de chauve-souris
+6296	Poils de chauve-souris
+6298	Croc sanglant de chauve-souris
+6302	Aile d'insecte délicate
+6303	Maquereau ombré cru
+6308	Poisson-chat moustachu cru
+6312	Coeur de Dalin
+6313	Cœur de Corma
+6316	Délice de furie du loch
+6317	Furie du loch crue
+6325	Recette : Goujon brillant
+6326	Recette : Maquereau ombré
+6328	Recette : Lutjan à longue mâchoire
+6329	Recette : Délice de furie du loch
+6330	Recette : Poisson-chat moustachu
+6338	Bâtonnet en argent
+6339	Bâtonnet runique en argent
+6342	Formule : enchantement de plastron (Intelligence mineure)
+6346	Formule : enchantement de plastron (Intelligence inférieure)
+6349	Formule : Enchantement d'arme 2M (Intelligence inférieure)
+6350	Bottes grossières en bronze
+6358	Bouche-noire huileux
+6359	Lutjan de nagefeu
+6361	Thon arc-en-ciel cru
+6362	Morue rochécaille crue
+6365	Solide canne à pêche
+6368	Recette : Thon arc-en-ciel
+6369	Recette : Morue rochécaille
+6370	Huile de bouche-noire
+6371	Huile de feu
+6372	Potion de Nage rapide
+6373	Élixir de puissance du feu
+6377	Formule : Bottes enchantées (Agilité mineure)
+6384	Chemise bleue d'apparat
+6385	Chemise verte d'apparat
+6401	Patron : Chemise noire en soie
+6441	Scalp de Traqueur des ténèbres
+6442	Cristal d'oracle
+6443	Peau de déviant
+6444	Langue fourchue
+6445	Peau de mue
+6450	Bandage en soie
+6451	Bandage épais en soie
+6452	Anti-venin
+6453	Sérum anti-venin supérieur
+6464	Essence de lamentation
+6466	Cape en écailles de déviant
+6467	Gants en écailles de déviant
+6468	Ceinture en écailles de déviant
+6470	Ecaille de déviant
+6471	Ecaille de déviant parfaite
+6474	Patron : Cape en écailles de déviant
+6475	Patron : Gants en écailles de déviant
+6486	Ecaille roussie
+6487	Tête de Vil quasit
+6508	Cape d'infanterie
+6520	Cape de pionnier
+6522	Poisson déviant
+6523	Harnais à boucle
+6524	Harnais en cuir clouté
+6525	Harnais de grunt
+6526	Harnais de combat
+6529	Verroterie brillante
+6530	Asticots
+6532	Verroterie
+6533	Attracteur de poissons aquadynamique
+6534	Barres d'acier forgé
+6535	Tablette de Verga
+6566	Amict chatoyant
+6579	Spallières de défenseur
+6634	Baume rituel
+6637	Sapta d'eau
+6640	Sabot de traqueur corrompu
+6652	Bourse de réactifs
+6655	Braise rougeoyante
+6657	Délice de déviant
+6662	Elixir de Taille de géant
+6684	Bâton de commandement de Sniffetarin
+6709	Gilet Lueur-de-lune
+6712	Serrure d'entraînement
+6714	Dynamite Ev-Lan
+6730	Cotte d'anneaux de Forgefer
+6731	Cuirasse de Forgefer
+6733	Gantelets de Forgefer
+6753	Charme de plume
+6767	Pendentif de Tyranis
+6782	Plaque du maréchal Haggard
+6783	Clé de Dent-Morte
+6785	Puissance du Vide
+6786	Jupe simple
+6787	Robe blanche en laine
+6795	Chemise blanche de bretteur
+6796	Chemise rouge de bretteur
+6799	Tête de Vejrek
+6800	Minerai d'Umbral
+6805	Corne de Vorlus
+6808	Minerai d'Elunite
+6809	Médaillon d'Elura
+6810	Foulard de Surena
+6826	Ecaille brillante
+6838	Croc d'araignée brûlé
+6839	Corne carbonisée
+6840	Corne galvanisée
+6841	Fiole de Phlogiston
+6844	Sang ardent
+6845	Roc ardent
+6846	Script défias
+6847	Script sombrefer
+6848	Corail torride
+6849	Coquille brûlée par le soleil
+6887	Jaune-queue tacheté
+6888	Oeufs aux herbes
+6889	Petit oeuf
+6890	Viande d'ours fumée
+6892	Recette : Viande d'ours fumée
+6893	Clé d'atelier
+6895	Marteau de forge de Jordan
+6912	Coeur du bois
+6914	Fragment de Soran'ruk
+6915	Grand fragment de Soran'ruk
+6930	Bâtonnet de canalisation
+6931	Tome moisi
+6947	Poison instantané
+6949	Poison instantané II
+6950	Poison instantané III
+6952	Fourrure d'ours épaisse
+6986	Lotus cramoisi
+6989	Fiole de sang de Fielfurie
+6990	Pierre d'Infernal inférieure
+6991	Charbon ardent
+6992	Cargaison de minerai de Jordan
+6994	Bois de chêne de blanchepierre
+6995	Gemme de Kor corrompue
+6997	Manuscrit en lambeaux
+7005	Couteau à dépecer
+7026	Ceinture en lin
+7027	Bottes des ténèbres
+7046	Pantalon azur en soie
+7047	Mains des ténèbres
+7048	Chaperon azur en soie
+7049	Gants de vraie foi
+7050	Bandeau en soie
+7051	Gilet terrestre
+7052	Ceinture azur en soie
+7053	Cape azur en soie
+7054	Robe de puissance
+7055	Ceinture cramoisie en soie
+7056	Cape cramoisie en soie
+7057	Epaulières vertes en soie
+7058	Gilet cramoisi en soie
+7059	Epaulières cramoisies en soie
+7060	Epaulières azur
+7061	Ceinture terrestre en soie
+7062	Culotte cramoisie en soie
+7063	Robe cramoisie en soie
+7064	Gants cramoisis en soie
+7065	Armure verte en soie
+7067	Terre élémentaire
+7068	Feu élémentaire
+7069	Air élémentaire
+7070	Eau élémentaire
+7071	Boucle en fer
+7072	Ecaille de naga
+7073	Croc brisé
+7074	Griffes émoussées
+7075	Noyau de terre
+7076	Essence de terre
+7077	Coeur de feu
+7078	Essence de feu
+7079	Globe d'eau
+7080	Essence d'eau
+7081	Souffle de vent
+7082	Essence d'air
+7087	Patron : Cape cramoisie en soie
+7088	Patron : Robe cramoisie en soie
+7089	Patron : Cape azur en soie
+7090	Patron : Armure verte en soie
+7094	Branche de bois
+7096	Plume arrachée
+7097	Viande de mollet
+7098	Défense brisée
+7099	Pinces endommagées
+7100	Ichor gluant
+7101	Oeil de bestiole
+7114	Patron : Gants azur en soie
+7119	Antenne mobile
+7126	Lingot de fer cendré
+7127	Azurite en poudre
+7128	Sabot fendu de satyre
+7131	Tibia de Dragonmaw
+7146	La Clé écarlate
+7148	Défibrillateur gobelin
+7166	Dague en cuivre
+7189	Bottes-fusées gobelines
+7191	Câble avec fusible
+7209	Sacoche de Tazan
+7226	Bidulotron de youplala
+7227	Gueules-de-loup de Balnir
+7228	Glace à la fraise d’Aguilor
+7231	Lettre d'introduction d'Astor
+7247	Caisse de coffres de stockage
+7249	Gemme chargée de la faille
+7266	Traité d'Ur sur la Magie des Ombres
+7267	Soie d'araignée en parfait état
+7270	Cheveu de Soeur rieuse
+7273	Bâton totem de Witherbark
+7274	Rituels du Pouvoir
+7276	Cape en cuir cousu main
+7277	Brassards en cuir cousu main
+7278	Carquois en cuir léger
+7279	Petite giberne en cuir
+7280	Pantalon en cuir robuste
+7281	Brassards en cuir léger
+7282	Pantalon en cuir léger
+7283	Cape de dragonnet noir
+7284	Gants en cuir de dragonnet rouge
+7285	Gants d'agilité en cuir
+7286	Ecaille de dragonnet noir
+7287	Ecaille de dragonnet rouge
+7289	Patron : Cape de dragonnet noir
+7290	Patron : Gants en cuir de dragonnet rouge
+7291	Orbe infernal
+7293	Gemme de mana de Dalaran
+7294	Grand Livre d’Andron
+7306	Tête de Fenwick
+7307	Ver mangeur de chair
+7308	Chants de manifestation
+7309	Rapport de situation de Dalaran
+7337	Le Rocher
+7338	Anneau changeant
+7339	Anneau à minuscule diamant
+7340	Solitaire sans défaut
+7341	Anneau cubique de Zirconia
+7342	Anneau d'argent de Piffeny
+7343	Clé de Bingles
+7345	Tournevis de Bingles
+7346	Marteau de Bingles
+7348	Gants de fabricant d'arcs
+7349	Gants d'herboriste
+7352	Epaulières terrestres en cuir
+7358	Gants de chapardeur
+7359	Gants terrestres lourds
+7361	Patron : Gants d'herboriste
+7362	Patron : Epaulières terrestres en cuir
+7365	Indicateur Gnoam
+7371	Carquois lourd
+7372	Giberne en cuir lourd
+7373	Jambières en cuir mat
+7374	Armure en cuir mat
+7375	Armure de dragonnet vert
+7376	Capsuleur soufflant de Bingles
+7377	Cape de givre en cuir
+7378	Brassards mats
+7386	Brassards de dragonnet vert
+7387	Ceinture matte
+7389	Livre de comptes de la KapitalRisk
+7390	Bottes mattes
+7391	Bottes de rapidité
+7392	Ecaille de dragonnet vert
+7428	Peau de félin des ombres
+7451	Patron : Brassards de dragonnet vert
+7498	Clé supérieure de Gelkak
+7499	Clé médiane de Gelkak
+7500	Clé inférieure de Gelkak
+7506	Télécommande universelle gnome
+7560	Schéma : Télécommande universelle gnome
+7561	Schéma : Défibrillateur gobelin
+7566	Epée de la famille Agamand
+7567	Hache de la famille Agamand
+7568	Dague de la famille Agamand
+7569	Masse de la famille Agamand
+7613	Patron : Armure verte en cuir
+7666	Collier brisé
+7669	Rubis de collier brisé
+7670	Saphir de collier brisé
+7671	Topaze de collier brisé
+7672	Source d'énergie du collier brisé
+7675	Programme d'embarquement des Défias
+7676	Thé de chardon
+7740	Médaillon de Gni'kiv
+7741	La Hampe de Tsol
+7742	Schéma : Système d'occultation gnome
+7806	Sucette
+7807	Barre de chocolat
+7808	Carré de chocolat
+7812	Bracelets de manifestation corrompue
+7846	Croc de coyote des rochers
+7847	Gésier de busard
+7848	Fragment d'élémentaire de roche
+7871	Gage de voleur
+7906	Cornes de Nez'ra
+7908	Journal de Klaven Mortwake
+7909	Aigue-marine
+7910	Rubis étoilé
+7911	Minerai de vrai-argent
+7912	Pierre solide
+7913	Epaulières barbares en fer
+7914	Cuirasse barbare en fer
+7915	Casque barbare en fer
+7916	Bottes barbares en fer
+7917	Gants barbares en fer
+7918	Epaulières lourdes en mithril
+7919	Gantelets lourds en mithril
+7920	Jambières en plaques de mithril
+7921	Jambières lourdes en mithril
+7922	Heaume en plaques d'acier
+7923	Clé de la tour défias
+7924	Brassards en plaques de mithril
+7925	Gants en plaques de mithril
+7926	Jambières ornées en mithril
+7927	Gants ornés en mithril
+7928	Épaulières ornées en mithril
+7929	Jambières de guerre orques
+7930	Cuirasse lourde en mithril
+7931	Camail en mithril
+7932	Épaulières en plaques de mithril
+7933	Bottes lourdes en mithril
+7934	Heaume lourd en mithril
+7935	Cuirasse ornée en mithril
+7936	Bottes ornées en mithril
+7937	Heaume orné en mithril
+7938	Gantelets en vrai-argent
+7939	Cuirasse en vrai-argent
+7941	Hache lourde en mithril
+7942	Hache lumineuse bleue
+7943	Lame corrompue en mithril
+7944	Rapière éblouissante en mithril
+7945	Grande masse noire
+7946	Marteau runique en mithril
+7947	Kriss d'ébène
+7954	Le Briseur
+7955	Claymore en cuivre
+7956	Marteau de guerre en bronze
+7957	Epée de guerre en bronze
+7958	Hache de guerre en bronze
+7959	Corruptrice
+7960	Championne en vrai-argent
+7961	Lame fantôme
+7963	Cuirasse en acier
+7964	Pierre à aiguiser solide
+7965	Caillou solide
+7966	Silex à aiguiser solide
+7967	Pointe de bouclier en mithril
+7969	Eperons en mithril
+7971	Perle noire
+7972	Ichor de non-mort
+7973	Palourde à large bouche
+7974	Chair de palourde piquante
+7990	Plans : Heaume lourd en mithril
+7995	Plans : brassards en plaques de mithril
+7997	Masque rouge de Défias
+8009	Pierre de puissance Dentrium
+8026	Trésor de la famille Garrett
+8027	Trésor de Krom Stoutarm
+8030	Plans : Kriss d'ébène
+8047	Champignon magenta
+8048	Capturêve d'émeraude
+8049	Collier Pin-tordu
+8052	Pierre de puissance An'Alleum
+8053	Source d'énergie en obsidienne
+8067	Balle légère fabriquée
+8068	Balle lourde fabriquée
+8069	Balle dure fabriquée
+8073	Cache de mixture altérée de Zanzil
+8074	Tête de Gallywix
+8080	Plastron en plaques légères
+8081	Ceinture en plaques légères
+8082	Bottes en plaques légères
+8083	Brassards en plaques légères
+8084	Gantelets en plaques légères
+8085	Jambières en plaques légères
+8086	Protège-épaules en plaques légères
+8088	Ceinture de plates
+8089	Bottes de plates
+8090	Brassards de plates
+8091	Gants de plates
+8092	Heaume de plates
+8093	Jambières de plates
+8094	Armure de plates
+8136	Tumeur gargantuesque
+8146	Serre cruelle
+8150	Sel de Fonderoc
+8151	Flacon de mojo
+8152	Flacon de grand mojo
+8153	Sauvageonne
+8154	Ecaille de scorpide
+8165	Ecaille de dragon usée
+8167	Ecaille de tortue
+8168	Plume noire
+8169	Peau épaisse
+8170	Cuir robuste
+8171	Peau robuste
+8172	Peau épaisse traitée
+8173	Renfort d'armure épais
+8174	Chapeau de cuir confortable
+8175	Tunique de la nuit
+8176	Bandeau de la nuit
+8185	Jambières en écailles de tortue
+8187	Gants en écailles de tortue
+8189	Cuirasse en écailles de tortue
+8191	Casque en écailles de tortue
+8192	Epaulières de la nuit
+8193	Pantalon de la nuit
+8195	Cape de la nuit
+8197	Bottes de la nuit
+8198	Brassards en écailles de tortue
+8200	Robe du grand vaudou
+8201	Masque du grand vaudou
+8202	Pantalon du grand vaudou
+8203	Cuirasse armée du scorpide
+8204	Gants armés du scorpide
+8205	Brassards armés du scorpide
+8206	Jambières armées du scorpide
+8207	Epaulières armées du scorpide
+8208	Casque armé du scorpide
+8209	Bottes armées du scorpide
+8210	Epaulières en cuir sauvage
+8211	Gilet en cuir sauvage
+8212	Jambières en cuir sauvage
+8213	Bottes en cuir sauvage
+8214	Casque en cuir sauvage
+8215	Cape en cuir sauvage
+8216	Cape du grand vaudou
+8217	Carquois de tir rapide
+8218	Giberne en cuir épais
+8244	Sphère de draenéthyste sans défaut
+8343	Bobine de soie lourde
+8344	Filières d'argent
+8345	Casque tête-de-loup
+8346	Gantelets de la mer
+8347	Gantelets en écailles de dragon
+8348	Casque de feu
+8349	Cuirasse de plumes
+8363	Charme vaudou des chamans
+8364	Truite tête-mithril
+8365	Truite tête-mithril crue
+8367	Cuirasse en écailles de dragon
+8368	Peau de loup épaisse
+8385	Patron : Gants en écailles de tortue
+8390	Patron : Cape du grand vaudou
+8391	Joues de Raillecroc
+8392	Poumon de sanglier éclaté
+8393	Pince de scorpok
+8394	Cerveau de basilic
+8395	Patron : Cuirasse armée du scorpide
+8396	Gésier de vautour
+8397	Patron : Brassards armés du scorpide
+8398	Patron : Gants armés du scorpide
+8399	Patron : Bottes armées du scorpide
+8400	Patron : Epaulières armées du scorpide
+8401	Patron : Jambières armées du scorpide
+8402	Patron : Casque armé du scorpide
+8409	Patron : Epaulières de la nuit
+8428	Glande de rosée remplie
+8429	Glande de rosée éclatée
+8430	Glande de rosée vide
+8431	Bobine de fil de soie chartreuse
+8443	Ornement Gahz'ridian
+8444	Clé du bourreau
+8463	Ordres du chef de guerre
+8483	Outre de Bat-le-désert
+8485	Panier à chat (Bombay)
+8486	Panier à chat (Cornouailles)
+8487	Panier à chat (tigré orange)
+8488	Panier à chat (tigré argent)
+8489	Panier à chat (chaton blanc)
+8490	Panier à chat (Siamois)
+8491	Panier à chat (tigré noir)
+8492	Cage de perroquet (Macaw ailes vertes)
+8495	Cage de perroquet (Sénégal)
+8496	Cage de perroquet (Cockatiel)
+8497	Caisse de lapin (patte-blanche)
+8500	Grande chouette cornue
+8501	Chouette-faucon
+8508	Grand aileron
+8523	Trousse d'analyse de terrain
+8526	Tragan violet
+8529	Elixir Noggenfogger
+8544	Bandage en tisse-mage
+8545	Bandage épais en tisse-mage
+8548	Bâtonnet divino-matic
+8563	Mécanotrotteur rouge
+8564	Oeuf d'hippogryphe
+8587	Morceaux d'insecte Centipaar
+8588	Sifflet de raptor émeraude
+8591	Sifflet de raptor turquoise
+8592	Sifflet de raptor violet
+8593	Equipement d'analyse de Scrimshank
+8595	Mécanotrotteur bleu
+8629	Rênes de sabre-de-nuit rayé
+8631	Rênes de sabre-de-givre rayé
+8632	Rênes de sabre-de-givre tacheté
+8683	Pomme fraîche de Clara
+8684	Houle au miel des Hinterlands
+8723	Tête de Caliph Dard-de-scorpide
+8748	Camail doublentin
+8752	Diadème en écailles laminées
+8753	Casque en cuir lisse
+8754	Capuche sergée
+8755	Heaume en plaques légères
+8766	Soupe de rosée matinale
+8827	Breuvage de marche sur l’eau
+8831	Lotus pourpre
+8836	Larmes d'Arthas
+8838	Soleillette
+8839	Aveuglette
+8845	Champignon fantôme
+8846	Gromsang
+8923	Essence d'agonie
+8924	Poussière de détérioration
+8925	Fiole de cristal
+8926	Poison instantané IV
+8927	Poison instantané V
+8928	Poison instantané VI
+8932	Emmental d'Alterac
+8948	Cèpe des rois séché
+8949	Elixir d'Agilité
+8950	Tarte aux cerises maison
+8951	Élixir de défense
+8952	Poulet rôti
+8953	Bananes frites
+8956	Huile d'immolation
+8957	Flétan épineux
+8959	Flétan épineux cru
+8973	Peau de yéti épaisse
+8984	Poison mortel III
+8985	Poison mortel IV
+9030	Potion de restauration
+9036	Potion de résistance à la magie
+9060	Cylindre damasquiné en mithril
+9061	Carburant de fusée des gobelins
+9088	Don d'Arthas
+9144	Potion de sauvageonne
+9149	Pierre philosophale
+9153	Plan de plateforme
+9154	Breuvage de détection des morts-vivants
+9155	Elixir des arcanes
+9172	Potion d'invisibilité
+9179	Elixir d'Intelligence supérieure
+9187	Elixir d'Agilité supérieure
+9189	Cloche de Shay
+9197	Breuvage de vision de rêve
+9206	Élixir de Force supérieure
+9210	Teinture fantôme
+9214	Grimoire d'Inferno
+9224	Potion de tueur de démons
+9233	Breuvage de détection des démons
+9234	Tiare des abysses
+9237	Crinière de gnoll Griffebois
+9238	Carapace de scarabée intacte
+9241	Maillet sacré
+9242	Tablette antique
+9244	Chargement de Stoley
+9246	Tête de Barbe-en-feu
+9247	Ecaille de naga Hainecrête
+9248	Relique mystérieuse
+9255	Essence Lahassa
+9256	Essence Imbel
+9257	Essence Samha
+9258	Essence Byltan
+9260	Rhum explosif
+9262	Vitriol noir
+9264	Elixir de Puissance de l'ombre
+9276	Coffre de pirate
+9277	Mémoire de Techbot
+9278	Cerveau mécanique
+9279	Carte perforée blanche
+9294	Recette : Potion de sauvageonne
+9299	Combinaison du coffre de Thermaplugg
+9300	Recette : potion de tueur de démons
+9301	Recette : Elixir de Puissance de l'ombre
+9302	Recette : Teinture fantôme
+9303	Recette : Pierre philosophale
+9304	Recette : Transmutation du fer en or
+9305	Recette : Transmutation du mithril en vrai-argent
+9308	Objet sali
+9309	Entrailles mécaniques de robot
+9312	Fusée bleue
+9313	Fusée verte
+9314	Bouquet rouge
+9315	Fusée "rose jaune"
+9318	Fusée rouge
+9320	Crâne de Witherbark
+9322	Glande à venin intacte
+9326	Anneau sali
+9327	Carte d'accès aux données niveau DELTA
+9332	Bandages incrustés
+9333	Collier d'argent terni
+9334	Pot craquelé
+9335	Gourdin brisé en obsidienne
+9336	Défense de troll plaquée or
+9355	Boucle d'oreille
+9356	Une jambe de bois
+9357	Un squelette de perroquet
+9358	Un bandeau de tête
+9366	Gantelets en écailles dorées
+9369	Aile iridescente de fée fléchetteuse
+9370	Parchemin Gordunni
+9371	Orbe Gordunni
+9437	Echantillon de basilic non testé
+9439	Echantillon de hyène non testé
+9442	Echantillon de scorpide non testé
+9444	Bouclier processeur de Techbot
+9451	Eau bouillonnante
+9460	Corne de Totem sinistre
+9472	Clé de Maléficia
+9523	Agent durcissant troll
+9530	Cor de Serrehaine
+9589	Minerais incrustés
+9590	Bûches fendues
+9591	Tendon résistant
+9592	Fragments métalliques
+9719	Lame des héros brisée
+9738	Gemme de Cobrahn
+9739	Gemme d'Anacondra
+9740	Gemme de Pythas
+9741	Gemme de Serpentis
+9998	Gilet noir en tisse-mage
+9999	Pantalon noir en tisse-mage
+10000	Corne de Margol
+10001	Robe noire en tisse-mage
+10002	Pantalon en tisse-ombre
+10003	Gants noirs en tisse-mage
+10004	Robe en tisse-ombre
+10007	Gilet rouge en tisse-mage
+10008	Masque blanc de bandit
+10009	Pantalon rouge en tisse-mage
+10010	Pantalon en étoffe-tempête
+10011	Gants en étoffe-tempête
+10018	Gants rouges en tisse-mage
+10019	Gants en tisse-rêve
+10020	Gilet en étoffe-tempête
+10021	Gilet en tisse-rêve
+10023	Gants en tisse-ombre
+10024	Bandeau noir en tisse-mage
+10025	Masque en tisse-ombre
+10026	Bottes noires en tisse-mage
+10027	Epaulières noires en tisse-mage
+10028	Epaulières en tisse-ombre
+10029	Epaulières rouges en tisse-mage
+10030	Bicorne d'amiral
+10031	Bottes en tisse-ombre
+10032	Bandeau en étoffe-tempête
+10033	Bandeau rouge en tisse-mage
+10034	Chemise de smoking
+10035	Pantalon de smoking
+10036	Veste de smoking
+10038	Epaulières en étoffe-tempête
+10039	Bottes en étoffe-tempête
+10040	Robe blanche de mariée
+10041	Diadème en tisse-rêve
+10042	Robe en étoffe cendrée
+10044	Bottes en étoffe cendrée
+10045	Pantalon en lin écru
+10046	Bottes en lin écru
+10047	Kilt simple
+10048	Kilt coloré
+10050	Sac en tisse-mage
+10051	Sac rouge en tisse-mage
+10052	Chemise orange martiale
+10053	Robe noire simple
+10054	Chemise lavande en tisse-mage
+10055	Chemise rose en tisse-mage
+10056	Chemise orange en tisse-mage
+10249	Cape de maître
+10284	Farine simple
+10285	Soie des ténèbres
+10286	Coeur de fauve
+10290	Teinture rose
+10305	Parchemin de Protection IV
+10306	Parchemin d'Esprit IV
+10307	Parchemin d'Endurance IV
+10308	Parchemin d'Intelligence IV
+10309	Parchemin d'Agilité IV
+10310	Parchemin de Force IV
+10311	Patron : Chemise orange martiale
+10314	Patron : Chemise lavande en tisse-mage
+10317	Patron : Chemise rose en tisse-mage
+10318	Patron : Bicorne d'amiral
+10321	Patron : Chemise de smoking
+10323	Patron : Pantalon de smoking
+10325	Patron : Robe blanche de mariée
+10326	Patron : Veste de smoking
+10338	Carcasse de zhévra fraîche
+10360	Cobra noir
+10361	Serpent brun
+10392	Serpent cramoisi
+10393	Cafard
+10394	Sifflet de chien de prairie
+10420	Crâne du Porte-froid
+10421	Haubergeon grossier en cuivre
+10423	Jambières en bronze argenté
+10438	Boîte de Felix
+10442	Artefact mystérieux
+10446	Coeur d'Obsidion
+10450	Plume d'hippogryphe sans défaut
+10458	Prière à Elune
+10459	Tête du chef Brochaigu Mantépine
+10467	Sacoche du marchand
+10498	Micro-ajusteur gyromatique
+10499	Lunettes d'oeil brillant
+10500	Lunettes de feu
+10501	Lunettes d'oeil de chat
+10502	Lunettes de fortification des sorts
+10503	Lunettes roses
+10504	Lentille verte
+10505	Poudre noire solide
+10506	Casque de scaphandrier
+10507	Dynamite solide
+10508	Tromblon en mithril
+10509	Coeur des flammes
+10510	Carabine de gros calibre en mithril
+10511	Huile de golem
+10512	Balles perçantes en mithril
+10513	Balle gyroscopique en mithril
+10514	Bombe explosive en mithril
+10518	Cape parachute
+10538	Tablette de Beth'Amara
+10539	Tablette de Jin'yael
+10540	Tablette de Markri
+10541	Tablette de Sael'hai
+10542	Casque de mineur gobelin
+10543	Casque de chantier gobelin
+10545	Lunettes gnomes
+10546	Lunette mortelle
+10548	Lunette de sniper
+10551	Dague plaquée en thorium
+10552	Symbole de Ragnaros
+10556	Cercle de pierres
+10558	Batterie en or
+10559	Tube en mithril
+10560	Déclencheur instable
+10561	Caisse en mithril
+10562	Bombe explosive
+10563	Reproduction : Rune de Beth'Amara
+10564	Reproduction : Rune de Jin'yael
+10565	Reproduction : Rune de Markri
+10566	Reproduction : Rune de Sael'hai
+10576	Petit dragon mécanique en mithril
+10577	Mortier des gobelins
+10579	Flèche explosive
+10586	Le Mastoc
+10587	Distributeur de bombes des gobelins
+10588	Heaume-fusée gobelin
+10592	Breuvage d’œil de chat
+10598	Tête ensanglantée d'Hetaera
+10599	Tête battue d'Hetaera
+10600	Tête meurtrie d'Hetaera
+10601	Schéma : Lunettes d'oeil brillant
+10602	Schéma : Lunette mortelle
+10607	Schéma : Casque de scaphandrier
+10609	Schéma : Petit dragon mécanique en mithril
+10620	Minerai de thorium
+10621	Parchemin runique
+10639	Champignon jacinthe
+10640	Ichor d'araignée Tissebois
+10641	Lys pétale de lune
+10644	Recette : Carburant de fusée des gobelins
+10645	Rayon mortel gnome
+10646	Charge de sapeur gobelin
+10647	Encre d'ingénieur
+10648	Parchemin vierge
+10660	Première tablette Mosh'aru
+10661	Deuxième tablette Mosh'Aru
+10684	Parachute colossal
+10713	Plans : Cylindre damasquiné en mithril
+10714	Azsharite cristallisée
+10715	Lunette de Kim'Jael
+10716	Rayon réducteur gnome
+10717	Boussole de Kim'Jael
+10718	Wizzlegoober de Kim'Jael
+10719	Alarme mobile
+10720	Lance-filet automatique gnome
+10721	Ceinture de prévention gnome
+10722	Poulet farci de Kim'Jael
+10724	Bottes-fusées gnomes
+10725	Coq de combat gnome
+10726	Coiffe de contrôle mental gnome
+10727	Fusil-dragon des gobelins
+10728	Patron : Chemise noire de bretteur
+10752	Coffre incrusté d'émeraudes
+10753	Amulette de Grol
+10754	Amulette de Sevine
+10755	Amulette d'Allistarj
+10819	Plume d'Indomptable
+10839	Note cristallisée
+10840	Note cristallisée
+10841	Thé de dorépine
+10858	Plans : Solide maillet en fer
+10918	Poison douloureux
+10920	Poison douloureux II
+10921	Poison douloureux III
+10922	Poison douloureux IV
+10938	Essence de magie inférieure
+10939	Essence de magie supérieure
+10940	Poussière étrange
+10958	Collier d'Hilary
+10978	Petit éclat scintillant
+10998	Essence astrale inférieure
+10999	Souillefer
+11018	Humus d'Un'Goro
+11020	Sacoche de printemps
+11022	Pochette de graines de Tharlendis
+11023	Coq d'Ancona
+11026	Boîte à Grenouille sylvestre
+11027	Boîte à Grenouille forestière
+11039	Formule : Enchantement de cape (Agilité mineure)
+11040	Fibre d'aurore
+11058	Anneau de nez de Sha'ni
+11078	Clé du coffret à relique
+11080	Tête coupée de Gor'tesh
+11082	Essence astrale supérieure
+11083	Poussière d'âme
+11084	Gros éclat scintillant
+11101	Formule : Enchantement de bracelets (Force inférieure)
+11108	Photographie décolorée
+11109	Nourriture spéciale pour poulet
+11112	Equipement de recherche
+11113	Caisse de nourriture
+11114	Os de dinosaure
+11119	Récolte de Milly
+11126	Tablette de Kurniya
+11127	Fournitures de récupération
+11128	Bâtonnet doré
+11129	Essence des éléments
+11130	Bâtonnet runique en or
+11134	Essence mystique inférieure
+11135	Essence mystique supérieure
+11137	Poussière de vision
+11138	Petit éclat luminescent
+11139	Gros éclat luminescent
+11140	Clé de la prison
+11141	Appât
+11143	Rondelle de métal
+11144	Bâtonnet en vrai-argent
+11145	Bâtonnet runique en vrai-argent
+11147	Couverture du manuel du Samophlange
+11148	Page du manuel du Samophlange
+11150	Formule : Enchantement de gants (Minage)
+11151	Formule : Enchantement de gants (Herboristerie)
+11152	Formule : Enchantement de gants (Pêche)
+11163	Formule : Enchantement de bracelets (Déviation inférieure)
+11166	Formule : Enchantement de gants (Dépeçage)
+11172	Griffes argentées
+11173	Coeur d'Arbrefer
+11174	Essence du néant inférieure
+11175	Essence du néant supérieure
+11176	Poussière de rêve
+11177	Petit éclat irradiant
+11178	Gros éclat irradiant
+11179	Flamme dorée
+11184	Cristal de puissance bleu
+11185	Cristal de puissance vert
+11186	Cristal de puissance rouge
+11188	Cristal de puissance jaune
+11203	Formule : Enchantement de gants (Minage avancé)
+11205	Formule : Enchantement de gants (Herboristerie avancée)
+11206	Formule : Enchantement de cape (Agilité inférieure)
+11207	Formule : Enchantement d'arme (Arme flamboyante)
+11223	Formule : Enchantement de bracelets (Déviation)
+11225	Formule : Enchantement de bracelets (Endurance supérieure)
+11242	Evoroot
+11266	Fragment d'élémentaire fracturé
+11268	Tête d'Argelmach
+11269	Noyau d'élémentaire intact
+11284	Balles de précision
+11285	Flèche barbelée
+11287	Baguette magique inférieure
+11288	Baguette magique supérieure
+11289	Baguette mystique inférieure
+11291	Bois d'étoile
+11303	Bon arc court
+11304	Bon arc long
+11305	Arc court dense
+11306	Arc long solide
+11307	Arc long de puissance
+11308	Arc court sylvestre
+11309	Le Coeur de la montagne
+11313	Tête de Ribbly
+11316	Pétale-de-sang
+11318	Brume atal'ai
+11325	Chope de bière sombrefer
+11362	Carquois moyen
+11370	Minerai de sombrefer
+11371	Barre de sombrefer
+11382	Sang de la montagne
+11384	Dents de basilic cassées
+11385	Ecaille de basilic
+11386	Oeil spongieux de basilic
+11387	Coeur de basilic
+11388	Venin de basilic
+11389	Peau de basilic étincelante
+11390	Croc brisé de chauve-souris
+11391	Aile de chauve-souris épineuse
+11392	Griffe brisée de chauve-souris
+11393	Petit crâne de chauve-souris
+11394	Coeur de chauve-souris
+11395	Oreille de chauve-souris
+11402	Peau lustrée de chauve-souris
+11403	Grand croc de chauve-souris
+11404	Oeil de chauve-souris maléfique
+11405	Veine d'argent de géant
+11406	Carcasse pourrie d'ours
+11407	Peau d'ours déchirée
+11408	Mâchoire d'ours
+11409	Flanc d'ours
+11410	Griffe d'ours sauvage
+11411	Grand os d'ours
+11414	Crinière grisonnante
+11415	Mélange de baies
+11416	Cage thoracique délicate
+11419	Oeuf mystérieux non-éclos
+11420	Outil élégant d'écriture
+11444	Sanglier du Sinistre dévoreur
+11464	Les informations égarées du maréchal Windsor
+11465	Les informations égarées du maréchal Windsor
+11467	Médaillon de Rochenoire
+11468	Sacoche sombrefer
+11472	Flanc de Traqueur Crins-d'argent
+11476	Peau d'U'cha
+11477	Griffe blanche de ravasaure
+11478	Peau de gorille d'Un'Goro
+11479	Peau de Marteleur d'Un'Goro
+11480	Peau de Foudroyeur d'Un'Goro
+11503	Ambre de sang
+11504	Morceau de carcasse d'un battrodon
+11513	Vitriol contaminé
+11514	Gangrimpante
+11583	Pomme de cactus
+11590	Trousse de réparation mécanique
+11604	Harnois en sombrefer
+11605	Epaulières en sombrefer
+11606	Cotte de mailles en sombrefer
+11607	Découpeuse en sombrefer
+11608	Pulvériseur en sombrefer
+11611	Plans : Découpeuse en sombrefer
+11612	Plans : Harnois en sombrefer
+11614	Plans : Cotte de mailles en sombrefer
+11615	Plans : Epaulières en sombrefer
+11668	Flûte de Xavaric
+11674	Lien maudit Jadefeu
+11723	Flamberge de Goodsteel
+11724	Paquet en retard de livraison
+11725	Patte cristalline solide
+11727	Livre de Goodsteel
+11751	Essence ardente
+11752	Sang noir du Tourmenté
+11753	Oeil de Kajal
+11754	Diamant noir
+11813	Formule : Coeur fumant de la montagne
+11818	Clé des toilettes de Crasseboue
+11825	Bombinette
+11826	Petit fumant
+11827	Schéma : Petit fumant
+11828	Schéma : Bombinette
+11829	Cendres d'Un'Goro
+11830	Ecaille étoilée de dimeurtrodon
+11831	Ecaille étoilée de pterreurdactyle
+11834	Goudron ultra collant
+11837	Glande olfactive Gorishi
+11840	Chemise de maître bâtisseur
+11885	Torche ombreforge
+11937	Gros sac de pièces
+11938	Sac de gemmes
+11939	Bracelets étincelants
+11940	Collier brillant
+11941	Faux documents
+11942	Documents légaux
+11944	Petit butin sombrefer
+11945	Anneau en sombrefer
+11946	Collier d'opale rougeoyante
+11966	Petit sac de pièces
+12033	Bijoux de la famille Thaurissan
+12037	Viande mystère
+12162	Plans : Epée courte en fer trempé
+12163	Plans : Epée d'acier lunaire
+12164	Plans : Gigantesque hache en fer
+12184	Chair de raptor
+12190	Potion de sommeil sans rêve
+12191	Coffret de l'Aube argentée
+12192	Coffret du Voile de brume
+12202	Viande de tigre
+12203	Viande de loup rouge
+12204	Viande de kodo épaisse
+12205	Viande d'araignée blanche
+12206	Viande de crabe tendre
+12207	Oeuf géant
+12208	Viande de loup tendre
+12209	Steak de loup
+12210	Rôti de raptor
+12212	Ragoût de la jungle
+12213	Tourte surprise
+12214	Ragoût mystère
+12215	Ragoût épais de kodo
+12216	Chili de crabe épicé
+12217	Chili de souffle de dragon
+12218	Omelette monstrueuse
+12220	Bracelets élémentaires intacts
+12223	Aile de chauve-souris charnue
+12224	Aile de chauve-souris croustillante
+12226	Recette : Aile de chauve-souris croustillante
+12228	Recette : Rôti de raptor
+12229	Recette : Côtes de loup épicées
+12230	Echantillon de Limon de Gangrebois
+12231	Recette : Ragoût de la jungle
+12232	Recette : Tourte surprise
+12233	Recette : Ragoût mystère
+12235	Echantillon de Limon d'Un'Goro
+12237	Belle chair de crabe
+12239	Recette : Chili de souffle de dragon
+12240	Recette : Ragoût épais de kodo
+12242	Os de créature marine
+12247	Couteau à lame large
+12248	Miséricorde audacieuse
+12249	Hache impitoyable
+12250	Hache de minuit
+12251	Grand bâton
+12252	Bâton de protection
+12253	Cape rouge brillante
+12254	Cape bien huilée
+12255	Jambières pâles
+12256	Jambières en étoffe cendrée
+12257	Ceinture lourde abimée
+12259	Dague d'acier luisante
+12260	Lame dorée flamboyante
+12289	Restes de tortue de mer
+12334	Eclats cognegivre
+12335	Gemme de Smolderthorn
+12336	Gemme de Pierre-du-pic
+12337	Gemme de Bloodaxe
+12341	Echantillon de fruit des Noirbois
+12342	Echantillon de céréales des Noirbois
+12343	Echantillon de noix des Noirbois
+12345	Affaires de Bijou
+12352	Fermoir de Doomrigger
+12356	Oeuf de wyverne de Haut-perchoir
+12358	Tablette de Darkstone
+12359	Barre de thorium
+12360	Barre d'arcanite
+12361	Saphir bleu
+12363	Cristal des arcanes
+12364	Énorme émeraude
+12365	Pierre dense
+12366	Fourrure épaisse de yéti
+12367	Corne de yéti en parfait état
+12382	Clé de la ville
+12383	Plume de Chouettard lunaire
+12402	Oeuf antique
+12404	Pierre à aiguiser dense
+12405	Armure en thorium
+12406	Ceinture en thorium
+12408	Brassards en thorium
+12409	Bottes en thorium
+12410	Heaume en thorium
+12411	Troisième Tablette Mosh'aru
+12412	Quatrième Tablette Mosh'aru
+12414	Jambières en thorium
+12415	Cuirasse radieuse
+12416	Ceinture radieuse
+12417	Diadème radieux
+12418	Gantelets radieux
+12419	Bottes radieuses
+12420	Jambières radieuses
+12422	Pansière impériale
+12424	Ceinture impériale en plaques
+12425	Brassards impériaux en plaques
+12426	Bottes impériales en plaques
+12427	Heaume impérial en plaques
+12428	Epaulières impériales en plaques
+12429	Jambières impériales en plaques
+12430	E'ko de sabre-de-givre
+12431	E'ko des Tombe-hiver
+12432	E'ko de Croc acéré
+12433	E'ko d'Indomptable
+12434	E'ko de Noroît
+12435	E'ko de Chardon de glace
+12436	E'ko de Cognegivre
+12444	Corne intacte de Noroît
+12467	Oeuf étrange
+12524	Amulette de la plume bleue
+12525	Fournitures de Jaron
+12530	Oeuf d'araignée du pic
+12533	Pique de fortune
+12534	Tête d'Omokk
+12558	Collier de plumes bleues
+12562	Importants documents de Rochenoire
+12564	Engagement d'assassin
+12584	Epée longue de connétable
+12586	Glande à venin immature
+12607	Ecaille chromatique brillante
+12610	Epaulières runiques en plaques
+12611	Bottes runiques en plaques
+12612	Heaume runique en plaques
+12613	Cuirasse runique
+12614	Jambières runiques en plaques
+12618	Cuirasse en thorium enchanté
+12619	Jambières en thorium enchanté
+12620	Heaume en thorium enchanté
+12622	Viande de Croc acéré
+12623	Viande de Noroît
+12624	Cotte de mailles Ronce-sauvage
+12625	Epaulières du point du jour
+12631	Gantelets en plaques de feu
+12632	Gantelets tempêtes
+12633	Heaume d'âme blanche
+12636	Heaume du grand chef
+12638	Montre d'Andorhal
+12639	Gantelets de la forteresse
+12640	Heaume Coeur-de-lion
+12641	Cotte de mailles invulnérable
+12643	Caillou dense
+12644	Silex à aiguiser dense
+12645	Pointe de bouclier en thorium
+12655	Barre de thorium enchanté
+12662	Rune démoniaque
+12703	Patron : gantelets tempêtes
+12706	Plans : Epaulières runiques en plaques
+12707	Plans : Bottes runiques en plaques
+12708	Caisses de ravitaillement de la Croisée
+12714	Plans : Heaume runique en plaques
+12718	Plans : Cuirasse runique
+12719	Plans : Jambières runiques en plaques
+12722	Autre demi-charme porte-bonheur
+12728	Patron : cotte de mailles invulnérable
+12732	Agave d’incendia
+12733	Viande de sabre-de-givre sacrée
+12734	Fil écarlate enchanté
+12735	Couture d'Abomination effilochée
+12736	Liquide d’embaumement de Murmegivre
+12737	Herbe des ténèbres
+12738	Clé des toilettes de Dalson
+12740	Cinquième tablette Mosh'aru
+12741	Sixième tablette Mosh'aru
+12753	Peau des ombres
+12764	Epée de guerre en thorium
+12765	Note secrète n°1
+12766	Note secrète n°2
+12768	Note secrète n°3
+12769	Bois morne taillé
+12771	Flacon d'eau de feu vide
+12772	Marteau damasquiné en thorium
+12773	Hachette ornée en thorium
+12774	Courroux de l'aube
+12775	Grande hache en thorium
+12776	Marteau de guerre enchanté
+12777	Rapière flamboyante
+12780	Ordres du général Drakkisath
+12781	Sérénité
+12782	Corruption
+12783	Crève-coeur
+12784	Déchireuse en arcanite
+12790	Championne en arcanite
+12792	Marteau volcanique
+12794	Marteau-tempête ouvragé
+12795	Serre de sang
+12796	Marteau des Titans
+12797	Gardienne de givre
+12798	Annihilateur
+12799	Grande opale
+12800	Diamant d'Azeroth
+12802	Lance noire
+12803	Essence de vie
+12804	Mojo puissant
+12806	Plastron couvert de runes inachevé
+12808	Essence de non-mort
+12809	Pierre de gardien
+12810	Cuir enchanté
+12811	Orbe de piété
+12812	Gantelets en plaques inachevés
+12814	Flammes en bouteille
+12819	Plans : Hachette ornée en thorium
+12820	Eau de feu des Tombe-hiver
+12822	Gouttelette d'Horreur toxique
+12823	Plans : Grande hache en thorium
+12827	Plans : Sérénité
+12828	Plans : Marteau volcanique
+12829	Caisse des Tombe-hiver
+12830	Plans : Corruption
+12833	Plans : Marteau des Titans
+12834	Plans : Championne en arcanite
+12835	Plans : Annihilateur
+12836	Plans : Gardienne de givre
+12837	Plans : Marteau-tempête ouvragé
+12838	Plans : Déchireuse en arcanite
+12839	Plans : Crève-coeur
+12841	Pierre du Fléau des envahisseurs
+12842	Journal mal écrit
+12843	Pierre du Fléau des corrupteurs
+12845	Médaillon de foi
+12884	Sabot d'Arnak
+12886	Tête de la poupée de Pamela
+12887	Flanc gauche de la poupée de Pamela
+12888	Flanc droit de la poupée de Pamela
+12894	Alliance de Joseph
+12896	Fragment de la première relique
+12897	Fragment de la deuxième relique
+12898	Fragment de la troisième relique
+12899	Fragment de la quatrième relique
+12900	Annales de Darrowshire
+12924	Bougie de rituel
+12938	Sang des héros
+12946	Hypercapaciteur bidulotron
+12954	Libram de Davil
+12955	Bouclier de Redpath
+12956	Crâne d'Horgus
+12957	Epée brisée de Marduk
+12958	Recette : Transmutation d'arcanite
+12973	Boulet de canon écarlate
+12976	Lame Ironpatch
+12990	Lacératrice
+13086	Rênes de sabre-de-givre de Berceau-de-l'Hiver
+13140	Clé rouge sang
+13157	Crâne fétide
+13164	Coeur de l'Ecaille
+13174	Echantillon de chair pestiférée
+13176	Donnée du Fléau
+13180	Eau sacrée de Stratholme
+13207	Tête du Seigneur des ténèbres Fel'dan
+13251	Tête du baron Rivendare
+13287	Patron : Harnais en peau de raptor
+13288	Patron : Ceinture en peau de raptor
+13302	Clé de la boîte à lettres de l'allée du Marché
+13303	Clé de la boîte à lettres de la place des Croisés
+13304	Clé de la boîte à lettres de l'allée du Festival
+13305	Clé de la boîte à lettres de la place des Anciens
+13306	Clé de la boîte à lettres de la place du Roi
+13307	Clé de la boîte à lettres d’Ezra Grimm
+13308	Schéma : Pare-glace
+13309	Schéma : Espingole amoureusement construite
+13310	Schéma : Lunette de précision
+13311	Schéma : Petit dragon mécanique
+13313	Textes sacrés des Bien-nés
+13320	Catalyseur des arcanes
+13321	Mécanotrotteur vert
+13322	Mécanotrotteur brut
+13331	Cheval squelette rouge
+13332	Cheval squelette bleu
+13333	Cheval squelette bai
+13334	Cheval de guerre squelette vert
+13352	Pierre du serpent de Vosh'gajin
+13354	Résonateur ectoplasmique
+13356	Intensificateur somatique
+13357	Agitateur osseux
+13362	Lettre du front
+13363	Proclamation municipale
+13364	Publicité d’Ezra Grimm
+13365	Convocation au conseil municipal
+13366	Jouet ingénieux
+13367	Cadeau emballé
+13371	Père des flammes
+13422	Anguille pierre-écaille
+13423	Huile de pierre-écaille
+13442	Potion de rage puissante
+13443	Potion de mana excellente
+13444	Potion de mana majeure
+13445	Élixir de défense supérieure
+13446	Potion de soins majeure
+13447	Elixir des Sages
+13448	Titre de propriété de Caer Darrow
+13450	Titre de propriété d’Austrivage
+13451	Titre de propriété de Moulin-de-Tarren
+13452	Elixir de la Mangouste
+13453	Elixir de Force de brute
+13454	Elixir des arcanes supérieur
+13455	Potion de Bouclier de pierre supérieure
+13456	Potion de protection contre le Givre supérieure
+13457	Potion de protection contre le Feu supérieure
+13458	Potion de protection contre la Nature supérieure
+13459	Potion de protection contre l'Ombre supérieure
+13460	Potion de protection contre le Sacré supérieure
+13461	Potion de protection contre les Arcanes supérieure
+13462	Potion de purification
+13463	Feuillerêve
+13464	Sansam doré
+13465	Sauge-argent des montagnes
+13466	Fleur de peste
+13467	Calot de glace
+13468	Lotus noir
+13469	Tête de Weldon Barov
+13470	Tête d'Alexi Barov
+13471	Titre de propriété de Brill
+13476	Recette : Potion de rage puissante
+13477	Recette : Potion de mana excellente
+13478	Recette : Elixir de Défense excellente
+13479	Recette : Elixir des Sages
+13480	Recette : Potion de Soins majeure
+13482	Recette : Transmutation de l'Air en Feu
+13483	Recette : Transmutation du Feu en Terre
+13484	Recette : Transmutation de la Terre en Eau
+13485	Recette : Transmutation de l'Eau en Air
+13491	Recette : Elixir de la Mangouste
+13494	Recette : Potion de protection contre le Feu supérieure
+13495	Recette : Potion de protection contre le Givre supérieure
+13497	Recette : Potion de protection contre les Arcanes supérieure
+13501	Recette : Potion de mana majeure
+13503	Pierre des alchimistes
+13506	Flacon de pétrification
+13509	Etreinte de prévoyance
+13510	Flacon des Titans
+13511	Flacon de sagesse distillée
+13512	Flacon de pouvoir suprême
+13513	Flacon de résistance chromatique
+13519	Recette : Flacon des Titans
+13521	Recette : Flacon de pouvoir suprême
+13523	Sang des innocents
+13536	Corne de l'éveil
+13545	Crustacé
+13585	Livre du souvenir
+13626	Tête humaine de Ras Murmegivre
+13702	Herbe maléfique
+13703	Os de kodo
+13724	Biscuit enrichi en manne
+13725	Sac des horreurs de Krastinov
+13754	Barracuda luisant cru
+13755	Calmar hivernal cru
+13756	Perche estivale crue
+13758	Rouget cru
+13759	Lutjan nagenuit cru
+13760	Saumon solécaille cru
+13810	Fruit solaire béni
+13813	Jus de Fruit solaire béni
+13815	Une rune
+13816	Epée longue fine
+13817	Grande épée effilée
+13818	Hache dentelée
+13819	Hache de guerre équilibrée
+13820	Masse récalcitrante
+13821	Maillet massif
+13822	Dague d'épines
+13823	Bâton de guerre massacreur
+13824	Arc long recourbé
+13825	Mousquet chargé
+13850	Munitions de Rumbleshot
+13851	Côtes de loup épicées
+13853	Chair de Ver putride
+13856	Ceinture en étoffe runique
+13857	Tunique en étoffe runique
+13858	Robe en étoffe runique
+13860	Cape en étoffe runique
+13863	Gants en étoffe runique
+13864	Bottes en étoffe runique
+13865	Pantalon en étoffe runique
+13866	Bandeau en étoffe runique
+13867	Epaulières en étoffe runique
+13868	Robe tisse-givre
+13869	Tunique tisse-givre
+13870	Gants tisse-givre
+13871	Pantalon tisse-givre
+13872	Fagot de bois
+13873	Clé de la Chambre des visions
+13888	Homard Pince-noire
+13889	Saumon Blanchécaille cru
+13890	Poisson cuirassé cru
+13893	Grand barracuda cru
+13895	Dangui de cérémonie
+13896	Hanbok nuptial vert foncé
+13897	Hanbok traditionnel blanc
+13898	Dangui royal
+13899	Hanbok traditionnel rouge
+13900	Hanbok nuptial vert
+13920	Ecaille de dragon luisante
+13926	Perle dorée
+13927	Barracuda luisant cuit
+13928	Calmar grillé
+13929	Perche fumée
+13930	Filet de rouget
+13931	Soupe de lutjan nagenuit
+13932	Saumon solécaille poché
+13933	Ragoût de homard
+13934	Steak de barracuda
+13935	Pain de saumon
+13939	Recette : Jaune-queue tacheté
+13940	Recette : Barracuda luisant cuit
+13941	Recette : Filet de rouget
+13942	Recette : Calmar grillé
+13943	Recette : Perche fumée
+13945	Recette : Soupe de lutjan nagenuit
+13946	Recette : Saumon solécaille poché
+13947	Recette : Ragoût de homard
+13948	Recette : Steak de barracuda
+13949	Recette : Pain de saumon
+14042	Gilet en étoffe cendrée
+14043	Gants en étoffe cendrée
+14044	Cape en étoffe cendrée
+14045	Pantalon en étoffe cendrée
+14046	Sac en étoffe runique
+14047	Etoffe runique
+14048	Rouleau d'étoffe runique
+14100	Robe en étoffe lumineuse
+14101	Gants en étoffe lumineuse
+14103	Cape en étoffe lumineuse
+14104	Pantalon en étoffe lumineuse
+14106	Robe en gangrétoffe
+14107	Pantalon en gangrétoffe
+14108	Bottes en gangrétoffe
+14111	Chaperon en gangrétoffe
+14112	Epaulières en gangrétoffe
+14128	Robe en tisse-sorcier
+14130	Turban en tisse-sorcier
+14132	Jambières en tisse-sorcier
+14134	Cape de feu
+14136	Robe de la nuit hivernale
+14137	Jambières en étoffe lunaire
+14138	Gilet en étoffe lunaire
+14139	Epaulières en étoffe lunaire
+14140	Diadème en étoffe lunaire
+14141	Gilet en tisse-fantôme
+14142	Gants en tisse-fantôme
+14143	Ceinture en tisse-fantôme
+14144	Pantalon en tisse-fantôme
+14146	Gants de maîtrise magique
+14152	Robe de l'archimage
+14153	Robe du Vide
+14154	Habit de vraie foi
+14155	Sac en étoffe lunaire
+14156	Sac sans fond
+14157	Mantelet païen
+14227	Soie d'araignée toilacier
+14256	Gangrétoffe
+14341	Fil runique
+14342	Etoffe lunaire
+14343	Petit éclat brillant
+14344	Grand éclat brillant
+14395	Sorts des Ombres
+14396	Incantations du Néant
+14468	Patron : Sac en étoffe runique
+14469	Patron : Robe en étoffe runique
+14471	Patron : Gilet en étoffe cendrée
+14472	Patron : Cape en étoffe runique
+14476	Patron : Gants en étoffe cendrée
+14477	Patron : Gants en tisse-fantôme
+14481	Patron : Gants en étoffe runique
+14483	Patron : Pantalon en gangrétoffe
+14485	Patron : Jambières en tisse-sorcier
+14486	Patron : Cape de Feu
+14488	Patron : Bottes en étoffe runique
+14493	Patron : Robe de la nuit hivernale
+14495	Patron : Pantalon en tisse-fantôme
+14500	Patron : Robe en tisse-sorcier
+14505	Patron : Turban en tisse-sorcier
+14513	Patron : Robe de l'archimage
+14526	Patron : Etoffe lunaire
+14529	Bandage en étoffe runique
+14530	Bandage épais en étoffe runique
+14540	Coeur de Taragaman l'Affameur
+14544	Insigne de lieutenant
+14617	Chemise du scieur d'os
+14619	Fragments de squelette
+14625	Symbole de l’honneur perdu
+14627	Patron : Chemise jaune vif
+14630	Patron : Capuche d'enchanteur
+14634	Recette : Huile glaciale
+14635	Patron : Ceinture en cuir cloutée de gemmes
+14639	Schéma : Recombobulateur mineur
+14679	De l'amour et de la famille
+15043	Termites des Maleterres
+15045	Cuirasse en écailles de dragon vert
+15046	Jambières en écailles de dragon vert
+15047	Cuirasse en écailles de dragon rouge
+15048	Cuirasse en écailles de dragon bleu
+15049	Epaulières en écailles de dragon bleu
+15050	Cuirasse en écailles de dragon noir
+15051	Epaulières en écailles de dragon noir
+15052	Jambières en écailles de dragon noir
+15053	Cuirasse volcanique
+15054	Jambières volcaniques
+15055	Epaulières volcaniques
+15056	Armure tempétueuse
+15057	Pantalon tempétueux
+15058	Epaulières tempétueuses
+15059	Cuirasse vivante
+15060	Jambières vivantes
+15061	Epaulières vivantes
+15062	Jambières diablosaures
+15063	Gantelets diablosaures
+15064	Harnais de l'ours de guerre
+15065	Jambières de l'ours de guerre
+15066	Cuirasse en plumacier
+15067	Epaulières en plumacier
+15068	Tunique de sabre-de-givre
+15069	Jambières de sabre-de-givre
+15070	Gants de sabre-de-givre
+15071	Bottes de sabre-de-givre
+15072	Jambières chimériques
+15073	Bottes chimériques
+15074	Gants chimériques
+15075	Gilet chimérique
+15076	Broigne en écailles de scorpide épaisses
+15077	Brassards en écailles de scorpide épaisses
+15078	Gantelets en écailles de scorpide épaisses
+15079	Jambières en écailles de scorpide épaisses
+15080	Casque en écailles de scorpide épaisses
+15081	Epaulières en écailles de scorpide épaisses
+15082	Ceinture en écailles de scorpide épaisses
+15083	Gantelets corrompus en cuir
+15084	Brassards corrompus en cuir
+15085	Armure corrompue en cuir
+15086	Bandeau corrompu en cuir
+15087	Pantalon corrompu en cuir
+15088	Ceinture corrompue en cuir
+15090	Armure runique en cuir
+15091	Gantelets runiques en cuir
+15092	Brassards runiques en cuir
+15093	Ceinture runique en cuir
+15094	Bandeau runique en cuir
+15095	Pantalon runique en cuir
+15096	Epaulières runiques en cuir
+15138	Cape en écailles d'Onyxia
+15141	Cuirasse en écailles d'Onyxia
+15196	Tabard de soldat
+15197	Tabard d'éclaireur
+15198	Couleurs de chevalier
+15199	Héraut du Garde de pierre
+15200	Insigne de sergent-chef
+15277	Kodo gris
+15290	Kodo brun
+15313	Protège-épaules farouches
+15326	Hache de lancer resplendissante
+15327	Dague de lancer corrompue
+15407	Peau robuste traitée
+15408	Ecaille de scorpide épaisse
+15409	Sel de Fonderoc raffiné
+15410	Ecaille d'Onyxia
+15412	Ecaille de dragon vert
+15414	Ecaille de dragon rouge
+15415	Ecaille de dragon bleu
+15416	Ecaille de dragon noir
+15417	Cuir de diablosaure
+15419	Cuir d'ours de guerre
+15420	Plumacier
+15422	Cuir de sabre-de-givre
+15423	Cuir de chimère
+15447	Pourriture vivante
+15564	Renfort d'armure robuste
+15696	Tome en pièces
+15724	Patron : Brassards en écailles de scorpide épaisses
+15725	Patron : Gantelets corrompus en cuir
+15726	Patron : Cuirasse en écailles de dragon vert
+15727	Patron : Broigne en écailles de scorpide épaisses
+15728	Patron : Brassards corrompus en cuir
+15729	Patron : Gants chimériques
+15730	Patron : Cuirasse en écailles de dragon rouge
+15732	Patron : Jambières volcaniques
+15733	Patron : Jambières en écailles de dragon vert
+15734	Patron : Epaulières vivantes
+15735	Patron : Epaulières en plumacier
+15738	Patron : Gantelets en écailles de scorpide épaisses
+15739	Patron : Brassards runiques en cuir
+15740	Patron : Bottes de sabre-de-givre
+15741	Patron : Pantalon tempétueux
+15747	Patron : Jambières de sabre-de-givre
+15748	Patron : Jambières en écailles de scorpide épaisses
+15749	Patron : Cuirasse volcanique
+15750	Sceptre de lumière
+15751	Patron : Cuirasse en écailles de dragon bleu
+15752	Patron : Jambières vivantes
+15753	Patron : Armure tempétueuse
+15756	Patron : Bandeau runique en cuir
+15758	Patron : Gantelets diablosaures
+15759	Patron : Cuirasse en écailles de dragon noir
+15760	Patron : Cuirasse en plumacier
+15761	Patron : Gants de sabre-de-givre
+15762	Patron : Heaume en écailles de scorpide épaisses
+15763	Patron : Epaulières en écailles de dragon bleu
+15764	Patron : Epaulières tempétueuses
+15767	Clé d'Hameya
+15768	Patron : Ceinture corrompue en cuir
+15770	Patron : Epaulières en écailles de dragon noir
+15773	Patron : Armure corrompue en cuir
+15775	Patron : Epaulières volcaniques
+15776	Patron : Armure runique en cuir
+15779	Patron : Tunique de sabre-de-givre
+15781	Patron : Jambières en écailles de dragon noir
+15785	Tête de Zaeldarr
+15802	Bottes en étoffe lunaire
+15807	Arbalète légère
+15808	Belle arbalète légère
+15809	Arbalète lourde
+15810	Lance courte
+15811	Lance lourde
+15846	Tamis à sel
+15847	Registre de Quel'Thalas
+15850	Touffe de fourrure de Crépuscaile
+15851	Champignon lunaire
+15852	Corne de kodo
+15868	Les ordres du Grand croisé
+15869	Passe-partout en argent
+15870	Passe-partout en or
+15871	Passe-partout en vrai-argent
+15872	Passe-partout en arcanite
+15874	Palourde
+15877	Colifichet du sanctuaire
+15878	Clé d'argent de Rackmore
+15879	Griffe du Seigneur Ror
+15881	Clé d'or de Rackmore
+15882	Demi-pendentif d'endurance aquatique
+15883	Demi-pendentif d'agilité aquatique
+15884	Livre de compte d'Augustus
+15902	Un sac miraculeux
+15903	Griffe de droitier
+15904	Lame de droitier
+15905	Coup de poing de droitier en laiton
+15906	Coup de poing de gaucher en laiton
+15907	Griffe de gaucher
+15909	Lame de gaucher
+15924	Chair de praire
+15992	Poudre d'explosion dense
+15993	Grenade en thorium
+15994	Rouage en thorium
+15995	Carabine en thorium
+15996	Crapaud mécanique
+15997	Obus en thorium
+15999	Lunettes de concentration extrême
+16000	Tube en thorium
+16001	Insigne du SI:7 (Fredo)
+16002	Insigne du SI:7 (Turyen)
+16003	Insigne du SI:7 (Rutger)
+16004	Carabine en sombrefer
+16005	Bombe en sombrefer
+16006	Convertisseur d'arcanite délicat
+16007	Carabine en arcanite sans défaut
+16008	Lunettes de maître ingénieur
+16009	Modulateur d'amplification vocale
+16022	Petit dragon en arcanite
+16023	Leurre ouvragé
+16040	Bombe des arcanes
+16041	Schéma : Grenade en thorium
+16042	Schéma : Rouages en thorium
+16046	Schéma : Leurre ouvragé
+16047	Schéma : Tube en thorium
+16050	Schéma : Convertisseur d'arcanite délicat
+16051	Schéma : Obus en thorium
+16052	Schéma : Modulateur d'amplification vocale
+16059	Chemise marron classique
+16060	Chemise blanche classique
+16072	Livre de cuisine pour expert
+16083	Expert pêcheur - Vous et la perche
+16084	Expert en premiers soins - Sous les pansements
+16110	Recette : Omelette monstrueuse
+16111	Recette : Chili de crabe épicé
+16112	Manuel : Bandage épais en soie
+16113	Manuel : Bandage en tisse-mage
+16166	Soupe de haricots
+16167	Friandise versicolore
+16168	Pêche céleste
+16169	Gâteau de riz sauvage
+16170	Mandu vapeur
+16171	Shinsollo
+16190	Cadavre de Déchiqueteuse Rougefurie
+16192	Croc de Besseleth
+16202	Essence éternelle inférieure
+16203	Essence éternelle supérieure
+16204	Poudre d'illusion
+16205	Graine de Gaea
+16206	Bâtonnet en arcanite
+16207	Bâtonnet runique en arcanite
+16217	Formule : Enchantement de bouclier (Endurance supérieure)
+16220	Formule : Enchantement de bottes (Esprit)
+16221	Formule : enchantement de plastron (Endurance majeure)
+16224	Formule : Enchantement de cape (Défense excellent)
+16243	Formule : Bâtonnet runique en arcanite
+16244	Formule : Enchantement de gants (Force supérieure)
+16247	Formule : Enchantement d'arme 2M - Impact excellent
+16249	Formule : Enchantement d'arme 2M (Intelligence majeure)
+16250	Formule : Enchantement d'arme (Frappe excellente)
+16255	Formule : Enchantement d'arme 2M (Esprit majeur)
+16302	Grimoire d'Eclair de feu (rang 2)
+16303	Patte d'Ursangous
+16304	Tête de Shadumbra
+16305	Griffe de Serres-tranchantes
+16312	Incendrites
+16313	Coffre de Felix
+16314	Seau de boulons de Felix
+16316	Grimoire d'Eclair de feu (rang 3)
+16317	Grimoire d'Eclair de feu (rang 4)
+16318	Grimoire d'Eclair de feu (rang 5)
+16319	Grimoire d'Eclair de feu (rang 6)
+16320	Grimoire d'Eclair de feu (rang 7)
+16321	Grimoire de Pacte de sang (rang 1)
+16322	Grimoire de Pacte de sang (rang 2)
+16323	Grimoire de Pacte de sang (rang 3)
+16324	Grimoire de Pacte de sang (rang 4)
+16325	Grimoire de Pacte de sang (rang 5)
+16326	Grimoire de Bouclier de feu (rang 1)
+16327	Grimoire de Bouclier de feu (rang 2)
+16328	Grimoire de Bouclier de feu (rang 3)
+16329	Grimoire de Bouclier de feu (rang 4)
+16330	Grimoire de Bouclier de feu (rang 5)
+16331	Grimoire de Changement de phase
+16332	Pioche de Thazz'ril
+16333	Cadavre de Samuel
+16335	Insigne de sergent-chef
+16341	Cape de sergent
+16342	Pèlerine de sergent
+16345	Lame de grand seigneur de guerre
+16346	Grimoire de Tourment (rang 2)
+16347	Grimoire de Tourment (rang 3)
+16348	Grimoire de Tourment (rang 4)
+16349	Grimoire de Tourment (rang 5)
+16350	Grimoire de Tourment (rang 6)
+16351	Grimoire de Sacrifice (rang 1)
+16352	Grimoire de Sacrifice (rang 2)
+16353	Grimoire de Sacrifice (rang 3)
+16354	Grimoire de Sacrifice (rang 4)
+16355	Grimoire de Sacrifice (rang 5)
+16356	Grimoire de Sacrifice (rang 6)
+16357	Grimoire de Consumer l’ombre (rang 1)
+16358	Grimoire de Consumer l’ombre (rang 2)
+16359	Grimoire de Consumer l’ombre (rang 3)
+16360	Grimoire de Consumer l’ombre (rang 4)
+16361	Grimoire de Consumer l’ombre (rang 5)
+16362	Grimoire de Consumer l’ombre (rang 6)
+16363	Grimoire de Souffrance (rang 1)
+16364	Grimoire de Souffrance (rang 2)
+16365	Grimoire de Souffrance (rang 3)
+16366	Grimoire de Souffrance (rang 4)
+16368	Grimoire de Fouet de la douleur (rang 2)
+16371	Grimoire de Fouet de la douleur (rang 3)
+16372	Grimoire de Fouet de la douleur (rang 4)
+16373	Grimoire de Fouet de la douleur (rang 5)
+16374	Grimoire de Fouet de la douleur (rang 6)
+16375	Grimoire de Baiser apaisant (rang 1)
+16376	Grimoire de Baiser apaisant (rang 2)
+16377	Grimoire de Baiser apaisant (rang 3)
+16378	Grimoire de Baiser apaisant (rang 4)
+16379	Grimoire de Séduction
+16380	Grimoire d'Invisibilité inférieure
+16381	Grimoire de Festin magique (rang 2)
+16382	Grimoire de Festin magique (rang 3)
+16383	Grimoire de Festin magique (rang 4)
+16384	Grimoire de Corruption sanguine (rang 1)
+16385	Grimoire de Corruption sanguine (rang 2)
+16386	Grimoire de Corruption sanguine (rang 3)
+16387	Grimoire de Corruption sanguine (rang 4)
+16388	Grimoire de Verrou magique (rang 1)
+16389	Grimoire de Verrou magique (rang 2)
+16390	Grimoire de Paranoïa
+16408	Globe d'eau souillée
+16437	Bottes de maréchal en soie
+16440	Gants de maréchal en soie
+16441	Cerclet de grand maréchal
+16442	Jambières de maréchal en soie
+16443	Habit de grand maréchal en soie
+16444	Spallières de grand maréchal en soie
+16446	Bottes de maréchal en cuir
+16448	Gantelets de maréchal en peau de dragon
+16449	Spallières de grand maréchal en peau de dragon
+16450	Jambières de maréchal en peau de dragon
+16451	Heaume de grand maréchal en peau de dragon
+16452	Cuirasse de grand maréchal en peau de dragon
+16453	Plastron de grand maréchal en cuir
+16454	Manicles de maréchal en cuir
+16455	Masque de grand maréchal en cuir
+16456	Jambières de maréchal en cuir
+16457	Epaulettes de grand maréchal en cuir
+16459	Bottes de maréchal en peau de dragon
+16462	Bottes de maréchal en anneaux
+16463	Poignes de maréchal en anneaux
+16465	Casque de grand maréchal en anneaux
+16466	Cuirasse de grand maréchal en anneaux
+16467	Jambières de maréchal en anneaux
+16468	Spallières de grand maréchal en anneaux
+16471	Gants lamellaires de maréchal
+16472	Bottes lamellaires de maréchal
+16473	Pansière lamellaire de grand maréchal
+16474	Casque lamellaire de grand maréchal
+16475	Jambières lamellaires de maréchal
+16476	Espauliers lamellaires de grand maréchal
+16477	Armure de plaques de grand maréchal
+16478	Casque de grand maréchal en plaques
+16479	Jambières de maréchal en plaques
+16480	Garde-épaules de grand maréchal en plaques
+16483	Bottes de maréchal en plaques
+16484	Gantelets de maréchal en plaques
+16486	Crispins d'adjudant en soie
+16497	Garde-bras d'adjudant en cuir
+16532	Garde-poignets d'adjudant en mailles
+16533	Capuche de seigneur de guerre en soie
+16534	Pantalon de général en soie
+16535	Grande tenue de seigneur de guerre en soie
+16536	Amict de seigneur de guerre en soie
+16539	Bottes de général en soie
+16540	Garde-mains de général en soie
+16541	Armure de plaques de seigneur de guerre
+16542	Heaume de seigneur de guerre en plaques
+16543	Jambières de général en plaques
+16544	Epaulières de seigneur de guerre en plaques
+16545	Bottes de général en plaques
+16548	Gantelets de général en plaques
+16549	Haubert de seigneur de guerre en peau de dragon
+16550	Casque de seigneur de guerre en peau de dragon
+16551	Epaulettes de seigneur de guerre en peau de dragon
+16552	Jambières de général en peau de dragon
+16554	Bottes de général en peau de dragon
+16555	Gants de général en peau de dragon
+16558	Bottes de général en cuir
+16560	Mitaines de général en cuir
+16561	Casque de seigneur de guerre en cuir
+16562	Spallières de seigneur de guerre en cuir
+16563	Cuirasse de seigneur de guerre en cuir
+16564	Jambières de général en cuir
+16565	Plastron de seigneur de guerre en anneaux
+16566	Heaume de seigneur de guerre en anneaux
+16567	Jambières de général en anneaux
+16568	Epaulières de seigneur de guerre en anneaux
+16569	Solerets de général en anneaux
+16571	Gants de général en anneaux
+16573	Bottes de général en mailles
+16574	Gantelets de général en mailles
+16577	Armure de seigneur de guerre en mailles
+16578	Heaume de seigneur de guerre en mailles
+16579	Jambières de général en mailles
+16580	Spallières de seigneur de guerre en mailles
+16581	Cristal de résonite
+16583	Figurine démoniaque
+16602	Charme troll
+16645	Manuel d'utilisation du Déchiqueteur - Page 1
+16646	Manuel d'utilisation du Déchiqueteur - Page 2
+16647	Manuel d'utilisation du Déchiqueteur - Page 3
+16648	Manuel d'utilisation du Déchiqueteur - Page 4
+16649	Manuel d'utilisation du Déchiqueteur - Page 5
+16650	Manuel d'utilisation du Déchiqueteur - Page 6
+16651	Manuel d'utilisation du Déchiqueteur - Page 7
+16652	Manuel d'utilisation du Déchiqueteur - Page 8
+16653	Manuel d'utilisation du Déchiqueteur - Page 9
+16654	Manuel d'utilisation du Déchiqueteur - Page 10
+16655	Manuel d'utilisation du Déchiqueteur - Page 11
+16656	Manuel d'utilisation du Déchiqueteur - Page 12
+16663	Sang du Champion des dragons noirs
+16665	Tome de Tir tranquillisant
+16743	Corde de bûcheron
+16744	Huile des Chanteguerres
+16745	Cargaison de haches des Chanteguerres
+16762	Noyau de la Brasse
+16766	Soupe de palourdes d'Undermine
+16767	Recette : Soupe de palourdes d'Undermine
+16768	Sac-médecine furbolg
+16769	Totem-médecine furbolg
+16784	Saphir d'Aku'Mai
+16786	Oeil de draconide noir
+16790	Note humide
+16869	Le crâne de Clairvoyant
+16870	Le crâne de Somnus
+16871	Le crâne de Chronalis
+16872	Le crâne d'Axtroz
+16885	Coffret lourd
+16976	Totem de Murgut
+16979	Gants Coeur-de-braise
+16980	Mantelet Coeur-de-braise
+16982	Bottes du Magma
+16983	Casque de la fournaise
+16984	Bottes en écailles de dragon noir
+16988	Epaulières en anneaux de feu
+16989	Ceinturon en anneaux de feu
+17008	Petit parchemin
+17009	Tête de l'Ambassadeur Malcin
+17010	Noyau de feu
+17011	Noyau de lave
+17012	Cuir du Magma
+17013	Jambières en sombrefer
+17014	Brassards en sombrefer
+17015	Déchireur en sombrefer
+17016	Destructeur en sombrefer
+17017	Patron : Mantelet Coeur-de-braise
+17018	Patron : Gants Coeur-de-braise
+17020	Poudre des arcanes
+17021	Baies sauvages
+17022	Patron : Bottes du Magma
+17023	Patron : Casque de la fournaise
+17025	Patron : Bottes en écailles de dragon noir
+17026	Ronceterre sauvage
+17028	Bougie sanctifiée
+17029	Bougie sacrée
+17030	Ankh
+17031	Rune de téléportation
+17032	Rune des portails
+17033	Symbole de divinité
+17034	Graine d'érable
+17035	Graine de strangleronce
+17036	Graine de frêne
+17037	Graine de charme
+17038	Graine de bois de fer
+17049	Plans : Ceinturon en anneaux de feu
+17051	Plans : Brassards en sombrefer
+17052	Plans : Jambières en sombrefer
+17053	Plans : Epaulières en anneaux de feu
+17056	Plume légère
+17057	Ecailles de poisson brillantes
+17059	Plans : Déchireur en sombrefer
+17060	Plans : Destructeur en sombrefer
+17062	Recette : Truite tête-mithril
+17073	Trembleterre
+17111	Médaillon Blazefury
+17119	Kébab de Rat des profondeurs
+17183	Targe abîmée
+17184	Petit bouclier
+17185	Targe ronde
+17186	Petite targe
+17187	Targe cerclée
+17188	Targe annelée
+17189	Targe en métal
+17190	Targe ornée
+17192	Targe renforcée
+17193	Marteau en sulfuron
+17194	Epices spéciales
+17195	Gui artificiel
+17196	Eau de vie spéciale
+17197	Biscuit de pain d'épice
+17198	Lait de poule
+17200	Recette : Biscuit de pain d'épice
+17201	Recette : Lait de poule
+17202	Boule de neige
+17203	Lingot de sulfuron
+17222	Saucisse d'araignée
+17303	Papier d'emballage à ruban bleu
+17304	Papier d'emballage à ruban vert
+17307	Papier d'emballage à ruban violet
+17322	Oeil du Prophète ardent
+17329	Main de Lucifron
+17330	Main de Sulfuron
+17331	Main de Gehennas
+17332	Main de Shazzrah
+17344	Sucre d'orge
+17345	Bave de silithide
+17348	Breuvage de soins majeur
+17349	Breuvage de soins excellent
+17351	Breuvage de mana majeur
+17352	Breuvage de mana excellent
+17402	Bière du Grandpère Hiver
+17403	Mousseux de Gentepression
+17404	Bière mélangée
+17405	Thé du jardin vert
+17406	Roue de fromage de fête
+17407	Tourte à la viande maison de Graccu
+17408	Brochette de Boeuf épicé
+17411	Scie à vapeur
+17522	Fournitures de Gouffrefer
+17542	Fournitures de Froide-dent
+17578	Couronne de grand maréchal
+17579	Jambières de maréchal en tisse-effroi
+17580	Epaulières de grand maréchal en tisse-effroi
+17581	Robe de grand maréchal en tisse-effroi
+17583	Bottes de maréchal en tisse-effroi
+17584	Gants de maréchal en tisse-effroi
+17586	Bottes de général en tisse-effroi
+17588	Gants de général en tisse-effroi
+17590	Mantelet de seigneur de guerre en tisse-effroi
+17591	Chaperon de seigneur de guerre en tisse-effroi
+17592	Robe de seigneur de guerre en tisse-effroi
+17593	Pantalon de général en tisse-effroi
+17602	Coiffure de grand maréchal
+17603	Pantalon de maréchal en satin
+17604	Mantelet de grand maréchal en satin
+17605	Habit de grand maréchal en satin
+17607	Sandales de maréchal en satin
+17608	Gants de maréchal en satin
+17618	Bottes de général en satin
+17620	Gants de général en satin
+17622	Mantelet de seigneur de guerre en satin
+17623	Capuche de seigneur de guerre en satin
+17624	Robe de seigneur de guerre en satin
+17625	Jambières de général en satin
+17642	Peau de bélier d'Alterac
+17643	Peau de loup des glaces
+17662	Friandises volées
+17702	Bâtonnet de Celebras
+17703	Diamant de Celebras
+17704	Lame de l'hiver
+17708	Elixir de Puissance du givre
+17716	Maître-neige 9000
+17721	Gants du Grandpère
+17723	Chemise verte de fête
+17747	Racine de Tranchefouet
+17756	Fragment Ombréclat
+17757	Amulette des esprits
+17771	Barre d'élémentium
+17849	Bannière Foudrepique
+17850	Bannière loup-de-givre
+17962	Sac de gemmes bleu
+17963	Sac de gemmes vert
+17964	Sac de gemmes gris
+17965	Sac de gemmes jaune
+17966	Sac à dos en cuir d'Onyxia
+17967	Ecaille d'Onyxia raffinée
+17969	Sac de gemmes rouge
+18045	Steak de loup tendre
+18046	Recette : Steak de loup tendre
+18160	Recette : Thé de chardon
+18168	Disque de force réactif
+18169	Mantelet de l'Aube de flammes
+18170	Mantelet de l'Aube de givre
+18171	Mantelet de l'Aube des arcanes
+18172	Mantelet de l'Aube de la nature
+18173	Mantelet de l'Aube de l'ombre
+18182	Mantelet de l'Aube chromatique
+18222	Vigne épineuse
+18223	Pétale dentelé
+18224	Racine flagellante
+18225	Chaussures de course usées
+18227	Tétine étêtée
+18232	Robot réparateur 74A
+18233	Mouchoir mouillé de larmes
+18234	Document de Carabine Imports
+18236	Jouet à mâcher gordok
+18237	Mâchoire de mastiff
+18238	Gants en peau d'ombre
+18239	Patron : Gants en peau d'ombre
+18240	Tanin ogre
+18241	Bride de palefroi de guerre noir
+18242	Rênes de tigre de guerre noir
+18243	Trotteur de bataille noir
+18244	Bélier de guerre noir
+18245	Cor du loup de guerre noir
+18246	Sifflet du raptor de guerre noir
+18247	Kodo de guerre noir
+18248	Cheval de guerre squelette rouge
+18249	Clé en croissant
+18250	Clé des menottes gordok
+18251	Renfort d'armure du Magma
+18253	Potion de régénération majeure
+18254	Courante-surprise
+18255	Racine de Courante
+18256	Fiole imprégnée
+18258	Tenue d'ogre gordok
+18261	Livre des Incantations
+18262	Pierre à aiguiser élémentaire
+18263	Couvre-bras Coeur-de-braise
+18266	Clé de la cour des Gordok
+18267	Recette : Courante-surprise
+18268	Clé de la porte intérieure des Gordok
+18269	Grog vert gordok
+18282	Carabine de tireur d'élite endurci
+18283	Hyperviseur Biznicks 247 x 128
+18284	Bière-massue de Kreeg
+18285	Eclat de mana cristallisé
+18286	Fragment de mana condensé
+18287	Bourbe
+18288	Eau-de-feu de mélasse
+18294	Breuvage de respiration aquatique supérieure
+18297	Graine d'épineux
+18299	Essence d'Hydrogénos
+18332	Libram de rapidité
+18333	Libram de focalisation
+18334	Libram de protection
+18335	Diamant noir parfait
+18336	Gantelet de puissance gordok
+18356	Garona : une étude en discrétion et en trahison
+18357	Le codex de défense
+18358	Les recettes de l’arcaniste
+18359	La lumière et comment l'altérer
+18360	Contrôler les ombres
+18361	La plus grande race de chasseurs
+18362	Sainte Bolognaise : Ce que la lumière ne vous dit pas
+18363	Le Horion de givre et vous
+18364	Le Rêve d'Emeraude
+18365	Une copie très fatiguée du "Guide de la pêche extrême", de Nat Pagle
+18405	Ceinture de l'archimage
+18407	Gants en gangrétoffe
+18408	Gants d'Inferno
+18409	Gants en étoffe lunaire
+18412	Fragment du Magma
+18413	Cape de sauvegarde
+18414	Patron : Ceinture de l'archimage
+18415	Patron : Gants en gangrétoffe
+18416	Patron : gants d'Inferno
+18417	Patron : Gants en étoffe lunaire
+18418	Patron : Cape de sauvegarde
+18422	Tête d'Onyxia
+18423	Tête d'Onyxia
+18426	Filet de Lethtendris
+18427	Cape de sergent
+18428	Insigne de sergent-chef
+18429	Brassards d'adjudant en plaques
+18430	Brassards d'adjudant en plaques
+18432	Garde-poignets d'adjudant en mailles
+18434	Garde-bras d'adjudant en cuir de dragon
+18435	Garde-bras d'adjudant en cuir
+18436	Garde-bras d'adjudant en cuir de dragon
+18437	Crispins d'adjudant en soie
+18440	Pèlerine de sergent
+18441	Pèlerine de sergent
+18442	Insigne de sergent-chef
+18443	Insigne de sergent-chef
+18444	Insigne de sergent-chef
+18445	Garde-poignets de sergent-major en plaques
+18447	Garde-poignets de sergent-major en plaques
+18448	Garde-bras de sergent-major en mailles
+18449	Garde-bras de sergent-major en mailles
+18452	Brachiales de sergent-major en cuir
+18453	Brachiales de sergent-major en cuir
+18454	Brachiales de sergent-major en cuir de dragon
+18455	Brachiales de sergent-major en cuir de dragon
+18456	Crispins de sergent-major en soie
+18457	Crispins de sergent-major en soie
+18461	Cape de sergent
+18486	Robe en étoffe lunaire
+18487	Patron : Robe en étoffe lunaire
+18501	Fragment de gangrevigne
+18504	Ceinturon de clairvoyance
+18506	Bottes de la mangouste
+18508	Brassards de vol rapide
+18509	Cape chromatique
+18510	Peau du Fauve
+18511	Cape changeante
+18512	Acide de larve
+18514	Patron : Ceinturon de clairvoyance
+18515	Patron : Bottes de la mangouste
+18516	Patron : Brassards de vol rapide
+18517	Patron : Cape chromatique
+18518	Patron : Peau du Fauve
+18519	Patron : Cape changeante
+18543	Anneau d'Entropie
+18562	Minerai d'élémentium
+18563	Liens du Cherchevent
+18564	Liens du Cherchevent
+18567	Catalyseur élémentaire
+18587	Défibrillateurs gobelins XL
+18588	Dynamite Ev-Lan II
+18590	Sang de bêtes enragées
+18594	Puissante charge d'hydroglycérine
+18603	Sang de satyre
+18604	Larmes de l'Hederine
+18606	Etendard de bataille de l'Alliance
+18607	Etendard de bataille de la Horde
+18622	Gangressence parfaite (Jaedenar)
+18623	Gangressence parfaite (Porte des ténèbres)
+18624	Gangressence parfaite (Azshara)
+18625	Noyau infernal de Kroshius
+18629	Magnétite noire
+18631	Altérateur de vrai-argent
+18632	Caramel de Ruisselune
+18633	Sucette amère de Styleen
+18634	Réflectoglace gyrogivre
+18635	Barre aux noisettes de Bellara
+18637	Recombobulateur majeur
+18638	Réflectoflamme hyper-radiant
+18639	Réflectombre ultra-flash
+18640	Caillou rigolo
+18641	Dynamite dense
+18645	Robot d'alarme gnome
+18646	L'Oeil de la divinité
+18647	Schéma : Fusée rouge
+18648	Schéma : Fusée verte
+18649	Schéma : Fusée bleue
+18650	Schéma : Dynamite Ev-Lan II
+18651	Schéma : Altérateur de vrai-argent
+18652	Schéma : Réflectoglace gyrogivre
+18653	Schéma : Défibrillateur gobelin XL
+18655	Schéma : Recombobulateur majeur
+18656	Schéma : Puissante charge d'hydroglycérine
+18658	Schéma : Réflectombre ultra-flash
+18660	Agrandisseur de monde
+18662	Balle en cuir lourd
+18663	Bocal de J'eevee
+18664	Un traité sur les grades
+18665	L'Oeil de l'ombre
+18670	Glyphes de Xoroth
+18675	Grades de la Horde & de l'Alliance
+18687	Poussière d'étoile xorothienne
+18703	Feuille ancienne pétrifiée
+18704	Tendon de dragon bleu adulte
+18705	Tendon de dragon noir adulte
+18719	Le Coeur du traître
+18731	Patron : Balle en cuir lourd
+18746	Clairvoyant
+18760	Anneau nécromantique
+18766	Rênes de sabre-de-givre rapide
+18767	Rênes de sabre-de-brume rapide
+18772	Mécanotrotteur vert rapide
+18773	Mécanotrotteur blanc rapide
+18774	Mécanotrotteur jaune rapide
+18776	Palomino rapide
+18777	Palefroi bai rapide
+18778	Palefroi blanc rapide
+18779	Moitié inférieure de La Forge d'armure pour les experts : volume I
+18780	Moitié supérieure de La Forge d'armure pour les experts : volume I
+18782	Moitié supérieure de La Forge d'armure pour les experts : volume II
+18785	Bélier blanc rapide
+18786	Bélier brun rapide
+18787	Bélier gris rapide
+18788	Raptor bleu rapide
+18789	Raptor vert olive rapide
+18790	Raptor orange rapide
+18791	Cheval de guerre squelette violet
+18792	Caparaçon en arcanite béni
+18793	Grand kodo blanc
+18794	Grand kodo brun
+18795	Grand kodo gris
+18796	Cor du loup brun rapide
+18797	Cor du loup des bois rapide
+18798	Cor du loup gris rapide
+18802	Potion des ténèbres
+18820	Talisman de pouvoir éphémère
+18821	Anneau de frappe rapide
+18825	Egide de connétable
+18826	Pavois de grand seigneur de guerre
+18827	Hachette de connétable
+18828	Fendoir de grand seigneur de guerre
+18830	Découpeuse de connétable
+18831	Hache de bataille de grand seigneur de guerre
+18833	Viseur de connétable
+18834	Insigne de la Horde
+18835	Arc courbe de grand seigneur de guerre
+18836	Arme à répétition de connétable
+18837	Arbalète de grand seigneur de guerre
+18838	Miséricorde de connétable
+18839	Potion de soins de combat
+18840	Rasoir de grand seigneur de guerre
+18841	Potion de mana de combat
+18843	Lame de connétable (main droite)
+18844	Griffe droite de grand seigneur de guerre
+18845	Insigne de la Horde
+18846	Insigne de la Horde
+18847	Lame de connétable (main gauche)
+18848	Griffe gauche de grand seigneur de guerre
+18849	Insigne de la Horde
+18850	Insigne de la Horde
+18851	Insigne de la Horde
+18852	Insigne de la Horde
+18853	Insigne de la Horde
+18854	Insigne de l'Alliance
+18855	Canon à main de connétable
+18856	Insigne de l'Alliance
+18857	Insigne de l'Alliance
+18858	Insigne de l'Alliance
+18859	Insigne de l'Alliance
+18860	Balayeur de rue de grand seigneur de guerre
+18862	Insigne de l'Alliance
+18863	Insigne de l'Alliance
+18864	Insigne de l'Alliance
+18865	Punisseur de connétable
+18866	Massue de grand seigneur de guerre
+18867	Marteau d'armes de connétable
+18868	Pulvériseur de seigneur de guerre
+18869	Vouge de connétable
+18871	Aiguillon de grand seigneur de guerre
+18873	Bâton de connétable
+18874	Bâton de guerre de grand seigneur de guerre
+18876	Claymore de connétable
+18877	Grande épée de grand seigneur de guerre
+18879	Anneau épais en sombrefer
+18902	Rênes de sabre-tempête rapide
+18922	Plans secrets : Flux embrasé
+18943	Oreiller sombrefer
+18944	Ecaille d'Incendosaure
+18946	Tête du surveillant Maltorius
+18947	Peau de yéti Griffe féroce
+18948	Brassards barbares
+18949	Patron : Brassards barbares
+18958	Noyau d'élémentaire d'eau
+18959	Tuyère de forge
+18960	Longue-vue de guetteur
+18961	Carapace de Zukk'ash
+18962	Glandes de Fouet-cuisant
+18969	Peau de yéti en parfait état
+18972	Peau de yéti parfaite
+18984	Déchiquetteur dimensionnel - Long-guet
+18986	Transporteur ultra-sécurisé : Gadgetzan
+18987	Instructions de Blackhand
+19023	Le meilleur appât de Katoom
+19025	Plume de Seigneur du ciel
+19026	Feu d'artifice "Explosion serpentine"
+19027	Schéma : Feu d'artifice "Explosion serpentine"
+19029	Cor du hurleur loup-de-givre
+19030	Destrier de bataille foudrepique
+19031	Tabard de bataille loup-de-givre
+19032	Tabard de bataille foudrepique
+19033	Outils perdus de Slagtree
+19043	Ceinture épaisse grumegueule
+19044	Pouvoir des Grumegueules
+19045	Etendard de bataille foudrepique
+19046	Etendard de bataille loup-de-givre
+19047	Sagesse des Grumegueules
+19048	Bottes lourdes grumegueule
+19049	Batailleurs grumegueules
+19050	Mantelet des Grumegueules
+19051	Ceinturon de l'Aube
+19052	Demi-bottes de l'aube
+19056	Bottes de l'Aube d'argent
+19057	Gants de l'Aube
+19058	Mantelet doré de l'Aube
+19059	Epaulières de l'Aube d'argent
+19060	Ration enrichie du goulet des Chanteguerres
+19061	Ration de fer du goulet des Chanteguerres
+19062	Ration de campagne du goulet des Chanteguerres
+19064	Clé des menottes
+19066	Bandage en étoffe runique du goulet des Chanteguerres
+19067	Bandage en tisse-mage du goulet des Chanteguerres
+19068	Bandage en soie du goulet des Chanteguerres
+19069	Crâne du veneur Malkhor
+19070	Os du veneur Malkhor
+19071	Calice de sang corrompu
+19083	Cape de légionnaire loup-de-givre
+19084	Cape de soldat foudrepique
+19085	Cape de conseiller loup-de-givre
+19086	Cape de sage foudrepique
+19087	Ceinture de plaques loup-de-givre
+19088	Ceinture de mailles loup-de-givre
+19089	Ceinture de cuir loup-de-givre
+19090	Ceinture de tissu loup-de-givre
+19091	Ceinturon foudrepique en plaques
+19092	Ceinturon foudrepique en mailles
+19093	Ceinturon foudrepique en cuir
+19094	Ceinturon foudrepique en tissu
+19095	Pendentif de légionnaire loup-de-givre
+19096	Pendentif de conseiller loup-de-givre
+19097	Pendentif de soldat foudrepique
+19098	Pendentif de sage foudrepique
+19099	Lame glaciale
+19100	Dague électrifiée
+19101	Bâton blanchi
+19102	Bâton crépitant
+19103	Frimaire
+19104	Marteau foudrepique
+19140	Anneau de cautérisation
+19147	Anneau de puissance de sort
+19148	Heaume en sombrefer
+19149	Ceinture de lave
+19156	Robe Coeur-de-braise
+19157	Gantelets chromatiques
+19162	Ceinture du Magma
+19163	Ceinture de la fournaise
+19164	Gantelets en sombrefer
+19165	Jambières Coeur-de-braise
+19166	Amnistie noire
+19167	Fureur noire
+19168	Garde noire
+19169	Crépuscule
+19170	Main d'ébène
+19183	Sable de sablier
+19202	Patron : ceinture épaisse grumegueule
+19203	Plans : Ceinturon de l'Aube
+19204	Patron : bottes lourdes grumegueules
+19205	Plans : Gants de l'Aube
+19206	Plans : Heaume en sombrefer
+19207	Plans : Gantelets en sombrefer
+19208	Plans : Amnistie noire
+19209	Plans : Fureur noire
+19210	Plans : Main d'ébène
+19211	Plans : Garde noire
+19212	Plans : Crépuscule
+19215	Patron : Sagesse des Grumegueules
+19216	Patron : Bottes de l'Aube d'argent
+19217	Patron : Epaulières de l'Aube d'argent
+19218	Patron : Mantelet des Grumegueules
+19219	Patron : Robe Coeur-de-braise
+19220	Patron : Jambières Coeur-de-braise
+19221	Réserve spéciale de Sombrelune
+19222	Bière bon marché
+19223	Casse-croûte de Sombrelune
+19224	Ailes de poulet pimentées
+19225	Confiserie grillée
+19227	As de Fauves
+19258	As de Seigneurs de guerre
+19268	As d'Elémentaires
+19299	Boisson gazeuse de la foire
+19300	Bouteille d'eau de Berceau-de-l'Hiver
+19301	Biscuit enrichi en manne d'Alterac
+19302	Anneau de Sombrelune
+19303	Collier de Sombrelune
+19304	Boeuf séché épicé
+19305	Pied de kodo mariné
+19306	Grenouille croustillante
+19307	Bandage épais en étoffe runique d'Alterac
+19308	Tome de domination des arcanes
+19309	Tome de force d'ombre
+19310	Tome du Seigneur de glace
+19311	Tome de l'arcane ardente
+19312	Lei du Donneur de vie
+19315	Toucher de Therazane
+19316	Flèche de glace
+19317	Balle de glace
+19318	Bouteille d'eau de source d'Alterac
+19319	Carquois en cuir de harpie
+19320	Cartouchière en peau de gnoll
+19321	L'Objet inébranlable
+19323	La Force irrésistible
+19324	Le Lobotomiseur
+19325	Anneau de Don Julio
+19326	Patron : Pouvoir des Grumegueules
+19327	Patron : Batailleurs grumegueules
+19328	Patron : Demi-bottes de l'aube
+19329	Patron : Mantelet doré de l'Aube
+19330	Patron : Ceinture de lave
+19331	Patron : Gantelets chromatiques
+19332	Patron : Ceinture du Magma
+19333	Patron : Ceinture de la fournaise
+19336	Gemme imprégnée d'arcanes
+19337	Le Livre noir
+19339	Gemme de vivacité d'esprit
+19340	Rune de transformation
+19341	Gemme donneuse de vie
+19342	Totem venimeux
+19343	Parchemin de lumière aveuglante
+19344	Cristal d'alignement sur la nature
+19345	Egide de préservation
+19371	Pendentif du dragon déchu
+19395	Gemme de récupération
+19397	Bague de Rochenoire
+19403	Anneau de Concentration forcée
+19406	Talisman croc-de-drake
+19431	Scarabée d'obstruction de Styleen
+19432	Cercle de la force appliquée
+19434	Anneau de sombre domination
+19440	Anti-venin puissant
+19441	Enorme glande à venin
+19442	Formule : Anti-venin puissant
+19444	Formule : Enchantement d'arme (Force)
+19445	Formule : Enchantement d'arme (Agilité)
+19446	Formule : Enchantement de bracelets (Régénération de mana)
+19447	Formule : Enchantement de bracelets (Soin)
+19448	Formule : Enchantement d'arme (Esprit renforcé)
+19449	Formule : Enchantement d'arme (Intelligence renforcée)
+19483	Peler l'oignon
+19484	L'artichaut loup-de-givre
+19505	Tabard de bataille chanteguerre
+19506	Tabard de bataille Aile-argent
+19510	Anneau de légionnaire
+19511	Anneau de légionnaire
+19512	Anneau de légionnaire
+19513	Anneau de légionnaire
+19514	Anneau de protecteur
+19515	Anneau de protecteur
+19516	Anneau de protecteur
+19517	Anneau de protecteur
+19518	Bague de conseiller
+19519	Bague de conseiller
+19520	Bague de conseiller
+19521	Bague de conseiller
+19522	Bague de gardien du savoir
+19523	Bague de gardien du savoir
+19524	Bague de gardien du savoir
+19525	Bague de gardien du savoir
+19526	Cape de soigneur de bataille
+19527	Cape de soigneur de bataille
+19528	Cape de soigneur de bataille
+19529	Cape de soigneur de bataille
+19530	Cape de conservateur
+19531	Cape de conservateur
+19532	Cape de conservateur
+19533	Cape de conservateur
+19534	Médaillon d'éclaireur
+19535	Médaillon d'éclaireur
+19536	Médaillon d'éclaireur
+19537	Médaillon d'éclaireur
+19538	Médaillon de sentinelle
+19539	Médaillon de sentinelle
+19540	Médaillon de sentinelle
+19541	Médaillon de sentinelle
+19542	Lame d'éclaireur
+19543	Lame d'éclaireur
+19544	Lame d'éclaireur
+19545	Lame d'éclaireur
+19546	Lame de sentinelle
+19547	Lame de sentinelle
+19548	Lame de sentinelle
+19549	Lame de sentinelle
+19550	Epée de légionnaire
+19551	Epée de légionnaire
+19552	Epée de légionnaire
+19553	Epée de légionnaire
+19554	Epée de protecteur
+19555	Epée de protecteur
+19556	Epée de protecteur
+19557	Epée de protecteur
+19558	Arc de voltigeur
+19559	Arc de voltigeur
+19560	Arc de voltigeur
+19561	Arc de voltigeur
+19562	Arc d'estafette
+19563	Arc d'estafette
+19564	Arc d'estafette
+19565	Arc d'estafette
+19566	Bâton noueux de conseiller
+19567	Bâton noueux de conseiller
+19568	Bâton noueux de conseiller
+19569	Bâton noueux de conseiller
+19570	Bâton de gardien du savoir
+19571	Bâton de gardien du savoir
+19572	Bâton de gardien du savoir
+19573	Bâton de gardien du savoir
+19578	Brassards de berserker
+19580	Brassards de berserker
+19581	Brassards de berserker
+19582	Garde-poignets de messager du vent
+19583	Garde-poignets de messager du vent
+19584	Garde-poignets de messager du vent
+19587	Brassards de traqueuse sylvestre
+19589	Brassards de traqueuse sylvestre
+19590	Brassards de traqueuse sylvestre
+19595	Manchettes de dryade
+19596	Manchettes de dryade
+19597	Manchettes de dryade
+19682	Gilet en vignesang
+19683	Jambières  en vignesang
+19684	Bottes en vignesang
+19685	Pourpoint en peau de chauve-souris primordiale
+19686	Gants en peau de chauve-souris primordiale
+19687	Brassards en peau de chauve-souris primordiale
+19688	Cuirasse du tigre-sang
+19689	Epaulières du tigre-sang
+19690	Cuirasse d'âmesang
+19691	Epaulières d'âmesang
+19692	Gantelets d'âmesang
+19693	Cuirasse de ténébrâme
+19694	Jambières de ténébrâme
+19695	Epaulières de ténébrâme
+19716	Manchettes primordiales hakkari
+19717	Brachiales primordiales hakkari
+19718	Etançon primordial hakkari
+19719	Ceinturon primordial hakkari
+19720	Echarpe primordiale hakkari
+19721	Châle primordial hakkari
+19722	Tabard primordial hakkari
+19723	Casaque primordiale hakkari
+19724	Egide primordiale hakkari
+19726	Vignesang
+19727	Faucille de sang
+19764	Patron : Gilet en vignesang
+19765	Patron : Jambières  en vignesang
+19766	Patron : Bottes en vignesang
+19767	Cuir de chauve-souris primordiale
+19768	Cuir de tigre primordial
+19769	Patron : Pourpoint en peau de chauve-souris primordiale
+19770	Patron : Gants en peau de chauve-souris primordiale
+19771	Patron : Brassards en peau de chauve-souris primordiale
+19772	Patron : Cuirasse du tigre-sang
+19773	Patron : Epaulières du tigre-sang
+19774	Âmarite
+19776	Plans : Cuirasse d'âmesang
+19777	Plans : Epaulières d'âmesang
+19778	Plans : Gantelets d'âmesang
+19779	Plans : Cuirasse de ténébrâme
+19780	Plans : Jambières de ténébrâme
+19781	Plans : Epaulières de ténébrâme
+19802	Coeur d'Hakkar
+19807	Courbine
+19813	Poupée vaudou percée
+19814	Poupée vaudou percée
+19815	Poupée vaudou percée
+19816	Poupée vaudou percée
+19817	Poupée vaudou percée
+19818	Poupée vaudou percée
+19819	Poupée vaudou percée
+19820	Poupée vaudou percée
+19821	Poupée vaudou percée
+19872	Raptor razzashi rapide
+19881	Tête du canaliste
+19884	Jugement de Jin'do
+19902	Tigre zulien rapide
+19911	Coeur d'herbe-fouet
+19931	Folie mojo des Gurubashi
+19933	Sang de scorpide luminescent
+19934	Grande griffe de scorpide
+19935	Glande à venin vide
+19936	Carapace de scorpide desséchée
+19937	Petite griffe de scorpide
+19938	Patte de scorpide épaisse
+19943	Mojo écrasant
+19974	Appât au Puant de vase
+19975	Puant de vase zulien
+19994	Fruit de la moisson
+19995	Sanglier de la moisson
+19996	Poisson de la moisson
+19997	Nectar de la moisson
+19998	Lentille en vignesang
+19999	Lunettes en vignesang
+20000	Schéma : Lunettes en vignesang
+20001	Schéma : Lentille en vignesang
+20002	Potion de sommeil sans rêve supérieure
+20004	Élixir de sang de Troll majeur
+20007	Elixir magesang
+20008	Potion de vive action
+20011	Recette : Elixir magesang
+20012	Recette : Sommeil sans rêve supérieur
+20013	Recette : Potion de vive action
+20014	Recette : élixir de sang de Troll majeur
+20015	Plumes d'Ancien raptor
+20016	Crâne trophée de raptor
+20017	Ramure de coursier parfaite
+20019	Dent de Morphaz
+20022	Clé azur
+20023	Fragment codé
+20025	Sang de Morphaz
+20027	Glande de coursier en bonne santé
+20028	Poussière lumineuse
+20029	Corail enchanté
+20039	Bottes en sombrefer
+20040	Plans : Bottes en sombrefer
+20041	Ceinturon des Hautes-terres en plaques
+20042	Ceinturon des Hautes-terres lamellaire
+20043	Ceinturon des Hautes-terres en anneaux
+20044	Ceinturon des Hautes-terres en mailles
+20045	Ceinturon des Hautes-terres en cuir
+20046	Ceinturon des Hautes-terres en cuir de lézard
+20047	Ceinturon des Hautes-terres en tissu
+20048	Grèves des Hautes-terres en plaques
+20049	Grèves des Hautes-terres lamellaires
+20050	Grèves des Hautes-terres en anneaux
+20051	Grèves des Hautes-terres en mailles
+20052	Bottes des Hautes-terres en cuir
+20053	Bottes des Hautes-terres en cuir de lézard
+20054	Bottes des Hautes-terres en tissu
+20055	Espauliers des Hautes-terres en anneaux
+20056	Espauliers des Hautes-terres en mailles
+20057	Spallières des Hautes-terres en plaques
+20058	Spallière des Hautes-terres lamellaire
+20059	Epaulières des Hautes-terres en cuir
+20060	Epaulières des Hautes-terres en cuir de lézard
+20061	Epaulettes des Hautes-terres
+20068	Cape de garde noir
+20069	Bâton d'écorcefer
+20070	Griffe du sage
+20071	Talisman d'Arathor
+20072	Talisman du Profanateur
+20073	Cape de la garde d'honneur
+20074	Ragoût épais de crocilisque
+20075	Recette : Ragoût épais de crocilisque
+20085	Fragment d'arcane
+20087	Ecailles de vandale des flots
+20088	Ceinturon des Hautes-terres en anneaux
+20089	Ceinturon des Hautes-terres en anneaux
+20090	Ceinturon des Hautes-terres en anneaux
+20091	Grèves des Hautes-terres en anneaux
+20092	Grèves des Hautes-terres en anneaux
+20093	Grèves des Hautes-terres en anneaux
+20094	Bottes des Hautes-terres en tissu
+20095	Bottes des Hautes-terres en tissu
+20096	Bottes des Hautes-terres en tissu
+20097	Ceinturon des Hautes-terres en tissu
+20098	Ceinturon des Hautes-terres en tissu
+20099	Ceinturon des Hautes-terres en tissu
+20100	Bottes des Hautes-terres en cuir de lézard
+20101	Bottes des Hautes-terres en cuir de lézard
+20102	Bottes des Hautes-terres en cuir de lézard
+20103	Ceinturon des Hautes-terres en cuir de lézard
+20104	Ceinturon des Hautes-terres en cuir de lézard
+20105	Ceinturon des Hautes-terres en cuir de lézard
+20106	Ceinturon des Hautes-terres lamellaire
+20107	Ceinturon des Hautes-terres lamellaire
+20108	Ceinturon des Hautes-terres lamellaire
+20109	Grèves des Hautes-terres lamellaires
+20110	Grèves des Hautes-terres lamellaires
+20111	Grèves des Hautes-terres lamellaires
+20112	Bottes des Hautes-terres en cuir
+20113	Bottes des Hautes-terres en cuir
+20114	Bottes des Hautes-terres en cuir
+20115	Ceinturon des Hautes-terres en cuir
+20116	Ceinturon des Hautes-terres en cuir
+20117	Ceinturon des Hautes-terres en cuir
+20118	Ceinturon des Hautes-terres en mailles
+20119	Ceinturon des Hautes-terres en mailles
+20120	Ceinturon des Hautes-terres en mailles
+20121	Grèves des Hautes-terres en mailles
+20122	Grèves des Hautes-terres en mailles
+20123	Grèves des Hautes-terres en mailles
+20124	Ceinturon des Hautes-terres en plaques
+20125	Ceinturon des Hautes-terres en plaques
+20126	Ceinturon des Hautes-terres en plaques
+20127	Grèves des Hautes-terres en plaques
+20128	Grèves des Hautes-terres en plaques
+20129	Grèves des Hautes-terres en plaques
+20150	Ceinturon de Profanateur en anneaux
+20151	Ceinturon de Profanateur en anneaux
+20152	Ceinturon de Profanateur en anneaux
+20153	Ceinturon de Profanateur en anneaux
+20154	Grèves de Profanateur en anneaux
+20155	Grèves de Profanateur en anneaux
+20156	Grèves de Profanateur en anneaux
+20157	Grèves de Profanateur en anneaux
+20158	Espauliers de Profanateur en anneaux
+20159	Bottes de Profanateur en tissu
+20160	Bottes de Profanateur en tissu
+20161	Bottes de Profanateur en tissu
+20162	Bottes de Profanateur en tissu
+20163	Ceinturon de Profanateur en tissu
+20164	Ceinturon de Profanateur en tissu
+20165	Ceinturon de Profanateur en tissu
+20166	Ceinturon de Profanateur en tissu
+20167	Bottes de Profanateur en cuir de lézard
+20168	Bottes de Profanateur en cuir de lézard
+20169	Bottes de Profanateur en cuir de lézard
+20170	Bottes de Profanateur en cuir de lézard
+20171	Ceinturon de Profanateur en cuir de lézard
+20172	Ceinturon de Profanateur en cuir de lézard
+20173	Ceinturon de Profanateur en cuir de lézard
+20174	Ceinturon de Profanateur en cuir de lézard
+20175	Epaulières de Profanateur en cuir de lézard
+20176	Epaulettes de Profanateur
+20186	Bottes de Profanateur en cuir
+20187	Bottes de Profanateur en cuir
+20188	Bottes de Profanateur en cuir
+20189	Bottes de Profanateur en cuir
+20190	Ceinturon de Profanateur en cuir
+20191	Ceinturon de Profanateur en cuir
+20192	Ceinturon de Profanateur en cuir
+20193	Ceinturon de Profanateur en cuir
+20194	Epaulières de Profanateur en cuir
+20195	Ceinturon de Profanateur en mailles
+20196	Ceinturon de Profanateur en mailles
+20197	Ceinturon de Profanateur en mailles
+20198	Ceinturon de Profanateur en mailles
+20199	Grèves de Profanateur en mailles
+20200	Grèves de Profanateur en mailles
+20201	Grèves de Profanateur en mailles
+20202	Grèves de Profanateur en mailles
+20203	Espauliers de Profanateur en mailles
+20204	Ceinturon de Profanateur en plaques
+20205	Ceinturon de Profanateur en plaques
+20206	Ceinturon de Profanateur en plaques
+20207	Ceinturon de Profanateur en plaques
+20208	Grèves de Profanateur en plaques
+20209	Grèves de Profanateur en plaques
+20210	Grèves de Profanateur en plaques
+20211	Grèves de Profanateur en plaques
+20212	Spallières de Profanateur en plaques
+20214	Croc de l'esprit
+20220	Bâton d'écorcefer
+20222	Ration enrichie de profanateur
+20223	Ration de campagne de profanateur
+20224	Ration de fer de profanateur
+20225	Ration enrichie des Hautes-terres
+20226	Ration de campagne des Hautes-terres
+20227	Ration de fer des Hautes-terres
+20232	Bandage en tisse-mage de profanateur
+20234	Bandage en étoffe runique de profanateur
+20235	Bandage en soie de profanateur
+20237	Bandage en tisse-mage des Hautes-terres
+20243	Bandage en étoffe runique des Hautes-terres
+20244	Bandage en soie des Hautes-terres
+20253	Patron : Harnais de l'ours de guerre
+20254	Patron : Jambières de l'ours de guerre
+20295	Jambières en écailles de dragon bleu
+20296	Gantelets en écailles de dragon vert
+20310	Peau de démon écorché
+20373	Dard de scorpide Cinglepierre
+20374	Dard de pinceur Cinglepierre
+20375	Dard d'écorcheur Cinglepierre
+20376	Croc de Glisseuse du sable
+20377	Croc de traqueuse des rochers
+20378	Fragment de la Tablette du crépuscule
+20379	Sacoche de Noggle
+20380	Cuirasse de rêvécaille
+20381	Rêvécaille
+20382	Patron : Cuirasse de rêvécaille
+20383	Tête du seigneur des couvées Lashlayer
+20384	Fragment de carapace de silithide
+20385	Pince de Poigne-de-mort
+20387	Paquet de boules puantes des Réprouvés
+20394	Lexique du crépuscule - Chapitre 1
+20395	Lexique du crépuscule - Chapitre 2
+20396	Lexique du crépuscule - Chapitre 3
+20404	Texte du crépuscule crypté
+20406	Mantelet de sectateur du crépuscule
+20407	Robe de sectateur du crépuscule
+20408	Capuche de sectateur du crépuscule
+20424	Chair de ver des sables
+20425	Bâton noueux de conseiller
+20426	Bague de conseiller
+20427	Cape de soigneur de bataille
+20428	Cape de conservateur
+20429	Anneau de légionnaire
+20430	Epée de légionnaire
+20431	Bague de gardien du savoir
+20434	Bâton de gardien du savoir
+20437	Arc de voltigeur
+20438	Arc d'estafette
+20439	Anneau de protecteur
+20440	Epée de protecteur
+20441	Lame d'éclaireur
+20442	Médaillon d'éclaireur
+20443	Lame de Sentinelle
+20444	Médaillon de Sentinelle
+20451	Anneau d'autorité de sectateur du crépuscule
+20452	Boulettes fumées du désert
+20457	Cerveau de silithide de la Ruche'Ashi
+20458	Cerveau de silithide de la Ruche'Zora
+20459	Cerveau de silithide de la Ruche'Regal
+20461	Lettre perdue de Brann Bronzebeard
+20466	Chevalière de Vyral
+20476	Brassards de traqueuse des sables
+20477	Gantelets de traqueuse des sables
+20478	Cuirasse de traqueuse des sables
+20479	Cuirasse de crache-feu
+20480	Gantelets de crache-feu
+20481	Brassards de crache-feu
+20498	Chitine de silithide
+20499	Chitine brisée de silithide
+20500	Carapace légère de silithide
+20501	Carapace lourde de silithide
+20506	Patron : Brassards de crache-feu
+20507	Patron : Gantelets de crache-feu
+20508	Patron : Cuirasse de crache-feu
+20509	Patron : Brassards de traqueuse des sables
+20510	Patron : Gantelets de traqueuse des sables
+20511	Patron : Cuirasse de traqueuse des sables
+20516	Pomme d'amour
+20519	Chapeau de pirate des Mers du sud
+20520	Rune ténébreuse
+20537	Bottes runiques ténébreuses
+20538	Jambières runiques ténébreuses
+20539	Ceinture runique ténébreuse
+20549	Gantelets de sombrerune
+20550	Cuirasse de sombrerune
+20551	Heaume de sombrerune
+20557	Bonbon à la citrouille de la Sanssaint
+20575	Tunique de dragonnet noir
+20576	Patron : Tunique de dragonnet noir
+20606	Plume vaudou ambre
+20607	Plume vaudou bleue
+20608	Plume vaudou verte
+20610	Oeil d'araignée injecté de sang
+20611	Griffe noire épaisse
+20613	Bois pourri
+20614	Essence de Vénéneuse
+20708	Malle soigneusement scellée
+20709	Rhum doux de Rumsey
+20725	Cristal de nexus
+20726	Formule : Enchantement de gants (Menace)
+20727	Formule : Enchantement de gants (Puissance de l'ombre)
+20728	Formule : Enchantement de gants (Puissance du givre)
+20729	Formule : Enchantement de gants (Puissance du feu)
+20730	Formule : Enchantement de gants (Pouvoir de guérison)
+20731	Formule : Enchantement de gants - Agilité excellente
+20732	Formule : Enchantement de cape (Résistance au feu supérieure)
+20733	Formule : Enchantement de cape (Résistance à la nature supérieure)
+20734	Formule : Enchantement de cape (Camouflage)
+20735	Formule : Enchantement de cape (Discrétion)
+20736	Formule : Enchantement de cape (Esquive)
+20741	Totem rituel mort-bois
+20742	Totem rituel tombe-hiver
+20744	Huile de sorcier mineure
+20745	Huile de mana mineure
+20746	Huile de sorcier inférieure
+20747	Huile de mana inférieure
+20748	Huile de mana brillante
+20749	Huile de sorcier brillante
+20750	Huile de sorcier
+20752	Formule : Huile de mana mineure
+20753	Formule : Huile de sorcier inférieure
+20754	Formule : Huile de mana inférieure
+20755	Formule : Huile de sorcier
+20756	Formule : Huile de sorcier brillante
+20757	Formule : Huile de mana brillante
+20758	Formule : Huile de sorcier mineure
+20761	Recette : Transmutation du feu élémentaire
+20763	Arme brisée
+20766	Sac visqueux
+20767	Sac couvert de crasse
+20768	Sac vaseux
+20770	Ichor vert bouillonnant
+20803	Ordres de bataille du Crépuscule
+20844	Poison mortel V
+20866	Idole azur
+20867	Idole d'onyx
+20868	Idole brillante
+20869	Idole d'ambre
+20870	Idole de jaspe
+20871	Idole en obsidienne
+20872	Idole vermillon
+20873	Idole d'albâtre
+20874	Idole du soleil
+20875	Idole de la nuit
+20876	Idole de la mort
+20877	Idole du sage
+20878	Idole de la renaissance
+20879	Idole de la vie
+20881	Idole de la lutte
+20882	Idole de la guerre
+20884	Anneau de magistrat qiraji
+20885	Drapé martial qiraji
+20886	Manche à pointes qiraji
+20888	Anneau de cérémonie qiraji
+20889	Drapé royal qiraji
+20890	Manche orné qiraji
+20926	Diadème de Vek'nilash
+20928	Manchettes de commandement qiraji
+20929	Carapace du Dieu très ancien
+20930	Diadème de Vek'lor
+20932	Manchettes de domination qiraji
+20933	Carcasse du Dieu très ancien
+20944	Briefing tactique IX
+20951	Lunettes de divination de Narain
+21023	Pyro-côtelettes de chimaerok à la Dirge
+21024	Filet de chimaerok
+21027	Carcasse de Lakmaeran
+21030	Tourte au kimchi de Darnassus
+21031	Kimchi de chou
+21033	Kimchi de radis
+21038	Boule de neige durcie
+21071	Sagerelle crue
+21072	Sagerelle fumée
+21099	Recette : Sagerelle fumée
+21103	Le draconique pour les nuls
+21104	Le draconique pour les nuls
+21105	Le draconique pour les nuls
+21108	Le draconique pour les nuls
+21113	Malle étanche
+21114	Rhum brun de Rumsey
+21115	Talisman de profanateur
+21116	Talisman de profanateur
+21117	Talisman d'Arathor
+21118	Talisman d'Arathor
+21119	Talisman d'Arathor
+21120	Talisman de profanateur
+21126	Aiguillon de la mort
+21130	Journal de Weavil
+21134	Sombre doloire de la démence
+21146	Fragment de la corruption du Cauchemar
+21147	Fragment de la corruption du Cauchemar
+21148	Fragment de la corruption du Cauchemar
+21150	Malle cerclée de fer
+21151	Rhum de Rumsey label noir
+21153	Grande sagerelle crue
+21154	Robe de fête
+21156	Sac de scarabées
+21174	Chope de fête vide
+21177	Symbole des rois
+21211	Bourse de poudre de renne
+21214	Tome d'Eclair de givre XI
+21217	Délice de sagerelle
+21218	Cristal de résonance qiraji bleu
+21219	Recette : Délice de sagerelle
+21220	Tête d'Ossirian l'Intouché
+21221	Oeil de C'Thun
+21222	Chitine cuirassée
+21223	Pierre noire
+21224	Fragment d'armure ancienne
+21225	Carcasse de silithide lourde
+21226	Pierre runique
+21227	Crâne d'ancien héros
+21228	Malle cerclée de mithril
+21229	Insigne de seigneur qiraji
+21230	Ancien artefact qiraji
+21232	Armes impériales qiraji
+21237	Tenue de parade impériale qiraji
+21267	Coupe de "santé"
+21277	Yéti mécanique paisible
+21278	Gants tempétueux
+21279	Tome de Boule de feu XII
+21280	Tome de Projectile des arcanes VIII
+21281	Grimoire de Trait de l'ombre X
+21282	Grimoire d'immolation VIII
+21283	Grimoire de Corruption VII
+21284	Codex de Soins supérieurs V
+21285	Codex de Rénovation X
+21287	Codex de Prière de soins V
+21288	Libram : Bénédiction de sagesse VI
+21289	Libram : Bénédiction de puissance VII
+21290	Libram : Lumière sacrée IX
+21291	Tablette de Vague de soins X
+21292	Tablette de Totem de force de la terre V
+21293	Tablette de Totem de grâce aérienne III
+21294	Livre de Toucher guérisseur XI
+21295	Livre de Feu stellaire VII
+21296	Livre de Récupération XI
+21297	Manuel de Frappe héroïque IX
+21298	Manuel de Cri de guerre VII
+21299	Manuel de Vengeance VI
+21300	Recueil : Attaque sournoise IX
+21302	Recueil : Poison mortel V
+21303	Recueil : Feinte V
+21304	Guide : Flèches multiples V
+21306	Guide : Morsure du serpent IX
+21307	Guide : Aspect du faucon VII
+21323	Cristal de résonance qiraji vert
+21324	Cristal de résonance qiraji jaune
+21340	Bourse d'âme
+21341	Sac en gangrétoffe
+21342	Sac en gangrétoffe du Magma
+21358	Patron : Bourse d'âme
+21377	Coiffure de plumes mort-bois
+21383	Perles d'esprit tombe-hiver
+21473	Oeil de Moam
+21477	Anneau de fureur
+21483	Anneau des vents du désert
+21488	Fétiche d'épines chitineuses
+21542	Habit de fête
+21546	Élixir de puissance sacrée
+21548	Patron : Gants tempétueux
+21552	Jaune-queue rayé
+21557	Petite comète rouge
+21558	Petite comète bleue
+21559	Petite comète verte
+21560	Petite comète violette
+21561	Petite comète blanche
+21562	Petite comète jaune
+21563	Anneau de Don Rodrigue
+21565	Rune de perfection
+21566	Rune de perfection
+21567	Rune de devoir
+21568	Rune de devoir
+21569	Lanceur de fusée
+21570	Lanceur de chapelets
+21571	Chapelet de comètes bleues
+21574	Chapelet de comètes vertes
+21575	Chapelet de comètes violettes
+21576	Chapelet de comètes rouges
+21577	Chapelet de comètes blanche
+21578	Chapelet de comètes jaunes
+21579	Tentacule de C'Thun vaincu
+21581	Gantelets d'annihilation
+21582	Torsade  du Dieu très ancien
+21583	Cape de clarté
+21585	Gantelets du sombre orage
+21586	Ceinture d'agonie sans fin
+21589	Grande comète bleue
+21590	Grande comète verte
+21591	Grande comète violette
+21592	Grande comète rouge
+21593	Grande comète blanche
+21595	Grande comète jaune
+21596	Anneau du tueur de dieu
+21597	Sceptre royal de Vek'lor
+21598	Ceinture royale qiraji
+21600	Bottes de l'épiphanie
+21601	Anneau de l'empereur Vek'lor
+21602	Brassards d'exécution quiraji
+21604	Bracelets de rédemption royale
+21605	Gants du temple caché
+21606	Ceinture de l'empereur déchu
+21607	Torsade de l'empereur déchu
+21608	Amulette de Vek'nilash
+21609	Ceinture régénérante de Vek'nilash
+21616	Aiguillon d'Huhuran
+21618	Garde-poignets de profanateur de ruche
+21619	Gants du messie
+21620	Anneau du martyr
+21622	Fémur de silithide aiguisé
+21623	Gantelets du champion vertueux
+21624	Gantelets de Kalimdor
+21625	Broche scarabée
+21645	Bottes de tunnelière de la ruche
+21647	Fétiche du ravageur des sables
+21648	Bottes recomposées
+21650	Ancien éventreur qiraji
+21663	Robe du saint gardien
+21664	Collier barbelé
+21665	Mantelet de vengeance cruelle
+21667	Cuissards de lumière flamboyante
+21669	Casque des lianes rampantes
+21670	Insigne de garde-essaim
+21672	Gants de coercition
+21674	Gantelets de détermination inébranlable
+21677	Anneau de fureur qiraji
+21678	Collier de pureté
+21681	Anneau du dévoré
+21685	Scarabée pétrifié
+21687	Anneau de ténèbres d'Ukko
+21690	Charme d'Angelista
+21693	Semblance du dévoreur
+21694	Mantelet ternaire
+21695	Toucher d'Angelista
+21700	Pendentif du gardien qiraji
+21702	Amulette de vile sauvegarde
+21707	Anneau de pensée foisonnante
+21714	Chapelet de grandes comètes bleues
+21716	Chapelet de grandes comètes vertes
+21717	Chapelet de grandes comètes violettes
+21718	Chapelet de grandes comètes rouges
+21719	Chapelet de grandes comètes blanches
+21720	Chapelet de grandes comètes jaunes
+21721	Lueur de la lune
+21747	Pétards de fête
+21761	Clé de coffre de scarabées
+21762	Clé de coffre de scarabées supérieur
+21809	Fureur de l'essaim oublié
+21815	Gage d'amour
+21829	Flacon de parfum
+21833	Eau de Cologne
+21839	Sceptre du faux prophète
+21928	Echantillon de sang de Berceau-de-l'Hiver
+21935	Ectoplasme stable
+21936	Ectoplasme glacé
+21937	Ectoplasme brûlé
+21938	Coeur de magma
+21939	Bâtonnet élémentaire de corruption
+21982	Perle de guerre ogre
+21987	Incendicite d'Incendius
+21988	Braise du prophète ardent
+22014	Brasero béni
+22048	Amulette du seigneur Valthalak
+22052	Brasero de signal
+22094	Varech de sang
+22191	Tunique de mailles en obsidienne
+22192	Elixir d'esquive de varech de sang
+22193	Elixir de résistance de varech de sang
+22194	Emprise noire du Destructeur
+22195	Ceinture légère en obsidienne
+22196	Cuirasse épaisse en obsidienne
+22197	Ceinture lourde en obsidienne
+22198	Bouclier dentelé en obsidienne
+22201	Reliquaire de pureté
+22202	Petit éclat d'obsidienne
+22203	Grand éclat d'obsidienne
+22206	Bouquet de roses rouges
+22209	Plans : Ceinture lourde en obsidienne
+22214	Plans : Ceinture légère en obsidienne
+22216	Glande à venin de Venoxis
+22217	Glande à venin de Kurinnaxx
+22220	Plans : Emprise noire du Destructeur
+22222	Plans : Cuirasse épaisse en obsidienne
+22224	Essence de spectre railleur
+22226	Restes druidiques
+22227	Relique de Brise-stellaire
+22228	Epée brillante de fanatisme
+22229	Cendres d'âme de banni
+22246	Bourse enchantée en tisse-mage
+22248	Sac enchanté en étoffe runique
+22249	Grand sac d'enchantement
+22250	Bourse d'herbes
+22251	Sac d'herbes cénarien
+22252	Sacoche de Cénarius
+22307	Patron : Bourse enchantée en tisse-mage
+22308	Patron : Sac enchanté en étoffe runique
+22309	Patron : Grand sac d'enchantement
+22310	Patron : Sac d'herbes cénarien
+22312	Patron : Sacoche de Cénarius
+22324	Kimchi d'hiver
+22338	Cendre volcanique
+22349	Cuirasse désacralisée
+22350	Tunique désacralisée
+22351	Robe désacralisée
+22352	Cuissots désacralisés
+22353	Heaume désacralisé
+22354	Espauliers désacralisés
+22355	Brassards désacralisées
+22356	Sangle désacralisée
+22357	Gantelets désacralisés
+22358	Solerets désacralisés
+22359	Cuissards désacralisés
+22360	Couvre-chef désacralisé
+22361	Spallières désacralisées
+22362	Protège-poignets désacralisés
+22363	Ceinturon désacralisé
+22364	Garde-mains désacralisés
+22365	Bottes désacralisées
+22366	Jambières désacralisées
+22367	Diadème désacralisé
+22368	Protège-épaules désacralisés
+22369	Manchettes désacralisées
+22370	Ceinture désacralisée
+22371	Gants désacralisés
+22372	Sandales désacralisées
+22381	Echantillon de venin de Silithus
+22383	Lame feuille-de-saule
+22384	Eloquente
+22385	Jambières titanesques
+22392	Formule : Enchantd'arme 2M - Agilité
+22396	Totem de vie
+22399	Idole de santé
+22402	Libram de grâce
+22434	Chapeau de sang
+22435	Dard de Gorishi
+22520	Le phylactère of Kel'Thuzad
+22525	Morceaux de démon des cryptes
+22526	Fragments d'os
+22527	Noyau des éléments
+22529	Palme sauvage
+22637	Idole primordiale hakkari
+22651	Jambières de voltigeur en plaques
+22652	Gilet glaciaire
+22654	Gants glaciaires
+22655	Poignets glaciaires
+22658	Cape glaciaire
+22660	Etreinte de Gaïa
+22661	Tunique polaire
+22662	Gants polaires
+22663	Brassards polaires
+22664	Cuirasse glacécaille
+22665	Brassards glacécaille
+22666	Gantelets glacécaille
+22669	Cuirasse plaie-de-glace
+22670	Gantelets plaie-de-glace
+22671	Brassards plaie-de-glace
+22672	Cuissards de sentinelle en plaques
+22673	Jambières de voltigeur en anneaux
+22676	Jambières de voltigeur en mailles
+22682	Rune de givre
+22683	Patron : Etreinte de Gaïa
+22726	Fragment d'Atiesh
+22728	Commande de chariotte à vapeur
+22732	Marque de C'Thun
+22733	Tête d'Atiesh
+22734	Talon d'Atiesh
+22740	Pantalon de voltigeur en cuir
+22741	Pantalon de voltigeur en peau de lézard
+22747	Jambière de voltigeur en soie
+22748	Jambières de sentinelle en anneaux
+22749	Pantalon de sentinelle en cuir
+22750	Pantalon de sentinelle en peau de lézard
+22752	Jambières de sentinelle en soie
+22753	Cuissards de sentinelle lamellaires
+22756	Gilet sylvestre
+22757	Couronne sylvestre
+22758	Epaulières sylvestres
+22759	Casque de la ronceraie
+22760	Bottes de la ronceraie
+22761	Ceinture de la ronceraie
+22766	Plans : Cuirasse de vignefer
+22767	Plans : Gants de vignefer
+22768	Plans : Ceinture de vignefer
+22769	Patron : Ceinture de la ronceraie
+22770	Patron : Bottes de la ronceraie
+22771	Patron : Casque de la ronceraie
+22772	Patron : Epaulières sylvestres
+22773	Patron : Couronne sylvestre
+22774	Patron : Gilet sylvestre
+22843	Grèves de garde de sang en anneaux
+22852	Bottines de garde de sang en peau de dragon
+22855	Brodequins de garde de sang en tisse-effroi
+22856	Brodequins de garde de sang en cuir
+22857	Grèves de garde de sang en mailles
+22858	Grèves de garde de sang en plaques
+22859	Brodequins de garde de sang en satin
+22860	Brodequins de garde de sang en soie
+22862	Cestes de garde de sang en anneaux
+22863	Poignes de garde de sang en peau de dragon
+22864	Poignes de garde de sang en cuir
+22865	Protège-mains de garde de sang en tisse-effroi
+22867	Cestes de garde de sang en mailles
+22868	Gantelets de garde de sang en plaques
+22869	Protège-mains de garde de sang en satin
+22870	Protège-mains de garde de sang en soie
+22872	Armure de légionnaire en plaques
+22873	Jambières de légionnaire en plaques
+22874	Haubert de légionnaire en anneaux
+22875	Cuissards de légionnaire en anneaux
+22876	Haubert de légionnaire en mailles
+22877	Plastron de légionnaire en peau de dragon
+22878	Jambières de légionnaire en peau de dragon
+22879	Plastron de légionnaire en cuir
+22880	Cuissards de légionnaire en cuir
+22881	Cuissards de légionnaire en tisse-effroi
+22882	Cuissards de légionnaire en satin
+22883	Cuissards de légionnaire en soie
+22884	Tunique de légionnaire en tisse-effroi
+22885	Tunique de légionnaire en satin
+22886	Tunique de légionnaire en soie
+22887	Cuissards de légionnaire en mailles
+22890	Tome de Gardien de givre V
+22892	Pierre nécrotique pâle
+22897	Tome d'Invocation de nourriture VII
+22935	Larme de givre
+22939	Bague des prières inexaucées
+22940	Espauliers plaie-de-glace
+22941	Protège-épaules polaires
+22943	Pendentif de la pierre pernicieuse
+22947	Pendentif des noms oubliés
+22954	Baiser de l'araignée
+22961	Bague de réanimation
+22967	Spallières glacécaille
+22968	Mantelet glacial
+22981	Collier perdu de Gluth
+23001	Oeil de diminution
+23004	Idole de longévité
+23005	Totem de l'eau courante
+23006	Libram de lumière
+23018	Chevalière du défenseur déchu
+23019	Heaume plaie-de-glace
+23020	Casque polaire
+23023	Torque de sadique
+23025	Sceau des damnés
+23027	Cordialité du pardon
+23028	Bague du grêlon
+23031	Bague de l'inévitable
+23032	Coiffure glaciale
+23033	Camail glacécaille
+23036	Collier de nécropsie
+23037	Anneau de ferveur spirituelle
+23038	Bague des forces contre-nature
+23042	Reflet d'Horreb
+23053	Talisman bouillonnant de Stormrage
+23055	Mot de dégel
+23057	Gemme des innocents enchaînés
+23059	Anneau du cuirassier
+23060	Anneau de la faucheuse d'os
+23061	Anneau de foi
+23062	Anneau de givrefeu
+23063	Anneau de pestecoeur
+23064	Anneau de marcherêve
+23065	Anneau de Brise-terre
+23066	Anneau de rédemption
+23067	Anneau de traqueur des cryptes
+23125	Chaînes de la liche
+23160	Pain de l'amitié
+23161	Citronnade fraîchement pressée
+23197	Idole de la lune
+23199	Totem de l'orage
+23203	Libram de ferveur
+23237	Anneau de la flamme éternelle
+23243	Epaulières de champion en plaques
+23244	Casque de champion en plaques
+23250	Coquille prismatique
+23251	Casque de champion en anneaux
+23252	Epaulières de champion en anneaux
+23253	Protège-front de champion en peau de dragon
+23254	Epaulières de champion en peau de dragon
+23255	Capuche de champion en tisse-effroi
+23256	Spallières de champion en tisse-effroi
+23257	Casque de champion en cuir
+23258	Epaulières de champion en cuir
+23259	Protège-front de champion en mailles
+23260	Espauliers de champion en mailles
+23261	Chaperon de champion en satin
+23262	Mantelet de champion en satin
+23263	Capuche de champion en soie
+23264	Mantelet de champion en soie
+23272	Cuirasse lamellaire de chevalier-capitaine
+23273	Jambières lamellaires de chevalier-capitaine
+23274	Gantelets lamellaires de chevalier-capitaine
+23275	Solerets lamellaires de chevalier-capitaine
+23276	Protège-front lamellaire de lieutenant-commandant
+23277	Epaulières lamellaires de lieutenant-commandant
+23278	Grèves de chevalier-lieutenant en anneaux
+23279	Cestes de chevalier-lieutenant en anneaux
+23280	Poignes de chevalier-lieutenant en peau de dragon
+23281	Bottines de chevalier-lieutenant en peau de dragon
+23282	Protège-mains de chevalier-lieutenant en tisse-effroi
+23283	Brodequins de chevalier-lieutenant en tisse-effroi
+23284	Poignes de chevalier-lieutenant en cuir
+23285	Brodequins de chevalier-lieutenant en cuir
+23286	Gantelets de chevalier-lieutenant en plaques
+23287	Grèves de chevalier-lieutenant en plaques
+23288	Protège-mains de chevalier-lieutenant en satin
+23289	Brodequins de chevalier-lieutenant en satin
+23290	Protège-mains de chevalier-lieutenant en soie
+23291	Brodequins de chevalier-lieutenant en soie
+23292	Haubert de chevalier-capitaine en anneaux
+23293	Cuissards de chevalier-capitaine en anneaux
+23294	Plastron de chevalier-capitaine en peau de dragon
+23295	Jambières de chevalier-capitaine en peau de dragon
+23296	Cuissards de chevalier-capitaine en tisse-effroi
+23297	Tunique de chevalier-capitaine en tisse-effroi
+23298	Plastron de chevalier-capitaine en cuir
+23299	Cuissards de chevalier-capitaine en cuir
+23300	Haubert de chevalier-capitaine en plaques
+23301	Jambières de chevalier-capitaine en plaques
+23302	Cuissards de chevalier-capitaine en satin
+23303	Tunique de chevalier-capitaine en satin
+23304	Cuissards de chevalier-capitaine en soie
+23305	Tunique de chevalier-capitaine en soie
+23306	Casque de lieutenant-commandant en anneaux
+23307	Epaulières de lieutenant-commandant en anneaux
+23308	Protège-front de lieutenant-commandant en peau de dragon
+23309	Epaulières de lieutenant-commandant en peau de dragon
+23310	Capuche de lieutenant-commandant en tisse-effroi
+23311	Spallières de lieutenant-commandant en tisse-effroi
+23312	Casque de lieutenant-commandant en cuir
+23313	Epaulières de lieutenant-commandant en cuir
+23314	Heaume de lieutenant-commandant en plaques
+23315	Epaulières de lieutenant-commandant en plaques
+23316	Chaperon de lieutenant-commandant en satin
+23317	Mantelet de lieutenant-commandant en satin
+23318	Capuche de lieutenant-commandant en soie
+23319	Mantelet de lieutenant-commandant en soie
+23320	Tablette d'Horion de flammes VI
+23451	Magelame de connétable
+23452	Tome de puissance de connétable
+23453	Tome de restauration de connétable
+23454	Marteau de guerre de connétable
+23455	Démolisseur de connétable
+23456	Vivelame de connétable
+23464	Masse d'armes de grand seigneur de guerre
+23465	Destructeur de grand seigneur de guerre
+23466	Sorcelame de grand seigneur de guerre
+23467	Prestelame de seigneur de guerre
+23468	Tome de destruction de grand seigneur de guerre
+23469	Tome de guérison de grand seigneur
+23567	DEPRECATED ITEM
+23684	Bandage imprégné de cristaux
+24101	Livre de Morsure féroce V
+24102	Manuel d'Eviscération IX
+34085	Vêtements d’hiver rouge
+34086	Bottes d’hiver
+34087	Vêtements d’hiver vert
+210147	Unité d’autorecyclage de déchiqueteur
+210781	Bandages du phénix
+215365	Mantelet d’invocatrice
+215366	Corde d’invocatrice
+217287	Baguette mystique supérieure
+220606	Idole du Rêve
+228175	Libram de la sainte rapidité
+228176	Totem du tonnerre
+232433	Bandage épais en étoffe runique
+241650	Potion de soins majeure décolorée
+246948	Eau-de-feu distillée
+247239	Potion de soins inférieure décolorée
+247240	Potion de soins décolorée
+247241	Potion de soins supérieure décolorée
+247242	Potion de soins excellente décolorée
+247754	Élixir des arcanes mineur
+247755	Élixir de Force mineure
+247786	Granule de magie
+247789	Baguette d’entraînement de novice
+248707	Caisse détournée : composants de compagnon
+248815	Minerai de thorium lourd
+248819	Gangrecristal
+248820	Torbernite
+248821	Sauge démoniaque
+248822	Lotus mortifère
+248823	Hantefeuille
+248824	Gangrepeau
+248825	Gangrecuir
+249144	Baguette du Néant distordue
+249232	Baguette éternelle inférieure
+249234	Baguette branchonirique
+249237	Baguette éternelle supérieure
+249274	Stranglevigne
+249385	Baguette brillante
+249391	Pyrite
+249392	Bâton scintillant
+249393	Bâton des âmes
+249394	Orbe de clairvoyance mystique
+249395	Orbe des âmes
+249396	Champignon mystique
+249397	Doctrines de la Main d’argent
+249398	Icône en bois flotté poli
+249399	Lichen à volants
+249409	Teinture céruléenne
+249410	Acide sulfurique
+249424	Chaperose
+249425	Bauxite
+249426	Pechblende
+249427	Cuir immaculé
+249428	Peau immaculée
+249429	Écaille immaculée
+249430	Teinture magenta
+249431	Teinture viridienne
+249432	Papier de verre
+249441	Serres de la colère
+249442	Libram d’invocation
+249443	Totem de protection ancestrale
+249453	Bâton radieux
+249454	Bâton onirique
+249455	Conduit en vrai-argent
+249456	Jarre d’essence distordue
+249469	Cœur gelé de la montagne
+249470	Cœur brûlant de la montagne
+249473	Cœur dormant de la montagne
+249726	Barre d’azerothium
+249796	Baies d’Hyjal
+249865	Thé de sérénité
+249866	Thé royal
+249867	Thé aux racines
+249868	Thé de triage
+249869	Thé du soleil
+249870	Thé des sages
+249871	Frappé venimeux
+249872	Frappé gélatineux
+249873	Frppl mrrggl
+249874	Frappé calcifié
+249875	Frappé épicé
+249876	Frappé pernicieux
+250065	Mini-burgers de cerf savoureux
+250066	Pamplona d’envergure
+250067	Hachis de chauve-souris
+250068	Ragoût de tortue savoureux
+250069	Flanchet au poivre
+250070	Bruscitt d’ours
+250071	Steak de cerf fumant
+250072	Steak de frappe rapide
+250073	Côtelettes de raptor bouillantes
+250074	Poitrine d’ours
+250075	Effiloché de raptor préhistorique
+250076	Paupiette de raptor
+250077	Émincé de raptor aux deux épices
+250078	Œufs brouillés géants
+250079	Délicieuses bouchées au raptor
+250080	Omelette de petit déjeuner
+250081	Linguines aux palourdes
+250327	Potion de sens de prédateur
+250328	Élixir de ruse
+250329	Élixir de la phalange
+250330	Élixir des clercs mineur
+250331	Élixir des clercs inférieur
+250332	Élixir des clercs
+250333	Élixir des clercs supérieur
+250334	Élixir de robustesse
+250335	Élixir de robustesse supérieure
+250336	Élixir de régénération maudite
+250337	Élixir de la chouette
+250338	Élixir des sages
+250339	Élixir magesang mineur
+250340	Élixir magesang inférieur
+250341	Élixir magesang supérieur
+250342	Élixir des arcanes inférieur
+250343	Élixir de puissance de la nature
+250344	Élixir d’Esprit mineur
+250345	Élixir d’Esprit inférieur
+250346	Élixir d’Esprit
+250347	Élixir d’Esprit supérieur
+250348	Élixir de la baleine
+250349	Élixir de Force
+250350	Élixir de férocité
+250351	Élixir du grizzly
+250353	Élixir d’Intelligence inférieure
+250354	Élixir d’Intelligence
+250482	Bottes brillantes en cuivre
+250483	Bottes en argent fin
+250484	Jambières en argent fin
+250485	Gantelets en argent fin
+250486	Épaulières en argent fin
+250487	Cuirasse en argent fin
+250488	Cotte d’anneaux de vétéran
+250489	Cotte d’anneaux de garde
+250490	Cotte d’anneaux de protecteur
+250491	Cotte d’anneaux d’acolyte
+250492	Cotte d’anneaux de croisé
+250493	Jambières de vétéran en anneaux
+250494	Jambières de garde en anneaux
+250495	Jambières de protecteur en anneaux
+250496	Jambières d’acolyte en anneaux
+250497	Jambières de croisé en anneaux
+250498	Heaume de vétéran en anneaux
+250499	Heaume de garde en anneaux
+250500	Heaume de protecteur en anneaux
+250501	Heaume d’acolyte en anneaux
+250502	Heaume de croisé en anneaux
+250503	Bottes de vétéran
+250504	Bottes de garde
+250505	Bottes de protecteur
+250506	Bottes d’acolyte
+250507	Bottes de croisé
+250508	Gants de vétéran
+250509	Gants de garde
+250510	Gants de protecteur
+250511	Gants d’acolyte
+250512	Gants de croisé
+250513	Ceinture de vétéran en anneaux
+250514	Ceinture de garde en anneaux
+250515	Ceinture de protecteur en anneaux
+250516	Ceinture d’acolyte en anneaux
+250517	Ceinture de croisé en anneaux
+250518	Cotte d’anneaux argentés de vétéran
+250519	Cotte d’anneaux argentés de garde
+250520	Cotte d’anneaux argentés de protecteur
+250521	Cotte d’anneaux argentés d’acolyte
+250522	Cotte d’anneaux argentés de croisé
+250523	Jambières de vétéran en anneaux argentés
+250524	Jambières de garde en anneaux argentés
+250525	Jambières de protecteur en anneaux argentés
+250526	Jambières d’acolyte en anneaux argentés
+250527	Jambières de croisé en anneaux argentés
+250528	Heaume de vétéran en anneaux argentés
+250529	Heaume de garde en anneaux argentés
+250530	Heaume de protecteur en anneaux argentés
+250531	Heaume d’acolyte en anneaux argentés
+250532	Heaume de croisé en anneaux argentés
+250533	Thorax doré dur
+250534	Bottes dorées dures
+250535	Brassards dorés durs
+250536	Jambières dorées dures
+250537	Camail doré dur
+250538	Gantelets dorés durs
+250539	Espauliers dorés durs
+250540	Cuirasse brillante en mithril
+250541	Espauliers brillants en mithril
+250542	Bottes brillantes en mithril
+250543	Heaume brillant en mithril
+250544	Pantalon brillant en mithril
+250545	Gantelets brillants en mithril
+250546	Bottes d’officier
+250547	Bottes de sentinelle
+250548	Bottes de grand gardien
+250549	Bottes de préfet
+250550	Bottes de justicier
+250551	Gants d’officier
+250552	Gants de sentinelle
+250553	Gants de grand gardien
+250554	Gants de préfet
+250555	Gants de justicier
+250556	Ceinture d’officier
+250557	Ceinture de sentinelle
+250558	Ceinture de grand gardien
+250559	Ceinture de préfet
+250560	Ceinture de justicier
+250561	Solerets d’officier
+250562	Solerets de sentinelle
+250563	Solerets de grand gardien
+250564	Solerets de préfet
+250565	Solerets de justicier
+250566	Gantelets d’officier
+250567	Gantelets de sentinelle
+250568	Gantelets de grand gardien
+250569	Gantelets de préfet
+250570	Gantelets de justicier
+250571	Sangle d’officier
+250572	Sangle de sentinelle
+250573	Sangle de grand gardien
+250574	Sangle de préfet
+250575	Sangle de justicier
+250576	Espauliers d’officier
+250577	Espauliers de sentinelle
+250578	Espauliers de grand gardien
+250579	Espauliers de préfet
+250580	Espauliers de justicier
+250581	Garde-poignets d’officier
+250582	Garde-poignets de sentinelle
+250583	Garde-poignets de grand gardien
+250584	Garde-poignets de préfet
+250585	Garde-poignets de justicier
+250586	Espauliers bénis en plaques
+250587	Bottes bénies en plaques
+250588	Gantelets bénis en plaques
+250589	Gantelets impériaux en plaques
+250590	Brassards bénis en plaques
+250591	Jambières bénies en plaques
+250592	Ceinture bénie en plaques
+250593	Heaume béni en plaques
+250594	Plastron béni en plaques
+250595	Cuirasse en thorium enrichi
+250596	Jambières en thorium enrichi
+250597	Heaume en thorium enrichi
+250598	Cuissards de champion
+250599	Heaume infrangible
+250600	Cuissards de martyr
+250601	Cuirasse du salut
+250602	Coup de poing en laiton
+250603	Dory en bronze
+250604	Poings de fer
+250605	Lance en acier
+250606	Étoile du matin en fer
+250607	Épée courte en mithril
+250608	Marteau de guerre en mithril
+250609	Griffes en mithril
+250610	Claymore en mithril
+250611	Stylet en mithril
+250612	Hache d’armes chargée en mithril
+250613	Plombée en thorium
+250614	Ceste en thorium
+250615	Hache d’hast en thorium
+250616	Miséricorde audacieuse
+250617	Grave-Tempête
+250618	Bagh Nakh
+250619	Glaive en légionite
+250620	Bottes ornées en cuivre
+250621	Bottes étranges en cuivre
+250932	Potion d’explosion de sorts mineure
+250933	Potion d’explosion de sorts inférieure
+250934	Potion d’explosion de sorts
+250935	Potion d’explosion de sorts supérieure
+250936	Potion d’explosion de sorts excellente
+250937	Potion d’explosion de sorts majeure
+250938	Potion de frénésie mineure
+250939	Potion de frénésie inférieure
+250940	Potion de frénésie
+250941	Potion de frénésie supérieure
+250942	Potion de frénésie excellente
+250943	Potion de frénésie majeure
+250944	Potion de soigneur mineure
+250945	Potion de soigneur inférieure
+250946	Potion de soigneur
+250947	Potion de soigneur supérieure
+250948	Potion de soigneur excellente
+250949	Potion de soigneur majeure
+250950	Potion de sang envenimé
+250951	Potion de brume caustique
+250953	Potion de feu draconique
+250954	Potion de purge d’élémentaires
+250955	Potion de tueur de bêtes
+251290	Barre de légionite
+251291	Barre de thorium lourd
+251524	Fantaileron
+251525	Délice de fantaileron
+252424	Mules de dragonnet noir
+252425	Bottes noires en cuir
+252426	Chaussures en écailles de Murloc
+252427	Bottes lueur-de-lune
+252428	Ceinture de bagarreur en cuir
+252429	Ceinture de trappeur en cuir
+252430	Ceinture de défenseur en cuir
+252431	Ceinture totémique en cuir
+252432	Ceinture de chevaucheur de tempête en cuir
+252433	Ceinture de sagesse en cuir
+252434	Armure de défenseur en cuir
+252435	Armure totémique en cuir
+252436	Renfort d’armure moyen mystique
+252437	Renfort d’armure moyen énergique
+252439	Bottes de bagarreur en cuir
+252440	Bottes de trappeur en cuir
+252441	Bottes de défenseur en cuir
+252442	Bottes totémiques en cuir
+252443	Bottes de chevaucheur de tempête en cuir
+252444	Bottes de sagesse en cuir
+252445	Pantalon de défenseur en cuir
+252446	Pantalon totémique en cuir
+252447	Chaperon de défenseur en cuir
+252448	Chaperon totémique en cuir
+252449	Bottes d’homme des collines en cuir
+252450	Tunique de défenseur en cuir
+252451	Tunique totémique en cuir
+252452	Renfort d’armure lourd mystique
+252453	Renfort d’armure lourd énergique
+252455	Casque de défenseur en cuir
+252456	Casque totémique en cuir
+252457	Kilt de défenseur en cuir
+252458	Jambières totémiques en cuir
+252459	Ceinture de rôdeur en cuir
+252460	Ceinture de garde en cuir
+252461	Ceinture d’escarmouche en cuir
+252462	Renfort d’armure épais mystique
+252463	Renfort d’armure épais énergique
+252465	Chaussures de rôdeur en cuir
+252466	Chaussures de garde en cuir
+252467	Chaussures en suédine bleue
+252468	Bottes de rôdeur en cuir
+252469	Bottes de furtivité en cuir
+252470	Bottes de garde en cuir
+252471	Bottes de mande-ciel en cuir
+252472	Bottes de soigneur en cuir
+252473	Sangle de rôdeur en cuir
+252474	Sangle de furtivité en cuir
+252475	Sangle de garde en cuir
+252476	Sangle de mande-ciel en cuir
+252477	Sangle de soigneur en cuir
+252478	Pantalon en suédine bleue
+252479	Bottes corrompues en cuir
+252480	Armure en suédine bleue
+252481	Ceinture en suédine bleue
+252482	Chapeau en suédine bleue
+252483	Armure de l’aube
+252484	Tunique grumegueule
+252485	Heaume de l’ours de guerre
+252486	Jambières en plumacier
+252487	Renfort d’armure robuste mystique
+252488	Renfort d’armure robuste énergique
+252490	Armure de bagarreur en cuir
+252491	Armure de trappeur en cuir
+252492	Armure de chevaucheur de tempête en cuir
+252493	Armure de sagesse en cuir
+252494	Gants de bagarreur en cuir
+252495	Gants de trappeur en cuir
+252496	Gants de défenseur en cuir
+252497	Gants totémiques en cuir
+252498	Gants de chevaucheur de tempête en cuir
+252499	Gants de sagesse en cuir
+252500	Pantalon de bagarreur en cuir
+252501	Pantalon de trappeur en cuir
+252502	Pantalon de chevaucheur de tempête en cuir
+252503	Pantalon de sagesse en cuir
+252504	Chaperon de bagarreur en cuir
+252505	Chaperon de trappeur en cuir
+252506	Chaperon de chevaucheur de tempête en cuir
+252507	Chaperon de sagesse en cuir
+252508	Tunique de bagarreur en cuir
+252509	Tunique de trappeur en cuir
+252510	Tunique de chevaucheur de tempête en cuir
+252511	Tunique de sagesse en cuir
+252512	Casque de bagarreur en cuir
+252513	Casque de trappeur en cuir
+252514	Casque de chevaucheur de tempête en cuir
+252515	Casque de sagesse en cuir
+252516	Garde-jambes de bagarreur en cuir
+252517	Garde-jambes de trappeur en cuir
+252518	Kilt de chevaucheur de tempête en cuir
+252519	Jambières de sagesse en cuir
+252520	Ceinture de furtivité en cuir
+252521	Ceinture de traqueur en cuir
+252522	Ceinture de mande-ciel en cuir
+252523	Ceinture de soigneur en cuir
+252524	Gants de rôdeur en cuir
+252525	Gants de furtivité en cuir
+252526	Gants de traqueur en cuir
+252527	Gants de garde en cuir
+252528	Gants d’escarmouche en cuir
+252529	Gants de mande-ciel en cuir
+252530	Gants de soigneur en cuir
+252531	Chaussures de furtivité en cuir
+252532	Chaussures de mande-ciel en cuir
+252533	Chaussures de soigneur en cuir
+252534	Épaulières de rôdeur en cuir
+252535	Épaulières de furtivité en cuir
+252536	Épaulières de garde en cuir
+252537	Épaulières de mande-ciel en cuir
+252538	Épaulières de soigneur en cuir
+252539	Brassards de rôdeur en cuir
+252540	Brassards de furtivité en cuir
+252541	Brassards de garde en cuir
+252542	Brassards de mande-ciel en cuir
+252543	Brassards de soigneur en cuir
+252544	Ceinture ouvragée en cuir
+252545	Bottes ouvragées en cuir
+252546	Gants en suédine bleue
+252547	Gantelets de rôdeur en cuir
+252548	Gantelets de furtivité en cuir
+252549	Gantelets de garde en cuir
+252550	Gantelets de mande-ciel en cuir
+252551	Gantelets de soigneur en cuir
+252552	Armure ouvragée en cuir
+252553	Gantelets ouvragés en cuir
+252554	Épaulières en suédine bleue
+252555	Couronne ouvragée en cuir
+252556	Épaulières corrompues en cuir
+252557	Brassards ouvragés en cuir
+252558	Épaulettes ouvragées en cuir
+252559	Brassards en suédine bleue
+252560	Pantalon ouvragé en cuir
+252561	Couronne vivante
+252562	Bottes de traqueur en mailles
+252563	Bottes de mande-ciel en mailles
+252564	Bottes d’escarmouche en mailles
+252565	Bottes de soigneur en mailles
+252566	Épaulières de traqueur en mailles
+252567	Épaulières de mande-ciel en mailles
+252568	Épaulières d’escarmouche en mailles
+252569	Épaulières de soigneur en mailles
+252570	Brassards de traqueur en mailles
+252571	Brassards de mande-ciel en mailles
+252572	Brassards d’escarmouche en mailles
+252573	Brassards de soigneur en mailles
+252574	Bottes en écailles de scorpide souples
+252575	Ceinture en écailles de scorpide chargées
+252576	Solerets de traqueur en mailles
+252577	Solerets de mande-ciel en mailles
+252578	Solerets d’escarmouche en mailles
+252579	Solerets de soigneur en mailles
+252580	Jambières en écailles de scorpide souples
+252581	Heaume en écailles de scorpide chargées
+252582	Brassards en écailles de scorpide souples
+252583	Épaulières en écailles de scorpide chargées
+252584	Gantelets de traqueur en mailles
+252585	Gantelets de mande-ciel en mailles
+252586	Gantelets d’escarmouche en mailles
+252587	Gantelets de soigneur en mailles
+252588	Ceinture de traqueur en mailles
+252589	Ceinture de mande-ciel en mailles
+252590	Ceinture d’escarmouche en mailles
+252591	Ceinture de soigneur en mailles
+252592	Épaulières en écailles de scorpide souples
+252593	Brassards en écailles de scorpide chargées
+252594	Bottes en écailles de scorpide épaisses
+252595	Ceinture en écailles de scorpide souples
+252596	Gantelets en écailles de scorpide chargées
+252597	Heaume en écailles de scorpide souples
+252598	Gilet en écailles de scorpide chargées
+252599	Gilet en écailles de scorpide souples
+252600	Jambières en écailles de scorpide chargées
+252601	Solerets en écailles de scorpide souples
+252602	Bottes en écailles de scorpide chargées
+252603	Jambières en écailles de dragon rouge
+252604	Heaume en écailles de dragon bleu
+252605	Heaume en écailles de dragon noir
+252606	Jambières en écailles de scorpide immaculées
+253664	Sac de composants en lin
+253667	Sac de composants en laine
+253885	Écharpe d’arcaniste novice
+253887	Écharpe ardente de novice
+253889	Bottes immaculées
+253891	Bottes soyeuses
+253893	Bottes des flammes
+253895	Bottes ombreuses
+253897	Bottes nacrées
+253899	Bottes brillantes
+253901	Robe immaculée filigranée
+253903	Robe soyeuse filigranée
+253905	Robe des flammes filigranée
+253907	Robe ombreuse filigranée
+253909	Robe nacrée filigranée
+253911	Robe brillante filigranée
+253913	Gants immaculés
+253915	Gants soyeux
+253917	Gants des flammes
+253919	Gants ombreux
+253921	Gants nacrés
+253923	Gants brillants
+253925	Écharpe immaculée
+253927	Écharpe soyeuse
+253929	Écharpe des flammes
+253931	Écharpe ombreuse
+253933	Écharpe nacrée
+253935	Écharpe brillante
+253937	Jambières immaculées filigranées
+253939	Jambières soyeuses filigranées
+253941	Jambières des flammes filigranées
+253943	Jambières ombreuses filigranées
+253945	Jambières nacrées filigranées
+253947	Jambières brillantes filigranées
+253949	Diadème immaculé
+253951	Diadème soyeux
+253953	Diadème des flammes
+253955	Diadème ombreux
+253957	Diadème nacré
+253959	Diadème brillant
+253961	Robe immaculée
+253963	Robe soyeuse
+253965	Robe des flammes
+253967	Robe ombreuse
+253969	Robe nacrée
+253971	Robe brillante
+253973	Sac de composants en soie
+253975	Diadème immaculé filigrané
+253977	Diadème soyeux filigrané
+253979	Diadème des flammes filigrané
+253981	Diadème ombreux filigrané
+253983	Diadème nacré filigrané
+253985	Diadème brillant filigrané
+253987	Jambières immaculées
+253989	Jambières soyeuses
+253991	Jambières des flammes
+253993	Jambières ombreuses
+253995	Jambières nacrées
+253997	Jambières brillantes
+253999	Jambières terrestres
+254001	Mules ambrées
+254003	Mules écumeuses
+254005	Mules embrasées
+254007	Mules noires
+254009	Mules dorées
+254011	Mules radieuses
+254013	Mules terrestres en soie
+254015	Chaperon terrestre en soie
+254017	Gants terrestres en soie
+254019	Crispins terrestres en soie
+254021	Protège-mains ambrés
+254023	Protège-mains écumeux
+254025	Protège-mains embrasés
+254027	Protège-mains noirs
+254029	Protège-mains dorés
+254031	Protège-mains radieux
+254033	Épaulières terrestres en soie
+254035	Sac de composants en tisse-mage
+254037	Corde ambrée
+254039	Corde écumeuse
+254041	Corde embrasée
+254043	Corde noire
+254045	Corde dorée
+254047	Corde radieuse
+254049	Épaulières d’or-du-Néant
+254051	Épaulières d’écume-du-Néant
+254053	Épaulières de flamme-du-Néant
+254055	Épaulières de perle-du-Néant
+254057	Épaulières d’éclat-du-Néant
+254059	Épaulières de lumière-du-Néant
+254061	Crispins d’or-du-Néant
+254063	Crispins d’écume-du-Néant
+254065	Crispins de flamme-du-Néant
+254067	Crispins de perle-du-Néant
+254069	Crispins d’éclat-du-Néant
+254071	Crispins de lumière-du-Néant
+254073	Corde en tisse-fantôme
+254075	Gants en tisse-terrestre
+254077	Corde en tisse-terrestre
+254079	Sac de composants en étoffe runique
+254081	Corde cintrée ambrée
+254083	Corde cintrée écumeuse
+254085	Corde cintrée embrasée
+254087	Corde cintrée noire
+254089	Corde cintrée dorée
+254091	Corde cintrée radieuse
+254093	Bottes en tisse-terrestre
+254095	Gants ambrés
+254097	Gants écumeux
+254099	Gants embrasés
+254101	Gants noirs
+254103	Gants dorés
+254105	Gants radieux
+254107	Sandales ambrées
+254109	Sandales écumeuses
+254111	Sandales embrasées
+254113	Sandales noires
+254115	Sandales dorées
+254117	Sandales radieuses
+254119	Mantelet en tisse-terrestre
+254121	Gilet en tisse-terrestre
+254123	Crispins en étoffe runique
+254125	Jambières en tisse-terrestre
+254127	Mantelet en tisse-fantôme
+254129	Bottes en tisse-fantôme
+254131	Crispins en tisse-terrestre
+254133	Sac de composants en étoffe lunaire
+254135	Chaperon en tisse-fantôme
+254137	Couronne en tisse-terrestre
+254139	Sac de composants sans fond
+255007	Isoressort de golem
+255645	Glande à venin enflée
+255715	Anti-venin efficace
+255716	Cataplasme simple
+255717	Cataplasme rusé
+255718	Cataplasme excellent
+255719	Cataplasme puissant
+255720	Garrot en laine
+255721	Garrot en cuir
+255722	Garrot chirurgical
+260784	Languette SUR-T
+260792	Dynamite SUR-T
+260793	Bombe en cuivre SUR-T
+260794	Emballage Ev-Lan
+260795	Bombe en cuivre XL Ev-Lan
+260796	Rembourrage antidérapant SUR-T
+260797	Bombe en bronze SUR-T
+260798	Dynamite géante SUR-T
+260799	Cloche SUR-T
+260800	Mouton de sécurité
+260801	Mèche ignifugée Ev-Lan
+260802	Mortier en bronze Ev-Lan
+260803	Grenade Ev-Lan
+260804	Coque SUR-T
+260805	Bombe SUR-T
+260806	Cape d’urgence de terrain
+260807	Porte-créature compact
+260808	EZ-Thro Tru-Trigger
+260809	Bombe explosive VRÉ-clencheur
+260810	Parachute jetable SUR-T
+260811	Couteau de l’armée gnome
+260812	Plumerang
+260813	Tube SUR-T
+260814	Dynamite futée SUR-T
+260815	Obus Ev-Lan
+260816	Grenade en thorium Ev-Lan
+260817	Bombe ténébreuse Ev-Lan
+260818	Bombe de mana Ev-Lan
+260819	Transporteur de terrain Ev-Lan vers Gadgetzan
+260820	Déchiqueteur d’urgence SUR-T – Long-Guet
+260821	Transporteur de terrain SUR-VLAN vers le mont Hyjal
+260822	Batterie rechargeable super sûre
+260823	Transporteur dimensionnel vers le mont Hyjal
+260824	Pouletisateur gnome
+260825	Planeur gobelin ultraléger
+260826	Gnomish Weather Machine NYI
+260827	Camoufleur 52
+260828	Nitro-survolteurs SUR-T
+260829	Piston magnétique Ev-Lan
+260830	Téléporteur SUR-T
+262888	Commission de compagnon scellée
+262889	Commission d’expert scellée
+262890	Commission d’artisan scellée
+263509	Soufflé de Mur-Céleste
+263512	Bouchées à la chair de pinces
+267341	Confiture patte-douce
+269900	Dispositif de déploiement de bannière centaure
+269902	Pédale en forme de sabot
+270866	Relique des Titans
+272403	Sangle des vaillants
+272941	Bûches épaisses
+273125	Index de liche
+273127	Cœur de golem
+273128	Étincelle d’invention
+273129	Essence d’anarchie
+273130	Moteur de la non-mort
+273131	Cris en bouteille
+273295	Filets de poisson de saison
+274030	Essence malléable de la nature
+274273	Flacon de justesse naturelle
+274274	Flacon d’agression naturelle
+274275	Flacon de précision naturelle
+274276	Flacon de rapidité naturelle
+274387	Flèche plumevive
+274388	Munitions de frappe rapide
+274971	Ragoût de fruits de mer saumâtre
+274976	Bonne vieille viande de brochepâle
+275604	Gants de crache-venin
+275605	Corde de crache-venin
+275606	Souliers de crache-venin
+275607	Gants de couve-colonie
+275608	Corde de couve-colonie
+275609	Souliers de couve-colonie
+275610	Griffes de cloque-bilieuse
+275611	Ceinturon de cloque-bilieuse
+275612	Bottes de cloque-bilieuse
+275613	Griffes de saccage-essaim
+275614	Ceinturon de saccage-essaim
+275615	Bottes de saccage-essaim
+275616	Agrippeurs de tripécaille
+275617	Ceinture de tripécaille
+275618	Bottines de tripécaille
+275619	Agrippeurs de garde-couvée
+275620	Ceinture de garde-couvée
+275621	Bottines de garde-couvée
+275622	Poignes de sangtaille
+275623	Support de sangtaille
+275624	Croquenots de sangtaille
+275625	Poignes de couverain
+275626	Support de couverain
+275627	Croquenots de couverain
+275968	Chevalière de férocité d’initiation
+275969	Chevalière de clairvoyance d’initiation
+275970	Chevalière de détermination d’initiation
+275971	Chevalière de vigilance d’initiation
+276538	Kilt de mande-esprit
+276539	Gants de mande-esprit
+276540	Mantelet de mande-esprit
+276541	Bottes de mande-esprit
+276992	Cotte de mailles forge-ciel nuageuse
+276993	Garde-poignets forge-ciel nuageux
+276994	Gantelets forge-ciel nuageux
+276995	Chaîne forge-ciel nuageuse
+276996	Garde-jambes forge-ciel nuageux
+276997	Grèves forge-ciel nuageuses
+276998	Harnais tisse-souffle nuageux
+276999	Brassards tisse-souffle nuageux
+277000	Gants tisse-souffle nuageux
+277001	Ceinture tisse-souffle nuageuse
+277002	Chausses tisse-souffle nuageuses
+277003	Bottes tisse-souffle nuageuses
+277004	Pourpoint mêle-vent nuageux
+277005	Garde-bras mêle-vent nuageux
+277006	Mitaines mêle-vent nuageuses
+277007	Lanière mêle-vent nuageuse
+277008	Pantalon mêle-vent nuageux
+277009	Bottillons mêle-vent nuageux
+277010	Gilet fil-tempête nuageux
+277011	Crispins fil-tempête nuageux
+277012	Protège-mains fil-tempête nuageux
+277013	Corde fil-tempête nuageuse
+277014	Jambières fil-tempête nuageuses
+277015	Chaussures fil-tempête nuageuses
+277016	Cotte de mailles forge-ciel azur
+277017	Garde-poignets forge-ciel azur
+277018	Gantelets forge-ciel azur
+277019	Chaîne forge-ciel azur
+277020	Garde-jambes forge-ciel azur
+277021	Grèves forge-ciel azur
+277022	Harnais tisse-souffle azur
+277023	Brassards tisse-souffle azur
+277024	Gants tisse-souffle azur
+277025	Ceinture tisse-souffle azur
+277026	Chausses tisse-souffle azur
+277027	Bottes tisse-souffle azur
+277028	Pourpoint mêle-vent azur
+277029	Garde-bras mêle-vent azur
+277030	Mitaines mêle-vent azur
+277031	Lanière mêle-vent azur
+277032	Pantalon mêle-vent azur
+277033	Bottillons mêle-vent azur
+277034	Gilet fil-tempête azur
+277035	Crispins fil-tempête azur
+277036	Protège-mains fil-tempête azur
+277037	Corde fil-tempête azur
+277038	Jambières fil-tempête azur
+277039	Chaussures fil-tempête azur
+277040	Heaume forge-ciel nuageux
+277041	Espauliers forge-ciel nuageux
+277042	Chaperon tisse-souffle nuageux
+277043	Spallières tisse-souffle nuageuses
+277044	Couvre-chef mêle-vent nuageux
+277045	Drapé mêle-vent nuageux
+277046	Capuche fil-tempête nuageuse
+277047	Épaulettes fil-tempête nuageuses
+277048	Heaume forge-ciel azur
+277049	Espauliers forge-ciel azur
+277050	Chaperon tisse-souffle azur
+277051	Spallières tisse-souffle azur
+277052	Couvre-chef mêle-vent azur
+277053	Drapé mêle-vent azur
+277054	Capuche fil-tempête azur
+277055	Épaulettes fil-tempête azur
+277132	Lanceur de signal de supplanteur de moissonneur
+277672	Bottes grossières en anneaux de cuivre
+277715	Sac de composants en cuir léger
+279246	Torche de lumière
+279247	Libram inébranlable
+279248	Libram d’imprégnation
+279249	Totem d’urgence
+279250	Idole de rapidité
+279251	Idole des ours jumeaux
+279252	Corde cintrée de Sylvancienne
+279253	Collerette de hors-la-loi
+279254	Pantalon de Sylvancienne
+279255	Espauliers d’éternité
+279256	Garde-poignets de tranquillité
+279257	Garde-mains endeuillés
+279258	Renfort d’armure en cuir fauve
+279259	Lame en bois-de-fer
+279260	Hache de défense de la forêt
+279261	Vertmartel
+279262	Bouclier sempervirent
+279263	Solerets en thorium appauvri
+279264	Gantelets lourds en thorium
+279265	Cuissards en azerothium
+279266	Robe de dévastation ardente
+279267	Corde imprégnée de mana
+279268	Bottes incrustées de givre
+279269	Pèlerine gangrenée
+279270	Cape de la terre et du ciel
+279271	Sac d’âme gangresang
+279272	Lunettes d’ultra-précision SUR-T
+279273	Carabine de précision hyper luxe Mod. XVII
+279938	Établi de trappeur
+279940	Étude des toxines
+279941	Râtelier de tannage
+279943	Rouet
+279944	Meule à aiguiser
+279945	Machine à coudre
+279947	Hybrideur de graines
+279948	Jardin de pierres
+279949	Robot réparateur
+279950	Robot vendeur de composants
+279951	Laboratoire de médecin de peste
+279952	Fonderie en fusion
+279955	Forge magistrale
+279956	Puits de mana
+279957	Festin de Macaron
+279959	Métier à tisser
+279960	Magnétite
+279961	Kit de feu de camp de compagnon
+279962	Bougie d’encens
+279964	Serre
+279965	Râtelier de pêche
+279966	Hutte de pêche
+279967	Bocal à poisson
+279968	Trousse de premiers soins
+279969	Guide de terrain
+279970	Fermenteur
+279972	Bannière de faction
+279973	Bannière de faction
+279974	Kit de feu de camp de spécialiste
+279976	Luth enchanté
+279978	Tente du camp
+279979	Chaise du camp
+279981	Kit de feu de camp basique
+279982	Four en fer
+279985	Récupérateur arcanique
+279987	Forge arcanique
+279988	Enclume
+279989	Établi d’anarchiste
+279990	Laboratoire d’alchimie
+280306	Baudrier fantaisiste
+280307	Ceinturon à gadgets
+280308	Corde cliquetante
+280310	Lunettes molles
+280311	Lunettes tordues
+280312	Lunettes à bouton cassé
+280313	Lunettes cabossées
+284869	Grenade non sanctifiée
+285275	Sacoche de bombes en cuivre
+285276	Sacoche de bombes en bronze
+285277	Sacoche de bombes en fer
+285278	Sacoche de bombes en sombrefer
+285279	Marteau de forgeron fêlé
+285280	Marteau de forgeron en mithril
+285281	Marteau de forgeron en arcanite
+285872	Mantelet du Grand croisé
+285873	Espaulier brisé de Vaillefendre
+285960	Échantillon de permagivre
+285962	Chevalière de Gandling
+286152	Poisson cuirassé
+291005	Appât de campeur
+]=], 2, 2)

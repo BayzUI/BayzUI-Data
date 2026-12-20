@@ -1,7 +1,8 @@
 local D = BayzUI_Data or {}
 BayzUI_Data = D
 
-local type, pairs, ipairs, pcall, tostring, next, tremove = type, pairs, ipairs, pcall, tostring, next, table.remove
+local type, pairs, ipairs, pcall, tostring, tonumber, next, tremove = type, pairs, ipairs, pcall, tostring, tonumber, next, table.remove
+local loadstring, find, sub = loadstring, string.find, string.sub
 
 D.formatVersion = 2
 D.modules = D.modules or {}
@@ -115,20 +116,323 @@ D._Changed = changed
 
 local listeners = {}
 local chunks = {}
+local packedByTable = {}
+local peekCache = {}
+local PEEK_CACHE_LIMIT = 256
+local PEEK_MISS = {}
+local SLICE_BUDGET_MS = 6.5
 
-function D._WantLocale(locale)
-    local client = D.ClientLocale()
-    return locale == client or locale == "enUS"
+local function addonWillLoad(addonName)
+    local A = C_AddOns
+    if type(A) ~= "table" then return false end
+    if type(A.IsAddOnLoaded) == "function" then
+        local ok, loaded = pcall(A.IsAddOnLoaded, addonName)
+        if ok and loaded then return true end
+    end
+    if type(A.DoesAddOnExist) == "function" then
+        local okE, exists = pcall(A.DoesAddOnExist, addonName)
+        if okE and exists == false then return false end
+    end
+    if type(A.GetAddOnEnableState) ~= "function" then return false end
+    local who = type(UnitName) == "function" and UnitName("player") or nil
+    local ok, state = pcall(A.GetAddOnEnableState, addonName, who)
+    if not ok or type(state) ~= "number" or state == 0 then return false end
+    if type(A.IsAddOnLoadable) == "function" then
+        local okL, loadable = pcall(A.IsAddOnLoadable, addonName, who)
+        if okL and loadable == false then return false end
+    end
+    return true
 end
 
-function D._RegisterChunk(name, fn)
-    if type(name) ~= "string" or type(fn) ~= "function" then return end
+local function mapFinderWillLoad()
+    return addonWillLoad("BayzUI-MapFinder")
+end
+
+local function canCheckInstalledAddons()
+    local A = C_AddOns
+    if type(A) ~= "table" or type(A.GetNumAddOns) ~= "function"
+        or type(A.DoesAddOnExist) ~= "function"
+        or type(A.GetAddOnEnableState) ~= "function" then
+        return false
+    end
+    local ok, n = pcall(A.GetNumAddOns)
+    return ok and type(n) == "number" and n > 0
+end
+
+local MAPFINDER_PROVIDED = {
+    Spawns = true,
+    ShareSeed = true,
+    QuestMap = true,
+    QuestLevels = true,
+    Rares = true,
+}
+
+local MODULE_CONSUMERS = {
+    Gear = { "BayzUI-BestGear" },
+    Recipes = { "BayzUI-Professions" },
+    Dungeons = { "BayzUI-DungeonGuide", "BayzUI-BestGear", "BayzUI-FlightMap" },
+}
+
+function D.ModuleConsumers(name)
+    local key = type(name) == "string" and name or nil
+    local list = key and MODULE_CONSUMERS[key] or nil
+    if not list then return nil end
+    local copy = {}
+    for i = 1, #list do copy[i] = list[i] end
+    return copy
+end
+
+function D.ModuleProvider(name)
+    if type(name) ~= "string" then return nil end
+    if MAPFINDER_PROVIDED[name] then return "BayzUI-MapFinder" end
+    return nil
+end
+
+function D._WantModule(name)
+    if D._keepAllModules then return true end
+    if MAPFINDER_PROVIDED[name] and mapFinderWillLoad() then
+        return false
+    end
+    local consumers = MODULE_CONSUMERS[name]
+    if consumers and canCheckInstalledAddons() then
+        for i = 1, #consumers do
+            if addonWillLoad(consumers[i]) then return true end
+        end
+        return false
+    end
+    return true
+end
+
+function D._WantLocale(locale)
+    if D._loadAllLocales then return true end
+    local client = D.ClientLocale()
+    return locale == client or locale == "enUS" or locale == "koKR"
+end
+
+local function addChunk(name, item)
     local list = chunks[name]
     if not list then
         list = {}
         chunks[name] = list
     end
-    list[#list + 1] = fn
+    list[#list + 1] = item
+end
+
+function D._RegisterChunk(name, fn)
+    if type(name) ~= "string" or type(fn) ~= "function" then return end
+    if not D._WantModule(name) then return end
+    addChunk(name, fn)
+end
+
+function D._RegisterSource(name, src)
+    if type(name) ~= "string" or type(src) ~= "string" then return end
+    if not D._WantModule(name) then return end
+    addChunk(name, src)
+end
+
+function D._RegisterPacked(name, mode, tableName, payload, ver, fmt, done)
+    if type(name) ~= "string" or type(mode) ~= "string" or type(tableName) ~= "string" or type(payload) ~= "string" then return end
+    if not D._WantModule(name) then return end
+    local desc = { mode, tableName, payload, ver, fmt, done }
+    addChunk(name, desc)
+    if mode == "sv" or mode == "nv" or mode == "ss" then
+        local byTbl = packedByTable[name]
+        if not byTbl then
+            byTbl = {}
+            packedByTable[name] = byTbl
+        end
+        local list = byTbl[tableName]
+        if not list then
+            list = {}
+            byTbl[tableName] = list
+        end
+        list[#list + 1] = desc
+    end
+end
+
+local function peekBucket(modKey, tableName)
+    local byTbl = peekCache[modKey]
+    if not byTbl then
+        byTbl = {}
+        peekCache[modKey] = byTbl
+    end
+    local bucket = byTbl[tableName]
+    if not bucket then
+        bucket = { vals = {}, ring = {}, head = 0 }
+        byTbl[tableName] = bucket
+    end
+    return bucket
+end
+
+function D._HasTable(module, tableName)
+    local key = resolve(module)
+    if D.Peek(key, tableName) ~= nil then return true end
+    local byTbl = packedByTable[key]
+    return (byTbl and byTbl[tableName] ~= nil) and true or false
+end
+
+function D._PeekPacked(module, tableName, key)
+    local modKey = resolve(module)
+    local m = D.modules[modKey]
+    if m and (modKey == "Core" or (m.loaded and m.compatible)) then
+        local t = m[tableName]
+        if type(t) == "table" then return t[key], true end
+        return nil, true
+    end
+    if m and type(m[tableName]) == "table" and key ~= nil then
+        local partial = m[tableName][key]
+        if partial ~= nil then return partial, true end
+    end
+    local byTbl = packedByTable[modKey]
+    local descs = byTbl and byTbl[tableName]
+    if not descs then return nil, false end
+    if key == nil then return nil, true end
+    local bucket = peekBucket(modKey, tableName)
+    local cached = bucket.vals[key]
+    if cached ~= nil then
+        if cached == PEEK_MISS then return nil, true end
+        return cached, true
+    end
+    local firstMode = descs[1][1]
+    local keyStr
+    if firstMode == "ss" then
+        if type(key) ~= "string" or key == "" then return nil, true end
+        keyStr = key
+    else
+        if type(key) ~= "number" then return nil, true end
+        keyStr = tostring(key)
+    end
+    local prefix = keyStr .. "\t"
+    local prefixLen = #prefix
+    local needle = "\n" .. prefix
+    local needleLen = #needle
+    local val = nil
+    for i = 1, #descs do
+        local desc = descs[i]
+        local payload = desc[3]
+        if type(payload) == "string" and #payload >= prefixLen then
+            local valStart = nil
+            if sub(payload, 1, prefixLen) == prefix then
+                valStart = prefixLen + 1
+            else
+                local hit = find(payload, needle, 1, true)
+                if hit then valStart = hit + needleLen end
+            end
+            if valStart then
+                local nl = find(payload, "\n", valStart, true) or (#payload + 1)
+                local raw = sub(payload, valStart, nl - 1)
+                val = (desc[1] == "nv") and tonumber(raw) or raw
+                break
+            end
+        end
+    end
+    local head = (bucket.head % PEEK_CACHE_LIMIT) + 1
+    local oldKey = bucket.ring[head]
+    if oldKey ~= nil then bucket.vals[oldKey] = nil end
+    bucket.ring[head] = key
+    bucket.vals[key] = (val == nil) and PEEK_MISS or val
+    bucket.head = head
+    return val, true
+end
+
+local function runPacked(name, desc, deadline, profiler)
+    local mode, tableName, payload, ver, fmt, done = desc[1], desc[2], desc[3], desc[4], desc[5], desc[6]
+    if not desc._began then
+        desc._began = true
+        if ver ~= nil then D._Begin(name, ver, fmt) end
+    end
+    local T = D._Table(name, tableName)
+    local len = #payload
+    local pos = desc._pos or 1
+    local rows = 0
+    if mode == "sv" then
+        while pos <= len do
+            local tab = find(payload, "\t", pos, true)
+            if not tab then pos = len + 1; break end
+            local nl = find(payload, "\n", tab + 1, true) or (len + 1)
+            T[tonumber(sub(payload, pos, tab - 1))] = sub(payload, tab + 1, nl - 1)
+            pos = nl + 1
+            rows = rows + 1
+            if deadline and rows % 256 == 0 and profiler() >= deadline then
+                desc._pos = pos
+                return false
+            end
+        end
+    elseif mode == "nv" then
+        while pos <= len do
+            local tab = find(payload, "\t", pos, true)
+            if not tab then pos = len + 1; break end
+            local nl = find(payload, "\n", tab + 1, true) or (len + 1)
+            T[tonumber(sub(payload, pos, tab - 1))] = tonumber(sub(payload, tab + 1, nl - 1))
+            pos = nl + 1
+            rows = rows + 1
+            if deadline and rows % 256 == 0 and profiler() >= deadline then
+                desc._pos = pos
+                return false
+            end
+        end
+    elseif mode == "ss" then
+        while pos <= len do
+            local tab = find(payload, "\t", pos, true)
+            if not tab then pos = len + 1; break end
+            local nl = find(payload, "\n", tab + 1, true) or (len + 1)
+            T[sub(payload, pos, tab - 1)] = sub(payload, tab + 1, nl - 1)
+            pos = nl + 1
+            rows = rows + 1
+            if deadline and rows % 256 == 0 and profiler() >= deadline then
+                desc._pos = pos
+                return false
+            end
+        end
+    elseif mode == "sp" then
+        while pos <= len do
+            local bar = find(payload, "|", pos, true)
+            if not bar then pos = len + 1; break end
+            local nl = find(payload, "\n", bar + 1, true) or (len + 1)
+            local list, n = {}, 0
+            local p = bar + 1
+            while p < nl do
+                local c1 = find(payload, ",", p, true)
+                if not c1 or c1 >= nl then break end
+                local c2 = find(payload, ",", c1 + 1, true)
+                local c3 = c2 and find(payload, ",", c2 + 1, true)
+                if not c3 or c3 >= nl then break end
+                local semi = find(payload, ";", c3 + 1, true)
+                local stop = (semi and semi < nl) and semi or nl
+                n = n + 1
+                list[n] = {
+                    tonumber(sub(payload, p, c1 - 1)),
+                    tonumber(sub(payload, c1 + 1, c2 - 1)),
+                    tonumber(sub(payload, c2 + 1, c3 - 1)),
+                    tonumber(sub(payload, c3 + 1, stop - 1)),
+                }
+                p = stop + 1
+            end
+            local comma = find(payload, ",", pos, true)
+            if comma and comma < bar then
+                local q = pos
+                while q < bar do
+                    local nxt = find(payload, ",", q, true)
+                    local stop = (nxt and nxt < bar) and nxt or bar
+                    T[tonumber(sub(payload, q, stop - 1))] = list
+                    q = stop + 1
+                end
+            else
+                T[tonumber(sub(payload, pos, bar - 1))] = list
+            end
+            pos = nl + 1
+            rows = rows + 1
+            if deadline and rows % 128 == 0 and profiler() >= deadline then
+                desc._pos = pos
+                return false
+            end
+        end
+    else
+        error("unknown packed mode: " .. tostring(mode))
+    end
+    desc._pos = nil
+    if done then D._Done(name) end
+    return true
 end
 
 function D._Begin(name, version, formatVersion)
@@ -169,6 +473,8 @@ function D._Done(name)
     local m = D.modules[name]
     if not m then return end
     m.loaded = true
+    packedByTable[name] = nil
+    peekCache[name] = nil
     local list = listeners[name]
     listeners[name] = nil
     if list and m.compatible then
@@ -280,30 +586,77 @@ local function finish(e)
     if not ok then changed(e.key) end
 end
 
-local function loadNow(e)
+local function runChunkItem(key, item, deadline, profiler)
+    local kind = type(item)
+    if kind == "function" then
+        return pcall(item), true
+    elseif kind == "string" then
+        local fn = loadstring(item, key)
+        return fn ~= nil and pcall(fn) or false, true
+    elseif kind == "table" then
+        local ok, completed = pcall(runPacked, key, item, deadline, profiler)
+        return ok, completed == true
+    end
+    return true, true
+end
+
+local function loadChunksSlice(e, deadline, profiler)
     local list = chunks[e.key]
-    if list then
-        chunks[e.key] = nil
-        e.loading = true
+    if not list then return nil end
+    e.loading = true
+    if not e.countedLoad then
+        e.countedLoad = true
         D.stats.loads = D.stats.loads + 1
-        for i = 1, #list do
-            local ok = pcall(list[i])
+    end
+    local idx = e.chunkIndex or 1
+    local total = e.chunkTotal or #list
+    e.chunkTotal = total
+    while idx <= total do
+        local item = list[idx]
+        if item ~= nil then
+            local ok, completed = runChunkItem(e.key, item, deadline, profiler)
             if not ok then
+                chunks[e.key] = nil
+                packedByTable[e.key] = nil
+                peekCache[e.key] = nil
+                e.chunkIndex = nil
+                e.chunkTotal = nil
                 e.loading = nil
                 e.reason = "ERROR"
-                return false
+                return false, "ERROR"
             end
+            if not completed then
+                e.chunkIndex = idx
+                return nil, "YIELD"
+            end
+            list[idx] = nil
         end
-        e.loading = nil
-        if not D.IsLoaded(e.key) then
-            e.reason = "NOT_LOADED"
-            return false
+        idx = idx + 1
+        e.chunkIndex = idx
+        if deadline and idx <= total and profiler() >= deadline then
+            return nil, "YIELD"
         end
-        if not D.IsAvailable(e.key) then
-            e.reason = "INCOMPATIBLE"
-            return false
-        end
-        return true
+    end
+    chunks[e.key] = nil
+    packedByTable[e.key] = nil
+    peekCache[e.key] = nil
+    e.chunkIndex = nil
+    e.chunkTotal = nil
+    e.loading = nil
+    if not D.IsLoaded(e.key) then
+        e.reason = "NOT_LOADED"
+        return false, "NOT_LOADED"
+    end
+    if not D.IsAvailable(e.key) then
+        e.reason = "INCOMPATIBLE"
+        return false, "INCOMPATIBLE"
+    end
+    return true
+end
+
+local function loadNow(e)
+    if chunks[e.key] then
+        return loadChunksSlice(e, nil, nil)
     end
     local loader = (C_AddOns and C_AddOns.LoadAddOn) or (type(LoadAddOn) == "function" and LoadAddOn) or nil
     if not loader then
@@ -342,28 +695,38 @@ local function step()
         stopPump()
         return
     end
-    local key = tremove(queue, 1)
+    local key = queue[1]
     if not key then
         stopPump()
         return
     end
-    queued[key] = nil
     local e = entries[key]
-    if e and wanted(e) then
-        if not D.IsLoaded(key) and not e.reason then
+    if not (e and wanted(e)) then
+        tremove(queue, 1)
+        queued[key] = nil
+        if queue[1] == nil then stopPump() end
+        return
+    end
+    if not D.IsLoaded(key) and not e.reason then
+        if chunks[key] then
+            local profiler = type(debugprofilestop) == "function" and debugprofilestop or nil
+            local deadline = profiler and (profiler() + SLICE_BUDGET_MS) or nil
+            local _, why = loadChunksSlice(e, deadline, profiler)
+            if why == "YIELD" then return end
+        else
             local _, why = loadNow(e)
             if why == "COMBAT" then
                 if inCombat() then
-                    queued[key] = true
-                    table.insert(queue, 1, key)
                     stopPump()
                     return
                 end
                 e.reason = "NOT_LOADED"
             end
         end
-        finish(e)
     end
+    tremove(queue, 1)
+    queued[key] = nil
+    finish(e)
     if queue[1] == nil then stopPump() end
 end
 
@@ -422,7 +785,14 @@ function D.Load(name, callback)
             e.calls[#e.calls + 1] = callback
         end
     end
-    if e.loading then return false, "LOADING" end
+    if e.loading then
+        if chunks[key] and not inCombat() then
+            local ok, why = loadChunksSlice(e, nil, nil)
+            finish(e)
+            return ok, e.reason or why
+        end
+        return false, "LOADING"
+    end
     if inCombat() then
         if not e.calls then e.retry = true end
         enqueue(key)
@@ -561,24 +931,6 @@ end)
 function D.SeedOwner()
     if _G.BayzUI_ShareSeed == nil then return "none" end
     return seedIsOurs and "data" or "other"
-end
-
-local function mapFinderWillLoad()
-    local A = C_AddOns
-    if type(A) ~= "table" then return false end
-    if type(A.IsAddOnLoaded) == "function" then
-        local ok, loaded = pcall(A.IsAddOnLoaded, "BayzUI-MapFinder")
-        if ok and loaded then return true end
-    end
-    if type(A.GetAddOnEnableState) ~= "function" then return false end
-    local who = type(UnitName) == "function" and UnitName("player") or nil
-    local ok, state = pcall(A.GetAddOnEnableState, "BayzUI-MapFinder", who)
-    if not ok or type(state) ~= "number" or state == 0 then return false end
-    if type(A.IsAddOnLoadable) == "function" then
-        local okL, loadable = pcall(A.IsAddOnLoadable, "BayzUI-MapFinder", who)
-        if okL and loadable == false then return false end
-    end
-    return true
 end
 
 local selfLoaded = false

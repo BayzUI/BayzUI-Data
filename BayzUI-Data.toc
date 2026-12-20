@@ -55,6 +55,7 @@ Catalog\Pages\LocalRecipes_AB.lua
 Modules\Crafting\Crafting_001.lua
 Modules\Crafting\Crafting_002.lua
 Modules\Crafting\Crafting_003.lua
+Modules\Crafting\Crafting_004.lua
 Modules\Dungeons\Dungeons_001.lua
 Modules\Dungeons\Dungeons_002.lua
 Modules\Dungeons\Dungeons_003.lua
@@ -63,11 +64,6 @@ Modules\Gear\Gear_002.lua
 Modules\Gear\Gear_003.lua
 Modules\Gear\Gear_004.lua
 Modules\Gear\Gear_005.lua
-Modules\Gear\Gear_006.lua
-Modules\Gear\Gear_007.lua
-Modules\Gear\Gear_008.lua
-Modules\Gear\Gear_009.lua
-Modules\Gear\Gear_010.lua
 Modules\ItemSources\ItemSources_001.lua
 Modules\ItemSources\ItemSources_002.lua
 Modules\ItemSources\ItemSources_003.lua
@@ -75,6 +71,7 @@ Modules\NameExtras\NameExtras_001.lua
 Modules\Names-deDE\Names_001.lua
 Modules\Names-deDE\Names_002.lua
 Modules\Names-deDE\Names_003.lua
+Modules\Names-deDE\Names_004.lua
 Modules\Names-enUS\Names_001.lua
 Modules\Names-enUS\Names_002.lua
 Modules\Names-enUS\Names_003.lua
@@ -82,9 +79,11 @@ Modules\Names-enUS\Names_004.lua
 Modules\Names-esES\Names_001.lua
 Modules\Names-esES\Names_002.lua
 Modules\Names-esES\Names_003.lua
+Modules\Names-esES\Names_004.lua
 Modules\Names-frFR\Names_001.lua
 Modules\Names-frFR\Names_002.lua
 Modules\Names-frFR\Names_003.lua
+Modules\Names-frFR\Names_004.lua
 Modules\Names-koKR\Names_001.lua
 Modules\Names-koKR\Names_002.lua
 Modules\Names-koKR\Names_003.lua
@@ -102,7 +101,6 @@ Modules\Names-zhTW\Names_001.lua
 Modules\Names-zhTW\Names_002.lua
 Modules\Names-zhTW\Names_003.lua
 Modules\NpcInfo\NpcInfo_001.lua
-Modules\NpcInfo\NpcInfo_002.lua
 Modules\QuestLevels\QuestLevels_001.lua
 Modules\QuestMap\QuestMap_001.lua
 Modules\QuestMap\QuestMap_002.lua
@@ -127,5 +125,3 @@ Modules\Spawns\Spawns_009.lua
 Modules\Spawns\Spawns_010.lua
 Modules\Spawns\Spawns_011.lua
 Modules\Spawns\Spawns_012.lua
-Modules\Spawns\Spawns_013.lua
-Modules\Spawns\Spawns_014.lua

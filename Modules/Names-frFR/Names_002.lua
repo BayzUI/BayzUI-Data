@@ -1,10393 +1,7422 @@
-if not (BayzUI_Data and BayzUI_Data._RegisterChunk) then return end
-BayzUI_Data._RegisterChunk("Names-frFR", function()
-local T
-T = BayzUI_Data._Table("Names-frFR", "npc")
-T[3632]="Rampant déviant"
-T[3633]="Tueur déviant"
-T[3634]="Traqueur déviant"
-T[3636]="Ravageur déviant"
-T[3637]="Gardien déviant"
-T[3638]="Ectoplasme dévorant"
-T[3639]="Sentinelle Tysha Lamelune"
-T[3640]="Ectoplasme grandissant"
-T[3641]="Rôdeur déviant"
-T[3644]="Cerellean Blanchegriffe"
-T[3649]="Thundris Tissevent"
-T[3650]="Asterion"
-T[3652]="Trigore le Flagelleur"
-T[3653]="Kresh"
-T[3655]="Magglish le Dingue"
-T[3657]="Sentinelle Elissa Brise-stellaire"
-T[3658]="Lizzarik"
-T[3659]="Jorb"
-T[3660]="Athrikus Narassin"
-T[3661]="Balthule Frappelombre"
-T[3662]="Delmanis le Haï"
-T[3663]="Delgren le Purificateur"
-T[3664]="Ilkrud Magthrull"
-T[3665]="Grutier Bigglefuzz"
-T[3666]="Crackboum Tournelevier"
-T[3667]="Anaya Coursaurore"
-T[3669]="Seigneur Cobrahn"
-T[3670]="Seigneur Pythas"
-T[3672]="Boahn"
-T[3673]="Seigneur Serpentis"
-T[3674]="Skum"
-T[3678]="Disciple de Naralex"
-T[3679]="Naralex"
-T[3681]="Feu follet"
-T[3682]="Vrang Fauvétripe"
-T[3683]="Piéniklé"
-T[3684]="Dizzjointure"
-T[3685]="Harb Sabot-griffu"
-T[3688]="Reban Cours-en-liberté"
-T[3689]="Laer Cours-les-steppes"
-T[3690]="Kar Chante-l'orage"
-T[3691]="Raene Mène-loup"
-T[3692]="Volcor"
-T[3693]="Terenthis"
-T[3695]="Griffe-sinistre"
-T[3696]="Ran Dent-rouge"
-T[3698]="Bolyun"
-T[3700]="Jadenvis Guettemer"
-T[3701]="Tharnariun Soigneflore"
-T[3702]="Alanndarian Chantenuit"
-T[3703]="Krulmoo Pleine-lune"
-T[3704]="Mahani"
-T[3705]="Gahroot"
-T[3706]="Tai'jin"
-T[3707]="Ken'jai"
-T[3708]="Gruna"
-T[3711]="Myrmidon Irequeue"
-T[3712]="Rasoir Irequeue"
-T[3713]="Chevaucheur des vagues Irequeue"
-T[3715]="Sorcière des mers Irequeue"
-T[3717]="Ensorceleuse Irequeue"
-T[3721]="Hydre Fouettebrume"
-T[3722]="Ecorcheuse Fouettebrume"
-T[3725]="Sectateur de la Rive noire"
-T[3727]="Massacreur de la Rive noire"
-T[3728]="Adepte de la Rive noire"
-T[3730]="Excavateur de la Rive noire"
-T[3732]="Chercheur réprouvé"
-T[3733]="Herboriste réprouvé"
-T[3734]="Nervi réprouvé"
-T[3735]="Apothicaire Falthis"
-T[3736]="Assassin Mordenthal"
-T[3737]="Bondisseur Crache-sel"
-T[3739]="Guerrier Crache-sel"
-T[3740]="Marche-boue Crache-sel"
-T[3742]="Oracle Crache-sel"
-T[3743]="Guerrier Vile-sylve"
-T[3745]="Guide Vile-sylve"
-T[3746]="Protecteur Vile-sylve"
-T[3748]="Chaman Vile-sylve"
-T[3749]="Ursa Vile-sylve"
-T[3750]="Totémique Vile-sylve"
-T[3752]="Voleur de Xavian"
-T[3754]="Traître de Xavian"
-T[3755]="Gangrelige de Xavian"
-T[3757]="Implorateur de l’enfer de Xavian"
-T[3758]="Satyre Gangremusc"
-T[3759]="Voleur Gangremusc"
-T[3762]="Gangrelige Gangremusc"
-T[3763]="Traqueur des ombres Gangremusc"
-T[3765]="Satyre Mornecoeur"
-T[3767]="Entourloupeur Mornecoeur"
-T[3770]="Traqueur des ombres Mornecoeur"
-T[3771]="Implorateur de l’enfer Mornecoeur"
-T[3772]="Gangregarde inférieur"
-T[3773]="Akkrilus"
-T[3774]="Gangretueur"
-T[3779]="Syurana"
-T[3780]="Mange-mousse Sombretaillis"
-T[3781]="Forme-bois Sombretaillis"
-T[3782]="Bouge-pierre Sombretaillis"
-T[3783]="Invocateur de pluie Sombretaillis"
-T[3784]="Arracheur Sombretaillis"
-T[3789]="Déchireur Frayeloup"
-T[3791]="Tisseur des ombres Frayeloup"
-T[3792]="Chef de meute Frayeloup"
-T[3797]="Protecteur cénarien"
-T[3799]="Druide disjoint"
-T[3801]="Dormeur disjoint"
-T[3802]="Rêveur disjoint"
-T[3803]="Gardien disjoint"
-T[3804]="Intrus réprouvé"
-T[3806]="Infiltrateur réprouvé"
-T[3807]="Assassin réprouvé"
-T[3808]="Traqueur sombre réprouvé"
-T[3809]="Ours d’Orneval"
-T[3810]="Vieil ours d’Orneval"
-T[3811]="Ours d’Orneval géant"
-T[3812]="Clampant cliquetant"
-T[3814]="Clampant épineux"
-T[3815]="Dragon frappeur"
-T[3816]="Cerf sauvage"
-T[3817]="Cerf à corne noire"
-T[3818]="Vieux cerf à corne noire"
-T[3819]="Traqueuse Ronce-sauvage"
-T[3820]="Crache-venin Ronce-sauvage"
-T[3821]="Rôdeuse Ronce-sauvage"
-T[3823]="Coureur Patte-fantôme"
-T[3824]="Hurleur Patte-fantôme"
-T[3825]="Alpha Patte-fantôme"
-T[3833]="Redresseur de torts cénarien"
-T[3834]="Ancien affolé"
-T[3835]="Crapaud-bile"
-T[3836]="Montagnarde Minigravillon"
-T[3838]="Vesprystus"
-T[3840]="Druide du Croc"
-T[3841]="Caylais Plumelune"
-T[3842]="Brombar Higgleby"
-T[3845]="Shindrell Prestefeu"
-T[3846]="Talen"
-T[3847]="Orendil Largefeuille"
-T[3848]="Kayneth Mortebrise"
-T[3849]="Nécrotraqueur Adamant"
-T[3850]="Ensorceleur Ashcrombe"
-T[3851]="Poil-blanc Ombrecroc"
-T[3853]="Marche-lune d'Ombrecroc"
-T[3854]="Garde-loup d'Ombrecroc"
-T[3855]="Ténébreux d'Ombrecroc"
-T[3857]="Glouton d'Ombrecroc"
-T[3859]="Enragé d'Ombrecroc"
-T[3861]="Worg pâle"
-T[3862]="Worg écumant"
-T[3863]="Horreur Lupine"
-T[3866]="Chauve-souris vile"
-T[3868]="Sanguinaire"
-T[3872]="Capitaine Ligemort"
-T[3873]="Officier tourmenté"
-T[3875]="Serviteur hanté"
-T[3877]="Gardien gémissant"
-T[3880]="Sentinelle Melyria Ombregivre"
-T[3881]="Grimtak"
-T[3882]="Zlagk"
-T[3883]="Moodan Blé-du-soleil"
-T[3884]="Jhawna Vent-d'avoine"
-T[3885]="Sentinelle Velene Heurtétoile"
-T[3886]="Tranchegriffe le Boucher"
-T[3887]="Baron d'Argelaine"
-T[3888]="Korra"
-T[3890]="Brakgul Porte-mort"
-T[3891]="Cadavre de Teronis"
-T[3892]="Relara Blanchelune"
-T[3894]="Pelturas Blanchelune"
-T[3897]="Krolg"
-T[3901]="Illiyana"
-T[3914]="Rethiltripe"
-T[3915]="Dagri"
-T[3916]="Shael'dryn"
-T[3917]="Elémentaire d’eau souillé"
-T[3919]="Ancien flétri"
-T[3920]="Anilia"
-T[3921]="Ursa Crin-de-Chardon"
-T[3922]="Totémique Crin-de-Chardon"
-T[3923]="Protecteur Crin-de-Chardon"
-T[3924]="Chaman Crin-de-Chardon"
-T[3925]="Vengeur Crin-de-Chardon"
-T[3926]="Guide Crin-de-Chardon"
-T[3927]="Maître-loup Nandos"
-T[3928]="Gelée pourrissante"
-T[3931]="Oracle Sombretaillis"
-T[3932]="Garde de Dent-rouge"
-T[3933]="Hai'zan"
-T[3934]="Boorand Vent-des-plaines l'aubergiste"
-T[3935]="Toddrick"
-T[3936]="Shandris Pennelune"
-T[3937]="Kira Chantéclat"
-T[3940]="Taneel Sombrebois"
-T[3941]="Uthil Huchelune"
-T[3942]="Mavoris Eclairciel"
-T[3943]="Ruuzel"
-T[3944]="Prêtresse Irequeue"
-T[3945]="Caravanier Ruzzgot"
-T[3947]="Constructeur naval gobelin"
-T[3948]="Honni Doravoine"
-T[3951]="Bhaldaran Corvelombre"
-T[3952]="Aeolynn"
-T[3953]="Tandaan Clairecrin"
-T[3954]="Dalria"
-T[3955]="Shandrina"
-T[3956]="Harklan Bosquelune"
-T[3958]="Lardan"
-T[3959]="Nantar"
-T[3960]="Ulthaan"
-T[3961]="Maliynn"
-T[3962]="Haljan Chênecoeur"
-T[3963]="Danlaar Foulenuit"
-T[3964]="Kylanna"
-T[3965]="Cylania Traqueracine"
-T[3967]="Aayndia Florebise"
-T[3969]="Fahran Sourdelame"
-T[3970]="Llana"
-T[3974]="Maître-chien Loksey"
-T[3975]="Hérode"
-T[3976]="Commandant écarlate Mograine"
-T[3977]="Grande inquisitrice Blanchetête"
-T[3978]="Sage Recherche-la-vérité"
-T[3979]="Bibliothécaire Mae Blêmepoussière"
-T[3980]="Raleigh le Dévot"
-T[3981]="Vorrel Sengutz"
-T[3982]="Monika Sengutz"
-T[3983]="Interrogateur Vislar"
-T[3984]="Nancy Vislar"
-T[3985]="Grand-père Vislar"
-T[3986]="Sarilus Souillemporte"
-T[3987]="Dal Griffe-de-sang"
-T[3988]="Opérateur de la KapitalRisk"
-T[3989]="Déboiseur de la KapitalRisk"
-T[3991]="Défricheur de la KapitalRisk"
-T[3992]="Ingénieur de la KapitalRisk"
-T[3993]="Forgeur de machines de la KapitalRisk"
-T[3994]="Gardien Albagorm"
-T[3995]="Sorcier-docteur Jin'Zil"
-T[3996]="Faldreas Goeth'Shael"
-T[3999]="Terrassier des Cisailles"
-T[4003]="Géomancien des Cisailles"
-T[4004]="Seigneur des Cisailles"
-T[4005]="Rampant des mousses profondes"
-T[4006]="Tisseuse des mousses profondes"
-T[4007]="Venimeux des mousses profondes"
-T[4008]="Lézard-tempête des falaises"
-T[4009]="Lézard-tempête des falaises déchaîné"
-T[4011]="Jeune Aile-fière"
-T[4012]="Wyverne Aile-fière"
-T[4013]="Chasseresse céleste Aile-fière"
-T[4014]="Concubine Aile-fière"
-T[4015]="Patriarche Aile-fière"
-T[4016]="Dragon-faë"
-T[4017]="Dragon-faë rusé"
-T[4018]="Coursier à ramure"
-T[4019]="Grand coursier"
-T[4020]="Bête de sève"
-T[4021]="Bête de sève corrosive"
-T[4022]="Harpie Rougefurie"
-T[4023]="Volplume Rougefurie"
-T[4024]="Tueuse Rougefurie"
-T[4025]="Embusquée Rougefurie"
-T[4026]="Imploratrice céleste Rougefurie"
-T[4027]="Sorcière des tempêtes Rougefurie"
-T[4028]="Ancien calciné"
-T[4029]="Ancien noirci"
-T[4030]="Ancien vengeur"
-T[4031]="Petite chimère"
-T[4032]="Jeune chimère"
-T[4034]="Esprit rocheux enragé"
-T[4035]="Esprit rocheux furieux"
-T[4036]="Esprit flamboyant insoumis"
-T[4037]="Ravageur ardent"
-T[4038]="Destructeur ardent"
-T[4040]="Traqueuse des grottes"
-T[4041]="Basilic brûlé"
-T[4042]="Basilic flamboyant"
-T[4043]="Galthuk"
-T[4044]="Basilic noirci"
-T[4046]="Magatha Totem-sinistre"
-T[4047]="Zor Arbre-solitaire"
-T[4048]="Falfindel Gardevoie"
-T[4049]="Seereth Bris-de-pierre"
-T[4050]="Conservateur cénarien"
-T[4051]="Botaniste cénarien"
-T[4052]="Druide cénarien"
-T[4053]="Fille de Cénarius"
-T[4054]="Soeur rieuse"
-T[4056]="Gardien de Mirkfallon"
-T[4057]="Fils de Cénarius"
-T[4061]="Dryade de Mirkfallon"
-T[4062]="Bombardier Sombrefer"
-T[4063]="Feeboz"
-T[4064]="Eclaireur Rochenoire"
-T[4065]="Sentinelle Rochenoire"
-T[4066]="Nal'taszar"
-T[4067]="Coureur crépusculaire"
-T[4070]="Bâtisseur de la KapitalRisk"
-T[4072]="Prisonnier de Jin'Zil"
-T[4073]="XT4"
-T[4074]="XT9"
-T[4075]="Rat"
-T[4076]="Blatte"
-T[4077]="Gaxim Larguerouille"
-T[4078]="Collin Mauren"
-T[4079]="Sentinelle Thenysil"
-T[4080]="Kaela Ombrelance"
-T[4081]="Lomac Rubangrenage"
-T[4082]="Grawnal"
-T[4083]="Jeeda"
-T[4084]="Chylina"
-T[4085]="Nizzik"
-T[4086]="Veenix"
-T[4087]="Arias'ta Chantelame"
-T[4088]="Elanaria"
-T[4089]="Sildanair"
-T[4090]="Astarii Cherchétoile"
-T[4091]="Jandria"
-T[4092]="Lariia"
-T[4100]="Harpie hurlante"
-T[4101]="Volplume hurlante"
-T[4104]="Imploratrice céleste hurlante"
-T[4107]="Wyverne de Haut-perchoir"
-T[4109]="Concubine de Haut-perchoir"
-T[4110]="Patriarche de Haut-perchoir"
-T[4111]="Kobold Mufle-de-gravier"
-T[4112]="Vermine Mufle-de-gravier"
-T[4113]="Mineur Mufle-de-gravier"
-T[4114]="Fourrageur Mufle-de-gravier"
-T[4116]="Géomètre Mufle-de-gravier"
-T[4117]="Serpent-nuage"
-T[4118]="Serpent-nuage venimeux"
-T[4119]="Ancien serpent-nuage"
-T[4120]="Eboulide fulminant"
-T[4124]="Puma des pointes"
-T[4126]="Traqueur des combes"
-T[4127]="Hyène Jappecroc"
-T[4128]="Traqueuse Jappecroc"
-T[4129]="Grogneuse Jappecroc"
-T[4130]="Chercheur silithide"
-T[4132]="Ravageur silithide"
-T[4133]="Bourdon silithide"
-T[4138]="Jeen'ra Coursenuit"
-T[4139]="Scorpide terrifiant"
-T[4140]="Scorpide saccageur"
-T[4142]="Tortue nacrétoile"
-T[4143]="Mordeuse nacrétoile"
-T[4144]="Tortue fouisseuse nacrétoile"
-T[4146]="Jocaste"
-T[4147]="Basilic du sel gemme"
-T[4150]="Contemplateur du sel gemme"
-T[4151]="Peau de cristal du sel gemme"
-T[4154]="Charognard des Salines"
-T[4155]="Idriana"
-T[4156]="Astaia"
-T[4158]="Vautour des Salines"
-T[4159]="Me'lynn"
-T[4160]="Ainethil"
-T[4161]="Lysheana"
-T[4163]="Syurna"
-T[4164]="Cylania"
-T[4165]="Elissa Dumas"
-T[4166]="Gazelle"
-T[4167]="Dendrythis"
-T[4168]="Elynna"
-T[4169]="Jaeana"
-T[4170]="Ellandrieth"
-T[4171]="Merelyssa"
-T[4172]="Anadyia"
-T[4173]="Landria"
-T[4175]="Vinasia"
-T[4177]="Melea"
-T[4180]="Ealyshia Murmerosée"
-T[4181]="Fyrenna"
-T[4182]="Dalmond"
-T[4183]="Naram Longuegriffe"
-T[4184]="Geenia Ombresoleil"
-T[4185]="Shaldyn"
-T[4186]="Mavralyn"
-T[4187]="Harlon Garderonce"
-T[4188]="Illyanie"
-T[4189]="Valdaron"
-T[4190]="Kyndri"
-T[4191]="Allyndia"
-T[4192]="Taldan"
-T[4193]="Grondal Lunebise"
-T[4194]="Ullanna"
-T[4195]="Tiyani"
-T[4197]="Ken'zigla"
-T[4198]="Braelyn Brasemain"
-T[4200]="Laird"
-T[4201]="Ziz Fizzik"
-T[4202]="Gerenzo Siffleclef"
-T[4203]="Ariyell Ombreciel"
-T[4204]="Firodren Mandelune"
-T[4205]="Dorion"
-T[4208]="Lairn"
-T[4209]="Garryeth"
-T[4210]="Alegorn"
-T[4211]="Dannelor"
-T[4212]="Telonis"
-T[4213]="Taladan"
-T[4214]="Erion Murmombre"
-T[4215]="Anishar"
-T[4216]="Chardryn"
-T[4217]="Mathrengyl Pasdelours"
-T[4218]="Denatharion"
-T[4219]="Fylerian Ailenuit"
-T[4220]="Cyroen"
-T[4221]="Talaelar"
-T[4222]="Voloren"
-T[4223]="Fyldan"
-T[4225]="Saenorion"
-T[4226]="Ulthir"
-T[4228]="Vaean"
-T[4229]="Mythrin'dir"
-T[4230]="Yldan"
-T[4231]="Kieran"
-T[4232]="Glorandiir"
-T[4233]="Mythidan"
-T[4234]="Andrus"
-T[4235]="Turian"
-T[4236]="Cyridan"
-T[4240]="Caynrus"
-T[4241]="Mydrannul"
-T[4242]="Compagnon sabre-de-givre"
-T[4243]="Belladone"
-T[4244]="Ombre"
-T[4248]="Hyène Pestepoil"
-T[4249]="Grogneuse Pestepoil"
-T[4250]="Chien de meute galak"
-T[4251]="Bolide gobelin"
-T[4252]="Bolide gnome"
-T[4254]="Geofram Rochorteil"
-T[4255]="Brogus Tonnebière"
-T[4256]="Golnir Rochorteil"
-T[4257]="Lana Tonnebière"
-T[4258]="Bengus Forge-profonde"
-T[4259]="Thurgrum Forge-profonde"
-T[4260]="Déchiqueteur de la KapitalRisk"
-T[4262]="Sentinelle de Darnassus"
-T[4265]="Nyoma"
-T[4266]="Danlyia"
-T[4267]="Daelyshia"
-T[4273]="Gardien Ordanus"
-T[4274]="Fenrus le Dévoreur"
-T[4275]="Archimage Arugal"
-T[4276]="Piznik"
-T[4278]="Commandant Printeval"
-T[4279]="Odo l'Aveugle"
-T[4280]="Sauveur écarlate"
-T[4281]="Eclaireur écarlate"
-T[4282]="Magicien écarlate"
-T[4283]="Sentinelle écarlate"
-T[4286]="Soldat écarlate"
-T[4287]="Vaillant écarlate"
-T[4288]="Belluaire écarlate"
-T[4289]="Evocateur écarlate"
-T[4290]="Gardien écarlate"
-T[4291]="Devin écarlate"
-T[4292]="Protecteur écarlate"
-T[4293]="Clairvoyant écarlate"
-T[4294]="Ensorceleur écarlate"
-T[4295]="Myrmidon écarlate"
-T[4296]="Adepte écarlate"
-T[4297]="Conjurateur écarlate"
-T[4298]="Défenseur écarlate"
-T[4299]="Chapelain écarlate"
-T[4300]="Sorcier écarlate"
-T[4301]="Centurion écarlate"
-T[4302]="Champion écarlate"
-T[4303]="Abbé écarlate"
-T[4304]="Chien de chasse écarlate"
-T[4305]="Kriggon Talsone"
-T[4306]="Tortionnaire écarlate"
-T[4307]="Heldan Chantetrombe"
-T[4308]="Esprit libéré"
-T[4309]="Gorm Totem-sinistre"
-T[4310]="Cor Totem-sinistre"
-T[4311]="Holgar Hache-foudre"
-T[4312]="Tharm"
-T[4314]="Gorkas"
-T[4316]="Chien de meute kolkar"
-T[4317]="Nyse"
-T[4319]="Thyssiana"
-T[4320]="Caelyb"
-T[4321]="Baldruc"
-T[4323]="Jeune incendiaire"
-T[4324]="Dragonnet incendiaire"
-T[4328]="Plaiedécaille Crins-de-feu"
-T[4329]="Eclaireur Crins-de-feu"
-T[4331]="Queue-cendrée Crins-de-feu"
-T[4334]="Implorateur des flammes Crins-de-feu"
-T[4339]="Soufresang"
-T[4341]="Crocilisque Sèchefange"
-T[4343]="Mordeur Sèchefange"
-T[4344]="Crocilisque tacheté Sèchefange"
-T[4345]="Crocs-lames Sèchefange"
-T[4346]="Ecorcheur nocif"
-T[4347]="Saccageur nocif"
-T[4348]="Déchiqueteur nocif"
-T[4351]="Raptor Rougefange"
-T[4352]="Hurleur Rougefange"
-T[4356]="Tranchegueule rougefange"
-T[4357]="Flagellant Rougefange"
-T[4359]="Murloc Aileron boueux"
-T[4361]="Marche-boue Aileron boueux"
-T[4362]="Cours-la-côte Aileron boueux"
-T[4363]="Oracle Aileron boueux"
-T[4364]="Guerrier Strashaz"
-T[4366]="Garde-serpent Strashaz"
-T[4368]="Myrmidon Strashaz"
-T[4370]="Sorcière de Strashaz"
-T[4371]="Sirène Strashaz"
-T[4374]="Hydre Strashaz"
-T[4376]="Araignée de Sombrebrume"
-T[4378]="Solitaire de Sombrebrume"
-T[4379]="Tisseuse de Sombrebrume"
-T[4380]="Veuve de Sombrebrume"
-T[4382]="Rampant Fane-liane"
-T[4385]="Rageur Fane-liane"
-T[4386]="Arracheur Fane-liane"
-T[4387]="Marche-bourbier Fane-liane"
-T[4388]="Jeune batteur des boues"
-T[4389]="Batteur des boues"
-T[4390]="Ancien batteur des boues"
-T[4392]="Limon des marais corrosif"
-T[4393]="Limon des marais acide"
-T[4394]="Limon des marais bouillonnant"
-T[4397]="Epineuse Rochefange"
-T[4401]="Claqueur Bourbecoque"
-T[4402]="Claque-pinces Bourbecoque"
-T[4403]="Pinceur Bourbecoque"
-T[4404]="Fouilleur Bourbecoque"
-T[4407]="Teloren"
-T[4409]="Gardien de la porte Kordurus"
-T[4412]="Rampant Sombrecroc"
-T[4414]="Crache-venin Sombrecroc"
-T[4415]="Araignée Sombrecroc géante"
-T[4416]="Carrier défias"
-T[4417]="Sous-chef défias"
-T[4418]="Sorcier défias"
-T[4419]="Maître de course Kronkenfourche"
-T[4420]="Seigneur Brusquebroche"
-T[4421]="Charlga Trancheflanc"
-T[4422]="Agathelos le Déchaîné"
-T[4423]="Protecteur de Darnassus"
-T[4424]="Aggem Malépine"
-T[4425]="Chasseur aveugle"
-T[4427]="Gardien du sceau"
-T[4428]="Nécrorateur Jargba"
-T[4429]="Mécano gobelin"
-T[4430]="Mécano gnome"
-T[4435]="Guerrier de Tranchebauge"
-T[4436]="Garde-huran de Tranchebauge"
-T[4437]="Gardien de Tranchebauge"
-T[4438]="Lanceur de Tranchebauge"
-T[4440]="Totémique de Tranchebauge"
-T[4442]="Défenseur de Tranchebauge"
-T[4444]="Nécrotraqueur Vincent"
-T[4451]="Cime-de-pierre le Vieil"
-T[4452]="Kravel Koalbarbe"
-T[4453]="Lachnouf Zéboulon"
-T[4454]="Féplouf Zéboulon"
-T[4455]="Jack Flint le rouge"
-T[4456]="Fiora Grandes-oreilles"
-T[4457]="Fourrageur Branchie-bistre"
-T[4458]="Chasseur Branchie-bistre"
-T[4459]="Oracle Branchie-bistre"
-T[4460]="Seigneur Branchie-bistre"
-T[4461]="Guerrier Branchie-bistre"
-T[4462]="Chasseur Rochenoire"
-T[4463]="Invocateur Rochenoire"
-T[4464]="Gladiateur Rochenoire"
-T[4465]="Guerrier Vilebranche"
-T[4466]="Scalpeur Vilebranche"
-T[4467]="Devin Vilebranche"
-T[4468]="Limace de jade"
-T[4469]="Limon émeraude"
-T[4472]="Vision cauchemardesque"
-T[4474]="Cadavre pourrissant"
-T[4475]="Zombie corrompu"
-T[4479]="Fardel Dabyrie"
-T[4480]="Kenata Dabyrie"
-T[4481]="Marcel Dabyrie"
-T[4483]="Moktar Krin"
-T[4484]="Feero Main-de-fer"
-T[4485]="Belgrom Cogneroche"
-T[4486]="Genavie Callow"
-T[4488]="Parqual Fintallas"
-T[4489]="Braug Esprit-troublé"
-T[4493]="Vengeur écarlate"
-T[4494]="Lieur de sort écarlate"
-T[4495]="Chef-mécanicien gnome"
-T[4496]="Chef-mécanicien gobelin"
-T[4498]="Maurin Craquossement"
-T[4499]="Rok'Alim le Marteleur"
-T[4500]="Seigneur Mok'Morokk"
-T[4501]="Draz'Zilb"
-T[4502]="Tharg"
-T[4503]="Pilebou Piessale"
-T[4505]="Matelot de la Voile sanglante"
-T[4506]="Mousse de la Voile sanglante"
-T[4507]="Daisy"
-T[4508]="Willix l’Importateur"
-T[4510]="Heralath Ruissefriche"
-T[4511]="Agam'ar"
-T[4512]="Agam'ar décrépi"
-T[4514]="Agam'ar déchaîné"
-T[4515]="Acolyte de la Tête de Mort"
-T[4516]="Adepte de la Tête de Mort"
-T[4517]="Prêtre de la Tête de Mort"
-T[4518]="Sage de la Tête de Mort"
-T[4519]="Prophète de la Tête de Mort"
-T[4520]="Géomancienne de Tranchebauge"
-T[4521]="Treshala Ruissefriche"
-T[4522]="Lève-poussière de Tranchebauge"
-T[4523]="Tremble-terre de Tranchebauge"
-T[4525]="Brise-terre de Tranchebauge"
-T[4530]="Dresseur de Tranchebauge"
-T[4531]="Maître des bêtes de Tranchebauge"
-T[4532]="Belluaire de Tranchebauge"
-T[4538]="Chauve-souris du kraal"
-T[4539]="Grande chauve-souris du kraal"
-T[4540]="Moine écarlate"
-T[4541]="Sang d'Agamaggan"
-T[4542]="Grand Inquisiteur Fairbanks"
-T[4543]="Mage de sang Thalnos"
-T[4544]="Krueg Casse-crâne"
-T[4545]="Nag'zehn"
-T[4546]="Bor'zehn"
-T[4547]="Tarkreu Traqueur-des-ombres"
-T[4549]="William Montague"
-T[4550]="Ophelia Montague"
-T[4551]="Michael Garrett"
-T[4552]="Eunice Burch"
-T[4553]="Ronald Burch"
-T[4554]="Grisette Fauve"
-T[4555]="Eleanor Rusk"
-T[4556]="Gordon Wendham"
-T[4557]="Louis Warren"
-T[4558]="Lauren Newcomb"
-T[4559]="Timothy Weldon"
-T[4560]="Walter Ellingson"
-T[4561]="Daniel Bartlett"
-T[4562]="Thomas Mordan"
-T[4563]="Kaal Fauche-l'âme"
-T[4564]="Luther Pickman"
-T[4565]="Richard Kerwin"
-T[4566]="Kaelystia Porte-haine"
-T[4567]="Pierce Shackleton"
-T[4568]="Anastasia Hartwell"
-T[4569]="Charles Seaton"
-T[4570]="Sydney Upton"
-T[4571]="Morley Bates"
-T[4572]="Silas Zimmer"
-T[4573]="Armand Cromwell"
-T[4574]="Lizbeth Cromwell"
-T[4575]="Hannah Akeley"
-T[4576]="Josef Gregorian"
-T[4577]="Millie Gregorian"
-T[4578]="Josephine Lister"
-T[4580]="Lucille Castleton"
-T[4581]="Salazar Bloch"
-T[4582]="Carolyn Ward"
-T[4583]="Miles Dexter"
-T[4584]="Gregory Charles"
-T[4585]="Ezekiel Graves"
-T[4586]="Graham Van Talen"
-T[4587]="Elizabeth Van Talen"
-T[4588]="Arthur Moore"
-T[4589]="Joseph Moore"
-T[4590]="Jonathan Chambers"
-T[4591]="Mary Edras"
-T[4592]="Nathaniel Steenwick"
-T[4593]="Christoph Walker"
-T[4594]="Angela Curthas"
-T[4595]="Baltus Fowler"
-T[4596]="James Van Brunt"
-T[4597]="Samuel Van Brunt"
-T[4598]="Brom Killian"
-T[4599]="Sarah Killian"
-T[4600]="Geoffrey Hartwell"
-T[4601]="Francis Eliot"
-T[4602]="Benijah Fenner"
-T[4603]="Nicholas Atwood"
-T[4604]="Abigail Sawyer"
-T[4605]="Basil Frye"
-T[4606]="Aelthalyste"
-T[4607]="Père Lankester"
-T[4608]="Père Lazarus"
-T[4609]="Docteur Marsh"
-T[4610]="Algernon"
-T[4611]="Docteur Herbert Halsey"
-T[4612]="Boyle"
-T[4613]="Christopher Drakul"
-T[4614]="Martha Alliestar"
-T[4615]="Katrina Alliestar"
-T[4616]="Lavinia Crowe"
-T[4617]="Thaddeus Webb"
-T[4618]="Martek l'Exilé"
-T[4619]="Geltharis"
-T[4620]="Fobeed"
-T[4623]="Champion garde-huran"
-T[4624]="Cogneur de Baie-du-Butin"
-T[4625]="Gardien de la Tête de Mort"
-T[4629]="Maître pisteur Zherin"
-T[4630]="Pozzik"
-T[4631]="Maître des quais Lozouïe"
-T[4632]="Centaure kolkar"
-T[4633]="Eclaireur kolkar"
-T[4634]="Marteleur kolkar"
-T[4635]="Chasse-vent kolkar"
-T[4636]="Seigneur de bataille kolkar"
-T[4637]="Destructeur kolkar"
-T[4638]="Eclaireur magram"
-T[4639]="Estafette magram"
-T[4640]="Querelleur magram"
-T[4641]="Chasse-vent magram"
-T[4642]="Légion-tempête magram"
-T[4643]="Coursier magram"
-T[4644]="Maraudeur magram"
-T[4645]="Marteleur magram"
-T[4646]="Estafette gelkis"
-T[4647]="Eclaireur gelkis"
-T[4648]="Poinçonneur gelkis"
-T[4649]="Chasse-vent gelkis"
-T[4651]="Implorateur de la terre gelkis"
-T[4652]="Marteleur gelkis"
-T[4653]="Maraudeur gelkis"
-T[4654]="Eclaireur maraudine"
-T[4655]="Querelleur maraudine"
-T[4656]="Marteleur maraudine"
-T[4657]="Chasse-vent maraudine"
-T[4658]="Légion-tempête maraudine"
-T[4659]="Maraudeur maraudine"
-T[4662]="Pattes-d'os magram"
-T[4663]="Augure de la Lame ardente"
-T[4664]="Saccageur de la Lame ardente"
-T[4665]="Adepte de la Lame ardente"
-T[4666]="Gangrelige de la Lame ardente"
-T[4667]="Ombremage de la Lame ardente"
-T[4668]="Invocateur de la Lame ardente"
-T[4670]="Voleur Fielfurie"
-T[4671]="Entourloupeur Fielfurie"
-T[4672]="Gangrelige Fielfurie"
-T[4673]="Traître Fielfurie"
-T[4674]="Traqueur des ombres Fielfurie"
-T[4675]="Implorateur de l’enfer Fielfurie"
-T[4676]="Infernal mineur"
-T[4677]="Garde funeste"
-T[4678]="Mange-mana"
-T[4679]="Vierge du Néant"
-T[4680]="Capitaine de la Garde funeste"
-T[4681]="Chasseur de mages"
-T[4682]="Soeur du Néant"
-T[4684]="Ensorceleuse du Néant"
-T[4685]="Chasseur tellurique"
-T[4686]="Géant Arpentefonds"
-T[4687]="Chercheur Arpentefonds"
-T[4688]="Hyène Pattes-d'os"
-T[4689]="Pattes-d'os affamée"
-T[4690]="Pattes-d'os enragée"
-T[4692]="Rapace de l'effroi"
-T[4693]="Volant de l'effroi"
-T[4694]="Déchiqueteur de l’effroi"
-T[4695]="Horreur putride"
-T[4696]="Scorpashi mordeur"
-T[4697]="Flagellant scorpashi"
-T[4699]="Empoisonneur scorpashi"
-T[4700]="Vieux kodo"
-T[4701]="Kodo mourant"
-T[4702]="Ancien kodo"
-T[4705]="Invocateur de la Lame ardente"
-T[4706]="Razzeric"
-T[4707]="Zuzubee"
-T[4708]="Shreev"
-T[4709]="Zamek"
-T[4711]="Naga Ondulame"
-T[4712]="Sorcière Ondulame"
-T[4713]="Guerrier Ondulame"
-T[4714]="Myrmidon Ondulame"
-T[4715]="Queue-rasoir Ondulame"
-T[4716]="Chasse-marée Ondulame"
-T[4718]="Oracle Ondulame"
-T[4719]="Sorcière des mers Ondulame"
-T[4720]="Séhouf Zéboulon"
-T[4721]="Zangen Sabot-de-pierre"
-T[4722]="Rau Cours-les-falaises"
-T[4723]="Contremaître Cozzle"
-T[4726]="Lézard-tonnerre déchaîné"
-T[4727]="Ancien lézard-tonnerre"
-T[4728]="Basilic Mâchesable"
-T[4729]="Basilic Mâchesable massif"
-T[4730]="Lelanai"
-T[4731]="Zachariah Post"
-T[4732]="Randal Hunter"
-T[4752]="Kildar"
-T[4753]="Jartsam"
-T[4772]="Ultham Corne-de-fer"
-T[4773]="Velma Warnam"
-T[4775]="Felicia Doan"
-T[4779]="Bélier brun"
-T[4782]="Truk Barbe-hirsute"
-T[4783]="Veilleur de l'aube Selgorm"
-T[4784]="Garde d'argent Manados"
-T[4786]="Veilleur de l'aube Shaedlass"
-T[4787]="Garde d’argent Thaelrid"
-T[4788]="Satyre Sans-racines"
-T[4789]="Voleur Sans-racines"
-T[4791]="Nazeer Pique-sanglante"
-T[4792]="Jarl « Oeil-des-marais »"
-T[4794]="Morgan Stern"
-T[4798]="Traqueur des ombres Sans-racines"
-T[4799]="Invocateur infernal Sans-racines"
-T[4802]="Prêtresse des marées de Brassenoire"
-T[4803]="Oracle de Brassenoire"
-T[4805]="Sorcière des mers de Brassenoire"
-T[4807]="Myrmidon de Brassenoire"
-T[4809]="Acolyte du crépuscule"
-T[4810]="Saccageur du crépuscule"
-T[4811]="Aquamancien du crépuscule"
-T[4812]="Erudit du crépuscule"
-T[4813]="Ombremage du crépuscule"
-T[4814]="Elémentaliste du crépuscule"
-T[4815]="Claque-pinces Troublefond"
-T[4818]="Murloc Noctant"
-T[4819]="Marche-boue Noctant"
-T[4820]="Oracle Noctant"
-T[4821]="Crustacé luisant"
-T[4822]="Crustacé carnassier"
-T[4823]="Crustacé épineux"
-T[4824]="Pêcheur Aku'mai"
-T[4825]="Gueule d'acier d'Aku'mai"
-T[4827]="Battraileron du bassin profond"
-T[4829]="Aku'mai"
-T[4830]="Vieux Serra'kis"
-T[4831]="Dame Sarevess"
-T[4832]="Seigneur du crépuscule Kelris"
-T[4834]="Infiltrateur de Theramore"
-T[4841]="Mortebourbe"
-T[4842]="Implorateur de la terre Halmgar"
-T[4844]="Géomètre Ombreforge"
-T[4845]="Ruffian Ombreforge"
-T[4846]="Terrassier Ombreforge"
-T[4847]="Chasseur de reliques Ombreforge"
-T[4848]="Invocateur noir Ombreforge"
-T[4849]="Archéologue Ombreforge"
-T[4850]="Rôdeur des cavernes Cavepierre"
-T[4851]="Mange-roches Cavepierre"
-T[4852]="Oracle Cavepierre"
-T[4853]="Géomancien Cavepierre"
-T[4854]="Grimelok"
-T[4855]="Bagarreur Cavepierre"
-T[4856]="Chasseur Cavepierre"
-T[4857]="Gardien des pierres"
-T[4860]="Régisseur des pierres"
-T[4861]="Chauve-souris grièche"
-T[4863]="Basilic Jadéchine"
-T[4872]="Golem d’obsidienne"
-T[4875]="Turhaw"
-T[4876]="Jawn Haute-mesa"
-T[4877]="Jandia"
-T[4878]="Montarr"
-T[4879]="Ogg'marr"
-T[4880]="Ignatz « Puant »"
-T[4883]="Krak"
-T[4884]="Zulrg"
-T[4885]="Gregor MacVince"
-T[4886]="Hans Weston"
-T[4887]="Ghamoo-ra"
-T[4888]="Marie Holdston"
-T[4889]="Torq Explosefer"
-T[4890]="Piter Verance"
-T[4891]="Dwane Wertle"
-T[4892]="Jensen Farran"
-T[4893]="Tavernière Lillian"
-T[4894]="Craig Nollward"
-T[4895]="Jim le Souriant"
-T[4896]="Charity Mipsy"
-T[4897]="Helenia Olden"
-T[4898]="Brant Jaspeflore"
-T[4899]="Uma Bartulm"
-T[4900]="Alchimiste Narett"
-T[4901]="Sara Pierce"
-T[4902]="Mikal Pierce"
-T[4921]="Garde Byron"
-T[4922]="Garde Edward"
-T[4923]="Garde Jarad"
-T[4924]="Maître de guerre Criton"
-T[4926]="Krog"
-T[4941]="Caz Bi-douille"
-T[4943]="Mosarn"
-T[4944]="Capitaine Garran Vimaire"
-T[4945]="Chariot gobelin"
-T[4946]="Chariot gnome"
-T[4947]="Lieutenant de Theramore"
-T[4948]="Adjudant Tesoran"
-T[4949]="Thrall"
-T[4950]="Spot"
-T[4951]="Garde de Theramore à l'entraînement"
-T[4952]="Mannequin d'entraînement de Theramore"
-T[4954]="Uttnar"
-T[4959]="Jorgen"
-T[4960]="Evêque DeLavey"
-T[4961]="Dashel Poing-de-pierre"
-T[4962]="Tapoke « le Mince » Jahn"
-T[4963]="Mikhail"
-T[4964]="Commandant Samaul"
-T[4965]="Peine"
-T[4966]="Soldat Hendel"
-T[4967]="Archimage Tervosh"
-T[4968]="Dame Jaina Portvaillant"
-T[4973]="Garde Lasiter"
-T[4974]="Aldwin Laughlin"
-T[4979]="Garde de Theramore"
-T[4980]="Paval Reethe"
-T[4981]="Ben Trias"
-T[4982]="Thomas"
-T[4983]="Ogron"
-T[4984]="Argos Murmenuit"
-T[4995]="Garde de la prison"
-T[4996]="Garde de la prison blessé"
-T[5042]="Infirmière Lillian"
-T[5043]="Emeutier défias"
-T[5047]="Ellaercia"
-T[5048]="Aspic déviant"
-T[5049]="Lyesa Front-d'acier"
-T[5052]="Edward Remington"
-T[5053]="Crocilisque déviant"
-T[5054]="Krumn"
-T[5055]="Flagellant déviant"
-T[5056]="Croc-d'effroi déviant"
-T[5057]="Déserteur de Theramore"
-T[5058]="Garde-loup worg"
-T[5081]="Connor Rivers"
-T[5082]="Vincent Hyal"
-T[5083]="Greffier Lendry"
-T[5085]="Garde de la halte de la Vigie"
-T[5086]="Capitaine Wymor"
-T[5087]="Do'gol"
-T[5089]="Balos Jacken"
-T[5090]="Maître de Combat Szigeti"
-T[5091]="Garde Kahil"
-T[5092]="Garde Lana"
-T[5093]="Garde Narrisha"
-T[5094]="Garde Tark"
-T[5095]="Capitaine Andrews"
-T[5096]="Capitaine Thomas"
-T[5099]="Soleil Mantepierre"
-T[5100]="Fillius Tourneflop"
-T[5101]="Bryllia Marquefer"
-T[5102]="Dolman Furie-d'acier"
-T[5103]="Grenil Furie-d'acier"
-T[5106]="Bromiir Ormsen"
-T[5107]="Mangorn Martèlesilex"
-T[5108]="Raena Martèlesilex"
-T[5109]="Myra Tyrngaarde"
-T[5110]="Barim Jurgenstaad"
-T[5111]="Brassefeu l'aubergiste"
-T[5112]="Gwenna Brassefeu"
-T[5113]="Kelv Roidemartel"
-T[5114]="Bilban Cléamornifles"
-T[5115]="Daera Brillelance"
-T[5116]="Olmin Barbe-en-feu"
-T[5117]="Regnus Tonnegranit"
-T[5118]="Brogun Targe-pierre"
-T[5119]="Hegnar Vivehache"
-T[5120]="Brenwyn Hiémacier"
-T[5121]="Kelomir Main-de-fer"
-T[5122]="Skolmin Furidor"
-T[5123]="Bretta Furidor"
-T[5124]="Sognar Barbe-à-pic"
-T[5125]="Dolkin Combeheaume"
-T[5126]="Olthran Combeheaume"
-T[5127]="Fimble Finfuseau"
-T[5128]="Bombus Finfuseau"
-T[5129]="Lissyphus Finfuseau"
-T[5130]="Jondor Front-d'acier"
-T[5132]="Pithwick"
-T[5133]="Harick Tambourroc"
-T[5134]="Jonivera Mont-lointain"
-T[5135]="Svalbrad Mont-lointain"
-T[5137]="Reyna Branchepierre"
-T[5138]="Gwina Branchepierre"
-T[5139]="Kurdrum Barbe-d'orge"
-T[5140]="Edris Barbe-d'orge"
-T[5141]="Theodrus Barbe-de-givre"
-T[5142]="Braenna Combesilex"
-T[5143]="Toldren Fer-du-fond"
-T[5144]="Bink"
-T[5145]="Juli Cyclobouilloire"
-T[5146]="Nittegousse Pfutincelle"
-T[5147]="Valgar Forge-haute"
-T[5148]="Beldruk Ruinefront"
-T[5149]="Brandur Martel-de-fer"
-T[5150]="Nissa Pierre-de-feu"
-T[5151]="Ginny Longuebaie"
-T[5152]="Bingus"
-T[5153]="Jormund Front-de-pierre"
-T[5154]="Poranna Tresseneige"
-T[5155]="Ingrys Front-de-pierre"
-T[5156]="Maeva Tresseneige"
-T[5157]="Gimble Duvechardon"
-T[5158]="Tilli Duvechardon"
-T[5159]="Daryl Riknussun"
-T[5160]="Emrul Riknussun"
-T[5161]="Grimnur Brandepierre"
-T[5162]="Tansy Flaquabulle"
-T[5163]="Burbik Clépharnaüm"
-T[5164]="Grumnus Sculptacier"
-T[5165]="Hulfdan Barbe-noire"
-T[5166]="Ormyr Oeil-de-quartz"
-T[5167]="Phenwick"
-T[5169]="Tynnus Germevenin"
-T[5170]="Hjoldir Lame-en-pierre"
-T[5171]="Coeurdechardon"
-T[5172]="Eglantin"
-T[5173]="Alexander Calder"
-T[5174]="Fuseressort Pannengin"
-T[5175]="Coupebraquet Tournepignon"
-T[5177]="Tally Baiedesbulles"
-T[5178]="Soolie Baiedesbulles"
-T[5184]="Sentinelle de Theramore"
-T[5185]="Requin-marteau"
-T[5186]="Requin pèlerin"
-T[5188]="Garyl"
-T[5189]="Thrumn"
-T[5190]="Merill Pleasance"
-T[5191]="Shalumon"
-T[5193]="Rebecca Laughlin"
-T[5195]="Loup brun"
-T[5198]="Loup arctique"
-T[5199]="Docteur Tamberlyn"
-T[5200]="Docteur Helaina"
-T[5202]="Cible d'archer"
-T[5204]="Apothicaire Zinge"
-T[5224]="Siffleur des boues"
-T[5225]="Cracheur des boues"
-T[5229]="Ogre Gordunni"
-T[5232]="Brute Gordunni"
-T[5234]="Marteleur Gordunni"
-T[5235]="Limon fongique"
-T[5236]="Chaman Gordunni"
-T[5237]="Ogre-mage Gordunni"
-T[5238]="Maître de guerre Gordunni"
-T[5239]="Seigneur-mage Gordunni"
-T[5240]="Démoniste Gordunni"
-T[5241]="Seigneur de guerre Gordunni"
-T[5243]="Atal'ai maudit"
-T[5244]="Aiguillonneuse Zukk'ash"
-T[5245]="Guêpe Zukk'ash"
-T[5246]="Ouvrière Zukk'ash"
-T[5247]="Tunnelière Zukk'ash"
-T[5249]="Bâtard Griffebois"
-T[5251]="Trappeur Griffebois"
-T[5253]="Brute Griffebois"
-T[5254]="Mystique Griffebois"
-T[5255]="Saccageur Griffebois"
-T[5256]="Guerrier atal'ai"
-T[5258]="Alpha Griffebois"
-T[5259]="Sorcier-docteur atal'ai"
-T[5260]="Singe Groddoc"
-T[5262]="Foudroyeur Groddoc"
-T[5263]="Atal'ai momifié"
-T[5267]="Atal'ai non-vivant"
-T[5268]="Ours Ferpoil"
-T[5270]="Charognard atal'ai"
-T[5271]="Marche-mort atal'ai"
-T[5272]="Vieil ours Ferpoil"
-T[5273]="Grand prêtre atal'ai"
-T[5274]="Patriarche Ferpoil"
-T[5276]="Petit dragon féerique"
-T[5278]="Fée fléchetteuse"
-T[5286]="Coureur Longues-dents"
-T[5287]="Hurleur Longues-dents"
-T[5288]="Longues-dents enragé"
-T[5292]="Yéti Griffe farouche"
-T[5293]="Griffe farouche massif"
-T[5295]="Enragé Griffe farouche"
-T[5296]="Yéti Griffe féroce"
-T[5297]="Ancien Griffe féroce"
-T[5299]="Griffe féroce enragé"
-T[5300]="Hippogriffe Aigreplume"
-T[5304]="Cerf ailé Aigreplume"
-T[5305]="Tempétueux Aigreplume"
-T[5306]="Patriarche Aigreplume"
-T[5307]="Hurleur des vallées"
-T[5308]="Hurleur des vallées insoumis"
-T[5312]="Lethlas"
-T[5314]="Phantim"
-T[5317]="Oracle Jademir"
-T[5319]="Gardien sylvestre Jademir"
-T[5320]="Gardien des marais Jademir"
-T[5327]="Claque-pinces côtier"
-T[5328]="Enfouisseur côtier"
-T[5331]="Guerrier Hainecrête"
-T[5332]="Chevaucheur des vagues Hainecrête"
-T[5333]="Garde-serpent Hainecrête"
-T[5334]="Myrmidon Hainecrête"
-T[5335]="Hurleuse Hainecrête"
-T[5336]="Ensorceleuse Hainecrête"
-T[5337]="Sirène Hainecrête"
-T[5343]="Dame Szallah"
-T[5345]="Tête-de-diamant"
-T[5346]="Rugissang le Traqueur"
-T[5347]="Antilus le Planeur"
-T[5349]="Arash-ethis"
-T[5350]="Qirot"
-T[5352]="Vieux Grisebedaine"
-T[5353]="Itharius"
-T[5354]="Gnarl Frèrefeuilles"
-T[5356]="Grogneur"
-T[5359]="Marcheur des rivages"
-T[5360]="Marcheur des profondeurs"
-T[5361]="Marcheur des vagues"
-T[5362]="Harpie Ruissenord"
-T[5363]="Volplume Ruissenord"
-T[5364]="Pourfendeuse Ruissenord"
-T[5366]="Imploratrice céleste Ruissenord"
-T[5384]="Brohann Ventrabière"
-T[5385]="Gardien Mahar Ba"
-T[5386]="Acolyte Dellis"
-T[5387]="Grand Explorateur Magellas"
-T[5388]="Ingo Brousselaine"
-T[5389]="Prospecteur Gunstan"
-T[5390]="Sage Coureur-pâle"
-T[5391]="Galen Bonnegarde"
-T[5392]="Yarr Martèlepierre"
-T[5393]="Intendant Lungertz"
-T[5394]="Neeka Balafre-sanglante"
-T[5395]="Felgur Doublecoupe"
-T[5396]="Capitaine Pentigast"
-T[5397]="Uthek la Sage"
-T[5398]="Warug"
-T[5399]="Veyzhak le Cannibale"
-T[5400]="Zekkis"
-T[5401]="Kazkaz l'Impie"
-T[5403]="Etalon blanc de monte"
-T[5404]="Etalon noir"
-T[5405]="Pinto"
-T[5406]="Palomino"
-T[5411]="Froisse Bonnacier"
-T[5412]="Gurda Crin-sauvage"
-T[5413]="Furen Barbe-longue"
-T[5414]="Apothicaire Faustin"
-T[5416]="Infiltrateur Marksen"
-T[5418]="Nécrotraqueur Zraedus"
-T[5419]="Basilic Peau-de-verre"
-T[5420]="Contemplateur Peau-de-verre"
-T[5421]="Pétrificateur Peau-de-verre"
-T[5422]="Scorpide chasseur"
-T[5423]="Scorpide flagellant"
-T[5424]="Scorpide des sables"
-T[5425]="Brûlepatte affamée"
-T[5426]="Hyène Brûlepatte"
-T[5427]="Brûlepatte enragée"
-T[5428]="Roc"
-T[5429]="Roc de feu"
-T[5430]="Roc incendiaire"
-T[5431]="Glisseur"
-T[5432]="Glisseur géant"
-T[5434]="Requin du corail"
-T[5435]="Requin du sable"
-T[5441]="Guêpe Hazzali"
-T[5450]="Dard Hazzali"
-T[5451]="Traînard Hazzali"
-T[5452]="Ouvrier Hazzali"
-T[5453]="Tunnelière Hazzali"
-T[5454]="Saccageur des sables Hazzali"
-T[5455]="Guêpe Centipaar"
-T[5456]="Dard Centipaar"
-T[5457]="Traînard Centipaar"
-T[5458]="Ouvrier Centipaar"
-T[5459]="Tunnelière centipaar"
-T[5460]="Saccageur des sables Centipaar"
-T[5461]="Elémentaire marin"
-T[5462]="Embruns"
-T[5464]="Maître de guet Sorigal"
-T[5465]="Ravageur des landes"
-T[5466]="Marcheur des côtes"
-T[5467]="Etre des profondeurs"
-T[5469]="Compresseur"
-T[5471]="Ogre Cognedune"
-T[5472]="Massacreur Cognedune"
-T[5473]="Ogre-mage Cognedune"
-T[5474]="Brute Cognedune"
-T[5475]="Démoniste Cognedune"
-T[5476]="Gardien Biggs"
-T[5477]="Noboru le Gourdin"
-T[5479]="Wu Shen"
-T[5480]="Ilsa Corbin"
-T[5481]="Chardonnier collecteur de rosée"
-T[5482]="Stephen Ryback"
-T[5483]="Erika Tate"
-T[5484]="Frère Benjamin"
-T[5485]="Chardonnier taille-racine"
-T[5489]="Frère Joshua"
-T[5490]="Chardonnier noueux"
-T[5491]="Arthur le Fidèle"
-T[5492]="Katherine la Pure"
-T[5493]="Arnold Leland"
-T[5494]="Catherine Leland"
-T[5495]="Ursula Deline"
-T[5496]="Sandahl"
-T[5497]="Jennea Cannon"
-T[5498]="Elsharin"
-T[5499]="Lilyssia Noctebrise"
-T[5500]="Tel'Athir"
-T[5501]="Kaerbrus"
-T[5502]="Shylamiir"
-T[5503]="Eldraeith"
-T[5504]="Sheldras Arbrelune"
-T[5505]="Theridran"
-T[5506]="Maldryn"
-T[5508]="Strumner Talon-de-silex"
-T[5509]="Kathrum Hachemain"
-T[5510]="Thulman Combesilex"
-T[5511]="Therum Forge-profonde"
-T[5512]="Kaita Forge-profonde"
-T[5513]="Gelman Main-de-pierre"
-T[5514]="Brooke Tressepierre"
-T[5515]="Einris Brillelance"
-T[5516]="Ulfir Barbe-de-fer"
-T[5517]="Thorfin Targe-pierre"
-T[5518]="Lilliam Fusétincelle"
-T[5519]="Billibub Tournepignon"
-T[5520]="Crépi Roncebaie"
-T[5523]="Kodo de troupe"
-T[5543]="Clarice Foster"
-T[5546]="Grunt Zuul"
-T[5547]="Grunt Tharlak"
-T[5564]="Simon Tanner"
-T[5565]="Jillian Tanneur"
-T[5566]="Tannysa"
-T[5567]="Sellandus"
-T[5568]="Gnome lépreux capturé"
-T[5569]="Flopboum Boomz"
-T[5570]="Bruuk Barbe-d'orge"
-T[5591]="Dar"
-T[5592]="Tok'Kar"
-T[5593]="Katar"
-T[5594]="Alchimiste Pilonzugg"
-T[5595]="Garde de Forgefer"
-T[5597]="Grunt Komak"
-T[5598]="Exilé atal'ai"
-T[5599]="Kun Yeux-jaunes"
-T[5600]="Khan Dez'hepah"
-T[5601]="Khan Jehn"
-T[5602]="Khan Shaka"
-T[5603]="Grunt Mojka"
-T[5605]="Tisa Martine"
-T[5606]="Goma"
-T[5607]="Roger"
-T[5608]="Jamin"
-T[5609]="Zazo"
-T[5610]="Kozish"
-T[5611]="Morag le tavernier"
-T[5612]="Gimrizz Sombrouage"
-T[5613]="Doyo'da"
-T[5614]="Sarok"
-T[5615]="Voleur Bat-le-désert"
-T[5616]="Larron Bat-le-désert"
-T[5617]="Mage de l'ombre Bat-le-désert"
-T[5618]="Bandit Bat-le-désert"
-T[5620]="Wental le tavernier"
-T[5622]="Ongeku"
-T[5623]="Assassin Bat-le-désert"
-T[5624]="Garde de Fossoyeuse"
-T[5634]="Rhapsody Croquejarret"
-T[5635]="Falstad Marteau-hardi"
-T[5636]="Maître des griffons Hachegriffe"
-T[5637]="Roetten Martel-de-pierre"
-T[5638]="Kreldig Ungor"
-T[5639]="Drok le Pleutre"
-T[5640]="Keldran"
-T[5641]="Takata Lamacier"
-T[5642]="Vahlarriel Tueur-de-démons"
-T[5643]="Tyranis Malem"
-T[5644]="Dalinda Malem"
-T[5645]="Dépeceur Furie-des-sables"
-T[5646]="Lanceur de haches Furie-des-sables"
-T[5647]="Mandefeu Furie-des-sables"
-T[5651]="Patrick Garrett"
-T[5652]="Mannequin d’entraînement de Fossoyeuse"
-T[5653]="Tyler"
-T[5654]="Edward"
-T[5655]="Robert Gossom"
-T[5656]="Richard Van Brunt"
-T[5657]="Marla Fowler"
-T[5658]="Chloe Curthas"
-T[5659]="Andrew Hartwell"
-T[5660]="Riley Walker"
-T[5661]="Frère Malach"
-T[5662]="Sergent Houser"
-T[5663]="Travist Bosk"
-T[5664]="Eldin Partridge"
-T[5665]="Alyssa Blaye"
-T[5667]="Venya Marthand"
-T[5668]="Mattie Alred"
-T[5669]="Helena Atwood"
-T[5670]="Edrick Killian"
-T[5674]="Cible d'entraînement"
-T[5675]="Carendin Halgar"
-T[5679]="Lysta Bancroft"
-T[5680]="Captif humain"
-T[5681]="Captive humaine"
-T[5682]="Dalin Forgebusier"
-T[5683]="Comar Villard"
-T[5685]="Goule captive"
-T[5686]="Zombie captif"
-T[5687]="Abomination captive"
-T[5688]="Renée l'aubergiste"
-T[5690]="Clyde Kellen"
-T[5693]="Godrick Farsan"
-T[5694]="Grand sorcier Andromath"
-T[5695]="Vance Tristefosse"
-T[5696]="Gerard Abernathy"
-T[5697]="Theresa"
-T[5698]="Joanna Blancmanoir"
-T[5699]="Leona Tharpe"
-T[5700]="Samantha Shackleton"
-T[5701]="Selina Pickman"
-T[5702]="Jezelle Pruitt"
-T[5703]="Winifred Kerwin"
-T[5704]="Adrian Bartlett"
-T[5705]="Victor Bartholomew"
-T[5706]="Davitt Hickson"
-T[5707]="Reginald Grimsford"
-T[5708]="Rejeton d'Hakkar"
-T[5709]="Ombre d'Eranikus"
-T[5710]="Jammal'an le prophète"
-T[5711]="Ogom le Misérable"
-T[5718]="Rothos"
-T[5719]="Morphaz"
-T[5722]="Hazzas"
-T[5724]="Ageron Kargal"
-T[5725]="Nécrogarde Lundmark"
-T[5731]="Apothicaire Vallia"
-T[5732]="Apothicaire Katrina"
-T[5733]="Apothicaire Lycanus"
-T[5734]="Apothicaire Keever"
-T[5735]="Humaine en cage"
-T[5736]="Humain en cage"
-T[5738]="Nain en cage"
-T[5739]="Ecureuil en cage"
-T[5744]="Cedric Stumpel"
-T[5747]="Hepzibah Sedgewick"
-T[5748]="Killian Sanatha"
-T[5749]="Kayla Smithe"
-T[5750]="Gina Lang"
-T[5752]="Caporal Melkins"
-T[5753]="Martha Strain"
-T[5754]="Zane Bradford"
-T[5755]="Vipère déviante"
-T[5756]="Venimeux des airs déviant"
-T[5757]="Lilly"
-T[5758]="Leo Sarn"
-T[5759]="Infirmière Neela"
-T[5760]="Seigneur Azrethoc"
-T[5761]="Traînard déviant"
-T[5765]="Ruzan"
-T[5766]="Jeune lion des savanes"
-T[5767]="Nalpak"
-T[5768]="Ebru"
-T[5769]="Archidruide Hamuul Totem-runique"
-T[5770]="Nara Crin-sauvage"
-T[5771]="Jugkar Grim'rod"
-T[5774]="Loup"
-T[5775]="Verdan l'Immortel"
-T[5782]="Crildor"
-T[5783]="Kalldan Gangrelune"
-T[5784]="Waldor"
-T[5785]="Sœur Cinglehaine"
-T[5786]="Travépieu"
-T[5787]="Massacreur Emilgund"
-T[5792]="Maître Miglen"
-T[5797]="Aean Ondevive"
-T[5798]="Thora Pennelune"
-T[5799]="Hannah Feuillelame"
-T[5800]="Marcus Bel"
-T[5806]="Tréant allié"
-T[5807]="Le Griffu"
-T[5808]="Seigneur de guerre Kolkanis"
-T[5809]="Commandant de la garde Zalaphil"
-T[5810]="Uzzek"
-T[5811]="Kamari"
-T[5812]="Tumi"
-T[5814]="Aubergiste Thulbek"
-T[5815]="Kurgul"
-T[5816]="Katis"
-T[5817]="Shimra"
-T[5819]="Mirelle Tremayne"
-T[5820]="Gillian Moore"
-T[5821]="Sheldon Von Croy"
-T[5822]="Gangretisseur Arrogg"
-T[5823]="Ecorcheur mortel"
-T[5824]="Capitaine Plate-défense"
-T[5826]="Géomaîtresse Mouchette"
-T[5827]="Brontus"
-T[5828]="Humar le Fier"
-T[5829]="Nifle la Moqueuse"
-T[5830]="Sœur Rathtalon"
-T[5831]="Vif-crins"
-T[5832]="Grondeterre"
-T[5833]="Margol l'Enragée"
-T[5834]="Azzere la lame céleste"
-T[5835]="Contremaître Grills"
-T[5836]="Ingénieur Tourbicoton"
-T[5837]="Bras-de-pierre"
-T[5838]="Brise-épieu"
-T[5839]="Géologue Sombrefer"
-T[5840]="Forge-vapeur Sombrefer"
-T[5841]="Rochelance"
-T[5842]="Takk le Bondisseur"
-T[5843]="Esclave ouvrier"
-T[5844]="Esclavagiste Sombrefer"
-T[5846]="Sous-chef Sombrefer"
-T[5847]="Heggin Moustache-de-pierre"
-T[5848]="Malgin Brasselorge"
-T[5849]="Terrassier Forgeflamme"
-T[5850]="Elémentaire flamboyant"
-T[5851]="Capitaine Gerogg Martèlorteil"
-T[5852]="Elémentaire infernal"
-T[5853]="Golem de guerre"
-T[5854]="Golem de guerre lourd"
-T[5855]="Elémentaire de magma"
-T[5856]="Araignée verrière"
-T[5857]="Araignée de lave incendiaire"
-T[5858]="Grande araignée de lave"
-T[5859]="Hagg Plaie-des-taurens"
-T[5860]="Chaman noir du crépuscule"
-T[5861]="Gardefeu du crépuscule"
-T[5862]="Géomancien du crépuscule"
-T[5863]="Géoprêtresse Gukk'rok"
-T[5864]="Peau-piquante Pourcegart"
-T[5865]="Dishu"
-T[5870]="Krond"
-T[5871]="Larhka"
-T[5875]="Gan'rul Oeil-sanglant"
-T[5878]="Thun'grim Mirefeu"
-T[5880]="Un'Thuwa"
-T[5881]="Sycomore maudit"
-T[5882]="Pephredo"
-T[5883]="Enyo"
-T[5884]="Mai'ah"
-T[5885]="Deino"
-T[5886]="Gwyn Farrow"
-T[5887]="Canaga Hucheterre"
-T[5888]="Prophétesse Plume-de-corbeau"
-T[5890]="Esprit de la Terre des roches rouges"
-T[5891]="Manifestation de terre mineure"
-T[5892]="Searn Gardefeux"
-T[5893]="Manifestation de feu mineure"
-T[5894]="Manifestation d'eau corrompue mineure"
-T[5897]="Esprit de l'eau corrompu"
-T[5899]="Brine"
-T[5900]="Telf Joolam"
-T[5901]="Islen Oeil-des-rivières"
-T[5905]="Prate Oeil-des-nuages"
-T[5906]="Xanis Tisseur-de-flammes"
-T[5907]="Kranal Fiss"
-T[5908]="Grunt Dogran"
-T[5909]="Cazul"
-T[5910]="Zankaja"
-T[5911]="Grunt Logmar"
-T[5912]="Dragon féerique déviant"
-T[5914]="Cavale de cauchemar déviante"
-T[5915]="Frère Corvichêne"
-T[5916]="Sentinelle Amarassan"
-T[5917]="Clara Charles"
-T[5928]="Ailes du désespoir"
-T[5930]="Sœur Riven"
-T[5931]="Contremaître Gréeur"
-T[5932]="Sous-chef Fouettecroc"
-T[5933]="Achellios le Banni"
-T[5934]="Tranchecoeur"
-T[5935]="Ferregard l’Invincible"
-T[5937]="Dardeur"
-T[5938]="Uthan Eau-plate"
-T[5939]="Vira Jeune-sabot"
-T[5940]="Harn Jette-loin"
-T[5941]="Lau'Tiki"
-T[5942]="Zansoa"
-T[5943]="Rawrk"
-T[5944]="Yonada"
-T[5951]="Lièvre"
-T[5952]="Grunt de la tanière"
-T[5953]="Grunt de Tranchecolline"
-T[5955]="Tooga"
-T[5957]="Birgitte Cranston"
-T[5958]="Thuul"
-T[5974]="Ogre Cognepeur"
-T[5975]="Ogre-mage Cognepeur"
-T[5976]="Brute Cognepeur"
-T[5981]="Chercheur du portail"
-T[5985]="Hyène Raillecroc"
-T[5991]="Peau de cristal Rougepierre"
-T[5993]="Sanglier infernal"
-T[5994]="Zayus"
-T[5996]="Mineur de Rempart-du-Néant"
-T[5997]="Ingénieur de Rempart-du-Néant"
-T[5998]="Contremaître de Rempart-du-Néant"
-T[5999]="Soldat de Rempart-du-Néant"
-T[6000]="Clerc de Rempart-du-Néant"
-T[6001]="Analyste de Rempart-du-Néant"
-T[6002]="Guette-faille de Rempart-du-Néant"
-T[6003]="Officier de Rempart-du-Néant"
-T[6010]="Gangrechien"
-T[6011]="Gangregarde sentinelle"
-T[6014]="X'yera"
-T[6015]="Torta"
-T[6018]="Ur'kyo"
-T[6019]="Hornizz Razzkankan"
-T[6020]="Makrura à carapace gluante"
-T[6026]="Breyk"
-T[6027]="Kitha"
-T[6028]="Burkrum"
-T[6030]="Thorvald Forge-profonde"
-T[6031]="Tormus Forge-profonde"
-T[6033]="Furie lacustre"
-T[6034]="Lotherias"
-T[6035]="Traqueur de Tranchebauge"
-T[6068]="Garde du corps de Warug"
-T[6073]="Infernal incendiaire"
-T[6086]="Sentinelle d'Auberdine"
-T[6087]="Sentinelle d'Astranaar"
-T[6089]="Harry Burlguard"
-T[6090]="Bartleby"
-T[6091]="Dellylah"
-T[6093]="Jack Dent-Morte"
-T[6094]="Byancie"
-T[6109]="Azuregos"
-T[6113]="Vejrek"
-T[6114]="Muren Foudrepique"
-T[6115]="Gangregarde mobile"
-T[6116]="Apparition bien-née"
-T[6117]="Jeune liche bien-née"
-T[6118]="Fantôme de Varo'then"
-T[6119]="Tog Rouilletympan"
-T[6120]="Lago Tournevice"
-T[6121]="Remen Marcot"
-T[6122]="Gakin le Tisse-noir"
-T[6123]="Espion Sombrefer"
-T[6124]="Capitaine Beld"
-T[6125]="Satyre Haldarr"
-T[6126]="Entourloupeur Haldarr"
-T[6127]="Gangrelige Haldarr"
-T[6128]="Vorlus Vilsabot"
-T[6129]="Seigneur-mage draconique"
-T[6130]="Plaiedécaille bleu"
-T[6131]="Tisse-magie draconique"
-T[6132]="Serviteur de Tranchebauge"
-T[6133]="Ombre d'Elura"
-T[6134]="Seigneur Arkkoroc"
-T[6135]="Claqueur Arkkoran"
-T[6136]="Habitant du bourbier Arkkoran"
-T[6137]="Pinceur Arkkoran"
-T[6138]="Oracle Arkkoran"
-T[6139]="Planeur de Haut-perchoir"
-T[6140]="Hetaera"
-T[6141]="Planeur Aile-fière"
-T[6142]="Mathiel"
-T[6143]="Servant d’Arkkoroc"
-T[6144]="Fils d’Arkkoroc"
-T[6145]="Banc de poisson"
-T[6146]="Brise-falaises"
-T[6147]="Foudroyeur des falaises"
-T[6148]="Marcheur des falaises"
-T[6166]="Yorus Brasselorge"
-T[6167]="Matriarche chimère"
-T[6168]="Roogug"
-T[6169]="Pléthorloge Cléventail"
-T[6170]="Videssac"
-T[6171]="Duthorian Rall"
-T[6172]="Henze Faulk"
-T[6173]="Gazin Tenorm"
-T[6174]="Stephanie Turner"
-T[6175]="John Turner"
-T[6176]="Bath'rah la Vigie des vents"
-T[6177]="Narm Faulk"
-T[6178]="Muiredon Forgeguerre"
-T[6179]="Tiza Forgeguerre"
-T[6181]="Jordan Morpuits"
-T[6182]="Daphne Morpuits"
-T[6184]="Guide Grumegueule"
-T[6185]="Guerrier Grumegueule"
-T[6186]="Totémique Grumegueule"
-T[6187]="Protecteur Grumegueule"
-T[6188]="Chaman Grumegueule"
-T[6189]="Ursa Grumegueule"
-T[6190]="Guerrier Fouette-bile"
-T[6193]="Hurleuse Fouette-bile"
-T[6194]="Garde-serpent Fouette-bile"
-T[6195]="Sirène Fouette-bile"
-T[6196]="Myrmidon Fouette-bile"
-T[6198]="Géomètre elfe de sang"
-T[6199]="Vengeur elfe de sang"
-T[6200]="Satyre Legashi"
-T[6201]="Voleur Legashi"
-T[6202]="Prêtre noir Legashi"
-T[6207]="Embusqué des Basses-cavernes"
-T[6208]="Envahisseur des Basses-cavernes"
-T[6209]="Pillard des Basses-Cavernes"
-T[6210]="Pilleur des Basses-cavernes"
-T[6212]="Agent Sombrefer"
-T[6213]="Envahisseur irradié"
-T[6221]="Lépreux perturbé"
-T[6222]="Technicien lépreux"
-T[6223]="Défenseur lépreux"
-T[6224]="Forgeur de machines lépreux"
-T[6225]="Mécano-Tank"
-T[6228]="Ambassadeur Sombrefer"
-T[6229]="Faucheur de foule 9-60"
-T[6230]="Tenue de maintien de l'ordre"
-T[6231]="Techbot"
-T[6233]="Sentinelle mécanique"
-T[6235]="Electrocuteur 6000"
-T[6236]="Klannoc Macleod"
-T[6237]="Archer de la prison"
-T[6241]="Bailor Main-de-pierre"
-T[6243]="Gelihast"
-T[6244]="Takar le Prophète"
-T[6247]="Doan Karhan"
-T[6248]="Twiggy Tête-plate"
-T[6249]="Spectateur de la Dispute"
-T[6251]="Strahad Farsan"
-T[6252]="Acolyte Magaz"
-T[6253]="Acolyte Fenrick"
-T[6254]="Acolyte Wytula"
-T[6266]="Menara Taillevide"
-T[6267]="Acolyte Porena"
-T[6271]="Souris"
-T[6272]="Janene l'aubergiste"
-T[6286]="Zarrin"
-T[6287]="Radnaal Tissecrin"
-T[6288]="Jayla"
-T[6289]="Rand Rhobart"
-T[6290]="Yonn Entaille-profonde"
-T[6291]="Ecorchepierre Balthus"
-T[6292]="Eladriel"
-T[6293]="Jorah Annison"
-T[6294]="Krom Rudebras"
-T[6295]="Wilma Ranthal"
-T[6297]="Kurdram Martel-de-pierre"
-T[6298]="Thelgrum Martel-de-pierre"
-T[6299]="Delfrum Barbe-de-silex"
-T[6300]="Elisa Main-d'acier"
-T[6301]="Gorbold Main-d'acier"
-T[6306]="Helene Tannepeau"
-T[6328]="Dannie Bullegomme"
-T[6329]="Pilleur irradié"
-T[6347]="Jeune Vandale des flots"
-T[6348]="Vandale des flots"
-T[6349]="Grand Vandale des flots"
-T[6350]="Pince-tranchante Makrinni"
-T[6351]="Oracle de la baie des tempêtes"
-T[6352]="Rôdeuse corail"
-T[6367]="Donni Anthania"
-T[6368]="Chat"
-T[6369]="Tortue corail"
-T[6370]="Fouilleur Makrinni"
-T[6371]="Guerrier de la baie des tempêtes"
-T[6372]="Claque-pinces Makrinni"
-T[6373]="Dane Winslow"
-T[6374]="Cylina Sombrecoeur"
-T[6375]="Hippogriffe Tête-tonnerre"
-T[6376]="Wren Somb'ressort"
-T[6377]="Cerf ailé Tête-tonnerre"
-T[6378]="Tempétueux Tête-tonnerre"
-T[6379]="Patriarche Tête-tonnerre"
-T[6380]="Concubine Tête-tonnerre"
-T[6382]="Jubahl Cherchecadavre"
-T[6387]="Dranh"
-T[6389]="Nécrogarde Podrig"
-T[6391]="Guerrier du Hangar"
-T[6392]="Infirmier du Hangar"
-T[6393]="Henen Totem-de-rage"
-T[6394]="Ruga Totem-de-rage"
-T[6395]="Sergent Rutger"
-T[6408]="Ula'elek"
-T[6410]="Orm Sabot-de-pierre"
-T[6411]="Velora Nitely"
-T[6426]="Mort angoissé"
-T[6427]="Illusion spectrale"
-T[6446]="Therzok"
-T[6466]="Gamon"
-T[6467]="Mennet Carkad"
-T[6487]="Arcaniste Doan"
-T[6491]="Gardien des âmes"
-T[6492]="Rejeton de la faille"
-T[6494]="Tazan"
-T[6495]="Riznek"
-T[6496]="Bravorton"
-T[6497]="Astor Hadren"
-T[6498]="Diablosaure"
-T[6499]="Diablosaure Cuiracier"
-T[6500]="Diablosaure Rex"
-T[6501]="Stégodon"
-T[6502]="Stégodon cuirassé"
-T[6503]="Stégodon à pointes"
-T[6504]="Stégodon Grondeterre"
-T[6505]="Ravasaure"
-T[6506]="Ravasaure coureur"
-T[6507]="Ravasaure chasseur"
-T[6508]="Ravasaure peau-de-venin"
-T[6509]="Flagellant Pétale-de-sang"
-T[6510]="Ecorcheur Pétale-de-sang"
-T[6511]="Batteur Pétale-de-sang"
-T[6512]="Trappeur Pétale-de-sang"
-T[6517]="Bête du goudron"
-T[6518]="Rôdeur du goudron"
-T[6519]="Seigneur du goudron"
-T[6520]="Elémentaire de brûlure"
-T[6521]="Brasier vivant"
-T[6522]="Andron Gant"
-T[6523]="Fusilier Sombrefer"
-T[6527]="Rampeur du goudron"
-T[6546]="Tabetha"
-T[6547]="Victime agonisante"
-T[6548]="Magus Tirth"
-T[6551]="Guêpe Gorishi"
-T[6552]="Ouvrier Gorishi"
-T[6553]="Saccageur Gorishi"
-T[6554]="Dard Gorishi"
-T[6555]="Tunnelière Gorishi"
-T[6556]="Limon de mucus"
-T[6557]="Limon primitif"
-T[6559]="Limon gluant"
-T[6560]="Garde de pierre"
-T[6566]="Estelle Gendry"
-T[6567]="Ghok'kah"
-T[6568]="Vizzklick"
-T[6569]="Gnoarn"
-T[6570]="Fenwick Thatros"
-T[6574]="Jun'ha"
-T[6576]="Brienna Luisétoile"
-T[6577]="Bingles Explonheimer"
-T[6579]="Shoni la Silencieuse"
-T[6581]="Matriarche ravasaure"
-T[6582]="Matriarche Zavas"
-T[6583]="Gruff"
-T[6584]="Roi Mosh"
-T[6585]="Uhk'loc"
-T[6586]="Rokar Ombrelame"
-T[6606]="Surveillant Glibby"
-T[6607]="Harroc"
-T[6626]="Johnson « le Brave »"
-T[6646]="Monnos l’Ancien"
-T[6647]="Magistère Falcoiffe"
-T[6648]="Antilos"
-T[6649]="Dame Sesspira"
-T[6650]="Général Crocdangoiffe"
-T[6651]="Portier Hurlerage"
-T[6652]="Maître Trouilleffroi"
-T[6667]="Gelkak Gyromast"
-T[6668]="Seigneur Cyrik Forgenoire"
-T[6669]="Le Destructomembreur 4100"
-T[6670]="Bûcheron de la marche de l'Ouest"
-T[6706]="Baritanas Ruisseciel"
-T[6707]="Fahrad"
-T[6726]="Thalon"
-T[6727]="Brianna l'aubergiste"
-T[6728]="Narnie"
-T[6730]="Jinky Rafistépingle"
-T[6731]="Harlown Tisselombre"
-T[6732]="Amie Pierce"
-T[6733]="Cogneur Cavepierre"
-T[6734]="Poêlâtre l'aubergiste"
-T[6735]="Saelienne l'aubergiste"
-T[6736]="Keldamyr l'aubergiste"
-T[6737]="Shaussiy l'aubergiste"
-T[6738]="Kimlya l'aubergiste"
-T[6739]="Aubergiste Bates"
-T[6740]="Aubergiste Allison"
-T[6741]="Norman l'aubergiste"
-T[6746]="Pala l'aubergiste"
-T[6747]="Kauth l'aubergiste"
-T[6749]="Erma"
-T[6766]="Garde de Ravenholdt"
-T[6768]="Seigneur Jorach Ravenholdt"
-T[6771]="Assassin de Ravenholdt"
-T[6774]="Falkhaan Isenrôde"
-T[6775]="Antur Terre-des-friches"
-T[6776]="Magrin Crin-des-rivières"
-T[6777]="Zan Tympeustache"
-T[6778]="Melika Isenrôde"
-T[6779]="Smudge Tonnebois"
-T[6780]="Porthannius"
-T[6781]="Melarith"
-T[6782]="Mano Engrenaressort"
-T[6784]="Calvin Montague"
-T[6785]="Ratslin Maime"
-T[6786]="Ukor"
-T[6787]="Yelnagi Branoir"
-T[6788]="Mère de la tanière"
-T[6789]="Jeune chardon"
-T[6790]="Trelayne l'aubergiste"
-T[6791]="Wiley l'aubergiste"
-T[6806]="Tannok Martel-de-givre"
-T[6807]="Aubergiste Tôlardier"
-T[6826]="Talvash del Kissel"
-T[6846]="Maître des docks défias"
-T[6868]="Jarkal Fondemousse"
-T[6886]="Onin MacHammar"
-T[6887]="Yalda"
-T[6906]="Baelog"
-T[6907]="Eric \"l'Agile\""
-T[6908]="Olaf"
-T[6909]="Sethir l’Ancien"
-T[6910]="Revelosh"
-T[6912]="Restes d’un paladin"
-T[6927]="Portefaix défias"
-T[6928]="Grosk l'aubergiste"
-T[6929]="Gryshka l'aubergiste"
-T[6930]="Karakul l'aubergiste"
-T[6946]="Renzik « le kriss »"
-T[6966]="Lucius"
-T[6986]="Dran Droffers"
-T[6987]="Malton Droffers"
-T[7007]="Tiev Mordune"
-T[7009]="Arantir"
-T[7010]="Zilzibin Kongadok"
-T[7011]="Brise-roc terrestre"
-T[7012]="Sculpteur terrestre"
-T[7015]="Flagglemurk le Cruel"
-T[7016]="Dame Vespira"
-T[7017]="Seigneur Salvassio"
-T[7022]="Scorpide empoisonneur"
-T[7023]="Sentinelle d'obsidienne"
-T[7024]="Agent Kearnen"
-T[7025]="Soldat Rochenoire"
-T[7026]="Ensorceleur Rochenoire"
-T[7027]="Pourfendeur Rochenoire"
-T[7028]="Démoniste Rochenoire"
-T[7029]="Maître de guerre Rochenoire"
-T[7030]="Géologue Ombreforge"
-T[7031]="Elémentaire d'obsidienne"
-T[7032]="Grand élémentaire d'obsidienne"
-T[7033]="Ogre Brûlentrailles"
-T[7034]="Ogre-mage Brûlentrailles"
-T[7035]="Brute Brûlentrailles"
-T[7036]="Espion de Thaurissan"
-T[7037]="Marchefeu de Thaurissan"
-T[7038]="Agent de Thaurissan"
-T[7039]="Saccageur de guerre"
-T[7040]="Draconide noir"
-T[7041]="Wyrmide noir"
-T[7042]="Draconide Flammécaille"
-T[7043]="Wyrmide Flammécaille"
-T[7044]="Drake noir"
-T[7045]="Drake brûlant"
-T[7046]="Drake torride"
-T[7047]="Rejeton noir"
-T[7048]="Rejeton brûlant"
-T[7049]="Rejeton Flammécaille"
-T[7050]="Pantin défias"
-T[7051]="Pantin défias déformé"
-T[7052]="Patrouilleur défias"
-T[7053]="Klaven Morteveille"
-T[7055]="Worg Rochenoire"
-T[7056]="Sentinelle défias de la tour"
-T[7057]="Maître des fouilles Pellaphlange"
-T[7067]="Pantin de la KapitalRisk"
-T[7068]="Acolyte condamné"
-T[7069]="Moine condamné"
-T[7070]="Clerc condamné"
-T[7071]="Paladin maudit"
-T[7072]="Justicier maudit"
-T[7075]="Mage frémissant"
-T[7076]="Gardien terrestre"
-T[7077]="Réformeur terrestre"
-T[7078]="Scorpide de la Faille"
-T[7079]="Retombée visqueuse"
-T[7086]="Limon maudit"
-T[7087]="Killian Hagey"
-T[7088]="Thuwd"
-T[7089]="Mooranta"
-T[7092]="Limon corrompu"
-T[7093]="Vil limon"
-T[7097]="Chouette Bec-de-fer"
-T[7098]="Hurleur Bec-de-fer"
-T[7099]="Chasseur Bec-de-fer"
-T[7100]="Ecorcheur Crochebois"
-T[7101]="Déchireur Crochebois"
-T[7104]="Dessecus"
-T[7105]="Satyre Jadefeu"
-T[7106]="Voleur Jadefeu"
-T[7107]="Entourloupeur Jadefeu"
-T[7108]="Traître Jadefeu"
-T[7109]="Gangrelige Jadefeu"
-T[7110]="Traqueur des ombres Jadefeu"
-T[7111]="Implorateur de l'enfer Jadefeu"
-T[7112]="Sectateur de Jaedenar"
-T[7113]="Gardien de Jaedenar"
-T[7114]="Massacreur de Jaedenar"
-T[7115]="Adepte de Jaedenar"
-T[7118]="Tisseur d'ombre de Jaedenar"
-T[7120]="Démoniste de Jaedenar"
-T[7125]="Molosse de Jaedenar"
-T[7126]="Chasseur de Jaedenar"
-T[7132]="Horreur toxique"
-T[7137]="Immolatus"
-T[7138]="Arbrefer errant"
-T[7139]="Arbrefer marteleur"
-T[7149]="Protecteur flétri"
-T[7153]="Guerrier Mort-bois"
-T[7154]="Jardinier Mort-bois"
-T[7155]="Guide Mort-bois"
-T[7156]="Protecteur Mort-bois"
-T[7157]="Vengeur Mort-bois"
-T[7158]="Chaman Mort-bois"
-T[7161]="Wrenix le Misérable"
-T[7166]="Appareil bidulotronique de Wrenix"
-T[7170]="Thragomm"
-T[7175]="Embusqué Cavepierre"
-T[7206]="Ancien gardien des pierres"
-T[7207]="Doc Mixilpixil"
-T[7208]="Noarm"
-T[7230]="Shayis Furie-d'acier"
-T[7231]="Kelgruk Hache-sanglante"
-T[7232]="Borgus Main-d'acier"
-T[7233]="Sous-chef Fizzule"
-T[7234]="Ferocitas le Mangeur de rêves"
-T[7235]="Mystique Pin-tordu"
-T[7246]="Chasseur des ombres Furie-des-sables"
-T[7267]="Chef Ukorz Scalpessable"
-T[7268]="Gardien Furie-des-sables"
-T[7269]="Scarabée"
-T[7271]="Sorcier-docteur Zum'rah"
-T[7272]="Theka le Martyr"
-T[7274]="Bourreau Furie-des-sables"
-T[7287]="Contremaître Silixiz"
-T[7288]="Grand contremaître Puzik Bisbiwix"
-T[7290]="Tireur d'élite Ombreforge"
-T[7291]="Galgann Martel-de-feu"
-T[7292]="Dinita Mantepierre"
-T[7294]="Shim'la"
-T[7295]="Shailiea"
-T[7296]="Corand"
-T[7297]="Gothard Winslow"
-T[7298]="Demnul Mont-lointain"
-T[7307]="Sentinelle de la KapitalRisk"
-T[7308]="Patrouilleur de la KapitalRisk"
-T[7309]="Protecteur terrestre"
-T[7310]="Pantin muté de la KapitalRisk"
-T[7311]="Uthel'nay"
-T[7312]="Dink"
-T[7313]="Prêtresse A'moora"
-T[7315]="Darnath Chantelame"
-T[7316]="Sœur Aquinne"
-T[7317]="Oben Grifferage"
-T[7318]="Grifferage"
-T[7319]="Dame Sathrah"
-T[7320]="Marteleur Cavepierre"
-T[7321]="Tisseur de flammes Cavepierre"
-T[7323]="Winstone Wolfe"
-T[7324]="Simone Cantrell"
-T[7325]="Maître Kang"
-T[7327]="Guerrier flétri"
-T[7328]="Saccageur flétri"
-T[7329]="Garde-huran flétri"
-T[7332]="Lanceur flétri"
-T[7333]="Sanglier de guerre corrompu"
-T[7334]="Horreur sanglier de guerre"
-T[7335]="Géomancienne de la Tête de Mort"
-T[7337]="Nécromancienne de la Tête de Mort"
-T[7341]="Tisseur de givre squelettique"
-T[7342]="Invocateur squelettique"
-T[7343]="Squelette Os-brisés"
-T[7344]="Guerrier Os-brisés"
-T[7345]="Capitaine Os-brisés"
-T[7346]="Centurion Os-brisés"
-T[7347]="Goule Ecorcheuse-d'os"
-T[7348]="Goule des épines"
-T[7352]="Ame glacée"
-T[7353]="Esprit glacial"
-T[7354]="Groinfendu"
-T[7357]="Mordresh Oeil-de-feu"
-T[7358]="Amnennar le Porte-froid"
-T[7363]="Kum'isha le collecteur"
-T[7369]="Brute de Deuillevent"
-T[7370]="Ame errante"
-T[7371]="Marteleur de Deuillevent"
-T[7372]="Démoniste de Deuillevent"
-T[7376]="Ombre céleste"
-T[7379]="Ogre-mage de Deuillevent"
-T[7381]="Chat tigré argenté"
-T[7382]="Chat tigré orangé"
-T[7384]="Rex de Cornouailles"
-T[7385]="Chat bombay"
-T[7386]="Chaton blanc"
-T[7389]="Sénégal"
-T[7390]="Cockatiel"
-T[7395]="Cafard"
-T[7396]="Brise-pierres terrestre"
-T[7397]="Grave-pierre terrestre"
-T[7405]="Scorpide de la Faille mortel"
-T[7406]="Orguignard Odipnoticus"
-T[7407]="Ingénieur en chef Vizisanie"
-T[7408]="Opérateur du robinet Trimballot"
-T[7410]="Thelman Poing-d'ardoise"
-T[7427]="Taim Totem-de-rage"
-T[7428]="Géant Cognegivre"
-T[7429]="Protecteur Cognegivre"
-T[7430]="Jeune sabre-de-givre"
-T[7431]="Sabre-de-givre"
-T[7432]="Traqueur sabre-de-givre"
-T[7433]="Chasseresse sabre-de-givre"
-T[7434]="Guetteur sabre-de-givre"
-T[7435]="Wyrmide cobalt"
-T[7436]="Plaiedécaille cobalt"
-T[7437]="Tisse-magie cobalt"
-T[7438]="Ursa Tombe-hiver"
-T[7439]="Chaman Tombe-hiver"
-T[7440]="Protecteur Tombe-hiver"
-T[7441]="Totémique Tombe-hiver"
-T[7442]="Guide Tombe-hiver"
-T[7443]="Marteleur Crocs acérés"
-T[7444]="Ours Crocs acérés"
-T[7445]="Ancien Croc acéré"
-T[7446]="Croc acéré enragé"
-T[7447]="Petite Noroît"
-T[7448]="Chimère Noroît"
-T[7449]="Ravageur Noroît"
-T[7450]="Chouettard éreinté"
-T[7451]="Chouettard déchaîné"
-T[7452]="Chouettard affolé"
-T[7453]="Chouettard lunaire"
-T[7454]="Chouettard berserk"
-T[7455]="Chouette du Berceau-de-l'Hiver"
-T[7456]="Hurleur du Berceau-de-l'Hiver"
-T[7457]="Chardon de glace insoumis"
-T[7458]="Yéti Chardon de glace"
-T[7459]="Matriarche Chardon de glace"
-T[7460]="Patriarche Chardon de glace"
-T[7461]="Initiée Hederine"
-T[7462]="Traque-mana Hederine"
-T[7463]="Pourfendeur Hederine"
-T[7485]="Nargatt"
-T[7489]="Nécrogarde des Pins argentés"
-T[7505]="Mage de sang Drazial"
-T[7506]="Mage de sang Lynnore"
-T[7523]="Bien-né souffrant"
-T[7524]="Bien-née angoissée"
-T[7553]="Grande chouette cornue"
-T[7555]="Chouette-faucon"
-T[7562]="Serpent brun"
-T[7564]="Marin Brouillecaboche"
-T[7565]="Cobra noir"
-T[7567]="Serpent cramoisi"
-T[7572]="Héros de la Horde tombé au combat"
-T[7583]="Saupoudr"
-T[7584]="Marcheur des bois errant"
-T[7603]="Assistant lépreux"
-T[7604]="Sergent Bly"
-T[7605]="Corbeau"
-T[7606]="Oro Crève-oeil"
-T[7607]="Gigoto Explomèche"
-T[7608]="Murta Mornentraille"
-T[7623]="Commandant d'ordonnance Ruag"
-T[7643]="Bengor"
-T[7665]="Grol le Destructeur"
-T[7666]="Archimage Allistarj"
-T[7667]="Dame Sevine"
-T[7668]="Serviteur de Razelikh"
-T[7669]="Serviteur de Grol"
-T[7670]="Serviteur d'Allistarj"
-T[7671]="Serviteur de Sevine"
-T[7683]="Alessandro Luca"
-T[7714]="Aubergiste Byula"
-T[7724]="Grand Géomètre Radiésthéflop"
-T[7727]="Chaman du Totem-sinistre"
-T[7728]="Kirith le Damné"
-T[7730]="Grunt des Serres-Rocheuses"
-T[7731]="Aubergiste Jayka"
-T[7733]="Aubergiste Rouspétille"
-T[7736]="Aubergiste Shyria"
-T[7737]="Aubergiste Greul"
-T[7740]="Gracina Forcesprit"
-T[7744]="Aubergiste Thulfram"
-T[7763]="Gruzouille Sautelevier"
-T[7764]="Troyas Lunebise"
-T[7765]="Croque-roc"
-T[7766]="Tyrion"
-T[7770]="Clignose"
-T[7771]="Marvon Chercherivet"
-T[7772]="Kalin Volevent"
-T[7773]="Marli Coursevise"
-T[7774]="Shay Coursefeuille"
-T[7775]="Gregan Gerbebière"
-T[7776]="Talo Sabot-de-ronce"
-T[7777]="Rok Orhan"
-T[7778]="Doran Aile-d'acier"
-T[7780]="Rin'ji"
-T[7783]="Loramus Thalipedes"
-T[7784]="Robot guidé OOX-17/TN"
-T[7790]="Orokk Omosh"
-T[7792]="Aturk l'Enclume"
-T[7793]="Boeuf"
-T[7794]="McGavan"
-T[7795]="Hydromancienne Velratha"
-T[7797]="Ruuzlu"
-T[7798]="Hank le Marteau"
-T[7799]="Vribleronce"
-T[7800]="Mekgénieur Thermojoncteur"
-T[7801]="Gilveradin Courresoleil"
-T[7802]="Galvan l'Ancien"
-T[7804]="Trenton Martelume"
-T[7806]="Robot guidé OOX-09/HL"
-T[7807]="Robot guidé OOX-22/FE"
-T[7823]="Bera Martel-de-pierre"
-T[7824]="Bulkrek Ragepoing"
-T[7825]="Oran Serpenroule"
-T[7826]="Ambassadeur Ardalan"
-T[7843]="Survivant de Gnomeregan"
-T[7846]="Teremus le Dévoreur"
-T[7847]="Caliph Dard-de-scorpide"
-T[7849]="Système d'alarme mobile"
-T[7850]="Kernobee"
-T[7851]="Elite de Rempart-du-Néant"
-T[7852]="Pratt McGrubben"
-T[7853]="Scooty"
-T[7854]="Jangdor Rôdeur-agile"
-T[7855]="Pirate des mers du Sud"
-T[7856]="Flibustier des mers du Sud"
-T[7857]="Portefaix des mers du Sud"
-T[7858]="Bretteur des mers du Sud"
-T[7864]="Bien-né survivant"
-T[7865]="Sentinelle marteau-hardi"
-T[7866]="Peter Galen"
-T[7867]="Thorkaf Oeil-de-dragon"
-T[7868]="Sarah Tanner"
-T[7869]="Brumn Sabot-d'hiver"
-T[7870]="Caryssia Chasselune"
-T[7871]="Se'Jib"
-T[7872]="Sectateur de la Tête de Mort"
-T[7873]="Garde de guerre de Tranchebauge"
-T[7874]="Tisseur d'épines de Tranchebauge"
-T[7875]="Hadoken Rôdeur-agile"
-T[7876]="Tran'rek"
-T[7877]="Latronicus Lancelune"
-T[7878]="Vestia Lancelune"
-T[7879]="Quintis Gentecime"
-T[7880]="Ginro Attisâtre"
-T[7881]="Stoley"
-T[7882]="Chef de la sécurité Vizisanie"
-T[7883]="André Barbe-en-feu"
-T[7884]="Fraggar Tonnemante"
-T[7885]="Maître de guerre Fouette-bile"
-T[7886]="Enchanteresse Fouette-bile"
-T[7895]="Ambassadeur Ragesang"
-T[7897]="Alarme-bombe 2600"
-T[7900]="Angelas Lunebise"
-T[7903]="Joyau"
-T[7904]="Jacob"
-T[7907]="Daryn Calmevent"
-T[7916]="Erelas Ambreciel"
-T[7917]="Frère Sarno"
-T[7936]="Lyon Coeur-de-montagne"
-T[7937]="Grand Bricoleur Mekkanivelle"
-T[7939]="Sentinelle de Pennelune"
-T[7940]="Darnall"
-T[7941]="Mardrack Puisevert"
-T[7942]="Faralorn"
-T[7943]="Harklane"
-T[7944]="Maître-bricoleur Suprétincelle"
-T[7945]="Savanne"
-T[7946]="Brannock"
-T[7947]="Vivianna"
-T[7948]="Kylanna Murmure-du-vent"
-T[7949]="Xylinnia Luisétoile"
-T[7950]="Maître mécanicien Fontuyau"
-T[7951]="Zas'Tysh"
-T[7952]="Zjolnir"
-T[7953]="Xar'Ti"
-T[7954]="Binjy Siffleplume"
-T[7955]="Milli Siffleplume"
-T[7956]="Kindal Tisselune"
-T[7957]="Jer'kai Tisselune"
-T[7975]="Protecteur de Mulgore"
-T[7976]="Thalgus Tonnepoing"
-T[7977]="Gammerita"
-T[7978]="Bimble Longuebaie"
-T[7980]="Nécrogarde d'élite"
-T[7995]="Vile prêtresse Maléficia"
-T[7996]="Qiaga la Gardienne"
-T[7997]="Fée fléchetteuse capturée"
-T[7998]="Maître-dynamiteur Emi Courtemèche"
-T[7999]="Tyrande Murmevent"
-T[8015]="Sentinelle d'Orneval"
-T[8016]="Garde des Tarides"
-T[8018]="Guthrum Tonnepoing"
-T[8019]="Fyldren Plumelune"
-T[8020]="Shyn"
-T[8021]="Orwin Azztuche"
-T[8022]="Thadius Sinissombre"
-T[8023]="Bec-tranchant"
-T[8026]="Thyn'tel Tisselame"
-T[8095]="Rampeur de Sul'lithuz"
-T[8096]="Protecteur du Peuple"
-T[8115]="Sorcier-docteur Uzer'i"
-T[8119]="Zikkel"
-T[8120]="Abomination Sul'lithuz"
-T[8123]="Rickle Fouinelor"
-T[8124]="Qizzik"
-T[8125]="Dirge Hachillico"
-T[8126]="Nixx Elastirouage"
-T[8127]="Antu'sul"
-T[8128]="Kornipiochon"
-T[8129]="Fronce Bonnacier"
-T[8130]="Jeune Sul'lithuz"
-T[8131]="Blizrik Chevrotine"
-T[8136]="Seigneur Shalzaru"
-T[8137]="Gikkix"
-T[8139]="Jabbey"
-T[8140]="Frère Karman"
-T[8141]="Capitaine Evencane"
-T[8142]="Jannos Sabot-léger"
-T[8143]="Loorana"
-T[8144]="Kulleg Corne-de-pierre"
-T[8145]="Sheendra Hautes-herbes"
-T[8146]="Ruw"
-T[8147]="Brave du Camp Mojache"
-T[8150]="Janet Hommers"
-T[8151]="Garde de la Combe de Nijel"
-T[8152]="Harnor"
-T[8153]="Narv Tanne-le-cuir"
-T[8154]="Brave de Rôdeur-fantôme"
-T[8155]="Grunt de Kargath"
-T[8157]="Logannas"
-T[8158]="Bronk"
-T[8159]="Worb Point-solide"
-T[8160]="Nioma"
-T[8161]="Harggan"
-T[8176]="Gharash"
-T[8177]="Rartar"
-T[8178]="Nina Bouillelume"
-T[8196]="Occulus"
-T[8197]="Chronalis"
-T[8198]="Tique"
-T[8199]="Chef de guerre Krazzilak"
-T[8200]="Jin'Zallah Porte-sable"
-T[8201]="Omgorn l'Egaré"
-T[8202]="Cyclok le Fol"
-T[8203]="Kregg Soulaquille"
-T[8204]="Soriid le Dévoreur"
-T[8205]="Haarka le Féroce"
-T[8207]="Grand oiseau de feu"
-T[8208]="Brûlepatte meurtrier"
-T[8210]="Trancheserre"
-T[8211]="Vieux Saute-falaise"
-T[8212]="Le Jonc"
-T[8213]="Dos-de-fer"
-T[8214]="Jalinde Drake-d'été"
-T[8215]="Grimungous"
-T[8216]="Retherokk le Berserker"
-T[8217]="Mith'rethis l'Enchanteur"
-T[8218]="Flétricoeur le Traqueur"
-T[8219]="Zul'arek Volaillaîne"
-T[8236]="Furie des marais"
-T[8256]="Conservateur en chef Thorius"
-T[8257]="Suinteux"
-T[8276]="Bec-rasoir jaillissant"
-T[8277]="Rekk'tilac"
-T[8278]="Fumar"
-T[8279]="Golem de guerre défaillant"
-T[8280]="Shleipnarr"
-T[8281]="Brûlar"
-T[8282]="Généralissime Mastrogonde"
-T[8283]="Maître des esclaves Coeur-noir"
-T[8284]="Dorius Soignepierre"
-T[8296]="Mojo le Tordu"
-T[8297]="Magronos l'Inflexible"
-T[8298]="Akubar le Prophète"
-T[8300]="Ravage"
-T[8302]="Oeil-de-mort"
-T[8303]="Grunter"
-T[8305]="Kixxle"
-T[8306]="Duhng"
-T[8307]="Tarban Blé-du-foyer"
-T[8308]="Alenndaar Lapidaar"
-T[8309]="Carlo Aurelius"
-T[8310]="Gardien Wollpert"
-T[8311]="Asticot gélatineux"
-T[8318]="Esclave atal'ai"
-T[8320]="Sproque"
-T[8356]="Chesmu"
-T[8357]="Atepa"
-T[8358]="Hewa"
-T[8359]="Ahanu"
-T[8360]="Elki"
-T[8361]="Chepi"
-T[8362]="Kuruk"
-T[8363]="Shadi Cours-la-brume"
-T[8364]="Pakwa"
-T[8378]="Alexandra Blazen"
-T[8379]="Archimage Xylem"
-T[8380]="Capitaine Vanessa Beltis"
-T[8381]="Lindros"
-T[8382]="Patrick Mills"
-T[8383]="Maître Wood"
-T[8385]="Mura Totem-runique"
-T[8386]="Marin de l'Horizon"
-T[8387]="Second de l'Horizon"
-T[8388]="Cuistot de l'Horizon"
-T[8389]="Ingénieur de l'Horizon"
-T[8390]="Chimiste Cuely"
-T[8393]="Thersa Chant-du-vent"
-T[8394]="Roland Fourbidouille"
-T[8395]="Sanath Lim-yo"
-T[8396]="Sentinelle Dalia Lamesoleil"
-T[8397]="Sentinelle Keldara Lamesoleil"
-T[8398]="Ohanko"
-T[8399]="Nyrill"
-T[8400]="Obsidion"
-T[8401]="Halpa"
-T[8402]="Archéologue asservi"
-T[8403]="Jeremiah Payson"
-T[8404]="Xan'tish"
-T[8405]="Ogtinc"
-T[8408]="Seigneur de guerre Krellian"
-T[8409]="Maître-caravanier Tset"
-T[8416]="Felix Chouineboulon"
-T[8417]="Archéologue mourant"
-T[8418]="Falla Vent-de-sagesse"
-T[8419]="Idolâtre du crépuscule"
-T[8420]="Kim'jael"
-T[8436]="Zamael Chardelune"
-T[8439]="Nilith Lokrav"
-T[8441]="Raze"
-T[8442]="Braconnier Ombresoie"
-T[8444]="Maître d'artisanat Kovic"
-T[8447]="Clonk"
-T[8478]="Quartier-maître Shandril"
-T[8479]="Kalaran Lamevent"
-T[8496]="Liv Rafistolier"
-T[8503]="Margouilleur"
-T[8504]="Sentinelle Sombrefer"
-T[8507]="Tymor"
-T[8508]="Gretta Ganter"
-T[8509]="Ecuyer Maltrake"
-T[8516]="Belnistrasz"
-T[8517]="Xiggs Allumèche"
-T[8518]="Rynthariel le Maître des clés"
-T[8519]="Vague chancreuse"
-T[8520]="Ravageur de la peste"
-T[8521]="Horreur corrompue"
-T[8522]="Monstruosité de la peste"
-T[8523]="Soldat du Fléau"
-T[8524]="Mage maudit"
-T[8525]="Gardien du Fléau"
-T[8526]="Magicien noir"
-T[8527]="Garde du Fléau"
-T[8528]="Tisseur d'effroi"
-T[8529]="Champion du Fléau"
-T[8530]="Goule cannibale"
-T[8531]="Goule bredouillante"
-T[8532]="Ecorcheur maladif"
-T[8534]="Gargouille putride"
-T[8535]="Hurleuse putride"
-T[8538]="Serviteur invisible"
-T[8539]="Gardien aveugle"
-T[8540]="Hurleuse déchirée"
-T[8541]="Hurleuse haineuse"
-T[8542]="Chante-mort"
-T[8543]="Horreur raccommodée"
-T[8545]="Golem raccommodé"
-T[8547]="Sectateur de la mort"
-T[8548]="Vil tuteur"
-T[8551]="Invocateur des ténèbres"
-T[8553]="Nécromancien"
-T[8554]="Chef Brochaigu Mantépine"
-T[8555]="Traqueur de crypte"
-T[8556]="Marcheur des cryptes"
-T[8557]="Horreur des cryptes"
-T[8558]="Pourfendeur des cryptes"
-T[8560]="Eclaireur Ecorchemousse"
-T[8561]="Chasseur des ténèbres Ecorchemousse"
-T[8562]="Cannibale Ecorchemousse"
-T[8563]="Bûcheron"
-T[8564]="Forestier"
-T[8565]="Eclaireur"
-T[8566]="Guetteur Sombrefer"
-T[8567]="Glouton"
-T[8576]="Ag'tor Poing-de-sang"
-T[8579]="Yeh'kinya"
-T[8582]="Kadrak"
-T[8583]="Dirania Brillargent"
-T[8584]="Iverron"
-T[8586]="Haggrum Poing-de-sang"
-T[8587]="Jediga"
-T[8588]="Umbranse l'Implorateur d'esprits"
-T[8596]="Chien pestiféré chétif"
-T[8597]="Chien pestiféré"
-T[8598]="Chien pestiféré frénétique"
-T[8600]="Chauve-souris pestiférée"
-T[8601]="Chauve-souris pestiférée nocive"
-T[8602]="Chauve-souris pestiférée monstrueuse"
-T[8603]="Larve putride"
-T[8605]="Dévoreur putride"
-T[8606]="Pourriture vivante"
-T[8607]="Vase pourrissante"
-T[8609]="Alexandra Constantine"
-T[8610]="Kroum"
-T[8617]="Zalashji"
-T[8636]="Morta'gya la Gardienne"
-T[8637]="Garde Sombrefer"
-T[8659]="Jes'rimon"
-T[8660]="L'Evalcharr"
-T[8661]="Commissaire-priseur Beardo"
-T[8662]="Cible Foyer de l'idole"
-T[8664]="Saern Cours-avec-fierté"
-T[8665]="Shylenai"
-T[8666]="Jeune Timmy"
-T[8667]="Vortex violent"
-T[8669]="Commissaire-priseur Tolon"
-T[8670]="Commissaire-priseur Chilton"
-T[8671]="Commissaire-priseur Latarge"
-T[8672]="Commissaire-priseur Leeka"
-T[8673]="Commissaire-priseur Thathung"
-T[8674]="Commissaire-priseur Stampi"
-T[8675]="Gangrebête"
-T[8678]="Jubie Gadgettaressort"
-T[8679]="Knaz Bourdeflamme"
-T[8681]="Eric le tailleur"
-T[8696]="Henry Stern"
-T[8716]="Seigneur de l'effroi"
-T[8717]="Gangregarde d'élite"
-T[8718]="Molosse de mana"
-T[8719]="Commissaire-priseur Fitch"
-T[8720]="Commissaire-priseur Songerouge"
-T[8721]="Commissaire-priseur Epitwee"
-T[8722]="Commissaire-priseur Gullem"
-T[8723]="Commissaire-priseur Golothas"
-T[8724]="Commissaire-priseur Wabang"
-T[8736]="Buzzek Braquéquerre"
-T[8737]="Linken"
-T[8738]="Vazario Grasmaillon"
-T[8756]="Raytaf"
-T[8757]="Shahiar"
-T[8758]="Zaman"
-T[8759]="Coureur Sabot-de-mousse"
-T[8760]="Cerf Sabot-de-mousse"
-T[8761]="Coursier Sabot-de-mousse"
-T[8762]="Grumetoile solitaire"
-T[8763]="Brumaile insoumis"
-T[8764]="Ravageur Brumaile"
-T[8766]="Limon forestier"
-T[8767]="Sah'rhee"
-T[8816]="Mort silencieuse"
-T[8837]="Eclabousseur des marais"
-T[8856]="Robot espion de Tyrion"
-T[8878]="Muuran"
-T[8879]="Historienne royale Archesonus"
-T[8881]="Bélier"
-T[8882]="Tigre"
-T[8883]="Cheval"
-T[8884]="Cheval squelette"
-T[8885]="Raptor"
-T[8886]="Python déviant"
-T[8887]="Une voix tourmentée"
-T[8888]="Franclorn Le Forgebusier"
-T[8889]="Surveillant Ragenclume"
-T[8890]="Gardien Ragenclume"
-T[8891]="Garde Ragenclume"
-T[8892]="Fantassin Ragenclume"
-T[8893]="Soldat Ragenclume"
-T[8894]="Médecin Ragenclume"
-T[8895]="Officier Ragenclume"
-T[8896]="Paysan Ombreforge"
-T[8897]="Artisan Forge-ruine"
-T[8898]="Maréchal Ragenclume"
-T[8899]="Dragon Forge-ruine"
-T[8900]="Forgeron des arcanes Forge-ruine"
-T[8901]="Réserviste Ragenclume"
-T[8902]="Citoyen Ombreforge"
-T[8903]="Capitaine Ragenclume"
-T[8904]="Sénateur Ombreforge"
-T[8905]="Assemblage porteguerre"
-T[8906]="Golem ravarage"
-T[8907]="Assemblage du marteau de colère"
-T[8908]="Golem de lave de guerre"
-T[8909]="Garde du feu"
-T[8910]="Garde du feu flamboyant"
-T[8911]="Destructeur Garde du feu"
-T[8912]="Tortionnaire du Marteau du crépuscule"
-T[8913]="Emissaire du crépuscule"
-T[8914]="Garde du corps du crépuscule"
-T[8915]="Ambassadeur du Marteau du crépuscule"
-T[8916]="Spectateur de l'arène"
-T[8917]="Esclave de la carrière"
-T[8920]="Ingénieur de siège"
-T[8921]="Limier"
-T[8922]="Limier mastiff"
-T[8923]="Panzor l'Invincible"
-T[8924]="Le Béhémoth"
-T[8929]="Princesse Moira Barbe-de-bronze"
-T[8931]="Aubergiste Heather"
-T[8934]="Christopher Hewen"
-T[8956]="Ours de la griffe colérique"
-T[8957]="Grizzly de la griffe colérique"
-T[8958]="Marteleur de la griffe colérique"
-T[8959]="Loup Gangrepatte"
-T[8960]="Charognard Gangrepatte"
-T[8961]="Ravageur Gangrepatte"
-T[8962]="Hilary"
-T[8963]="Effsee"
-T[8964]="Drake Rochenoire"
-T[8965]="Shawn"
-T[8976]="Hematos"
-T[8977]="Krom'Grul"
-T[8978]="Thauris Balgarr"
-T[8979]="Gruklash"
-T[8981]="Saccageur défectueux"
-T[8982]="Gardien Main-de-fer"
-T[8983]="Seigneur golem Argelmach"
-T[8997]="Gershala Murmenuit"
-T[9016]="Bael'Gar"
-T[9017]="Seigneur Incendius"
-T[9018]="Grande Interrogatrice Gerstahn"
-T[9019]="Empereur Dagran Thaurissan"
-T[9020]="Commandant Gor'shak"
-T[9021]="Kharan Force-martel"
-T[9022]="Dughal Aile-tempête"
-T[9023]="Maréchal Windsor"
-T[9024]="Pyromancien Blé-du-savoir"
-T[9025]="Seigneur Roccor"
-T[9026]="Grand seigneur Pyron"
-T[9033]="Général Forgehargne"
-T[9034]="Haine'rel"
-T[9035]="Colé'rel"
-T[9036]="Ignobl'rel"
-T[9037]="Funéb'rel"
-T[9038]="Fulmi'rel"
-T[9039]="Tragi'rel"
-T[9040]="Demeu'rel"
-T[9041]="Gardien Stilgiss"
-T[9042]="Verek"
-T[9043]="Grunt du Bouclier balafré"
-T[9044]="Sentinelle du Bouclier balafré"
-T[9045]="Acolyte du Bouclier balafré"
-T[9046]="Intendant du Bouclier balafré"
-T[9047]="Jenal"
-T[9056]="Fineous Sombrevire"
-T[9076]="Ghede"
-T[9077]="Seigneur de guerre Sangredent"
-T[9078]="Ombremage Vivian Lagrave"
-T[9079]="Hiérophante Theodora Mulvadania"
-T[9080]="Lexlort"
-T[9081]="Galamav le Tireur d'élite"
-T[9082]="Thal'trak Fière-défense"
-T[9083]="Razal'lame"
-T[9084]="Cœur-de-tonnerre"
-T[9085]="Initié Amakkar"
-T[9086]="Grunt Gargal"
-T[9087]="Bashana Totem-runique"
-T[9096]="Draconide de la Griffe enragée"
-T[9097]="Légionnaire du Bouclier balafré"
-T[9098]="Lieur de sort du Bouclier balafré"
-T[9099]="Sraaz"
-T[9116]="Eridan Ventebleu"
-T[9117]="J.D. Collie"
-T[9118]="Larion"
-T[9119]="Muigin"
-T[9156]="Ambassadeur Cinglefouet"
-T[9162]="Jeune dimeurtrodon"
-T[9163]="Dimeurtrodon"
-T[9164]="Ancien dimeurtrodon"
-T[9165]="Petit pterreurdactyle"
-T[9166]="Pterreurdactyle"
-T[9167]="Pterreurdactyle frénétique"
-T[9176]="Gor'tesh"
-T[9177]="Oralius"
-T[9179]="Jazzrik"
-T[9196]="Généralissime Omokk"
-T[9197]="Mage de bataille Pierre-du-pic"
-T[9198]="Mystique Pierre-du-pic"
-T[9199]="Massacreur Pierre-du-pic"
-T[9200]="Saccageur Pierre-du-pic"
-T[9201]="Ogre-magus Pierre-du-pic"
-T[9216]="Chef de guerre Pierre-du-pic"
-T[9217]="Seigneur magus Pierre-du-pic"
-T[9218]="Seigneur de bataille Pierre-du-pic"
-T[9219]="Boucher Pierre-du-pic"
-T[9236]="Chasseresse des ombres Vosh'gajin"
-T[9237]="Maître de guerre Voone"
-T[9238]="Quentin"
-T[9239]="Mystique Brûleronce"
-T[9240]="Prêtre des ombres Brûleronce"
-T[9241]="Chasseur de têtes Brûleronce"
-T[9257]="Démoniste du Bouclier balafré"
-T[9258]="Ecumeur du Bouclier balafré"
-T[9259]="Grunt de Brandefeu"
-T[9260]="Légionnaire de Brandefeu"
-T[9261]="Tisseur d’ombre de Brandefeu"
-T[9262]="Invocateur de Brandefeu"
-T[9263]="Tisseur d’effroi de Brandefeu"
-T[9264]="Pyromancien de Brandefeu"
-T[9265]="Chasseur d'ombre Brûleronce"
-T[9266]="Sorcier-docteur Brûleronce"
-T[9267]="Lanceur de haches Brûleronce"
-T[9268]="Berserker Brûleronce"
-T[9269]="Prophète Brûleronce"
-T[9270]="Williden Marshal"
-T[9271]="Hol'anyee Marshal"
-T[9272]="Etincelle Minerien"
-T[9273]="Petra Grossen"
-T[9274]="Dadanga"
-T[9296]="Milly Osworth"
-T[9298]="Donova Antreneige"
-T[9299]="Gaeriyan"
-T[9316]="Wenikee Bakaboulon"
-T[9317]="Rilli Grassougob"
-T[9319]="Maître-chien Grebmar"
-T[9336]="Chef Cuivroncteur"
-T[9356]="Aubergiste Shul'kar"
-T[9376]="Coursembrase"
-T[9377]="Vortex tourbillonnant"
-T[9397]="Tempête vivante"
-T[9416]="Worg du Bouclier balafré"
-T[9447]="Gardien écarlate"
-T[9448]="Prétorien écarlate"
-T[9449]="Clerc écarlate"
-T[9450]="Vicaire écarlate"
-T[9451]="Archimage écarlate"
-T[9452]="Enchanteur écarlate"
-T[9454]="Xavathras"
-T[9459]="Cyrus Lerepenti"
-T[9460]="Cogneur de Gadgetzan"
-T[9462]="Chef de clan Saignegueule"
-T[9464]="Seigneur Ror"
-T[9465]="Golhine l'Encapuchonné"
-T[9467]="Miblon Grondequenotte"
-T[9499]="Lanfiche Brouillecircuit"
-T[9500]="Gouvernante Nagmara"
-T[9501]="Aubergiste Adegwa"
-T[9502]="Phalange"
-T[9503]="Soldat Rochenoeud"
-T[9516]="Seigneur Creuseplaie"
-T[9517]="Seigneur des ténèbres Gangr'dan"
-T[9518]="Rakaiah"
-T[9520]="Grark Lorkrub"
-T[9525]="Brave de Librevent"
-T[9528]="Arathandris Argeciel"
-T[9529]="Maybess Brise-des-rivières"
-T[9536]="Maxwort Uberbrille"
-T[9540]="Enohar Tonnebière"
-T[9543]="Ribbly Fermevanne"
-T[9544]="Yuka Fermevanne"
-T[9545]="Client sinistre"
-T[9547]="Client assoiffé"
-T[9548]="Cawind Trait-précis"
-T[9549]="Borand"
-T[9550]="Furmund"
-T[9551]="Starn"
-T[9552]="Zanara"
-T[9553]="Nadia Vernon"
-T[9554]="Client fin saoul"
-T[9555]="Mu'uta"
-T[9558]="Rouspet"
-T[9559]="Grizzleu"
-T[9560]="Maréchal Maxwell"
-T[9561]="Jalinda Brindille"
-T[9562]="Helendis Ruissecorne"
-T[9563]="John le Loqueteux"
-T[9564]="Frezza"
-T[9565]="Mayara Luisaile"
-T[9566]="Zapetta"
-T[9568]="Seigneur Wyrmthalak"
-T[9583]="Vétéran Hache-sanglante"
-T[9584]="Jalane Ayrole"
-T[9596]="Bannok Hache-sinistre"
-T[9600]="Perroquet"
-T[9602]="Hahk'Zor"
-T[9604]="Gorgon'och"
-T[9616]="Laris Bringuefourbi"
-T[9618]="Karna Songerrance"
-T[9619]="Torwa le Guide"
-T[9620]="Dreka'Sur"
-T[9622]="U'cha"
-T[9623]="A-mi 01"
-T[9636]="Kireena"
-T[9660]="Agnar Domptebêtes"
-T[9676]="Bricolo Sifflepignon"
-T[9677]="Ograbisi"
-T[9678]="Shill Dinger"
-T[9679]="Tobias Seecher"
-T[9680]="Tueur des sommets"
-T[9681]="Jaz"
-T[9690]="Worg de braise"
-T[9691]="Scorpide dard-venin"
-T[9692]="Ecumeur Hache-sanglante"
-T[9693]="Evocateur Hache-sanglante"
-T[9694]="Worg de braise écumant"
-T[9695]="Scorpide fouet-mortel"
-T[9696]="Worg Hache-sanglante"
-T[9697]="Worg de braise géant"
-T[9698]="Scorpide queue-de-feu"
-T[9699]="Hanneton de feu"
-T[9700]="Crabe de lave"
-T[9701]="Scorpide du pic"
-T[9706]="Yorba Fermevanne"
-T[9716]="Combattant Hache-sanglante"
-T[9717]="Invocateur Hache-sanglante"
-T[9718]="Ghok Bounnebaffe"
-T[9736]="Intendant Zigris"
-T[9776]="Flammide cracheur"
-T[9777]="Fée Flammide"
-T[9778]="Flammide incendiaire"
-T[9779]="Flammide enragé"
-T[9796]="Galgar"
-T[9816]="Pyrogarde Prophète ardent"
-T[9817]="Tisseur d’effroi Main-noire"
-T[9818]="Invocateur Main-noire"
-T[9819]="Vétéran Main-noire"
-T[9836]="Mathredis Brasétoile"
-T[9856]="Commissaire-priseur Grimful"
-T[9857]="Commissaire-priseur Grizzlin"
-T[9858]="Commissaire-priseur Kresky"
-T[9859]="Commissaire-priseur Lympkin"
-T[9860]="Salia"
-T[9861]="Moora"
-T[9862]="Légionnaire de Jaedenar"
-T[9877]="Prince Xavalis"
-T[9916]="Jarquia"
-T[9938]="Magmus"
-T[9956]="Garde-flammes Ombreforge"
-T[9976]="Tharlidun"
-T[9977]="Sylista"
-T[9978]="Wesley"
-T[9979]="Sarah Goode"
-T[9980]="Shelby Pierre-à-feu"
-T[9981]="Sikwa"
-T[9982]="Penny"
-T[9983]="Kelsuwa"
-T[9984]="Ulbrek Brasemain"
-T[9985]="Laziphus"
-T[9986]="Shyrka Mène-loup"
-T[9987]="Shoja'my"
-T[9988]="Xon'cha"
-T[9989]="Lina Poêlâtre"
-T[9990]="Lanti'gah"
-T[9996]="Winna Hazzard"
-T[9997]="Spraggle Frock"
-T[9998]="Shizzle"
-T[9999]="Ringo"
-T[10000]="Arugal"
-T[10016]="Rat corrompu"
-T[10017]="Cafard corrompu"
-T[10036]="Massacreur de Mur-de-Fougères"
-T[10038]="Garde des Veilleurs"
-T[10043]="Compère de Ribbly"
-T[10045]="Kirk Maxwell"
-T[10046]="Bethaine Martèlesilex"
-T[10047]="Michael"
-T[10048]="Gereck"
-T[10049]="Hekkru"
-T[10050]="Seikwa"
-T[10051]="Seriadne"
-T[10052]="Maluressian"
-T[10053]="Anya Maulray"
-T[10054]="Bulrug"
-T[10055]="Morganus"
-T[10056]="Alassin"
-T[10057]="Theodore Mont Claire"
-T[10058]="Greth"
-T[10059]="Antarius"
-T[10060]="Galimatache"
-T[10061]="Killium Rochorteil"
-T[10062]="Steven Black"
-T[10063]="Reggifuz"
-T[10077]="Gueule-du-trépas"
-T[10078]="Lueur terrifiante"
-T[10079]="Brave Corne-de-lune"
-T[10080]="Sandarr Ravadune"
-T[10081]="Ame en peine poudreuse"
-T[10082]="Zerillis"
-T[10083]="Flammécaille de la Griffe enragée"
-T[10085]="Jaelysia"
-T[10086]="Hesuwa Corne-tonnerre"
-T[10088]="Xao'tsu"
-T[10089]="Silvaria"
-T[10090]="Belia Tonnegranit"
-T[10116]="Esclave"
-T[10117]="Esclave torturé"
-T[10118]="Nessa Chantelombre"
-T[10119]="Volchan"
-T[10120]="Garde de la Banque"
-T[10136]="Chimiste Fuely"
-T[10157]="Oracle sélénien"
-T[10158]="Sélénien"
-T[10159]="Jeune sélénien"
-T[10160]="Sélénien déchaîné"
-T[10162]="Seigneur Victor Nefarius"
-T[10176]="Kaltunk"
-T[10177]="Scarabée du pic"
-T[10181]="Dame Sylvanas Coursevent"
-T[10182]="Rokaro"
-T[10184]="Onyxia"
-T[10196]="Général Colbatann"
-T[10197]="Mezzir le hurleur"
-T[10198]="Kashoch le saccageur"
-T[10199]="Grison Neigepatte"
-T[10200]="Rak'shiri"
-T[10201]="Dame Hederine"
-T[10202]="Azurous"
-T[10204]="Misha"
-T[10216]="Gubber Blump"
-T[10219]="Gwennyth Bly'Leggonde"
-T[10220]="Halycon"
-T[10221]="Jeune worgen Hache-sanglante"
-T[10257]="Bijou"
-T[10260]="Kibler"
-T[10262]="Opus"
-T[10266]="Ug'thok"
-T[10267]="Brikolette Toutevapeur"
-T[10276]="Rotgath Barbe-de-pierre"
-T[10277]="Groum Barbe-de-pierre"
-T[10278]="Thrag Sabot-de-pierre"
-T[10293]="Dulciea Givrelune"
-T[10299]="Infiltrateur du Bouclier balafré"
-T[10300]="Ranshalla"
-T[10301]="Jaron Sculptepierre"
-T[10302]="Krakle"
-T[10303]="Storm Sabot-d'ombre"
-T[10304]="Aurora Mandeciel"
-T[10305]="Umi Sarcafroisse"
-T[10306]="Trull Faillemort"
-T[10307]="Sorcier-docteur Mau'ari"
-T[10316]="Geôlier Main-noire"
-T[10317]="Elite Main-noire"
-T[10318]="Assassin Main-noire"
-T[10319]="Garde de fer Main-noire"
-T[10321]="Brandeguerre"
-T[10356]="Bayne"
-T[10357]="Ressan le Harceleur"
-T[10358]="Ombre de Fellicent"
-T[10359]="Sri'skulk"
-T[10360]="Kergul Hache-sanglante"
-T[10361]="Gruul Sombrelame"
-T[10363]="Général Drakkisath"
-T[10364]="Yaelika Griffe-loin"
-T[10366]="Garde de la Griffe enragée"
-T[10367]="Shrye Ragepoing"
-T[10369]="Trayexir"
-T[10371]="Capitaine de la Griffe enragée"
-T[10372]="Langue de feu de la Griffe enragée"
-T[10374]="Araignée du pic"
-T[10375]="Jeune araignée du pic"
-T[10376]="Croc cristallin"
-T[10377]="Elu"
-T[10378]="Omusa Corne-tonnerre"
-T[10379]="Altsoba Totem-de-rage"
-T[10380]="Sanuye Totem-runique"
-T[10381]="Cadavre en décomposition"
-T[10382]="Cadavre mutilé"
-T[10384]="Citoyen spectral"
-T[10385]="Citoyen fantomatique"
-T[10387]="Fantôme vengeur"
-T[10390]="Gardien squelettique"
-T[10391]="Berserker squelettique"
-T[10393]="Krân"
-T[10398]="Exhalombre Thuzadin"
-T[10399]="Acolyte Thuzadin"
-T[10400]="Nécromancien Thuzadin"
-T[10405]="Goule pestilentielle"
-T[10406]="Goule vorace"
-T[10407]="Goule écorcheuse"
-T[10411]="Oeil de Naxxramas"
-T[10412]="Rampant des cryptes"
-T[10413]="Bête des cryptes"
-T[10414]="Horreur régénérée"
-T[10415]="Cristal Ash'ari"
-T[10416]="Cracheur de bile"
-T[10417]="Crache venin"
-T[10418]="Gardien cramoisi"
-T[10419]="Conjurateur cramoisi"
-T[10421]="Défenseur cramoisi"
-T[10422]="Ensorceleur cramoisi"
-T[10424]="Vaillant cramoisi"
-T[10427]="Pao'ka Montagne-agile"
-T[10428]="Motega Crin-de-feu"
-T[10430]="La Bête"
-T[10431]="Gregor Grispierre"
-T[10432]="Vectus"
-T[10433]="Marduk Noirétang"
-T[10435]="Magistrat Barthilas"
-T[10436]="Baronne Anastari"
-T[10437]="Nerub'enkan"
-T[10438]="Maleki le Blafard"
-T[10440]="Baron Vaillefendre"
-T[10445]="Selina Dourman"
-T[10455]="Binny Lamaressort"
-T[10456]="Prynne"
-T[10460]="Prospecteur Botte-de-fer"
-T[10463]="Banshee hurlante"
-T[10464]="Banshee gémissante"
-T[10468]="Felnok Ressordacier"
-T[10469]="Adepte de la Scholomance"
-T[10470]="Néophyte de la Scholomance"
-T[10471]="Acolyte de la Scholomance"
-T[10472]="Occultiste de la Scholomance"
-T[10475]="Etudiant de la Scholomance"
-T[10476]="Nécrolyte de la Scholomance"
-T[10477]="Nécromancien de la Scholomance"
-T[10478]="Squelette brisé"
-T[10480]="Corps instable"
-T[10481]="Cadavre réanimé"
-T[10485]="Aberration ressuscitée"
-T[10486]="Guerrier ressuscité"
-T[10487]="Protecteur ressuscité"
-T[10488]="Assemblage ressuscité"
-T[10489]="Garde ressuscité"
-T[10491]="Gardien d'os ressuscité"
-T[10495]="Goule infectée"
-T[10498]="Educateur spectral"
-T[10499]="Chercheur spectral"
-T[10500]="Professeur spectral"
-T[10502]="Dame Illucia Barov"
-T[10503]="Jandice Barov"
-T[10504]="Seigneur Alexei Barov"
-T[10505]="Instructeur Malicia"
-T[10507]="Le Voracien"
-T[10508]="Ras Murmegivre"
-T[10509]="Jed Guette-runes"
-T[10516]="Le Condamné"
-T[10537]="Garde-falaise Longue-corne"
-T[10539]="Hagar Sabot-de-foudre"
-T[10540]="Vol'jin"
-T[10541]="Thermomètre de Krakle"
-T[10556]="Péon fainéant"
-T[10558]="Chanteloge Forrestin"
-T[10559]="Dame Vespia"
-T[10578]="Bom'bay"
-T[10580]="Zombie fétide"
-T[10582]="Chien"
-T[10583]="Gryfe"
-T[10596]="Matriarche Couveuse"
-T[10599]="Hulfnar Totem-de-pierre"
-T[10600]="Thontek Sabot-grondeur"
-T[10604]="Chasseresse Nhemai"
-T[10605]="Médecin écarlate"
-T[10606]="Chasseresse Yaeliura"
-T[10608]="Prêtre écarlate"
-T[10610]="Angus"
-T[10611]="Courtebottes"
-T[10612]="Garde Wachabe"
-T[10616]="Superviseur Raelen"
-T[10617]="Messager galak"
-T[10618]="Rivern Givrevent"
-T[10619]="Glacier"
-T[10636]="Kodo de bât"
-T[10637]="Malyfous Sombremartel"
-T[10638]="Kanati Nuage-gris"
-T[10639]="Joufflu le croquant"
-T[10640]="Chênepatte"
-T[10641]="Brise-branche"
-T[10642]="Eck'alom"
-T[10643]="Moldaileron"
-T[10644]="Hurleur des brumes"
-T[10645]="Thalia Peau-d’ambre"
-T[10646]="Lakota Chant-du-vent"
-T[10647]="Prince Raze"
-T[10648]="Xavaric"
-T[10658]="Chaton de Winna"
-T[10659]="Dragonnet cobalt"
-T[10660]="Rejeton de cobalt"
-T[10661]="Dévoreur de sorts"
-T[10662]="Gueulesort"
-T[10663]="Griffemana"
-T[10664]="Clairvoyant"
-T[10665]="Apprenti apothicaire Holland"
-T[10666]="Gordo"
-T[10667]="Chromie"
-T[10668]="Cadavre battu"
-T[10676]="Ecumeur Jhash"
-T[10678]="Jeune pestiféré"
-T[10682]="Ecumeur Kerr"
-T[10684]="Bien-née pénitente"
-T[10685]="Pourceau"
-T[10696]="Défenseur du Refuge de l'Ornière"
-T[10698]="Zombie invoqué"
-T[10721]="Guerrier novice"
-T[10738]="Grand chef Tombe-hiver"
-T[10739]="Mulgris Rivière-profonde"
-T[10740]="Awbee"
-T[10756]="Elémentaire brûlant"
-T[10757]="Elémentaire bouillonnant"
-T[10758]="Bandit du Totem-sinistre"
-T[10759]="Marteleur du Totem-sinistre"
-T[10760]="Géomancien du Totem-sinistre"
-T[10761]="Saccageur du Totem-sinistre"
-T[10762]="Nervi Main-noire"
-T[10778]="Janice Gangrepierre"
-T[10779]="Ecureuil infecté"
-T[10780]="Daim infecté"
-T[10781]="Surveillant royal Bauhaus"
-T[10782]="Facteur royal Bathrilor"
-T[10799]="Warosh"
-T[10801]="Goule jacassante"
-T[10802]="Hitah'ya la Gardienne"
-T[10803]="Fusilier Charron"
-T[10804]="Fusilier Midecamp"
-T[10805]="Eclaireur Klemmy"
-T[10806]="Ursius"
-T[10807]="Brumeran"
-T[10809]="Echine-de-pierre"
-T[10811]="Archiviste Galford"
-T[10812]="Grand croisé Dathrohan"
-T[10814]="Garde d'élite chromatique"
-T[10816]="Squelette errant"
-T[10817]="Duggan Marteau-hardi"
-T[10821]="Hed'mush le Pourrissant"
-T[10822]="Seigneur de guerre Thresh'jin"
-T[10823]="Zul'Brin Voilebranche"
-T[10824]="Seigneur forestier Eperlance"
-T[10825]="Gish l'Immobile"
-T[10826]="Seigneur Sombrefaux"
-T[10827]="Nécrorateur Selendre"
-T[10828]="Grand général Abbendis"
-T[10837]="Grand exécuteur Derrington"
-T[10838]="Commandant Ashlam Vaillepoing"
-T[10839]="Officier de l'Aube d'argent Garush"
-T[10840]="Officier de l'Aube d'argent Purecarde"
-T[10856]="Intendante de l'Aube d'argent Hasana"
-T[10857]="Intendant de l'Aube d'argent Feuzopoudre"
-T[10877]="Messager Tombemartel"
-T[10878]="Héraut Traquelune"
-T[10879]="Messager Balthazad"
-T[10880]="Gorlach le Hurleguerre"
-T[10881]="Messager des Pitons Rôdeur-du-vent"
-T[10896]="Arnak Totem-sinistre"
-T[10897]="Sindrayl"
-T[10899]="Goraluk Brisenclume"
-T[10901]="Gardien du savoir Polkelt"
-T[10902]="Andorhal Tour un"
-T[10903]="Andorhal Tour deux"
-T[10904]="Andorhal Tour trois"
-T[10905]="Andorhal Tour quatre"
-T[10916]="Messager Tombe-hiver"
-T[10917]="Aurius"
-T[10918]="Lorax"
-T[10919]="Troll Briselance"
-T[10920]="Kelek Gardeciel"
-T[10921]="Taronn Plume-rouge"
-T[10922]="Greta Sabot-de-mousse"
-T[10923]="Tenell Coursefeuille"
-T[10924]="Ivy Coursefeuille"
-T[10926]="Pamela Senterouge"
-T[10927]="Marlene Senterouge"
-T[10929]="Haleh"
-T[10930]="Dargh Trait-précis"
-T[10941]="Wizlo Braquecoquard"
-T[10942]="Nessy"
-T[10956]="Sirène naga"
-T[10976]="Jeziba"
-T[10977]="Quixxil"
-T[10978]="Legacki"
-T[10981]="Loup de givre"
-T[10982]="Vermine Blanche-moustache"
-T[10986]="Harpie Brûleglace"
-T[10987]="Trogg de Gouffrefer"
-T[10990]="Bélier d'Alterac"
-T[10991]="Gnoll Follepatte"
-T[10992]="Panthère enragée"
-T[10993]="Twizwick Pulvérouage"
-T[10997]="Maître canonnier Willey"
-T[11016]="Arko'narin captive"
-T[11017]="Roxxik"
-T[11019]="Jessir Arquelune"
-T[11020]="Cadavre de Trey Sancteforge"
-T[11022]="Alexi Barov"
-T[11023]="Weldon Barov"
-T[11024]="Della"
-T[11025]="Mukdrak"
-T[11026]="Fée Dérailleur"
-T[11028]="Jemma Coupecircuit"
-T[11029]="Trixie Coupecircuit"
-T[11031]="Franklin Lloyd"
-T[11032]="Malor le Zélé"
-T[11033]="Smokey LaRue"
-T[11034]="Seigneur Maxwell Tyrosus"
-T[11035]="Betina Bigglezink"
-T[11036]="Leonid Barthalomew le Révéré"
-T[11037]="Jenna Lemkenilli"
-T[11038]="Conservateur Alen"
-T[11039]="Duc Nicholas Zverenhoff"
-T[11040]="Gardienne Brownell"
-T[11041]="Milla Bellancora"
-T[11042]="Sylvanna Sylvelune"
-T[11043]="Moine cramoisi"
-T[11044]="Docteur Martin Felben"
-T[11046]="Whuut"
-T[11047]="Kray"
-T[11048]="Victor Ward"
-T[11049]="Rhiannon Davis"
-T[11050]="Trianna"
-T[11051]="Vhan"
-T[11052]="Timothy Worthington"
-T[11053]="Grande prêtresse MacDonnell"
-T[11055]="Prêtresse des ombres Vandis"
-T[11056]="Alchimiste Arbington"
-T[11057]="Apothicaire Dithers"
-T[11063]="Carlin Senterouge"
-T[11065]="Thonys Pierrepilier"
-T[11066]="Jhag"
-T[11067]="Malcomb Wynn"
-T[11068]="Betty Quin"
-T[11069]="Jenova Targe-pierre"
-T[11070]="Lalina Lune-d'été"
-T[11071]="Mot Aube-glorieuse"
-T[11072]="Kitta Ventefeu"
-T[11073]="Annora"
-T[11074]="Hgarth"
-T[11079]="Wynd Pistenuit"
-T[11081]="Faldron"
-T[11082]="Messager de Stratholme"
-T[11083]="Darianna"
-T[11084]="Tarn"
-T[11096]="Randal Worth"
-T[11097]="Drakk Main-de-pierre"
-T[11098]="Hahrana Cuiracier"
-T[11103]="Aubergiste Lyshaerya"
-T[11104]="Shelgrayn"
-T[11105]="Aboda"
-T[11106]="Aubergiste Sikewa"
-T[11116]="Aubergiste Abeqwa"
-T[11117]="Awenasa"
-T[11118]="Aubergiste Vizzie"
-T[11119]="Azzleby"
-T[11137]="Xai'ander"
-T[11138]="Maethrya"
-T[11139]="Yugrek"
-T[11140]="Egan"
-T[11145]="Myolor Fractefurie"
-T[11146]="Ferronus Acier-froid"
-T[11152]="Le Chaudron du Fléau"
-T[11156]="Cheval de guerre squelette vert"
-T[11176]="Krathok Fontepoing"
-T[11177]="Okothos Ferrenrage"
-T[11178]="Borgosh Tord-noyau"
-T[11180]="Brave du Poste de la Vénéneuse"
-T[11181]="Shi'alune"
-T[11182]="Nixxrak"
-T[11183]="Blixxrak"
-T[11184]="Wixxrak"
-T[11185]="Xizzer Klaqueboulon"
-T[11186]="Lunnix Glisserouage"
-T[11187]="Himmik"
-T[11188]="Evie Tourbouillon"
-T[11189]="Qia"
-T[11190]="Cogneur de Long-guet"
-T[11191]="Lilith l'Agile"
-T[11192]="Kilram"
-T[11193]="Seril Plaie-du-Fléau"
-T[11194]="Défenseur de l'Aube d'argent"
-T[11196]="Tambour Briselance"
-T[11198]="Roué exilé"
-T[11216]="Eva Sarkhoff"
-T[11217]="Lucien Sarkhoff"
-T[11218]="Kerlonian Eternombre"
-T[11219]="Liladris Ondelune"
-T[11257]="Eleveur de la Scholomance"
-T[11259]="Nataka Longue-corne"
-T[11260]="Paysan de Comté-du-nord"
-T[11261]="Docteur Theolen Krastinov"
-T[11276]="Sentinelle d'Azshara"
-T[11277]="Citoyen de Caer Darrow"
-T[11278]="Magnus Givréveil"
-T[11279]="Garde de Caer Darrow"
-T[11280]="Canonnier de Caer Darrow"
-T[11281]="Cavalier de Caer Darrow"
-T[11282]="Melia"
-T[11283]="Sammy"
-T[11286]="Magistrat Marduke"
-T[11287]="Boulanger Masterson"
-T[11288]="Traître spectral"
-T[11289]="Défenseur spectral"
-T[11290]="Zombie Ecorchemousse"
-T[11291]="Non-vivant Ecorchemousse"
-T[11316]="Joseph Dirte"
-T[11317]="Jinar'Zillen"
-T[11318]="Trogg Ragefeu"
-T[11319]="Chaman Ragefeu"
-T[11320]="Fouisseur"
-T[11321]="Elémentaire de lave"
-T[11322]="Sectateur de la Lame brûlante"
-T[11323]="Massacreur de la Lame brûlante"
-T[11324]="Démoniste de la Lame brûlante"
-T[11328]="Paysan du Val d'est"
-T[11338]="Exhalombre Hakkari"
-T[11339]="Chasseur des ombres Hakkari"
-T[11340]="Grand prêtre Hakkari"
-T[11346]="Oracle Hakkari"
-T[11347]="Zélote Lor'Khan"
-T[11348]="Zélote Zath"
-T[11350]="Lanceur de haches Gurubashi"
-T[11351]="Chasseur de têtes Gurubashi"
-T[11352]="Berserker gurubashi"
-T[11353]="Buveur de sang Gurubashi"
-T[11355]="Guerrier Gurubashi"
-T[11356]="Champion Gurubashi"
-T[11357]="Fils d'Hakkar"
-T[11359]="Ecorcheur d'âmes"
-T[11360]="Jeune zulien"
-T[11361]="Tigre zulien"
-T[11365]="Panthère zulienne"
-T[11368]="Chauve-souris sanguinaire"
-T[11370]="Sombre-veuve Razzashi"
-T[11371]="Serpent Razzashi"
-T[11372]="Aspic Razzashi"
-T[11373]="Cobra Razzashi"
-T[11374]="Crochedents frénétique"
-T[11378]="Contremaître Thazz'ril"
-T[11380]="Jin'do le Maléficieur"
-T[11382]="Seigneur sanglant Mandokir"
-T[11383]="Grande prêtresse Hai'watna"
-T[11387]="Porte-parole Furie-des-sables"
-T[11388]="Porte-parole Fânécorce"
-T[11389]="Porte-parole Scalp-rouge"
-T[11390]="Porte-parole Casse-crâne"
-T[11391]="Porte-parole Vilebranche"
-T[11397]="Nara Meideros"
-T[11401]="Prêtresse Alathea"
-T[11406]="Grand prêtre Rohan"
-T[11407]="Var'jun"
-T[11438]="Bibbly F'ibulleur"
-T[11440]="Massacreur gordok"
-T[11441]="Brute gordok"
-T[11442]="Marteleur gordok"
-T[11443]="Ogre-mage gordok"
-T[11444]="Seigneur-mage gordok"
-T[11445]="Capitaine gordok"
-T[11446]="Esprit gordok"
-T[11448]="Démoniste gordok"
-T[11450]="Saccageur gordok"
-T[11451]="Satyre Follengeance"
-T[11452]="Voleur Follengeance"
-T[11453]="Entourloupeur Follengeance"
-T[11454]="Traître Follengeance"
-T[11455]="Gangrelige Follengeance"
-T[11456]="Traqueur des ombres Follengeance"
-T[11457]="Invocateur infernal Follengeance"
-T[11458]="Tréant pétrifié"
-T[11459]="Protecteur Ecorcefer"
-T[11461]="Gardien Crochebois"
-T[11462]="Tréant Crochebois"
-T[11464]="Noueur Crochebois"
-T[11465]="Ecraseur Crochebois"
-T[11466]="Invocateur bien-né"
-T[11467]="Tsu'zee"
-T[11469]="Rongé Eldreth"
-T[11470]="Ensorceleur Eldreth"
-T[11471]="Fantôme Eldreth"
-T[11472]="Esprit Eldreth"
-T[11473]="Spectre Eldreth"
-T[11475]="Fantasme Eldreth"
-T[11476]="Bien-né squelette"
-T[11477]="Bien-né pourrissant"
-T[11480]="Aberration des arcanes"
-T[11483]="Restes de mana"
-T[11484]="Monstruosité résiduelle"
-T[11486]="Prince Tortheldrin"
-T[11487]="Magistère Kalendris"
-T[11488]="Illyanna Corvichêne"
-T[11489]="Tendris Crochebois"
-T[11490]="Zevrim Sabot-de-ronce"
-T[11491]="Vieil Ecorcefer"
-T[11492]="Alzzin le Modeleur"
-T[11496]="Immol'thar"
-T[11501]="Roi Gordok"
-T[11516]="Garde Grumegueule"
-T[11517]="Lorgnesilex"
-T[11518]="Jergosh l'Invocateur"
-T[11519]="Bazzalan"
-T[11520]="Taragaman l'Affameur"
-T[11536]="Intendante Miranda Coinceculasse"
-T[11546]="Jack Sterling"
-T[11548]="Loh'atu"
-T[11551]="Nécrofiel"
-T[11552]="Mystique Grumegueule"
-T[11553]="Pliebois Grumegueule"
-T[11554]="Grifleur"
-T[11555]="Gorn le Borgne"
-T[11556]="Salfa"
-T[11557]="Meilosh"
-T[11558]="Kernda"
-T[11559]="Nécromancien renégat"
-T[11561]="Ravageur mort-vivant"
-T[11562]="Rampant Claquesec"
-T[11563]="Pinceur Claquesec"
-T[11564]="Kodo de la caravane de Gizelton"
-T[11576]="Tourbillon éventreur"
-T[11577]="Tourbillon Marchetempête"
-T[11578]="Tourbillon déchireur"
-T[11582]="Invocateur des ténèbres de la Scholomance"
-T[11596]="Smeed Fouillevis"
-T[11600]="Chaman de Gouffrefer"
-T[11603]="Terrassier Blanche-moustache"
-T[11604]="Géomancien Blanche-moustache"
-T[11605]="Surveillant Blanche-moustache"
-T[11608]="Bardu Oeil-vif"
-T[11609]="Alexia Coutel-de-fer"
-T[11610]="Kirsta Fondombre"
-T[11611]="Cavalier Durgen"
-T[11613]="Veneur Radley"
-T[11614]="Sanguin"
-T[11615]="Mickey Levine"
-T[11616]="Nathaniel Dumah"
-T[11620]="Maraudeur spectral"
-T[11621]="Cadavre spectral"
-T[11622]="Cliquettripes"
-T[11624]="Taiga Crin-sage"
-T[11625]="Cork Gizelton"
-T[11626]="Gréeur Gizelton"
-T[11629]="Jessica Senterouge"
-T[11656]="Péon chanteguerre"
-T[11657]="Morloch"
-T[11658]="Géant de lave"
-T[11659]="Destructeur de lave"
-T[11661]="Attise-flammes"
-T[11662]="Prêtre Attise-flammes"
-T[11666]="Marchefeu"
-T[11667]="Garde des flammes"
-T[11669]="Diablotin des flammes"
-T[11671]="Chien du Magma"
-T[11672]="Rageur du Magma"
-T[11673]="Ancien chien du Magma"
-T[11675]="Imploratrice céleste Brûleglace"
-T[11677]="Sous-chef Snivvle"
-T[11678]="Embusquée Brûleglace"
-T[11680]="Eclaireur de la Horde"
-T[11681]="Défricheur de la Horde"
-T[11682]="Grunt chanteguerre"
-T[11683]="Chaman chanteguerre"
-T[11684]="Déchireur chanteguerre"
-T[11685]="Prêtre maraudine"
-T[11688]="Centaure maudit"
-T[11696]="Chal Doucebrise"
-T[11697]="Flagellante de Mannoroc"
-T[11698]="Aiguillonneur de la Ruche'Ashi"
-T[11700]="Sarin Lumétoile"
-T[11703]="Graw Pierrangulaire"
-T[11704]="Kriss Lumedor"
-T[11705]="Rayan Montelaube"
-T[11706]="Adon"
-T[11707]="Joy Ar'nareth"
-T[11708]="Coral Trombelune"
-T[11709]="Jareth Boissauvage"
-T[11710]="Mirador"
-T[11711]="Sentinelle Aynasha"
-T[11712]="Lilyn Ondenoire"
-T[11715]="Talendria"
-T[11716]="Celes Terreporte"
-T[11717]="Bethan Aiguebleue"
-T[11718]="Sar Oeil-de-biche"
-T[11720]="Loruk Rôdeur-des-forêts"
-T[11721]="Ouvrière de la Ruche'Ashi"
-T[11722]="Défenseur de la Ruche'Ashi"
-T[11723]="Traqueuse des sables de la Ruche'Ashi"
-T[11724]="Grouillante de la Ruche'Ashi"
-T[11725]="Patrouilleuse de la Ruche'Zora"
-T[11726]="Tunnelière de la Ruche'Zora"
-T[11727]="Guêpe de la Ruche'Zora"
-T[11728]="Saccageuse de la Ruche'Zora"
-T[11729]="Sœur de la Ruche'Zora"
-T[11730]="Embusquée de la Ruche'Regal"
-T[11731]="Fouisseuse de la Ruche'Regal"
-T[11732]="Crache-feu de la Ruche'Regal"
-T[11733]="Esclavagiste de la Ruche'Regal"
-T[11734]="Seigneur de la Ruche'Regal"
-T[11735]="Scorpide Cinglepierre"
-T[11736]="Pinceur Cinglepierre"
-T[11737]="Ecorcheur Cinglepierre"
-T[11738]="Glisseuse du sable"
-T[11739]="Traqueuse des rochers"
-T[11740]="Frappeur térébrant"
-T[11741]="Ecraseur térébrant"
-T[11744]="Tempétueux de poussière"
-T[11745]="Guerrier cyclone"
-T[11746]="Grondeur du désert"
-T[11747]="Enragé du désert"
-T[11748]="Samantha Sabot-agile"
-T[11749]="Feran Vent-violent"
-T[11750]="Ganoosh"
-T[11751]="Rilan Howard"
-T[11752]="Blaise Montgomery"
-T[11753]="Gogo"
-T[11754]="Meggi Bringueballot"
-T[11755]="Harlo Valtrémousse"
-T[11756]="Quinn"
-T[11757]="Umaron Stragarelm"
-T[11758]="Andi Lynn"
-T[11776]="Salome"
-T[11777]="Grondeur Ombréclat"
-T[11778]="Fracasseur Ombréclat"
-T[11781]="Ecraseur Ambréclat"
-T[11782]="Destructeur Ambréclat"
-T[11784]="Gardien Theradrim"
-T[11785]="Basilic Oeil-d'ambre"
-T[11786]="Saccageur Oeil-d'ambre"
-T[11787]="Fouisseur des rochers"
-T[11788]="Ver des rochers"
-T[11789]="Fouisseur des profondeurs"
-T[11790]="Satyre Putridus"
-T[11791]="Entourloupeur Putridus"
-T[11792]="Traqueur des ombres Putridus"
-T[11793]="Dryade de Celebrian"
-T[11794]="Sœur de Celebrian"
-T[11795]="Mylentha Méandre-de-rivière"
-T[11796]="Bessany Vent-des-plaines"
-T[11797]="Moren Méandre-de-rivière"
-T[11798]="Bunthen Vent-des-plaines"
-T[11799]="Tajarri"
-T[11800]="Silva Fil'naveth"
-T[11801]="Rabine Saturna"
-T[11802]="Dendrite Brasétoile"
-T[11803]="Gardien du crépuscule Exeter"
-T[11804]="Gardien du crépuscule Havunth"
-T[11805]="Jarund Rôdeur-vaillant"
-T[11806]="Sentinelle Onaeya"
-T[11807]="Tristane Pierre-d'ombre"
-T[11808]="Grum Barbe-rouge"
-T[11810]="Howin Genteplume"
-T[11811]="Narain Divinambolesque"
-T[11812]="Claira Genteplume"
-T[11813]="Kerr Matefer"
-T[11814]="Kali Remik"
-T[11815]="Voriya"
-T[11816]="Una Ji'ro"
-T[11817]="Krah'ranik"
-T[11818]="Orik'ando"
-T[11819]="Jory Zaga"
-T[11820]="Locke Okarr"
-T[11821]="Darn Poignegriffe"
-T[11822]="Gardien de Reflet-de-Lune"
-T[11823]="Vark Balafre-glorieuse"
-T[11824]="Erik Felixe"
-T[11825]="Paige Felixe"
-T[11826]="Kristy Grant"
-T[11829]="Fahrak"
-T[11830]="Prêtre Hakkari"
-T[11831]="Sorcier-docteur Hakkari"
-T[11832]="Gardien Remulos"
-T[11833]="Rahauro"
-T[11834]="Maur Totem-sinistre"
-T[11835]="Theodore Griffs"
-T[11837]="Chaman Follepatte"
-T[11838]="Mystique Follepatte"
-T[11839]="Brute Follepatte"
-T[11840]="Alpha Follepatte"
-T[11856]="Kaya Sabot-plat"
-T[11857]="Makaba Sabot-plat"
-T[11858]="Grundig Noir-nuage"
-T[11860]="Maggran Lieur-de-terre"
-T[11861]="Mor'rogal"
-T[11862]="Tsunaman"
-T[11863]="Azore Aldamort"
-T[11864]="Tammra Champ-des-vents"
-T[11865]="Buliwyf Main-de-pierre"
-T[11866]="Ilyenia Lunéclat"
-T[11867]="Woo Ping"
-T[11868]="Sayoc"
-T[11869]="Ansekhwa"
-T[11870]="Archibald"
-T[11871]="Rictus"
-T[11872]="Myranda la Mégère"
-T[11873]="Domestique spectral"
-T[11874]="Masat T'andr"
-T[11877]="Roon Crin-sauvage"
-T[11878]="Nathanos le Flétrisseur"
-T[11880]="Vengeur du crépuscule"
-T[11881]="Géoseigneur du crépuscule"
-T[11882]="Invocateur des pierres du crépuscule"
-T[11883]="Maître du crépuscule"
-T[11885]="Chien chancreux"
-T[11896]="Creusechair"
-T[11897]="Crépuscaile"
-T[11898]="Seigneur croisé Valdelmar"
-T[11899]="Shardi"
-T[11900]="Brakkar"
-T[11901]="Andruk"
-T[11910]="Ruffian du Totem-sinistre"
-T[11911]="Mercenaire du Totem-sinistre"
-T[11912]="Brute du Totem-sinistre"
-T[11913]="Ensorceleur du Totem-sinistre"
-T[11914]="Tripesabot le Noir"
-T[11915]="Gardien des rochers de Gogger"
-T[11916]="Imelda"
-T[11917]="Géomancien de Gogger"
-T[11918]="Cassepierre de Gogger"
-T[11921]="Besseleth"
-T[11936]="Artiste Renfray"
-T[11939]="Umber"
-T[11940]="Merissa Morpuits"
-T[11941]="Yori Craqueheaume"
-T[11942]="Orenthil Murmevent"
-T[11943]="Magga"
-T[11944]="Vorn Oeil-des-cieux"
-T[11945]="Claire Willower"
-T[11946]="Drek'Thar"
-T[11947]="Capitaine Galvangar"
-T[11948]="Vanndar Foudrepique"
-T[11949]="Capitaine Balinda Gîtepierre"
-T[11956]="Esprit du Grand ours"
-T[11957]="Esprit du Grand félin"
-T[11979]="Kim Bridenbecker"
-T[11981]="Flamegor"
-T[11982]="Magmadar"
-T[11983]="Gueule-de-feu"
-T[11988]="Golemagg l'Incinérateur"
-T[11994]="Rob Bridenbecker"
-T[11996]="Ashley Bridenbecker"
-T[11997]="Héraut foudrepique"
-T[11998]="Héraut Loup-de-givre"
-T[12017]="Seigneur des couvées Lanistaire"
-T[12019]="Dargon"
-T[12021]="Daeolyn Feuille-d'été"
-T[12022]="Lorelae Chante-hiver"
-T[12023]="Kharedon"
-T[12024]="Meliri"
-T[12025]="Malvor"
-T[12026]="My'lanna"
-T[12027]="Tukk"
-T[12028]="Lah'Mawhani"
-T[12029]="Narianna"
-T[12030]="Malux"
-T[12031]="Mai'Lahii"
-T[12032]="Lui'Mala"
-T[12033]="Wulan"
-T[12034]="Koiter"
-T[12037]="Ursol'lok"
-T[12042]="Loganaar"
-T[12043]="Kulwia"
-T[12045]="Hae'Wilani"
-T[12046]="Gor'marok le Ravageur"
-T[12047]="Montagnard foudrepique"
-T[12050]="Défenseur foudrepique"
-T[12051]="Légionnaire loup-de-givre"
-T[12053]="Gardien loup-de-givre"
-T[12056]="Baron Geddon"
-T[12057]="Garr"
-T[12076]="Elémentaire de lave"
-T[12096]="Intendant foudrepique"
-T[12097]="Intendant loup-de-givre"
-T[12098]="Messager de Sulfuron"
-T[12099]="Lige du feu"
-T[12100]="Saccageur de lave"
-T[12101]="Surgisseur de lave"
-T[12118]="Lucifron"
-T[12119]="Protecteur Attise-flammes"
-T[12121]="Drakan"
-T[12122]="Duros"
-T[12123]="Requin des récifs"
-T[12124]="Grand requin"
-T[12125]="Requin mammouth"
-T[12127]="Garde foudrepique"
-T[12129]="Gardien onyxien"
-T[12136]="Snurk Frikfacile"
-T[12137]="Pétardin Surmouchette"
-T[12150]="Kodo (violet)"
-T[12160]="Sentinelle de Sombrevallon"
-T[12178]="Druide torturé"
-T[12179]="Sentinelle torturée"
-T[12196]="Aubergiste Kaylisk"
-T[12197]="Glordrum Barbe-d'acier"
-T[12198]="Martin Lindsey"
-T[12199]="Ombre d'Ambrelune"
-T[12201]="Princesse Theradras"
-T[12202]="Crâne humain"
-T[12203]="Glissement de terrain"
-T[12206]="Béhémoth primordial"
-T[12207]="Hydre de Thessala"
-T[12216]="Fée empoisonnante"
-T[12217]="Corrupteur"
-T[12218]="Larve maléfique"
-T[12219]="Flagellant barbelé"
-T[12220]="Liane étrangleuse"
-T[12221]="Gelée nocive"
-T[12222]="Vase rampante"
-T[12223]="Rôdeur des cavernes"
-T[12224]="Traînard des grottes"
-T[12225]="Celebras le Maudit"
-T[12236]="Seigneur Vylelangue"
-T[12237]="Meshlok le Moissonneur"
-T[12239]="Esprit de Gelk"
-T[12240]="Esprit de Kolk"
-T[12241]="Esprit de Magra"
-T[12242]="Esprit de Maraudos"
-T[12243]="Esprit de Veng"
-T[12244]="Marque de détonation (NO)"
-T[12247]="Bâtiment du Fléau"
-T[12248]="Infiltrateur Hameya"
-T[12249]="Marque de détonation (SO)"
-T[12250]="Zaeldarr le Banni"
-T[12251]="Marque de détonation (CLS)"
-T[12252]="Marque de détonation (CRS)"
-T[12253]="Marque de détonation (CSH)"
-T[12254]="Marque de détonation (NESH)"
-T[12255]="Marque de détonation (NE)"
-T[12256]="Marque de détonation (SE)"
-T[12258]="Tranchefouet"
-T[12259]="Gehennas"
-T[12262]="Protecteur de la ziggourat"
-T[12263]="Protecteur de l'abattoir"
-T[12264]="Shazzrah"
-T[12277]="Melizza Razzkankan"
-T[12296]="Gazelle malade"
-T[12298]="Daim malade"
-T[12322]="Protecteur Quel'Lithien"
-T[12336]="Frère Crowley"
-T[12337]="Messager cramoisi"
-T[12338]="Gardien de Proie-de-l'Ombre"
-T[12339]="Demetria"
-T[12340]="Drulzegar Krochekou"
-T[12341]="Cheval squelette bleu"
-T[12342]="Cheval squelette bai"
-T[12343]="Cheval squelette rouge"
-T[12346]="Raptor émeraude de monte"
-T[12347]="Clampant des récifs enragé"
-T[12349]="Raptor turquoise de monte"
-T[12350]="Raptor violet de monte"
-T[12351]="Loup redoutable de monte"
-T[12352]="Soldat écarlate"
-T[12353]="Loup forestier de monte"
-T[12354]="Kodo brun"
-T[12355]="Kodo gris"
-T[12358]="Sabre-de-givre rayé"
-T[12359]="Sabre-de-givre tacheté"
-T[12360]="Sabre-de-nuit rayé"
-T[12363]="Mécanotrotteur bleu"
-T[12364]="Mécanotrotteur bleu clair modèle A"
-T[12365]="Mécanotrotteur rouge"
-T[12366]="Mécanotrotteur brut X"
-T[12367]="Mécanotrotteur vert"
-T[12372]="Bélier brun"
-T[12373]="Bélier gris"
-T[12374]="Bélier blanc de monte"
-T[12375]="Jument alezane"
-T[12376]="Cheval bai"
-T[12377]="Spectre gémissant"
-T[12378]="Ame damnée"
-T[12379]="Fossoyeur non-vivant"
-T[12380]="Résident non vivant"
-T[12383]="Grignote"
-T[12384]="Augustus le Touché"
-T[12387]="Grande gelée maléfique"
-T[12396]="Commandant de la Garde funeste"
-T[12397]="Seigneur Kazzak"
-T[12418]="Hyène gordok"
-T[12423]="Garde Roberts"
-T[12425]="Flint Ombrelongue"
-T[12427]="Montagnard Dolf"
-T[12428]="Nécrogarde Kel"
-T[12429]="Sentinelle Shaya"
-T[12430]="Grunt Kor'ja"
-T[12431]="Croquetripe"
-T[12432]="Vieux Vile mâchoire"
-T[12433]="Krethis Tissombre"
-T[12434]="Générateur de monstres (Aile noire)"
-T[12435]="Tranchetripe l'Indompté"
-T[12457]="Lieur de sort de l'Aile noire"
-T[12458]="Sous-chef de l'Aile noire"
-T[12459]="Démoniste de l'Aile noire"
-T[12460]="Garde wyrm Griffemort"
-T[12461]="Surveillant Griffemort"
-T[12463]="Flammécaille Griffemort"
-T[12464]="Rongé Griffemort"
-T[12465]="Wyrmide Griffemort"
-T[12467]="Capitaine Griffemort"
-T[12468]="Eveilleur Griffemort"
-T[12474]="Gardien Emeraldon"
-T[12475]="Gardien sylvestre Emeraldon"
-T[12476]="Oracle Emeraldon"
-T[12477]="Gardien de Verdantis"
-T[12478]="Oracle de Verdantis"
-T[12479]="Gardien sylvestre de Verdantis"
-T[12480]="Melris Malagan"
-T[12481]="Justine Demalier"
-T[12496]="Cherche-rêve"
-T[12497]="Hurle-rêve"
-T[12498]="Traquerêve"
-T[12557]="Grethok le Contrôleur"
-T[12576]="Grish Long-coureur"
-T[12577]="Jarrodenus"
-T[12578]="Mishellena"
-T[12579]="Déchiqueteuse Rougefurie"
-T[12596]="Bibilfaz Siffleplume"
-T[12616]="Vhulgra"
-T[12617]="Khaelyn Aile-d'acier"
-T[12636]="Georgia"
-T[12656]="Thamarian"
-T[12657]="Don Pompa"
-T[12658]="Adam Lind"
-T[12676]="Serres-tranchantes"
-T[12677]="Shadumbra"
-T[12678]="Ursangous"
-T[12696]="Senani Cœur-de-tonnerre"
-T[12716]="Decedra Willham"
-T[12717]="Muglash"
-T[12718]="Gurda Ragentaille"
-T[12719]="Marukai"
-T[12720]="Framnali"
-T[12721]="Mitsuwa"
-T[12722]="Vera Belladone"
-T[12723]="Har'alen"
-T[12724]="Pixel"
-T[12736]="Je'neu Sancrea"
-T[12737]="Mastok Torvesiffle"
-T[12738]="Nori Fièroblique"
-T[12740]="Faustron"
-T[12757]="Karang Amakkar"
-T[12758]="Déclencheur d'Onyxia"
-T[12759]="Maréen"
-T[12776]="Hraug"
-T[12777]="Capitaine Dirgehammer"
-T[12778]="Lieutenant Rachel Vaccar"
-T[12779]="Archimage Gaiman"
-T[12780]="Sergent-major Ombreciel"
-T[12781]="Sergent-chef Socquet"
-T[12782]="Capitaine O'Neal"
-T[12783]="Lieutenant Karter"
-T[12784]="Lieutenant Elascric"
-T[12785]="Sergent-major Clate"
-T[12786]="Garde Quine"
-T[12787]="Garde Hammond"
-T[12788]="Légionnaire Teena"
-T[12789]="Garde sanglant Hini'Wana"
-T[12790]="Conseiller Willington"
-T[12791]="Chef Earthbind"
-T[12792]="Dame Palanseer"
-T[12793]="Brave Stonehide"
-T[12794]="Garde de pierre Zarg"
-T[12795]="Sergent Hola'mahi"
-T[12796]="Ecumeur Bork"
-T[12797]="Grunt Korf"
-T[12798]="Grunt Bek'rah"
-T[12799]="Sergent Ba'sha"
-T[12800]="Chimaerok"
-T[12801]="Chimaerok des arcanes"
-T[12802]="Dévoreur Chimaerok"
-T[12803]="Seigneur Lakmaeran"
-T[12805]="Officier Areyn"
-T[12807]="Greshka"
-T[12816]="Xen'Zilla"
-T[12818]="Ruul Sabot-de-neige"
-T[12836]="Protecteur errant"
-T[12837]="Yama Sabot-de-neige"
-T[12856]="Estafette d'Orneval"
-T[12858]="Torek"
-T[12859]="Ecumeur de Bois-brisé"
-T[12862]="Eclaireur chanteguerre"
-T[12863]="Messager chanteguerre"
-T[12864]="Voltigeur chanteguerre"
-T[12865]="Ambassadeur Malcin"
-T[12866]="Myriam Chantelune"
-T[12867]="Kuray'bin"
-T[12877]="Ertog Ragembroche"
-T[12896]="Sentinelle d'Aile-argent"
-T[12897]="Guerrier d'Aile-argent"
-T[12899]="Axtroz"
-T[12900]="Somnus"
-T[12902]="Lorgus Jett"
-T[12903]="Garde de Bois-brisé"
-T[12919]="Nat Pagle"
-T[12920]="Docteur Gregory Victor"
-T[12939]="Docteur Gustaf VanHowzen"
-T[12941]="Jase Farlane"
-T[12942]="Leonard Porter"
-T[12943]="Werg Largelame"
-T[12944]="Lokhtos Sombrescompte"
-T[12956]="Zannok Percecuir"
-T[12957]="Blimo Gadgettaressort"
-T[12958]="Giguette Filebobine"
-T[12959]="Nergal"
-T[12960]="Christi Galvanis"
-T[12961]="Kil'Hiwana"
-T[12962]="Wik'Tar"
-T[12996]="Montagnard monté de Forgefer"
-T[12997]="Monty"
-T[12998]="Fermier Nain"
-T[12999]="Déclencheur invisible universel"
-T[13000]="Ingénieur gnome"
-T[13016]="Rat des profondeurs"
-T[13018]="Nipsy"
-T[13019]="Prophète de la Lame ardente"
-T[13020]="Vaelastrasz le Corrompu"
-T[13021]="Cogneur Crochebois"
-T[13022]="Claque-fouet"
-T[13036]="Mastiff gordok"
-T[13076]="Montagnard de Dun Morogh"
-T[13078]="Umi Thorson"
-T[13079]="Keetar"
-T[13080]="Garde de Gouffrefer"
-T[13084]="Bixi Oscillognon"
-T[13085]="Myrokos Sourdeforme"
-T[13086]="Aggi Grondécrase"
-T[13088]="Masha Vivecoupe"
-T[13089]="Garde de Froidemine"
-T[13096]="Explorateur de Froidemine"
-T[13097]="Géomètre de Froidemine"
-T[13099]="Explorateur de Gouffrefer"
-T[13116]="Guide spirituel de l'Alliance"
-T[13117]="Guide spirituel de la Horde"
-T[13118]="Garde du corps cramoisi"
-T[13138]="Lieutenant Spencer"
-T[13139]="Commandant Randolph"
-T[13141]="Marteleur Sève-putride"
-T[13142]="Noueur Sève-putride"
-T[13151]="Maître du Syndicat Ryson"
-T[13157]="Makasgar"
-T[13158]="Lieutenant Sanders"
-T[13159]="James Clark"
-T[13160]="Grouillant putride"
-T[13176]="Forgeron Regzar"
-T[13177]="Vahgruk"
-T[13179]="Chef d'escadrille Guse"
-T[13180]="Chef d'escadrille Jeztor"
-T[13181]="Chef d'escadrille Mulverick"
-T[13196]="Flagellant phasique"
-T[13197]="Gangrefouet"
-T[13216]="Gaelden Forgemartel"
-T[13217]="Thanthaldis Luireneige"
-T[13218]="Grunnda Coeur-de-loup"
-T[13219]="Jekyll Flandring"
-T[13220]="Layo Heurtétoile"
-T[13236]="Primaliste Thurloga"
-T[13257]="Murgot Forge-profonde"
-T[13276]="Diablotin Follengeance"
-T[13277]="Dahne Pierce"
-T[13278]="Duc Hydraxis"
-T[13280]="Hydrogénos"
-T[13282]="Noxcion"
-T[13283]="Seigneur Tony Romano"
-T[13284]="Chaman loup-de-givre"
-T[13285]="Fouet-mortel"
-T[13296]="Lieutenant Largent"
-T[13297]="Lieutenant Rudemanche"
-T[13298]="Lieutenant Grisebaguette"
-T[13299]="Lieutenant Lonadin"
-T[13300]="Lieutenant Mancuso"
-T[13316]="Péon de Froidemine"
-T[13317]="Mineur de Froidemine"
-T[13318]="Commandant Mortimer"
-T[13319]="Commandant Duffy"
-T[13320]="Commandant Karl Philips"
-T[13321]="Grenouille"
-T[13322]="Garde d’honneur hydraxien"
-T[13323]="Dimeurtrodon souterrain"
-T[13326]="Défenseur aguerri"
-T[13328]="Gardien aguerri"
-T[13331]="Défenseur vétéran"
-T[13332]="Gardien vétéran"
-T[13358]="Franc-archer foudrepique"
-T[13359]="Franc-archer loup-de-givre"
-T[13396]="Mineur de Gouffrefer"
-T[13397]="Péon de Gouffrefer"
-T[13417]="Sagorne Rôdeur-des-crêtes"
-T[13418]="Béachevé Chipsou"
-T[13420]="Praintan Chipsou"
-T[13421]="Gardien champion"
-T[13422]="Défenseur champion"
-T[13425]="Légionnaire champion"
-T[13429]="Prijunic Chipsou"
-T[13430]="Chélio Chipsou"
-T[13432]="Sokyriel Chipsou"
-T[13433]="Karfour Tintinnabourse"
-T[13434]="Caloste Tintinnabourse"
-T[13435]="Samatiraine Tintinnabourse"
-T[13436]="Guchie Tintinnabourse"
-T[13437]="Chef d'escadrille Ichman"
-T[13438]="Chef d'escadrille Slidore"
-T[13439]="Chef d'escadrille Vipore"
-T[13441]="Commandant chevaucheur de loup loup-de-givre"
-T[13442]="Archidruide Ranfarouche"
-T[13443]="Druide du Bosquet"
-T[13444]="Grandpère Hiver"
-T[13445]="Grand-père Hiver"
-T[13446]="Grand maréchal Teravaine"
-T[13447]="Caporal Noreg Foudrepique"
-T[13448]="Sergent Yazra Gronde-sang"
-T[13476]="Balai Lok'Wein"
-T[13525]="Commando aguerri"
-T[13536]="Garde de Froidemine champion"
-T[13539]="Géomètre de Froidemine champion"
-T[13545]="Ecumeur de Gouffrefer champion"
-T[13546]="Explorateur de Froidemine aguerri"
-T[13548]="Explorateur de Froidemine champion"
-T[13551]="Envahisseur de Froidemine champion"
-T[13554]="Garde de Gouffrefer champion"
-T[13557]="Géomètre de Gouffrefer champion"
-T[13577]="Commandant chevaucheur de bélier foudrepique"
-T[13596]="Grippe-charogne"
-T[13599]="Gueule d'acier impassible"
-T[13601]="Bricoleur Kadenaz"
-T[13602]="L'abominable Grinche"
-T[13616]="Maître des écuries loup-de-givre"
-T[13617]="Maître des écuries foudrepique"
-T[13618]="Loup-de-givre à l'écurie"
-T[13636]="Etrange bonhomme de neige"
-T[13656]="Saule"
-T[13676]="Bélier d'Alterac à l'écurie"
-T[13697]="Cavindra"
-T[13698]="Gardien Marandis"
-T[13699]="Selendra"
-T[13717]="Paria centaure"
-T[13718]="Le Prophète sans nom"
-T[13737]="Soeur de Marandis"
-T[13743]="Force de la Nature corrompue"
-T[13776]="Caporal Teeka Gronde-sang"
-T[13777]="Sergent Durgen Foudrepique"
-T[13797]="Montagnard Souffleboum"
-T[13798]="Jotek"
-T[13816]="Prospectrice Taillepierre"
-T[13817]="Voggah Mortepoigne"
-T[13836]="Cavale de cauchemar de la Lame ardente"
-T[13837]="Etalon capturé"
-T[13839]="Gardeffroi royal"
-T[13840]="Maître de guerre Laggrond"
-T[13841]="Lieutenant Haggerdin"
-T[13842]="Ambassadrice Rokhstrom des Loups-de-givre"
-T[13843]="Lieutenant Rotimer"
-T[13876]="Déclencheur Mekgénieur"
-T[13896]="Barbe-d'écailles"
-T[13916]="Totem de cristal de Hache-tripes"
-T[13917]="Izzy Fauchsou"
-T[13936]="Ravenholdt"
-T[13959]="Yéti d'Alterac"
-T[13976]="Drake torturé"
-T[13996]="Technicien de l'Aile noire"
-T[14020]="Chromaggus"
-T[14022]="Dragonnet rouge corrompu"
-T[14023]="Dragonnet vert corrompu"
-T[14024]="Dragonnet bleu corrompu"
-T[14025]="Dragonnet bronze corrompu"
-T[14041]="Chipotard"
-T[14121]="Plongeur des profondeurs"
-T[14123]="Mordeuse mâchoire d'acier"
-T[14182]="Chasseur de primes Kolark"
-T[14183]="Artilleur Mitraillemine"
-T[14185]="Najak Maléficas"
-T[14186]="Ravak Totem-sinistre"
-T[14187]="Athramanis"
-T[14188]="Dirk Lembrouille"
-T[14221]="Gravis Lecollet"
-T[14222]="Araga"
-T[14223]="Benj le teigneux"
-T[14224]="7:XT"
-T[14225]="Prince Kellen"
-T[14226]="Kaskk"
-T[14227]="Hissperak"
-T[14228]="Glousse"
-T[14229]="Ondulame maudit"
-T[14230]="Pique-les-yeux"
-T[14231]="Drogoth le Vagabond"
-T[14232]="Flèche"
-T[14233]="Arrachécaille"
-T[14234]="Hayoc"
-T[14235]="La Pourriture"
-T[14236]="Seigneur Baudroie"
-T[14237]="Ver de limon"
-T[14266]="Shanda la Tisseuse"
-T[14267]="Emogg le Broyeur"
-T[14268]="Seigneur Condar"
-T[14269]="Aqualon le Chercheur"
-T[14270]="Squiddic"
-T[14271]="Chassecôtes"
-T[14272]="Grondefuse"
-T[14273]="Rochecoeur"
-T[14275]="Tamra Foudrepique"
-T[14276]="Scargil"
-T[14277]="Dame Zephris"
-T[14278]="Ro'Bark"
-T[14279]="Insinueuse"
-T[14280]="Gros Samras"
-T[14281]="Jimmy le Saignant"
-T[14282]="Limier loup-de-givre"
-T[14283]="Hibou foudrepique"
-T[14284]="Garde de guerre foudrepique"
-T[14285]="Garde de guerre loup-de-givre"
-T[14301]="Brinna Valanaar"
-T[14303]="Gardien pétrifié"
-T[14304]="Kor'kron d'élite"
-T[14308]="Ferra"
-T[14321]="Garde Fengus"
-T[14322]="Kreeg le Marteleur"
-T[14323]="Garde Slip'kik"
-T[14324]="Cho'Rush l'Observateur"
-T[14325]="Capitaine Kromcrush"
-T[14326]="Garde Mol'dar"
-T[14327]="Lethtendris"
-T[14338]="Noué Dédodevie"
-T[14339]="Hurlemort"
-T[14340]="Alshirr Souffléau"
-T[14342]="Ragepatte"
-T[14343]="Olm la Sage"
-T[14344]="Mongress"
-T[14345]="L'Ongar"
-T[14347]="Généralissime Demitrian"
-T[14348]="Implorateur de la terre Franzahl"
-T[14349]="Pimgib"
-T[14354]="Pusillin"
-T[14355]="Azj'Tordin"
-T[14356]="Nagescie frénétique"
-T[14357]="Batteur lacustre"
-T[14358]="Ancienne de Shen'Dralar"
-T[14361]="Feu follet de Shen'dralar"
-T[14363]="Grippe-larrons Fouillelombre"
-T[14365]="Grippe-larrons Mont-lointain"
-T[14367]="Grippe-larrons Tonnebière"
-T[14368]="Gardien du savoir Lydros"
-T[14369]="Zélote Shen'dralar"
-T[14371]="Approvisionneur Shen'dralar"
-T[14373]="Sage Korolusk"
-T[14374]="Erudite Roncerune"
-T[14375]="Eclaireur Fortemain"
-T[14376]="Eclaireur Tueuse-d'homme"
-T[14377]="Eclaireur Tharr"
-T[14378]="Chasseresse Crins-de-ciel"
-T[14379]="Chasseresse Corvichêne"
-T[14380]="Chasseresse Coursefeuille"
-T[14381]="Gardien du savoir Javon"
-T[14382]="Gardienne du savoir Mykos"
-T[14383]="Gardien du savoir Kildrath"
-T[14386]="Œil errant de Kilrogg"
-T[14387]="Lothos Ouvrefaille"
-T[14388]="Drake noir insoumis"
-T[14390]="Montagnard du corps expéditionnaire"
-T[14392]="Seigneur Runthak"
-T[14393]="Prêtre du corps expéditionnaire"
-T[14394]="Major Mattingly"
-T[14395]="Griniblix le Spectateur"
-T[14398]="Fléchetteuse Eldreth"
-T[14399]="Torrent arcanique"
-T[14400]="Réaction arcanique"
-T[14401]="Maître élémentaire Krixix le Sculpteur"
-T[14402]="Chercheur Cromwell"
-T[14403]="Chercheur Nahr"
-T[14404]="Chercheuse Thompson"
-T[14423]="Officier Jaxon"
-T[14424]="Bas-boueux"
-T[14425]="Ronge-les-os"
-T[14426]="Harb Mont-souillé"
-T[14427]="Margouilloche"
-T[14428]="Uruson"
-T[14429]="Mornegueule"
-T[14430]="Traqueur du crépuscule"
-T[14431]="Furie Shelda"
-T[14432]="Threggil"
-T[14433]="Bouillasseux"
-T[14436]="Mor'zul Porte-sang"
-T[14437]="Gorzeeki Fouregard"
-T[14438]="Officier Pomeroy"
-T[14439]="Officier Brady"
-T[14440]="Chasseur Vent-de-sagesse"
-T[14441]="Chasseur Totem-de-rage"
-T[14442]="Chasseur Corne-tonnerre"
-T[14445]="Seigneur-capitaine Wyrmak"
-T[14446]="Fingat"
-T[14447]="Gilmorian"
-T[14448]="Rougeronce"
-T[14449]="Déclencheur d'orbe de l'Aile noire"
-T[14450]="Directrice de l'orphelinat Rossignol"
-T[14451]="Directrice de l'orphelinat Plainteguerre"
-T[14454]="Le Déchirevent"
-T[14455]="Envahisseur tourbillonnant"
-T[14456]="Garde de l'Aile noire"
-T[14457]="Princesse Tempestria"
-T[14458]="Envahisseur aqueux"
-T[14459]="Soldat de Nefarian"
-T[14460]="Envahisseur flamboyant"
-T[14461]="Baron Charr"
-T[14462]="Envahisseur grondant"
-T[14463]="Daio le Décrépit"
-T[14464]="Avalanchion"
-T[14467]="Kroshius"
-T[14469]="Niby le Tout-puissant"
-T[14470]="Démonet"
-T[14471]="Setis"
-T[14472]="Gretheer"
-T[14473]="Lapress"
-T[14474]="Zora"
-T[14475]="Rex Ashil"
-T[14476]="Krellack"
-T[14477]="Grubthor"
-T[14478]="Ouraganien"
-T[14479]="Seigneur du crépuscule Everun"
-T[14480]="Alowicious Czervik"
-T[14481]="Emmithue Smails"
-T[14487]="Glougloug"
-T[14488]="Roloch"
-T[14490]="Rippa"
-T[14491]="Kurmokk"
-T[14492]="Drolatix"
-T[14494]="Eris Havrefeu"
-T[14496]="Orphelin de Hurlevent"
-T[14497]="Shellene"
-T[14498]="Tosamina"
-T[14499]="Orphelin de la Horde"
-T[14507]="Grand prêtre Venoxis"
-T[14508]="Court John Mithril"
-T[14509]="Grand prêtre Thekal"
-T[14510]="Grande prêtresse Mar'li"
-T[14517]="Grande prêtresse Jeklik"
-T[14522]="Ur'dan"
-T[14523]="Ulathek"
-T[14527]="Simona la Discrète"
-T[14529]="Franklin l'Amical"
-T[14531]="Artorius l'Aimable"
-T[14532]="Fils du venin Razzashi"
-T[14536]="Nelson le Gentil"
-T[14539]="Loup des bois rapide"
-T[14540]="Loup brun rapide"
-T[14541]="Loup gris rapide"
-T[14542]="Grand kodo blanc"
-T[14543]="Raptor vert olive rapide"
-T[14544]="Raptor orange rapide"
-T[14545]="Raptor bleu rapide"
-T[14546]="Bélier brun rapide"
-T[14547]="Bélier blanc rapide"
-T[14548]="Bélier gris rapide"
-T[14549]="Grand kodo brun"
-T[14550]="Grand kodo gris"
-T[14551]="Mécanotrotteur jaune rapide"
-T[14552]="Mécanotrotteur blanc rapide"
-T[14553]="Mécanotrotteur vert rapide"
-T[14555]="Sabre-de-brume rapide"
-T[14556]="Sabre-de-givre rapide"
-T[14558]="Cheval de guerre squelette violet"
-T[14559]="Palomino rapide"
-T[14560]="Palefroi blanc rapide"
-T[14561]="Palefroi bai rapide"
-T[14567]="Derotain Siroteboue"
-T[14581]="Sergent Corne-tonnerre"
-T[14601]="Rochébène"
-T[14602]="Sabre-tempête rapide"
-T[14621]="Surveillant Maltorius"
-T[14622]="Guetteur de la Confrérie du thorium"
-T[14624]="Maître forgeron Brûlotin"
-T[14625]="Surveillant Huilepoing"
-T[14626]="Sous-chef Scrange"
-T[14627]="Hansel Lourdemains"
-T[14628]="Evonice Fumesuie"
-T[14634]="Capitaine de guet Lolo Heurteloin"
-T[14637]="Zorbin Poudrozieu"
-T[14646]="Déclencheur de Stratholme"
-T[14661]="Fouet-cuisant"
-T[14682]="Sectionneur"
-T[14684]="Balzaphon"
-T[14686]="Dame Falther'ess"
-T[14690]="Revanchion"
-T[14695]="Seigneur Noirbois"
-T[14715]="Soldat d'élite d'Aile-argent"
-T[14717]="Soldat d'élite de la Horde"
-T[14718]="Travailleur de la Horde"
-T[14720]="Haut seigneur Saurcroc"
-T[14721]="Grand maréchal Afrasiabi"
-T[14722]="Clavicus Knavingham"
-T[14723]="Mistina Targe-acier"
-T[14724]="Bubulo Acerbus"
-T[14725]="Raedon Heurtebrune"
-T[14726]="Rashona Traîne-lanière"
-T[14727]="Vehena"
-T[14728]="Rumstag Fier-rôdeur"
-T[14729]="Ralston Farnsley"
-T[14730]="Gardien Vengebroche"
-T[14731]="Lard"
-T[14733]="Sentinelle Chanteloin"
-T[14734]="Tambour Vengebroche"
-T[14736]="L'Aînée Brocherompue"
-T[14737]="Forgeron Boiscorie"
-T[14738]="Otho Moji'ko"
-T[14739]="Yayo'jin la Mystique"
-T[14740]="Katoom le pêcheur"
-T[14741]="Veneur Markhor"
-T[14742]="Zap Flanqueloin"
-T[14743]="Jhordy Lanforge"
-T[14750]="Chevaucheur de sanguinaire"
-T[14753]="Illiyana Braselune"
-T[14754]="Kelm Hargunth"
-T[14757]="L'Ancien Brocherompue"
-T[14758]="Déclencheur Zul'Gurub"
-T[14762]="Maréchal de Dun Baldar nord"
-T[14763]="Maréchal de Dun Baldar sud"
-T[14764]="Maréchal de l'Aile de glace"
-T[14765]="Maréchal de Gîtepierre"
-T[14772]="Maître de guerre loup-de-givre est"
-T[14773]="Maître de guerre de Glace-sang"
-T[14776]="Maître de guerre de la Tour de la halte"
-T[14777]="Maître de guerre loup-de-givre ouest"
-T[14781]="Capitaine Fracasse-crâne"
-T[14821]="Raptor Razzashi"
-T[14822]="Sayge"
-T[14823]="Silas Sombrelune"
-T[14825]="Maîtresse desséchée"
-T[14826]="Troll sacrifié"
-T[14827]="Burth"
-T[14828]="Gelvas Crasseporte"
-T[14829]="Yebb Becquabrach"
-T[14832]="Kerri Hicks"
-T[14833]="Chronos"
-T[14834]="Hakkar"
-T[14841]="Rinling"
-T[14842]="Melnan Sombrepierre"
-T[14843]="Kruban Sombrelame"
-T[14844]="Sylannia"
-T[14845]="Stamp Corne-tonnerre"
-T[14846]="Lhara"
-T[14847]="Professeur Thaddeus Paleo"
-T[14848]="Héraut"
-T[14849]="Forain de Sombrelune"
-T[14850]="Gruk"
-T[14857]="Erk"
-T[14859]="Garde Taruc"
-T[14860]="Flik"
-T[14861]="Régisseuse sanglante de Kirtonos"
-T[14864]="Bélier de Khaz Modan"
-T[14865]="Felinni"
-T[14866]="Grenouille de Flik"
-T[14867]="Jubjub"
-T[14868]="Hornsley"
-T[14869]="Coquatrix pygmée"
-T[14871]="Morja"
-T[14872]="Trok"
-T[14873]="Okla"
-T[14874]="Karu"
-T[14875]="Molthor"
-T[14876]="Réducteur de têtes Zandalar"
-T[14880]="Glisseuse Razzashi"
-T[14881]="Araignée"
-T[14882]="Maîtresse atal'ai"
-T[14883]="Esclave vaudou"
-T[14892]="Croc"
-T[14893]="Garde Kurall"
-T[14894]="Essaim d'abeilles"
-T[14901]="Péon"
-T[14902]="Jin'rokh le Briseur"
-T[14903]="Al'tabim Qui-voit-tout"
-T[14904]="Maywiki de Zuldazar"
-T[14905]="Falthir le Sans-vue"
-T[14908]="Mogg"
-T[14909]="Pooka"
-T[14910]="Exzhal"
-T[14911]="Massacreur Zandalar"
-T[14912]="Zélote Hakkari capturé"
-T[14921]="Rin'wosho le marchand"
-T[14942]="Kartra Gronde-sang"
-T[14961]="Layaphette Tintinnabourse"
-T[14962]="Cnaf Chipsou"
-T[14963]="Gapp Tintinnabourse"
-T[14964]="Hecht Chipsou"
-T[14981]="Elfarran"
-T[14982]="Lylandris"
-T[14983]="Grand maréchal Oslight"
-T[14984]="Sergent Maclear"
-T[14990]="Emissaire des Profanateurs"
-T[14991]="Emissaire de la Ligue d'Arathor"
-T[14994]="Générateur d'événement zandalarien"
-T[15006]="Deze Plaie-des-neiges"
-T[15007]="Sire Malory Charron"
-T[15008]="Dame Hoteshem"
-T[15011]="Wagner Frappemartel"
-T[15012]="Javnir Nashak"
-T[15021]="Nécromaître Dwire"
-T[15022]="Nécrotraqueur Mortis"
-T[15042]="Zanza le Sans-Repos"
-T[15043]="Crocilisque zulien"
-T[15045]="Fermier d'Arathi"
-T[15046]="Fermier réprouvé"
-T[15062]="Bûcheron d'Arathi"
-T[15063]="Forgeron d'Arathi"
-T[15064]="Forgeron réprouvé"
-T[15065]="Dame"
-T[15066]="Cléo"
-T[15067]="Traqueur zulien"
-T[15070]="Vinchaxa"
-T[15071]="Casse-pieds"
-T[15072]="Pointe"
-T[15074]="Mineur d'Arathi"
-T[15075]="Mineur réprouvé"
-T[15076]="Emissaire zandalarien"
-T[15077]="Riggle Perchappât"
-T[15078]="Jang"
-T[15079]="Pêchebot 5000"
-T[15080]="Serviteur de la Main"
-T[15086]="Palefrenier d'Arathi"
-T[15087]="Palefrenier réprouvé"
-T[15088]="Elite de Baie-du-Butin"
-T[15089]="Bûcheron réprouvé"
-T[15091]="Déclencheur Panthère de Zul'Gurub"
-T[15102]="Emissaire d'Aile-argent"
-T[15103]="Emissaire foudrepique"
-T[15105]="Emissaire chanteguerre"
-T[15106]="Emissaire loup-de-givre"
-T[15107]="Cheval d'Arathi"
-T[15108]="Cheval réprouvé"
-T[15111]="Serviteur fou"
-T[15113]="Héros honoré"
-T[15115]="Ancêtre honoré"
-T[15116]="Grinkle"
-T[15119]="Barrus"
-T[15124]="Primono Tintinnabourse"
-T[15125]="Draty Chipsou"
-T[15126]="Rutherford Twing"
-T[15127]="Samuel Hawke"
-T[15128]="Profanateur d'élite"
-T[15130]="Soldat d'élite de la Ligue d'Arathor"
-T[15131]="Qeeju"
-T[15162]="Inquisiteur écarlate"
-T[15164]="Déclencheur Mulgore"
-T[15165]="Hautaine Lamodiste"
-T[15168]="Scarabée vil"
-T[15169]="Ralo'shan, la Gardienne éternelle"
-T[15170]="Rutgar Formeglyphe"
-T[15171]="Frankal Pont-de-pierre"
-T[15172]="Glibb"
-T[15174]="Calandrath"
-T[15175]="Khur Sonneur-de-corne"
-T[15176]="Vargus"
-T[15177]="Nébul Danseciel"
-T[15178]="Runk Dompte-le-vent"
-T[15179]="Mishta"
-T[15180]="Baristolth des Sables changeants"
-T[15181]="Commandant Mar'alith"
-T[15182]="Vish Kozus"
-T[15183]="Géologue Fablemort"
-T[15184]="Soldat d'infanterie du Fort cénarien"
-T[15185]="Progéniture de Nozdormu"
-T[15186]="Bourbie"
-T[15187]="Emissaire cénarienne Jadelune"
-T[15188]="Emissaire cénarien Sabot-noir"
-T[15189]="Beetix Kalefragile"
-T[15190]="Noggle Kalefragile"
-T[15191]="Imploratrice céleste Corne-fière"
-T[15192]="Anachronos"
-T[15194]="Ortell l'ermite"
-T[15195]="Gardien de l'homme d'osier"
-T[15197]="Sombre imploratrice Yanka"
-T[15199]="Sergent Hartman"
-T[15200]="Gardienne du crépuscule Mayna"
-T[15201]="Flamme ravageuse du crépuscule"
-T[15202]="Vyral le Vil"
-T[15213]="Suzerain du crépuscule"
-T[15214]="Traqueur invisible"
-T[15215]="Dame Natalia Mar'alith"
-T[15218]="Déclencheur du canon de la foire"
-T[15221]="Déclencheur invisible de Frankal"
-T[15222]="Déclencheur invisible de Rutgar"
-T[15229]="Soldat vekniss"
-T[15230]="Patrouilleur vekniss"
-T[15233]="Gardien vekniss"
-T[15235]="Flagellant vekniss"
-T[15236]="Guêpe vekniss"
-T[15240]="Rampant de la ruche vekniss"
-T[15247]="Lave-cerveaux qiraji"
-T[15252]="Champion qiraji"
-T[15262]="Eradicateur d'obsidienne"
-T[15263]="Le Prophète Skeram"
-T[15264]="Sentinelle Anubisath"
-T[15270]="Huum Crin-sauvage"
-T[15275]="Empereur Vek'nilash"
-T[15276]="Empereur Vek'lor"
-T[15277]="Défenseur Anubisath"
-T[15282]="Aurel Feuilledor"
-T[15293]="Aendel Lancevent"
-T[15299]="Viscidus"
-T[15300]="Bourdon vekniss"
-T[15303]="Maxima Explonheimer"
-T[15306]="Bor Crin-sauvage"
-T[15308]="Prophète du crépuscule"
-T[15309]="Spoops"
-T[15310]="Jesper"
-T[15311]="Garde Anubisath"
-T[15312]="Annulateur d'obsidienne"
-T[15315]="Mylini Givrelune"
-T[15316]="Scarabée qiraji"
-T[15317]="Scorpion qiraji"
-T[15318]="Bourdon de la Ruche'Zara"
-T[15319]="Collecteur de la Ruche'Zara"
-T[15320]="Soldat de la Ruche'Zara"
-T[15323]="Traqueur des sables de la Ruche'Zara"
-T[15324]="Gladiateur qiraji"
-T[15325]="Guêpe de la Ruche'Zara"
-T[15327]="Aiguillonneur de la Ruche'Zara"
-T[15333]="Nourrisseur silicieux"
-T[15335]="Chasse-chair"
-T[15336]="Fouette-queue de la Ruche'Zara"
-T[15338]="Destructeur d'obsidienne"
-T[15339]="Ossirian l'Intouché"
-T[15340]="Moam"
-T[15341]="Général Rajaxx"
-T[15343]="Garde-essaim qiraji"
-T[15344]="Piqueur garde-essaim"
-T[15348]="Kurinnaxx"
-T[15350]="Porteguerre de la Horde"
-T[15351]="Général de brigade de l'Alliance"
-T[15353]="Katrina Rutilétoile"
-T[15354]="Rachelle Gothena"
-T[15355]="Gardien Anubisath"
-T[15369]="Ayamiss le Chasseur"
-T[15370]="Buru Grandgosier"
-T[15378]="Merithra du Rêve"
-T[15379]="Caelestrasz"
-T[15380]="Arygos"
-T[15383]="Sergent Front-de-pierre"
-T[15384]="Déclencheur universel"
-T[15385]="Colonel Zerran"
-T[15386]="Major Yeggeth"
-T[15387]="Guerrier qiraji"
-T[15388]="Major Parron"
-T[15389]="Capitaine Drenn"
-T[15390]="Capitaine Xurrem"
-T[15391]="Capitaine Qeez"
-T[15392]="Capitaine Tuubid"
-T[15395]="Nafien"
-T[15414]="Guêpe qiraji"
-T[15415]="Compteur de boules puantes d’Austrivage"
-T[15419]="Kania"
-T[15421]="Bourdon qiraji"
-T[15422]="Blindé qiraji"
-T[15423]="Soldat d'infanterie kaldorei"
-T[15424]="Conquérant Anubisath"
-T[15426]="Déclencheur Ahn'Qiraj"
-T[15431]="Caporal Carnes"
-T[15432]="Dame Doublenattes"
-T[15434]="Soldat Draunessieu"
-T[15437]="Maître Chantenuit"
-T[15441]="Fusilier de la brigade de Forgefer"
-T[15442]="Fantassin de la brigade de Forgefer"
-T[15443]="Janela Rudemartel"
-T[15444]="Arcaniste Tuyèraressort"
-T[15445]="Sergent-major Germaine"
-T[15446]="Bonnie Ecorchepierre"
-T[15448]="Soldat Porter"
-T[15450]="Marta Finfuseau"
-T[15451]="Sentinelle Argeciel"
-T[15452]="Infirmière Champierreux"
-T[15453]="Gardien Lunombrage"
-T[15454]="Déclencheur invisible quête Anachronos"
-T[15455]="Khirry le Gastrognome"
-T[15456]="Sarah Tristesifflet"
-T[15457]="Chasseresse Ondevive"
-T[15458]="Commandant Fortmartel"
-T[15459]="Mineur Cromwell"
-T[15460]="Grunt Maug"
-T[15461]="Scarabée hurleur"
-T[15462]="Scarabée cracheur"
-T[15469]="Sergent-chef T'kelah"
-T[15475]="Hanneton"
-T[15477]="Herboriste Plume-fière"
-T[15481]="Esprit d'Azuregos"
-T[15498]="Imploratrice céleste Yessendra"
-T[15499]="Gardien Haro"
-T[15500]="Keyl Vivegriffe"
-T[15502]="Andorgos"
-T[15503]="Kandrostrasz"
-T[15504]="Vethsera"
-T[15505]="Furie des canaux"
-T[15508]="Chevaucheur de chauve-souris Pele'keki"
-T[15509]="Princesse Huhuran"
-T[15510]="Fankriss l'Inflexible"
-T[15511]="Seigneur Kri"
-T[15512]="Apothicaire Jezel"
-T[15514]="Œuf de Buru"
-T[15515]="Dépeceuse Jamani"
-T[15516]="Garde de guerre Sartura"
-T[15520]="O'Reily"
-T[15522]="Sergent Umala"
-T[15525]="Docteur Serratus"
-T[15526]="Meridith la Vierge de mer"
-T[15528]="Guérisseur Longue-course"
-T[15529]="Dame Callow"
-T[15532]="Garde de pierre Sabot-d'argile"
-T[15533]="Garde de sang Brutepoix"
-T[15534]="Pêcheur Lin'do"
-T[15535]="Chef Griffe-tranchante"
-T[15539]="Général Zog"
-T[15540]="Implorateur céleste Kaldon"
-T[15541]="Maraudeuse du crépuscule Morna"
-T[15542]="Maraudeur du crépuscule"
-T[15543]="Princesse Yauj"
-T[15544]="Vem"
-T[15545]="Voltigeur cénarien"
-T[15549]="Ancien Gouffre-du-matin"
-T[15552]="Docteur Dwenfer"
-T[15553]="Machine volante du docteur Dwenfer"
-T[15556]="Ancien Pierre-fendue"
-T[15557]="Ancien Pierre-grondante"
-T[15558]="Ancien Veine-argent"
-T[15559]="Ancien Haut-pic"
-T[15560]="Ancien Fort-de-pierre"
-T[15561]="Ancien Obsidien"
-T[15562]="Ancien Cri-du-marteau"
-T[15563]="Ancien Soufflet-de-rage"
-T[15564]="Ancien Sombre-noyau"
-T[15565]="Ancien Front-de-tempête"
-T[15566]="Ancien Couronne-de-neige"
-T[15567]="Ancien Baguefer"
-T[15568]="Ancien Né-au-tombeau"
-T[15569]="Ancien Puits-doré"
-T[15570]="Ancien Prime-pierre"
-T[15572]="Ancienne Totem-runique"
-T[15573]="Ancienne Totem-de-rage"
-T[15574]="Ancien Cime-de-pierre"
-T[15575]="Ancien Sabot-de-sang"
-T[15576]="Ancien Sabot-d'hiver"
-T[15577]="Ancienne Chasse-le-ciel"
-T[15578]="Ancienne Crin-sauvage"
-T[15579]="Ancienne Sombre-corne"
-T[15580]="Ancien Ezra Sabot-de-blé"
-T[15581]="Ancien Totem-sinistre"
-T[15582]="Ancienne Totem-de-vent"
-T[15583]="Ancien Corne-tonnerre"
-T[15584]="Ancien Oeil-des-cieux"
-T[15585]="Ancienne Aube-glorieuse"
-T[15586]="Ancien Oeil-des-rêves"
-T[15587]="Ancienne Marche-brume"
-T[15588]="Ancien Haute-montagne"
-T[15589]="Œil de C'Thun"
-T[15590]="Déclencheur du cristal d'Ossiran"
-T[15591]="Séide de Dwenfer"
-T[15592]="Ancien Tracevent"
-T[15593]="Ancienne Chantétoile"
-T[15594]="Ancienne Heurtelune"
-T[15595]="Ancien Feuillelame"
-T[15596]="Ancien Reflet-d'étoile"
-T[15597]="Ancien Gardelune"
-T[15598]="Ancien Lamevive"
-T[15599]="Ancienne Lamechant"
-T[15600]="Ancien Luireciel"
-T[15601]="Ancienne Tissétoile"
-T[15602]="Ancienne Courresteppe"
-T[15603]="Ancien Ventenuit"
-T[15604]="Ancienne Rosée-du-matin"
-T[15605]="Ancienne Chantelonde"
-T[15606]="Ancienne Brillelance"
-T[15607]="Ancien Murmeloin"
-T[15609]="Eclaireur cénarien Landion"
-T[15610]="Eclaireur cénarien Azenel"
-T[15611]="Eclaireur cénarien Jalia"
-T[15612]="Krug Caskrâne"
-T[15613]="Merok Long-pas"
-T[15614]="J.D. Chantombrage"
-T[15615]="Prêtresse des ombres Shai"
-T[15616]="Grunt de la Légion d'Orgrimmar"
-T[15617]="Lanceur de haches de la Légion d'Orgrimmar"
-T[15624]="Feu follet forestier"
-T[15659]="Commissaire-priseur Jaxon"
-T[15663]="Volontaire de l'effort de guerre"
-T[15664]="Metzen le Renne"
-T[15675]="Commissaire-priseur Stockton"
-T[15676]="Commissaire-priseur Yarly"
-T[15677]="Commissaire-priseur Graves"
-T[15678]="Commissaire-priseur Silva'las"
-T[15679]="Commissaire-priseur Cazarez"
-T[15681]="Commissaire-priseur O'reely"
-T[15682]="Commissaire-priseur Cain"
-T[15683]="Commissaire-priseur Naxxremis"
-T[15684]="Commissaire-priseur Tricket"
-T[15685]="Kidnappeur des mers du Sud"
-T[15686]="Commissaire-priseur Rhyker"
-T[15692]="Kindnappeur Sombrefer"
-T[15693]="Jonathan le Révélateur"
-T[15694]="Fêtard de Hurlevent"
-T[15695]="Déclencheur des jumeaux vek"
-T[15696]="Recrue de l'effort de guerre"
-T[15700]="Seigneur de guerre Gorchuk"
-T[15701]="Grand maréchal Tombeneige"
-T[15702]="Sergent-chef Taiga"
-T[15703]="Sergent-chef Grimsford"
-T[15704]="Sergent-chef Kai'jin"
-T[15707]="Sergent-chef Perrunboulon"
-T[15708]="Sergent-chef Maclure"
-T[15709]="Sergent-chef Lunombre"
-T[15719]="Fêtard des Pitons du Tonnerre"
-T[15722]="Ecuyer Leoren Mal'derath"
-T[15723]="Fêtard de Baie-du-Butin"
-T[15727]="C'Thun"
-T[15730]="Type nuage de neige de Pat"
-T[15731]="Officier du mérite de Darnassus"
-T[15732]="Technicien du Fabuloforme"
-T[15733]="Officier du mérite de Gnomeregan"
-T[15734]="Officier du mérite de Forgefer"
-T[15735]="Officier du mérite de Hurlevent"
-T[15736]="Officier du mérite d'Orgrimmar"
-T[15737]="Officier du mérite des Sombrelances"
-T[15738]="Officier du mérite de Fossoyeuse"
-T[15739]="Officier du mérite des Pitons du Tonnerre"
-T[15740]="Colosse de Zora"
-T[15741]="Colosse de Regal"
-T[15742]="Colosse d'Ashi"
-T[15743]="Porteguerre anubisath colossal"
-T[15744]="Destructeur impérial qiraji"
-T[15748]="Porteguerre anubisath inférieur"
-T[15749]="Ecorcheuse silithide inférieure"
-T[15751]="Porteguerre anubisath"
-T[15752]="Ecorcheuse silithide"
-T[15754]="Porteguerre anubisath supérieur"
-T[15756]="Ecorcheuse silithide supérieure"
-T[15758]="Porteguerre anubisath suprême"
-T[15759]="Ecorcheur silithide suprême"
-T[15760]="Fêtard de l'Hiver"
-T[15761]="Officier Vu'Shalay"
-T[15762]="Officier Lunelume"
-T[15763]="Officier Tournedos"
-T[15764]="Officier Barbe-de-fer"
-T[15765]="Officier Rougelame"
-T[15766]="Officier Maloof"
-T[15767]="Officier Marche-sous-le-tonnerre"
-T[15768]="Officier Gothena"
-T[15769]="Cristal de résonance"
-T[15770]="Cristal de résonance supérieur"
-T[15771]="Cristal de résonance majeur"
-T[15797]="Chercheuse du colosse Sophia"
-T[15798]="Chercheur du colosse Nestor"
-T[15799]="Chercheur du colosse Eazel"
-T[15800]="Tentacule de sortie"
-T[15801]="GONG BOY DND DNR"
-T[15804]="Cristal de résonance inférieur"
-T[15805]="Cristal de résonance mineur"
-T[15807]="Porteguerre anubisath mineur"
-T[15808]="Ecorcheuse silithide mineure"
-T[15810]="Porteguerre anubisath érodé"
-T[15811]="Ecorcheuse silithide chancelante"
-T[15853]="Infanterie d'élite d'Orgrimmar"
-T[15861]="Fantassin de Forgefer"
-T[15864]="Valadar Chantétoile"
-T[15871]="Ancien Barbe-de-bronze"
-T[15878]="Finster le Hurleguerre"
-T[15891]="Héraut de la fête lunaire"
-T[15892]="Emissaire de la fête lunaire"
-T[15893]="Lunar Firework Credit Marker"
-T[15894]="Lunar Cluster Credit Marker"
-T[15895]="Messagère de la fête lunaire"
-T[15896]="Portail de C'Thun"
-T[15897]="Grand projecteur"
-T[15898]="Marchand de la fête lunaire"
-T[15903]="Sergent Carnes"
-T[15905]="Fêtard de Darnassus"
-T[15906]="Fêtard de Forgefer"
-T[15907]="Fêtard de Fossoyeuse"
-T[15908]="Fêtard d'Orgrimmar"
-T[15909]="Fariel Chantétoile"
-T[15928]="Thaddius"
-T[15929]="Stalagg"
-T[15930]="Feugen"
-T[15931]="Grobbulus"
-T[15932]="Gluth"
-T[15936]="Heigan l'Impur"
-T[15952]="Maexxna"
-T[15953]="Grande veuve Faerlina"
-T[15954]="Noth le Porte-peste"
-T[15956]="Anub'Rekhan"
-T[15957]="Générateur d'Ouro"
-T[15961]="Sentinelle de la fête lunaire"
-T[15963]="L'Œil du Maître"
-T[15974]="Rampant de l'effroi"
-T[15975]="Tisse-charogne"
-T[15976]="Traque-venin"
-T[15977]="Glisseuse venimeuse"
-T[15978]="Saccageur des cryptes"
-T[15979]="Horreur des tombes"
-T[15980]="Sectateur de Naxxramas"
-T[15981]="Acolyte de Naxxramas"
-T[15984]="Garde royal de Sartura"
-T[15990]="Kel'Thuzad"
-T[16001]="Aldris Quartenues"
-T[16002]="Colara Dean"
-T[16003]="Nécrogarde Tor"
-T[16004]="Elenia Haydon"
-T[16005]="Lieutenant Jocryn Heldric"
-T[16007]="Orok Plaie-de-mort"
-T[16008]="Temma des Puits"
-T[16009]="Tormek Rivepierre"
-T[16011]="Horreb"
-T[16012]="Mokvar"
-T[16013]="Deliana"
-T[16014]="Mux Brouillemana"
-T[16015]="Vi'el"
-T[16016]="Anthion Harmon"
-T[16017]="Golem recousu"
-T[16018]="Vomisseur de bile"
-T[16020]="Savant fou"
-T[16021]="Monstruosité vivante"
-T[16022]="Assistant en chirurgie"
-T[16024]="Gelée d'embaumement"
-T[16025]="Géant raccommodé"
-T[16028]="Le Recousu"
-T[16030]="Asticot"
-T[16032]="Falrin Sculpteflore"
-T[16033]="Bodley"
-T[16034]="Bête de peste"
-T[16036]="Chauve-souris frénétique"
-T[16037]="Chauve-souris pesteuse"
-T[16043]="Seigneur-magma Bokk"
-T[16044]="Déclencheur de Mor Sabot-gris"
-T[16045]="Déclencheur d'Isalien"
-T[16046]="Déclencheur de Jarien et Sothos"
-T[16047]="Déclencheur de Kormok"
-T[16048]="Déclencheur du seigneur Valthalak"
-T[16056]="Asticot malade"
-T[16057]="Asticot pourrissant"
-T[16060]="Gothik le Moissonneur"
-T[16061]="Instructeur Razuvious"
-T[16062]="Généralissime Mograine"
-T[16063]="Sire Zeliek"
-T[16064]="Thane Korth'azz"
-T[16065]="Dame Blaumeux"
-T[16067]="Palefroi de la mort"
-T[16068]="Larve"
-T[16069]="Gloubie"
-T[16070]="Garel Rougeroche"
-T[16072]="Seigneur-marées Rrurgaz"
-T[16075]="Kalin Colportecoeur"
-T[16076]="Tharl Saignepierre"
-T[16079]="Déclencheur de Theldren"
-T[16082]="Déclencheur de Naxxramas"
-T[16090]="Rousch"
-T[16091]="Dirk Tonnebois"
-T[16094]="Durik"
-T[16096]="Cogneur de Gentepression"
-T[16100]="Déclencheur d'Ysida"
-T[16105]="Aristan Mottar"
-T[16106]="Evert Sorisam"
-T[16107]="Apothicaire Staffron Lerent"
-T[16108]="Fenstad Argyle"
-T[16109]="Mara Rennick"
-T[16112]="Korfax, Champion de la Lumière"
-T[16113]="Père Inigo Montoy"
-T[16114]="Commandant écarlate Marjhan"
-T[16115]="Commandant Eligor Portelaube"
-T[16116]="Archimage Angela Dosantos"
-T[16117]="Pourceau pestiféré"
-T[16131]="Rohan l'Assassin"
-T[16132]="Veneur Leopold"
-T[16133]="Mataus la Voix du courroux"
-T[16134]="Rimblat Brise-terre"
-T[16135]="Rayne"
-T[16137]="Déclencheur du sous-boss militaire de Naxxramas"
-T[16145]="Capitaine des chevaliers de la mort"
-T[16146]="Chevalier de la mort"
-T[16154]="Ecuyer ressuscité"
-T[16156]="Guerrier touché par l'obscurité"
-T[16157]="Guerrier touché par le destin"
-T[16158]="Guerrier touché par la mort"
-T[16163]="Cavalier de la mort"
-T[16164]="Ombre de Naxxramas"
-T[16165]="Nécrochevalier"
-T[16167]="Assemblage osseux"
-T[16168]="Gargouille peau de pierre"
-T[16184]="Surveillant nérubien"
-T[16193]="Forgeron squelettique"
-T[16211]="Leurre de combat de Naxxramas"
-T[16212]="Commandant d'ordonnance Metz"
-T[16218]="Bobine de Tesla"
-T[16225]="Mule de bât"
-T[16227]="Bragok"
-T[16228]="Soldat d'infanterie de l'Aube d'argent"
-T[16229]="Soldat d'infanterie de l'Aube d'argent blessé"
-T[16236]="Oeil pédonculé"
-T[16241]="Recruteur de l'Aube d'argent"
-T[16243]="Gelée de la peste"
-T[16244]="Goule infectieuse"
-T[16255]="Eclaireur de l'Aube d'argent"
-T[16256]="Jessica Chambers"
-T[16281]="Gardien des registres"
-T[16283]="Maître-fourrier Navrepierre"
-T[16284]="Infirmier de l'Aube d'argent"
-T[16285]="Emissaire de l'Aube d'argent"
-T[16297]="Larve mutante"
-T[16356]="Générateur séide invasion du Fléau, trouveur"
-T[16359]="Messager de l'Aube d'argent"
-T[16361]="Commandant Thomas Helleran"
-T[16365]="Maître-artisan Omarion"
-T[16368]="Acolyte de la nécropole"
-T[16376]="Artisan Wilhelm"
-T[16378]="Factionnaire de l'Aube d'argent"
-T[16381]="Archimage Tarsis Kir-Moldir"
-T[16384]="Initié de l'Aube d'argent"
-T[16386]="Relais de la nécropole"
-T[16392]="Capitaine Armando Ossex"
-T[16395]="Paladin de l'Aube d'argent"
-T[16398]="Mandataire de la nécropole"
-T[16399]="Traître de la Voile sanglante"
-T[16400]="Tunnel toxique"
-T[16401]="Nécropole"
-T[16416]="Bronn Fisseclef"
-T[16417]="Rumsen Ratsaume"
-T[16418]="Mupsi Dizzenchaîne"
-T[16421]="Points de vie de la nécropole"
-T[16422]="Soldat squelettique"
-T[16423]="Apparition spectrale"
-T[16433]="Croisé de l'Aube d'argent"
-T[16434]="Champion de l'Aube d'argent"
-T[16435]="Clerc de l'Aube d'argent"
-T[16436]="Prêtre de l'Aube d'argent"
-T[16437]="Esprit spectral"
-T[16438]="Troupier squelettique"
-T[16446]="Gargouille pestiférée"
-T[16447]="Goule pestiférée"
-T[16448]="Doguemort pestiféré"
-T[16449]="Esprit de Naxxramas"
-T[16451]="Chevalier de la mort justicier"
-T[16452]="Nécro-chevalier garde"
-T[16453]="Nécro-traqueuse"
-T[16458]="Aubergiste Faralia"
-T[16478]="Lieutenant Orrin"
-T[16484]="Lieutenant Nevell"
-T[16490]="Lieutenant Lisande"
-T[16493]="Lieutenant Dagel"
-T[16494]="Lieutenant Rukag"
-T[16495]="Lieutenant Beitha"
-T[16505]="Suivant de Naxxramas"
-T[16506]="Adorateur de Naxxramas"
-T[16543]="Garon Hutchins"
-T[16573]="Gardien des cryptes"
-T[16604]="Marqueur de sort de l'Aile noire"
-T[16781]="Noceur du solstice d'été"
-T[16786]="Intendant de l'Aube d'argent"
-T[16787]="Tailleur de l'Aube d'argent"
-T[16788]="Gardien des flammes de la fête"
-T[16803]="Doublure de chevalier de la mort"
-T[16817]="Maître des traditions de la fête"
-T[16818]="Conteur de la fête"
-T[16861]="Seigneur de la mort"
-T[16980]="Le roi-liche"
-T[16995]="Bouche de Kel'Thuzad"
-T[16998]="M. Bigglesworth"
-T[17038]="Cracheur de feu de Stromwind"
-T[17041]="Avaleur de feu d'Orgrimmar"
-T[17048]="Cracheur de feu de Forgefer"
-T[17049]="Cracheur de feu de Darnassus"
-T[17050]="Avaleur de feu des Pitons du Tonnerre"
-T[17051]="Avaleur de feu de Fossoyeuse"
-T[17066]="Cible débug de mât enrubanné"
-T[17068]="Responsable-chef des réquisitions Enkles"
-T[17069]="Emissaire Blanchebarbe"
-T[17070]="Apothicaire Quinard"
-T[17072]="Emissaire Gormok"
-T[17074]="Eclaireur cénarien"
-T[17079]="Général Kirika"
-T[17080]="Maréchal Murbleu"
-T[17081]="Eclaireur Poing-de-sang"
-T[17082]="Fusilier Torrig"
-T[17090]="Doodad de remise de quête Silitus"
-T[17231]="Gaz de jardin"
-T[17249]="Landro"
-T[17598]="Renn'az"
-T[17689]="Doodad de prise de la tour de la Couronne (Alliance)"
-T[17690]="Doodad de prise du Mur d'est (Alliance)"
-T[17696]="Doodad de prise du Col du nord (Alliance)"
-T[17698]="Doodad de prise de Pestebois (Alliance)"
-T[17765]="Sentinelle de silithyste, Alliance"
-T[17766]="Sentinelle de silithyste, Horde"
-T[17795]="Améliorateur, tour Horde"
-T[17804]="Ecuyer Rowe"
-T[18199]="Silithus Dust Turnin Quest Doodad Horde"
-T = BayzUI_Data._Table("Names-frFR", "object")
-T[31]="Statue du vieux lion"
-T[32]="Coffre englouti"
-T[33]="Coffre verrouillé"
-T[34]="Vieille cruche"
-T[35]="Cantine du capitaine"
-T[36]="Tonneau cassé"
-T[37]="Tombe d'Eliza"
-T[41]="Placard de l'ambassadeur"
-T[47]="Avis de recherche : Lieutenant Tripecroc"
-T[52]="Chute des Gurubashi"
-T[54]="La tombe de l'empereur"
-T[55]="Un corps à moitié dévoré"
-T[56]="Cadavre de Rolf"
-T[57]="La Lune la Vallée"
-T[58]="Gri'lek le Vagabond"
-T[59]="Monticule de poussière"
-T[60]="Avis de recherche : Gath'Ilzogg"
-T[61]="Un tombeau dégradé par les intempéries"
-T[68]="Avis de recherche"
-T[76]="Une jarre vide"
-T[80]="Ancienne route de la côte"
-T[81]="Colline des sentinelles"
-T[82]="Forêt d'Elwynn"
-T[83]="Mine Veine-de-Jango"
-T[84]="Vieille route de la côte"
-T[85]="Bois de la Pénombre"
-T[86]="Forêt d'Elwynn"
-T[87]="Ruisselune"
-T[88]="Bois de la Pénombre"
-T[89]="Abbaye de Comté-du-nord"
-T[90]="Cité de Hurlevent"
-T[91]="Abbaye de Comté-du-nord"
-T[92]="Cité de Hurlevent"
-T[93]="Garnison du ruisseau de l'ouest"
-T[94]="Marche de l'Ouest"
-T[95]="Camp de bûcherons du Val d'est"
-T[96]="Les Carmines"
-T[97]="Comté-de-l’or"
-T[98]="Cité de Hurlevent"
-T[99]="Les Carmines"
-T[100]="Camp de bûcherons du Val d'est"
-T[101]="Strangleronce"
-T[102]="Colline-aux-Corbeaux"
-T[103]="Défilé de Deuillevent"
-T[104]="Les Carmines"
-T[105]="Strangleronce"
-T[106]="Marche de l'Ouest"
-T[107]="Sombre-comté"
-T[108]="Colline-aux-Corbeaux"
-T[109]="Marche de l'Ouest"
-T[110]="Strangleronce"
-T[111]="Colline-aux-Corbeaux"
-T[112]="Sombre-comté"
-T[113]="Bois de la Pénombre"
-T[114]="Comté-du-lac"
-T[115]="Elwynn"
-T[116]="Donjon de Guet-de-Pierre"
-T[117]="Comté-du-lac"
-T[118]="Donjon de Guet-de-pierre"
-T[119]="Caisse d'Abercrombie"
-T[121]="Bois de la Pénombre"
-T[122]="Colline des sentinelles"
-T[123]="Forêt d'Elwynn"
-T[124]="Ruisselune"
-T[256]="AVIS DE RECHERCHE"
-T[257]="Tonneau suspect"
-T[259]="Tonneau à moitié enseveli"
-T[261]="Caisse endommagée"
-T[263]="Ravitaillements de Kurzen"
-T[264]="Ravitaillements de Kurzen"
-T[269]="Tonneau de Tonneblonde gardé"
-T[270]="Tonneau de Tonneblonde non gardé"
-T[271]="Caisses de la Ligue des mineurs"
-T[272]="Placard à viande de MacGrann"
-T[276]="Panier à chatoyante"
-T[287]="Archives d'Hérode la Paperasse"
-T[288]="Coffre-fort d'Hérode la Paperasse"
-T[290]="Penderie de Froncebouille"
-T[298]="Thelsamar"
-T[299]="Gorge des Vents brûlants"
-T[301]="Les Paluns"
-T[302]="Dun Morogh"
-T[303]="Dun Morogh"
-T[304]="Les Paluns"
-T[305]="Thelsamar"
-T[306]="Thelsamar"
-T[307]="Gorge des Vents brûlants"
-T[308]="Dun Morogh"
-T[309]="Courbenclume"
-T[310]="Forgefer"
-T[311]="Loch Modan"
-T[312]="Kharanos"
-T[313]="Courbenclume"
-T[314]="Forgefer"
-T[315]="Forgefer"
-T[316]="Kharanos"
-T[317]="Courbenclume"
-T[318]="Loch Modan"
-T[321]="Larme de Tilloa"
-T[324]="Petit filon de thorium"
-T[331]="Terre meuble"
-T[333]="Relique ancienne"
-T[334]="Relique ancienne"
-T[372]="Bouclier de bataille"
-T[375]="Potiron de Tirisfal"
-T[376]="Dun Modr"
-T[377]="Menethil"
-T[378]="Loch Modan"
-T[379]="Loch Modan"
-T[380]="Menethil"
-T[381]="Grim Batol"
-T[382]="Dun Modr"
-T[386]="Masse en métal"
-T[387]="Loch Modan"
-T[388]="Hautes-terres d'Arathi"
-T[389]="Dun Modr"
-T[711]="Avis de recherche !"
-T[759]="La source sacrée"
-T[1162]="Port de Menethil"
-T[1165]="Livres de Gunther"
-T[1166]="Coffre d'Alexston"
-T[1557]="Table de dîner de Lillith"
-T[1560]="Coffre de stockage"
-T[1561]="Caisse scellée"
-T[1562]="Coffre du maréchal Haggard"
-T[1564]="Forgefer"
-T[1565]="Loch Modan"
-T[1566]="Kharanos"
-T[1567]="Loch Modan"
-T[1568]="Loch Modan"
-T[1569]="Forgefer"
-T[1570]="Kharanos"
-T[1571]="Livres de sorts poussiéreux"
-T[1572]="Kharanos"
-T[1573]="Kharanos"
-T[1585]="Charge explosive"
-T[1586]="Caisse de bougies"
-T[1587]="Patte de dinde"
-T[1593]="Bateau chargé de cadavres"
-T[1594]="Étagère de livres de Berard"
-T[1595]="Garnison du ruisseau de l'ouest"
-T[1596]="Marche de l'Ouest"
-T[1597]="Cité de Hurlevent"
-T[1598]="Comté-de-l’or"
-T[1599]="Tombe peu profonde"
-T[1604]="Emetteur de fumée noire"
-T[1605]="Emetteur de fumée blanche"
-T[1607]="Emetteur de grande flamme"
-T[1609]="Catapulte des Gueules-de-dragon"
-T[1617]="Feuillargent"
-T[1618]="Pacifique"
-T[1619]="Terrestrine"
-T[1620]="Mage royal"
-T[1621]="Eglantine"
-T[1622]="Doulourante"
-T[1623]="Aciérite sauvage"
-T[1624]="Sang-royal"
-T[1627]="Caisse de Dalaran"
-T[1628]="Tombeline"
-T[1630]="Brill"
-T[1631]="Moulins d'Agamand"
-T[1632]="Brill"
-T[1633]="Brill"
-T[1634]="Moulins d'Agamand"
-T[1638]="Le Glas"
-T[1639]="Le Glas"
-T[1643]="Brill"
-T[1644]="Moulins d'Agamand"
-T[1645]="Le Glas"
-T[1646]="Forêts des Pins argentés"
-T[1647]="Le Glas"
-T[1648]="Moulins d'Agamand"
-T[1649]="Monastère"
-T[1650]="Maleterres"
-T[1651]="Le Glas"
-T[1652]="Brill"
-T[1653]="Forêts des Pins argentés"
-T[1654]="Forêts des Pins argentés"
-T[1655]="Monastère"
-T[1656]="Maleterres"
-T[1657]="Monastère"
-T[1658]="Brill"
-T[1659]="Maleterres"
-T[1660]="Forêts des Pins argentés"
-T[1661]="Fossoyeuse"
-T[1662]="Fossoyeuse"
-T[1663]="Fossoyeuse"
-T[1664]="Fossoyeuse"
-T[1665]="Fossoyeuse"
-T[1666]="Fossoyeuse"
-T[1668]="Dun Algaz"
-T[1669]="Dun Algaz"
-T[1673]="Gangrenoix"
-T[1674]="Gnomeregan"
-T[1675]="Le Sépulcre"
-T[1676]="Bois-du-Bûcher"
-T[1677]="Tirisfal"
-T[1678]="Moulin-de-l'Ambre"
-T[1679]="Bois-du-Bûcher"
-T[1680]="Donjon d'Ombrecroc"
-T[1681]="Tirisfal"
-T[1685]="Forge"
-T[1686]="Le Sépulcre"
-T[1687]="Le Sépulcre"
-T[1688]="Tirisfal"
-T[1689]="Moulin-de-l'Ambre"
-T[1690]="Bois-du-Bûcher"
-T[1691]="Donjon d'Ombrecroc"
-T[1692]="Mine du gouffre d'Elem"
-T[1693]="Moulin-de-l'Ambre"
-T[1694]="Le Sépulcre"
-T[1695]="Bois-du-Bûcher"
-T[1696]="Donjon d'Ombrecroc"
-T[1697]="Tirisfal"
-T[1698]="Gilnéas"
-T[1699]="Plaines de Hautebrande"
-T[1700]="Bois-du-Bûcher"
-T[1701]="Donjon d'Ombrecroc"
-T[1702]="Le Sépulcre"
-T[1703]="Gilnéas"
-T[1704]="Plaines de Hautebrande"
-T[1705]="Bois-du-Bûcher"
-T[1706]="Donjon d'Ombrecroc"
-T[1707]="Gilnéas"
-T[1708]="Moulin-de-l'Ambre"
-T[1709]="Le Sépulcre"
-T[1710]="Contreforts de Hautebrande"
-T[1711]="Gilnéas"
-T[1712]="Moulin-de-l'Ambre"
-T[1713]="Plaines de Hautebrande"
-T[1714]="Bois-du-Bûcher"
-T[1715]="Donjon d'Ombrecroc"
-T[1720]="Plat de Stanley"
-T[1721]="Boulet et chaîne verrouillés"
-T[1722]="Boulet et chaîne verrouillés"
-T[1726]="Disparu : caporal Keeshan"
-T[1727]="Tonneau de Croquejarret brune"
-T[1728]="Carpette poussiéreuse"
-T[1729]="Baril infecté"
-T[1730]="Fumée du tonnelet infecté"
-T[1731]="Filon de cuivre"
-T[1732]="Filon d'étain"
-T[1733]="Filon d'argent"
-T[1734]="Filon d'or"
-T[1735]="Gisement de fer"
-T[1736]="Chargement de fer"
-T[1740]="Documents du Syndicat"
-T[1743]="Forge"
-T[1744]="Enclume"
-T[1745]="Forge"
-T[1748]="Enclume"
-T[1749]="Forge"
-T[1759]="Registre municipal de Hautebrande"
-T[1760]="Bibliothèque dégradée par les intempéries"
-T[1761]="Proclamation de Hautebrande"
-T[1763]="AVIS DE RECHERCHE"
-T[1764]="Boulet et chaîne verrouillés"
-T[1765]="Coffre en bois usé"
-T[1766]="Feu"
-T[1767]="Tombeau d'Helcular"
-T[1768]="Flamme d'Azel"
-T[1769]="Flamme de Veraz"
-T[1770]="Flamme d'Uzel"
-T[1771]="Austrivage"
-T[1772]="Moulin-de-Tarren"
-T[1773]="Hautebrande"
-T[1774]="Forêt des Pins argentés"
-T[1775]="Moulin-de-Tarren"
-T[1776]="Donjon de Fort-de-Durn"
-T[1777]="Forêt des Pins argentés"
-T[1778]="Hautebrande"
-T[1779]="Austrivage"
-T[1780]="Moulin-de-Tarren"
-T[1781]="Montagnes d'Alterac"
-T[1782]="Hautebrande"
-T[1783]="Austrivage"
-T[1784]="Dun Garok"
-T[1785]="Donjon de Fort-de-Durn"
-T[1786]="Dun Garok"
-T[1787]="Hautes-terres d'Arathi"
-T[1788]="Austrivage"
-T[1789]="Moulin-de-Tarren"
-T[1790]="Donjon de Fort-de-Durn"
-T[1791]="Hautes-terres d'Arathi"
-T[1792]="Donjon de Fort-de-Durn"
-T[1793]="Dun Garok"
-T[1794]="Moulin-de-Tarren"
-T[1795]="Austrivage"
-T[1796]="Enclume"
-T[1797]="Forge"
-T[1798]="Feu de camp"
-T[1799]="Feu de camp"
-T[1801]="Feu de camp"
-T[1802]="Feu de camp"
-T[1803]="Feu de camp"
-T[1804]="Feu de camp"
-T[1805]="Feu de camp"
-T[1806]="Feu de camp"
-T[1807]="Feu de camp"
-T[1808]="Feu de camp"
-T[1809]="Feu de camp"
-T[1810]="Feu de camp"
-T[1811]="Feu de camp"
-T[1812]="Feu de camp"
-T[1813]="Feu de camp"
-T[1814]="Feu de camp"
-T[1815]="Feu de camp"
-T[1816]="Feu de camp"
-T[1817]="Feu de camp"
-T[1818]="Feu de camp"
-T[1819]="Feu de camp"
-T[1820]="Feu de camp"
-T[1821]="Feu de camp"
-T[1822]="Feu de camp"
-T[1824]="Feu de camp"
-T[1825]="Feu de camp"
-T[1826]="Feu de camp"
-T[1827]="Feu de camp"
-T[1828]="Feu de camp"
-T[1829]="Feu de camp"
-T[1830]="Feu de camp"
-T[1831]="Feu de joie"
-T[1832]="Feu de joie"
-T[1833]="Feu de camp"
-T[1834]="Feu de camp"
-T[1835]="Feu de camp"
-T[1836]="Feu de camp"
-T[1837]="Feu de camp"
-T[1838]="Feu de camp"
-T[1839]="Feu de camp"
-T[1840]="Feu de camp"
-T[1841]="Feu de camp"
-T[1842]="Feu de camp"
-T[1843]="Feu de camp"
-T[1844]="Feu de camp"
-T[1845]="Feu de camp"
-T[1846]="Feu de camp"
-T[1847]="Feu de camp"
-T[1848]="Feu de camp"
-T[1849]="Feu de camp"
-T[1850]="Feu de camp"
-T[1851]="Feu de camp"
-T[1852]="Feu de camp"
-T[1853]="Feu de camp"
-T[1854]="Feu de camp"
-T[1855]="Feu de camp"
-T[1856]="Feu de camp"
-T[1857]="Feu de camp"
-T[1858]="Feu de camp"
-T[1859]="Feu de camp"
-T[1860]="Feu de camp"
-T[1864]="Feu de camp"
-T[1865]="Feu de camp"
-T[1866]="Feu de camp"
-T[1867]="Feu de camp"
-T[1868]="Feu de camp"
-T[1869]="Feu de camp"
-T[1870]="Feu de camp"
-T[1871]="Feu de camp"
-T[1872]="Feu de camp"
-T[1873]="Feu de camp"
-T[1874]="Feu de camp"
-T[1875]="Feu de camp"
-T[1876]="Feu de camp"
-T[1877]="Feu de camp"
-T[1878]="Feu de camp"
-T[1879]="Feu de camp"
-T[1880]="Feu de camp"
-T[1881]="Feu de camp"
-T[1882]="Feu de camp"
-T[1883]="Feu de joie"
-T[1884]="Feu de joie"
-T[1885]="Feu de joie"
-T[1886]="Feu de joie"
-T[1887]="Feu de joie"
-T[1888]="Feu de camp"
-T[1889]="Feu de camp"
-T[1890]="Feu de camp"
-T[1891]="Feu de camp"
-T[1892]="Feu de camp"
-T[1893]="Feu de camp"
-T[1894]="Feu de camp"
-T[1895]="Feu de camp"
-T[1896]="Forge"
-T[1897]="Enclume"
-T[1898]="Feu de camp"
-T[1901]="Feu de camp"
-T[1902]="Feu de camp"
-T[1903]="Feu de camp"
-T[1904]="Feu de camp"
-T[1905]="Feu de camp"
-T[1906]="Feu de camp"
-T[1908]="Feu de camp"
-T[1909]="Feu de camp"
-T[1911]="Feu de camp"
-T[1912]="Feu de camp"
-T[1914]="Feu de camp"
-T[1915]="Feu de cuisine"
-T[1916]="Feu de camp"
-T[1917]="Feu de camp"
-T[1922]="Feu de camp"
-T[1923]="Feu de camp"
-T[1926]="Feu de camp"
-T[1928]="Feu de joie"
-T[1930]="Feu de camp"
-T[1931]="Feu de camp"
-T[1932]="Feu de camp"
-T[1936]="Feu de camp"
-T[1937]="Feu de camp"
-T[1938]="Feu de camp"
-T[1939]="Feu de camp"
-T[1940]="Feu de camp"
-T[1941]="Feu de camp"
-T[1943]="Feu de camp"
-T[1944]="Feu de camp"
-T[1945]="Feu de camp"
-T[1946]="Feu de camp"
-T[1947]="Feu de camp"
-T[1948]="Feu de camp"
-T[1949]="Feu de camp"
-T[1950]="Feu de camp"
-T[1951]="Feu de camp"
-T[1952]="Feu de camp"
-T[1953]="Feu de camp"
-T[1954]="Feu de camp"
-T[1957]="Feu de camp"
-T[1958]="Feu de camp"
-T[1959]="Feu de camp"
-T[1960]="Feu de camp"
-T[1961]="Feu de camp"
-T[1962]="Feu de camp"
-T[1964]="Feu de camp"
-T[1967]="Fosse à feu"
-T[1969]="Feu de camp"
-T[1970]="Feu de camp"
-T[1971]="Feu de camp"
-T[1972]="Feu de camp"
-T[1973]="Feu de camp"
-T[1975]="Feu de camp"
-T[1976]="Feu de camp"
-T[1977]="Feu de camp"
-T[1979]="Feu de camp"
-T[1981]="Feu de camp"
-T[1984]="Feu de camp"
-T[1985]="Feu de camp"
-T[1986]="Feu de camp"
-T[1987]="Feu de camp"
-T[1988]="Feu de camp"
-T[1989]="Feu de camp"
-T[1990]="Feu de camp"
-T[1991]="Feu de camp"
-T[1992]="Feu de camp"
-T[1993]="Feu de camp"
-T[1994]="Feu de camp"
-T[1995]="Feu de camp"
-T[1996]="Feu de camp"
-T[1997]="Feu de camp"
-T[1998]="Feu de camp"
-T[1999]="Feu de camp"
-T[2000]="Feu de camp"
-T[2001]="Feu de camp"
-T[2002]="Feu de camp"
-T[2003]="Feu de camp"
-T[2004]="Feu fumant"
-T[2005]="Feu de camp"
-T[2006]="Feu de camp"
-T[2007]="Feu de camp"
-T[2008]="Dangereux !"
-T[2010]="Enclume"
-T[2014]="Enclume"
-T[2015]="Forge"
-T[2016]="Moulin-de-Tarren"
-T[2017]="Montagnes d'Alterac"
-T[2018]="Ville d'Alterac"
-T[2019]="Strahnbrande"
-T[2020]="Donjon de Fort-de-Durn"
-T[2021]="Hautebrande"
-T[2022]="Austrivage"
-T[2023]="Strahnbrande"
-T[2024]="Andorhal"
-T[2025]="Ville d'Alterac"
-T[2026]="Contreforts de Hautebrande"
-T[2027]="Andorhal"
-T[2028]="Strahnbrande"
-T[2029]="Ville d'Alterac"
-T[2030]="Ville d'Alterac"
-T[2031]="Andorhal"
-T[2032]="Danger ! Maleterres !"
-T[2033]="Moulins d'Agamand"
-T[2034]="Brill"
-T[2035]="Le Glas"
-T[2036]="Moulins d'Agamand"
-T[2037]="Le Glas"
-T[2038]="Brill"
-T[2039]="Coffre dissimulé"
-T[2040]="Gisement de mithril"
-T[2041]="Vietérule"
-T[2042]="Pâlerette"
-T[2043]="Moustache de Khadgar"
-T[2044]="Hivernale"
-T[2045]="Etouffante"
-T[2046]="Dorépine"
-T[2047]="Gisement de vrai-argent"
-T[2048]="Contreforts de Hautebrande"
-T[2049]="Gilnéas"
-T[2050]="Bois-du-Bûcher"
-T[2051]="Donjon d'Ombrecroc"
-T[2052]="Moulin-de-l'Ambre"
-T[2054]="Filon d'étain"
-T[2055]="Filon de cuivre"
-T[2056]="Feu de camp"
-T[2057]="Feu de camp"
-T[2059]="Un cadavre de nain"
-T[2062]="Feu de camp"
-T[2068]="Porto Pupellyverbos"
-T[2076]="Chaudron bouillonnant"
-T[2082]="Uther, le Porteur de Lumière"
-T[2083]="Correspondance de la Voile sanglante"
-T[2084]="Racine de Musquash"
-T[2086]="Cartes de la Voile sanglante"
-T[2087]="Ordres de la Voile sanglante"
-T[2096]="Quartier commerçant"
-T[2098]="Place de la cathédrale"
-T[2099]="Place de la cathédrale"
-T[2100]="Vieille ville"
-T[2101]="Quartier des mages"
-T[2102]="Place de la cathédrale"
-T[2105]="Place de la cathédrale"
-T[2106]="Place de la cathédrale"
-T[2108]="Quartier commerçant"
-T[2109]="Fleurs parfumées"
-T[2110]="Place de la cathédrale"
-T[2111]="Quartier commerçant"
-T[2112]="Vieille ville"
-T[2113]="Vieille ville"
-T[2115]="Quartier commerçant"
-T[2116]="Place de la cathédrale"
-T[2117]="Donjon de Hurlevent"
-T[2119]="Vieille ville"
-T[2120]="Donjon de Hurlevent"
-T[2122]="Quartier commerçant"
-T[2123]="Vieille ville"
-T[2124]="Quartier des mages"
-T[2125]="Quartier commerçant"
-T[2127]="Quartier des mages"
-T[2128]="Quartier commerçant"
-T[2129]="Place de la cathédrale"
-T[2131]="Place de la cathédrale"
-T[2133]="Quartier commerçant"
-T[2134]="Place de la cathédrale"
-T[2136]="Vieille ville"
-T[2138]="Le Carquois vide"
-T[2139]="Arsenal de Weller"
-T[2140]="Place de la cathédrale"
-T[2141]="Quartier des mages"
-T[2142]="Comté-de-l’or"
-T[2143]="Vieille ville"
-T[2145]="Salle des dépôts de Hurlevent"
-T[2146]="Marchandise quotidienne"
-T[2150]="Le Bouclier d'Argent"
-T[2152]="Taverne du Cochon siffleur"
-T[2153]="Armes lourdes"
-T[2154]="Au cuir protecteur"
-T[2155]="Lames loyales"
-T[2156]="Immunité limitée"
-T[2157]="Massues méritées"
-T[2158]="Armures de plaque vertueuses"
-T[2159]="Hôtel de ville"
-T[2160]="L'Aube d'argent"
-T[2161]="Textiles Duncan"
-T[2162]="Bâtons de Hurlevent"
-T[2163]="Composants essentiels"
-T[2164]="L'Agneau assassiné"
-T[2165]="Pyrotechnie"
-T[2166]="Tout pour l'alchimiste"
-T[2167]="Bibelot antique"
-T[2169]="Le Solitaire bleu"
-T[2171]="Quartier des mages"
-T[2173]="Place de la cathédrale"
-T[2175]="Place de la cathédrale"
-T[2176]="Quartier commerçant"
-T[2177]="Le Fil le plus fin"
-T[2178]="Quartier des mages"
-T[2179]="Place de la cathédrale"
-T[2181]="Quartier des mages"
-T[2182]="Quartier commerçant"
-T[2186]="Place de la cathédrale"
-T[2187]="Quartier commerçant"
-T[2189]="Vieille ville"
-T[2190]="Place de la cathédrale"
-T[2191]="Quartier commerçant"
-T[2289]="Canot de survie accidenté"
-T[2332]="Ailes de busard grillées"
-T[2333]="Vin de Stranglevine"
-T[2334]="Feu de camp"
-T[2335]="Feu de joie"
-T[2336]="Feu de camp"
-T[2371]="Crâne de chasseur de têtes"
-T[2413]="Chaise en bois"
-T[2489]="Chaise à haut dossier"
-T[2551]="Crâne bouilli"
-T[2552]="Vapeur de chaudron"
-T[2553]="Un parchemin trempé"
-T[2554]="Devinette de Cortello"
-T[2555]="Parchemin moisi"
-T[2556]="Trésor de Cortello"
-T[2558]="Test"
-T[2560]="Bouteille à moitié ensevelie"
-T[2562]="Pain cuit"
-T[2572]="Enclume"
-T[2573]="Forge"
-T[2574]="Enclume"
-T[2575]="Forge"
-T[2576]="Autel des marées"
-T[2652]="Cadavre d'Ebenezer Bouclerouille"
-T[2656]="Lettre détrempée"
-T[2657]="Légendes de la Terre"
-T[2658]="Feu de joie"
-T[2661]="Feu de camp"
-T[2663]="Feu de camp"
-T[2664]="Feu de camp"
-T[2665]="Feu de joie"
-T[2666]="Feu de joie"
-T[2667]="Feu de camp"
-T[2670]="Les Paluns"
-T[2672]="Stromgarde"
-T[2673]="Viaduc de Thandol"
-T[2674]="Les Paluns"
-T[2675]="Stromgarde"
-T[2676]="Viaduc de Thandol"
-T[2677]="Les Paluns"
-T[2678]="Plaines de Hautebrande"
-T[2679]="Stromgarde"
-T[2680]="Trépas-d'Orgrim"
-T[2681]="Trépas-d'Orgrim"
-T[2682]="Stromgarde"
-T[2683]="Trépas-d'Orgrim"
-T[2684]="Stromgarde"
-T[2685]="Refuge de l'Ornière"
-T[2687]="Bouteille"
-T[2688]="Clé cruciale"
-T[2689]="Pierre de Lien occidentale"
-T[2690]="Pierre de Lien extérieure"
-T[2691]="Pierre de Lien orientale"
-T[2695]="Livre"
-T[2701]="Fragments iridescents"
-T[2702]="Pierre de Lien Intérieure"
-T[2703]="Tombeau de Trollemort"
-T[2704]="Cache d'explosifs"
-T[2707]="Cartes de la Folie de la Vierge"
-T[2708]="Cartes de l'Esprit des Pins argentés"
-T[2709]="Journal de la Folie de la Vierge"
-T[2710]="Journal de l'Esprit des Pins argentés"
-T[2711]="Pierre de charge"
-T[2712]="Gemme elfique calcifiée"
-T[2713]="Tableau des recherches"
-T[2714]="Granit d'Alterac"
-T[2715]="Piédestal runique"
-T[2716]="Coffre de Trelane"
-T[2717]="Cantine de Trelane"
-T[2718]="Coffret de Trelane"
-T[2719]="Chaudron bouillonnant"
-T[2722]="Etincelles flottantes"
-T[2724]="Sac d'avoine"
-T[2726]="Enclume"
-T[2727]="Forge"
-T[2728]="Forge"
-T[2729]="Enclume"
-T[2732]="Feu de camp"
-T[2734]="Coffre détrempé"
-T[2739]="Coffre de la plume noire"
-T[2740]="Coffre de la griffe du corbeau"
-T[2741]="Coffre des cieux"
-T[2742]="Coffre du nichoir"
-T[2743]="Urne en pierre gravée"
-T[2744]="Palourde géante"
-T[2842]="Pilier de diamant"
-T[2843]="Coffre endommagé"
-T[2848]="Pilier d'opale"
-T[2849]="Coffre endommagé"
-T[2850]="Coffre solide"
-T[2852]="Coffre solide"
-T[2855]="Coffre solide"
-T[2857]="Coffre solide"
-T[2858]="Pilier d'améthyste"
-T[2866]="Fleur de feu"
-T[2867]="Caisse de ravitaillement pour l'excavation"
-T[2868]="Carte chiffonnée"
-T[2870]="Aura jaune, colonne très haute"
-T[2871]="Autel dégradé par la mer"
-T[2872]="Varech enchanté"
-T[2875]="Squelette de nain décrépi"
-T[2883]="Citrouille mûre"
-T[2891]="Crânes trophées de Balia'mah"
-T[2892]="Crânes trophées de Ziata'jai"
-T[2893]="Crânes trophées de Zul'Mamwe"
-T[2904]="Aura purifiante de puits"
-T[2907]="Cruche d'eau"
-T[2908]="Caisse de ravitaillements scellée"
-T[2909]="Pompe à eau de Crin-sauvage"
-T[2910]="Pierre de puits"
-T[2911]="Puits d'eau de Stormbull"
-T[2912]="Pomme de pin"
-T[2913]="Puits Sabot-d'hiver"
-T[2914]="Feu tribal"
-T[2933]="Sceau de la Terre"
-T[2968]="Sabot-de-sang"
-T[2969]="Les Pitons du Tonnerre"
-T[2970]="Sabot-de-sang"
-T[2971]="Les Tarides"
-T[2972]="Camp Narache"
-T[2973]="Camp Narache"
-T[2974]="Les Pitons du Tonnerre"
-T[2975]="Sabot-de-sang"
-T[2976]="Les Tarides"
-T[2977]="Camp Narache"
-T[2978]="Sabot-de-sang"
-T[3076]="Carte couverte de poussière"
-T[3084]="Feu"
-T[3085]="Feu de camp"
-T[3089]="Feu de camp"
-T[3187]="Enclume"
-T[3189]="Plan d'attaque : Vallée des épreuves"
-T[3190]="Plan d'attaque : Village de Sen'jin"
-T[3192]="Plan d'attaque : Orgrimmar"
-T[3194]="Sabot-de-sang"
-T[3195]="Les Pitons du Tonnerre"
-T[3196]="Les Pitons du Tonnerre"
-T[3197]="Sabot-de-sang"
-T[3198]="Sabot-de-sang"
-T[3199]="Les Tarides"
-T[3200]="Feu de camp"
-T[3202]="Grom'gol"
-T[3203]="Arène"
-T[3204]="Baie-du-Butin"
-T[3205]="Arène"
-T[3206]="Baie-du-Butin"
-T[3207]="Bois de la Pénombre"
-T[3208]="Baie-du-Butin"
-T[3209]="Grom'Gol"
-T[3210]="Arène"
-T[3211]="Bois de la Pénombre"
-T[3212]="Baie-du-Butin"
-T[3213]="Arène"
-T[3214]="Arène"
-T[3215]="Grom'Gol"
-T[3216]="Arène"
-T[3217]="Bois de la Pénombre"
-T[3220]="Feu de camp"
-T[3222]="Enclume"
-T[3223]="Forge"
-T[3224]="Tranchecolline"
-T[3225]="Tranchecolline"
-T[3226]="Orgrimmar"
-T[3227]="L'Antre"
-T[3228]="Les Tarides"
-T[3229]="L'Antre"
-T[3230]="Tranchecolline"
-T[3231]="Tranchecolline"
-T[3232]="Tranchecolline"
-T[3233]="L'Antre"
-T[3234]="Orgrimmar"
-T[3235]="Orgrimmar"
-T[3236]="Boîte à outils gnome"
-T[3237]="Sombrelance emprisonné"
-T[3238]="Tonneau vide de Chen"
-T[3239]="Coffre de Benedict"
-T[3240]="Oeuf de fouette-queue"
-T[3246]="Feu de camp"
-T[3249]="Feu de camp"
-T[3251]="Feu de camp"
-T[3252]="Feu de camp"
-T[3253]="Feu de camp"
-T[3254]="Feu de camp"
-T[3256]="Feu de camp"
-T[3258]="Feu de camp"
-T[3260]="Feu de camp"
-T[3262]="Feu de camp"
-T[3264]="Feu de camp"
-T[3266]="Chaudron"
-T[3270]="Feu de camp"
-T[3276]="Sen'jin"
-T[3286]="Flambée"
-T[3290]="Sac de ravitaillement dérobé"
-T[3296]="Feu bouillonnant"
-T[3298]="Feu ardent"
-T[3301]="Braises enflammées"
-T[3303]="Feu chaleureux"
-T[3306]="Feu de camp"
-T[3307]="Feu de camp"
-T[3308]="Feu de joie"
-T[3310]="Feu de camp"
-T[3311]="Feu de camp"
-T[3314]="Les Tarides"
-T[3315]="Chaudron bouillonnant"
-T[3523]="[Test] Cercle de flammes"
-T[3524]="La Graine démoniaque"
-T[3525]="L'Autel de feu"
-T[3636]="Feu de camp"
-T[3637]="Feu de camp"
-T[3638]="Feu de camp"
-T[3639]="Feu de camp"
-T[3640]="Champignon chargé"
-T[3642]="Butin des Kolkar"
-T[3643]="Vieille cantine"
-T[3644]="Machine volante de Bael Modan"
-T[3646]="Coffre du général Doublenattes"
-T[3656]="Feu de joie"
-T[3661]="Caisse d'armes"
-T[3685]="Antre des silithides"
-T[3689]="Caisse d'armes"
-T[3690]="Caisse de nourriture"
-T[3691]="Caisse de nourriture"
-T[3707]="Caisse de nourriture"
-T[3715]="Coffre en morceaux"
-T[3716]="Feu de camp"
-T[3717]="Feu de camp"
-T[3718]="Feu de camp"
-T[3722]="Feu de camp"
-T[3723]="Feu de camp"
-T[3724]="Pacifique"
-T[3725]="Feuillargent"
-T[3726]="Terrestrine"
-T[3727]="Mage royal"
-T[3729]="Eglantine"
-T[3730]="Doulourante"
-T[3737]="Fissure bouillonnante"
-T[3740]="Fissure bouillonnante"
-T[3743]="Plante des crevasses"
-T[3760]="Feu de camp"
-T[3761]="Feu de camp"
-T[3767]="Marché de Drizzlik"
-T[3768]="Fragile – Ne pas jeter"
-T[3769]="Poêle ventru"
-T[3770]="Poêle ventru"
-T[3772]="Poêle ventru"
-T[3797]="Feu douillet"
-T[3798]="Feu douillet"
-T[3799]="Feu douillet"
-T[3800]="Feu douillet"
-T[3801]="Feu douillet"
-T[3802]="Feu douillet"
-T[3803]="Feu douillet"
-T[3804]="Feu douillet"
-T[3815]="Feu chaleureux"
-T[3816]="Feu chaleureux"
-T[3817]="Feu ardent"
-T[3818]="Feu ardent"
-T[3819]="Feu ardent"
-T[3832]="Braises enflammées"
-T[3833]="Braises enflammées"
-T[3834]="Braises enflammées"
-T[3835]="Braises enflammées"
-T[3836]="Braises enflammées"
-T[3837]="Braises enflammées"
-T[3838]="Braises enflammées"
-T[3839]="Braises enflammées"
-T[3840]="Braises enflammées"
-T[3841]="Braises enflammées"
-T[3842]="Braises enflammées"
-T[3843]="Braises enflammées"
-T[3844]="Braises enflammées"
-T[3845]="Braises enflammées"
-T[3847]="Brasier ardent"
-T[3848]="Brasier ardent"
-T[3849]="Brasier ardent"
-T[3850]="Brasier ardent"
-T[3851]="Brasier ardent"
-T[3852]="Brasier ardent"
-T[3853]="Brasier ardent"
-T[3855]="Brasier ardent"
-T[3856]="Brasier ardent"
-T[3857]="Brasier ardent"
-T[3888]="Brasier puissant"
-T[3890]="Feu ardent"
-T[3891]="Brasier puissant"
-T[3892]="Brasier puissant"
-T[3893]="Brasier puissant"
-T[3894]="Brasier puissant"
-T[3895]="Brasier puissant"
-T[3896]="Brasier puissant"
-T[3897]="Brasier puissant"
-T[3898]="Feu ardent"
-T[3899]="Feu ardent"
-T[3900]="Feu ardent"
-T[3901]="Feu ardent"
-T[3902]="Feu ardent"
-T[3903]="Feu ardent"
-T[3904]="Feu ardent"
-T[3905]="Feu ardent"
-T[3906]="Feu ardent"
-T[3907]="Feu ardent"
-T[3908]="Feu ardent"
-T[3909]="Feu ardent"
-T[3910]="Feu ardent"
-T[3911]="Braises enflammées"
-T[3936]="Brasier ardent"
-T[3937]="Brasier puissant"
-T[3938]="Brasier ardent"
-T[3939]="Brasier ardent"
-T[3940]="Brasier ardent"
-T[3941]="Brasier ardent"
-T[3942]="Brasier ardent"
-T[3943]="Brasier puissant"
-T[3944]="Brasier ardent"
-T[3945]="Brasier puissant"
-T[3946]="Brasier ardent"
-T[3947]="Brasier ardent"
-T[3948]="Brasier ardent"
-T[3949]="Brasier ardent"
-T[3950]="Brasier ardent"
-T[3951]="Brasier puissant"
-T[3960]="Braises enflammées"
-T[3962]="Braises enflammées"
-T[3963]="Brasier ardent"
-T[3964]="Brasier ardent"
-T[3967]="Brasier ardent"
-T[3968]="Brasier ardent"
-T[3972]="AVIS DE RECHERCHE"
-T[4072]="Valve de commande principale"
-T[4087]="Enclume"
-T[4088]="Enclume"
-T[4089]="Enclume"
-T[4090]="Forge"
-T[4096]="Coffre en morceaux"
-T[4097]="Cabestan"
-T[4098]="Durotar"
-T[4099]="Mulgore"
-T[4100]="Les Serres-Rocheuses"
-T[4101]="La Croisée"
-T[4102]="La Croisée"
-T[4103]="Les Serres-Rocheuses"
-T[4104]="Orneval"
-T[4105]="Marécage d'Âprefange"
-T[4106]="Mille pointes"
-T[4115]="La Croisée"
-T[4116]="Marécage d'Âprefange"
-T[4117]="Mulgore"
-T[4118]="Mille pointes"
-T[4119]="Durotar"
-T[4120]="Mulgore"
-T[4121]="Marécage d'Âprefange"
-T[4122]="Mille pointes"
-T[4123]="La Croisée"
-T[4132]="Orneval"
-T[4133]="La Croisée"
-T[4134]="Durotar"
-T[4135]="La Croisée"
-T[4136]="Durotar"
-T[4137]="Mulgore"
-T[4138]="Mulgore"
-T[4141]="Console de contrôle"
-T[4149]="Coffre solide"
-T[4166]="Matériel d'alchimie"
-T[4170]="Ascenseur de Mesa"
-T[4171]="Ascenseur de Mesa"
-T[4406]="Œufs d'araignées Tissebois"
-T[4608]="Pousse de sylvain"
-T[5619]="Pierre de puissance imparfaite"
-T[5620]="Pierres de puissance imparfaites"
-T[5621]="Pierres de puissance imparfaites"
-T[5622]="Aura violette, petite colonne, échelle 0,6"
-T[6288]="Feu de camp"
-T[6289]="Flamboiement"
-T[6290]="Flamboiement"
-T[6291]="Brasero fumant"
-T[6292]="Brasero fumant"
-T[6751]="Plante aux fruits étranges"
-T[6752]="Plantes aux feuilles étranges"
-T[6906]="Nid de raptor rouge"
-T[6907]="Nid de raptor bleu"
-T[6908]="Nid de raptor jaune"
-T[7510]="Racine éclose"
-T[7923]="Pot de Denalan"
-T[9630]="Fossile d'Outrepanse"
-T[9847]="Feu de cuisine"
-T[10082]="Hurlevent"
-T[10083]="Comté-de-l’or"
-T[10192]="Chaise en bois"
-T[10193]="Chaise en bois"
-T[10194]="Chaise en bois"
-T[10195]="Chaise en bois"
-T[10196]="Chaise en bois"
-T[10197]="Chaise en bois"
-T[10198]="Chaise en bois"
-T[10199]="Chaise en bois"
-T[10200]="Chaise en bois"
-T[10201]="Chaise en bois"
-T[10202]="Chaise en bois"
-T[10203]="Chaise en bois"
-T[10204]="Chaise en bois"
-T[10205]="Chaise en bois"
-T[10206]="Chaise en bois"
-T[10207]="Chaise en bois"
-T[10208]="Chaise en bois"
-T[10209]="Chaise en bois"
-T[10210]="Chaise en bois"
-T[10211]="Chaise en bois"
-T[10212]="Chaise en bois"
-T[10213]="Chaise en bois"
-T[10214]="Chaise en bois"
-T[10215]="Chaise en bois"
-T[10216]="Chaise en bois"
-T[10217]="Chaise en bois"
-T[10218]="Chaise en bois"
-T[10219]="Chaise en bois"
-T[10220]="Chaise en bois"
-T[10222]="Chaise en bois"
-T[10223]="Chaise en bois"
-T[10224]="Chaise en bois"
-T[10388]="Feu de cuisine"
-T[11713]="Amanite phalloïde"
-T[11714]="Pédoncule d'amanite"
-T[11898]="Ascenseur de Mesa"
-T[11899]="Ascenseur de Mesa"
-T[12144]="Tome du crépuscule"
-T[12351]="Dolanaar"
-T[12352]="Brise-stellaire"
-T[12353]="Sombrevallon"
-T[12354]="Aldrassil"
-T[12355]="Brise-stellaire"
-T[12356]="Dolanaar"
-T[12357]="Darnassus"
-T[12358]="Brise-stellaire"
-T[12359]="Sombrevallon"
-T[12360]="La Clairière de l'Oracle"
-T[12361]="Dolanaar"
-T[12362]="Aldrassil"
-T[12363]="Darnassus"
-T[12364]="Dolanaar"
-T[12365]="La Clairière de l'Oracle"
-T[12366]="Darnassus"
-T[12654]="Relique de Mathystra"
-T[12665]="Table de cuisson"
-T[12666]="Tome du crépuscule"
-T[12893]="Bosquet des Anciens"
-T[12894]="Ameth'Aran"
-T[12895]="Orneval"
-T[12896]="Auberdine"
-T[12897]="Ameth'Aran"
-T[12898]="Bosquet des Anciens"
-T[12899]="Orneval"
-T[12900]="Bashal'Aran"
-T[12901]="Auberdine"
-T[12902]="Bashal'Aran"
-T[12903]="Mathystra"
-T[12904]="Orneval"
-T[12907]="Mathystra"
-T[12908]="Auberdine"
-T[12909]="Bashal'Aran"
-T[13348]="Sombrivage"
-T[13349]="Astranaar"
-T[13350]="Astranaar"
-T[13351]="Sombrivage"
-T[13352]="Le sanctuaire d'Aessina"
-T[13353]="Le sanctuaire d'Aessina"
-T[13354]="Le sanctuaire d'Aessina"
-T[13355]="Sombrivage"
-T[13356]="Les Tarides"
-T[13357]="Gangrebois"
-T[13358]="Azshara"
-T[13359]="Figurine de chat"
-T[13360]="Relique de Mathystra"
-T[13405]="Gangrebois"
-T[13406]="Astranaar"
-T[13407]="Les Tarides"
-T[13408]="Azshara"
-T[13409]="Azshara"
-T[13410]="Les Tarides"
-T[13411]="Gangrebois"
-T[13412]="Astranaar"
-T[13872]="Relique de Mathystra"
-T[13873]="Figurine de chat"
-T[13891]="Fleur de serpent"
-T[13949]="Coffre de fer"
-T[13965]="Porte de l'usine"
-T[15068]="Feu de camp"
-T[15069]="Feu de joie"
-T[16393]="Flamme antique"
-T[16394]="Flamme antique"
-T[16396]="Ruisselune"
-T[16397]="Porte ornée de fer"
-T[16398]="Canon des Défias"
-T[16399]="Porte de la fonderie"
-T[16400]="Porte de la salle du mât"
-T[17153]="Porte lourde"
-T[17154]="Porte lourde"
-T[17155]="Poudre à canon des Défias"
-T[17156]="Levier de porte"
-T[17157]="Levier de porte"
-T[17182]="Bigobox 827"
-T[17183]="Bigobox 411"
-T[17184]="Bigobox 323"
-T[17185]="Bigobox 525"
-T[17188]="Le Lai d'Ameth'Aran"
-T[17189]="La Chute de Ameth'Aran"
-T[17190]="Forge"
-T[17191]="Enclume"
-T[17249]="Chaise en bois"
-T[17250]="Chaise en bois"
-T[17251]="Chaise en bois"
-T[17252]="Chaise en bois"
-T[17253]="Chaise en bois"
-T[17254]="Chaise en bois"
-T[17255]="Chaise en bois"
-T[17256]="Chaise en bois"
-T[17257]="Chaise en bois"
-T[17258]="Chaise en bois"
-T[17259]="Chaise en bois"
-T[17260]="Chaise en bois"
-T[17261]="Chaise en bois"
-T[17262]="Chaise en bois"
-T[17263]="Chaise en bois"
-T[17264]="Chaise en bois"
-T[17265]="Chaise en bois"
-T[17266]="Chaise en bois"
-T[17267]="Chaise en bois"
-T[17268]="Chaise en bois"
-T[17269]="Chaise en bois"
-T[17270]="Chaise en bois"
-T[17271]="Chaise en bois"
-T[17272]="Chaise en bois"
-T[17273]="Chaise en bois"
-T[17274]="Chaise en bois"
-T[17275]="Chaise en bois"
-T[17276]="Chaise en bois"
-T[17277]="Chaise en bois"
-T[17278]="Chaise en bois"
-T[17279]="Chaise en bois"
-T[17280]="Chaise en bois"
-T[17281]="Chaise en bois"
-T[17282]="Botte de plantes"
-T[17284]="Feu de camp"
-T[17783]="Ancienne statuette"
-T[18033]="Mulgore"
-T[18034]="La Croisée"
-T[18035]="Feu tribal"
-T[18036]="Bouteille des maladies"
-T[18043]="Feu de camp"
-T[18045]="Feu de camp"
-T[18046]="Feu de camp"
-T[18063]="Feu de joie"
-T[18064]="Feu de camp"
-T[18065]="Feu de camp"
-T[18066]="Feu de camp"
-T[18067]="Feu de camp"
-T[18068]="Feu de camp"
-T[18069]="Feu de camp"
-T[18070]="Feu de camp"
-T[18071]="Feu de camp"
-T[18072]="Feu de camp"
-T[18073]="Feu de camp"
-T[18074]="Feu de camp"
-T[18075]="Table de cuisson"
-T[18076]="Feu de camp"
-T[18077]="Casier fumant"
-T[18079]="Chaudron bouillonnant"
-T[18083]="Chaudron bouillonnant"
-T[18084]="Chaudron bouillonnant"
-T[18085]="Feu de camp"
-T[18087]="Feu de camp"
-T[18089]="Feu de camp"
-T[18090]="Feu de camp"
-T[18340]="Chaudron"
-T[18341]="Chaudron bouillonnant"
-T[18342]="Chaudron bouillonnant"
-T[18343]="Feu de cuisine"
-T[18344]="Feu de camp"
-T[18345]="Chaudron bouillonnant"
-T[18596]="Feu de camp crépitant"
-T[18603]="Ancienne statuette"
-T[18643]="Feu de camp"
-T[18644]="Feu de camp"
-T[18645]="Feu de camp"
-T[18895]="Porte de la cour"
-T[18899]="Levier"
-T[18900]="Levier"
-T[18901]="Levier"
-T[18930]="Feu de camp"
-T[18934]="Porte de cellule"
-T[18935]="Porte de cellule"
-T[18936]="Porte de cellule"
-T[18971]="Tanière d'Arugal"
-T[18972]="Portail du sorcier"
-T[18973]="Focalisateur d'Arugal"
-T[19015]="Larme d'Elune"
-T[19016]="Buisson couvert de poussière d'étoile"
-T[19017]="Palourde géante"
-T[19018]="Palourde géante"
-T[19019]="Boîte de pièces assorties"
-T[19020]="Boîte de pièces assorties"
-T[19022]="Coffre usé"
-T[19024]="Autel caché"
-T[19025]="Inscription ancienne"
-T[19027]="Tome de Mel'Thandris"
-T[19028]="Poste de garde écarlate"
-T[19030]="Monticule de poussière"
-T[19033]="Les Tarides"
-T[19283]="Compendium des Déchus"
-T[19284]="Mythologie des Titans"
-T[19534]="Lettre de recommandation d'Anton"
-T[19536]="Feu de camp crépitant"
-T[19538]="Petit Feu follet"
-T[19539]="Feu follet moyen"
-T[19540]="Grand Feu follet"
-T[19544]="Fumée de Jin'Zil"
-T[19545]="La Clairière de l'Oracle"
-T[19546]="Dolanaar"
-T[19547]="Chariot d'explosifs de la KapitalRisk"
-T[19548]="Œil d'Azora"
-T[19549]="Puits de lune de Sombrevallon"
-T[19550]="Puits de lune de Brise-stellaire"
-T[19551]="Réserves du Puits de lune d'Arlithrien"
-T[19552]="Puits de lune de la Clairière de l'Oracle"
-T[19553]="Val de Grandbois"
-T[19554]="Pic des Serres-Rocheuses"
-T[19555]="Combe des Cisailles"
-T[19556]="Le Val calciné"
-T[19557]="Bienvenue"
-T[19558]="Combe des Cisailles"
-T[19559]="Retraite de Roche-Soleil"
-T[19560]="Pic des Serres-Rocheuses"
-T[19561]="Val de Grandbois"
-T[19562]="Les Tarides"
-T[19563]="Combe des Cisailles"
-T[19564]="Val de Grandbois"
-T[19565]="Retraite de Roche-Soleil"
-T[19566]="Désolace"
-T[19567]="Pic des Serres-Rocheuses"
-T[19568]="Les Tarides"
-T[19569]="Limite des terres de la KapitalRisk"
-T[19570]="DANGER !"
-T[19571]="DÉFENSE D'ENTRER !"
-T[19572]="Désolace"
-T[19573]="Pic des Serres-Rocheuses"
-T[19574]="Combe des Cisailles"
-T[19575]="Val de Grandbois"
-T[19576]="Les Tarides"
-T[19577]="Le Val calciné"
-T[19578]="Combe des Cisailles"
-T[19579]="Désolace"
-T[19580]="Val de Grandbois"
-T[19581]="Pic des Serres-Rocheuses"
-T[19583]="Retraite de Roche-Soleil"
-T[19585]="Projets de la KapitalRisk dans les Serres-Rocheuses"
-T[19590]="Piège du chariot de la KapitalRisk."
-T[19591]="Chariot (bleu) de la KapitalRisk."
-T[19592]="Charge NG-5 (rouge)"
-T[19594]="Plate-forme d'atterrissage de la KapitalRisk."
-T[19595]="Banque du portier"
-T[19596]="Cache des Dormants"
-T[19597]="Cache des druides"
-T[19598]="Cache des saisons"
-T[19599]="Provision du corbeau"
-T[19600]="Chariot (rouge) de la KapitalRisk."
-T[19601]="Charge NG-5 (bleu)"
-T[19602]="Plans d'ingénieur de la KapitalRisk"
-T[19603]="Documents de la KapitalRisk."
-T[19839]="Les Tarides"
-T[19840]="Poste de Librevent"
-T[19841]="Les Salines"
-T[19842]="Féralas"
-T[19843]="Poste de Librevent"
-T[19844]="La Grande élévation"
-T[19845]="Les Tarides"
-T[19846]="Les Salines"
-T[19847]="Thalanaar"
-T[19848]="Poste de Librevent"
-T[19849]="Les Salines"
-T[19850]="Tanaris"
-T[19851]="La Grande élévation"
-T[19852]="Les Tarides"
-T[19853]="Poste de Librevent"
-T[19854]="Les Tarides"
-T[19855]="Tanaris"
-T[19856]="Les Tarides"
-T[19857]="Les Salines"
-T[19858]="Thalanaar"
-T[19859]="Féralas"
-T[19861]="Journal d'Henrig Lonebrow"
-T[19862]="Gemme d'âme luminescente"
-T[19863]="Poste de Maestra"
-T[19874]="Enclume"
-T[19876]="Flamme d'Uzel"
-T[19877]="Placard de Velinde"
-T[19878]="Caisse de pièces"
-T[19879]="Gemme d'âme rouge"
-T[19897]="Fût de bière brune du Sot"
-T[19901]="Cercle d'emprisonnement"
-T[19902]="Forge"
-T[19903]="Filon d'indurium"
-T[19904]="Tabac de Mok'Morokk"
-T[19905]="Tafia de Mok'Morokk"
-T[19906]="Coffre de Mok'Morokk"
-T[20351]="Gemme d'âme bleue"
-T[20352]="Cercle d'emprisonnement"
-T[20356]="Feu de camp"
-T[20358]="Emetteur de fumée blanche, échelle 0,2"
-T[20359]="Oeuf d'Onyxia"
-T[20447]="Nourriture de harpie"
-T[20649]="Ascenseur souterrain"
-T[20650]="Porte supérieure gauche"
-T[20651]="Porte inférieure gauche"
-T[20652]="Ascenseur souterrain"
-T[20653]="Porte supérieure gauche"
-T[20654]="Porte inférieure gauche"
-T[20655]="Ascenseur souterrain"
-T[20656]="Porte supérieure gauche"
-T[20657]="Porte inférieure gauche"
-T[20689]="Enclume"
-T[20691]="Cantine de Cozzle"
-T[20692]="Feu de camp"
-T[20693]="Feu de camp"
-T[20694]="Feu de camp"
-T[20724]="Pilier de Dor'Danil"
-T[20725]="L'Héritage des aspects"
-T[20726]="Naissance de la menace des morts-vivants"
-T[20727]="Caisse du Bidulium"
-T[20738]="Forge"
-T[20739]="Enclume"
-T[20805]="Plans de Séhouf"
-T[20806]="Puits de lune d'Orneval"
-T[20807]="Brasero antique"
-T[20810]="Feu de camp"
-T[20829]="Feu de camp"
-T[20830]="Feu de camp"
-T[20831]="Feu de camp"
-T[20849]="Feu de joie"
-T[20850]="Feu de camp crépitant"
-T[20869]="Chaudron"
-T[20870]="Chaudron"
-T[20871]="Chaudron"
-T[20872]="Chaudron"
-T[20873]="Brasero fumant"
-T[20874]="Brasero fumant"
-T[20875]="Brasero fumant"
-T[20876]="Brasero fumant"
-T[20877]="Chaudron"
-T[20878]="Chaudron"
-T[20879]="Feu de camp crépitant"
-T[20881]="Feu de camp vacillant"
-T[20898]="Pile d'ossements en flammes"
-T[20899]="Chariot d'explosifs de la KapitalRisk"
-T[20917]="Aura bleue, petite colonne, échelle 3"
-T[20918]="Feu de camp"
-T[20920]="Racines de Feuillebleue"
-T[20921]="Feu de camp"
-T[20922]="Feu de camp"
-T[20923]="Pierre du souvenir"
-T[20924]="Feu de camp"
-T[20925]="Cantine du capitaine"
-T[20926]="Feu de camp vacillant"
-T[20939]="Trèfle des marais"
-T[20960]="Feu de camp"
-T[20961]="Feu de camp"
-T[20962]="Feu de camp"
-T[20963]="Feu de camp"
-T[20964]="Feu de camp"
-T[20965]="Feu de camp"
-T[20966]="Feu de camp"
-T[20968]="Feu de camp"
-T[20969]="Feu de camp du Fléau"
-T[20970]="Chaudron bouillonnant"
-T[20972]="Feu de camp"
-T[20975]="Brasero"
-T[20976]="Feu de camp"
-T[20977]="Feu de joie troll"
-T[20978]="Feu de joie troll"
-T[20979]="Feu de joie troll"
-T[20980]="Feu de joie troll"
-T[20981]="Feu de camp"
-T[20982]="Feu de camp"
-T[20985]="Poussière libre"
-T[20986]="Forge"
-T[20989]="Feu de camp"
-T[20990]="Feu de camp"
-T[20991]="Feu de camp"
-T[20992]="Bouclier noir"
-T[21004]="Monument à Grom Hurlenfer"
-T[21007]="Feu de camp"
-T[21008]="Feu de camp"
-T[21009]="Feu de camp"
-T[21042]="Insigne de la garde de Theramore"
-T[21052]="Coffre des Défias"
-T[21053]="Halte de la Vigie"
-T[21054]="Tour de la halte nord"
-T[21055]="Les Tarides"
-T[21056]="Ile de Theramore"
-T[21057]="Citadelle de Theramore"
-T[21058]="Les Docks"
-T[21059]="Marécage d'Âprefange"
-T[21060]="Les Docks"
-T[21061]="Citadelle de Theramore"
-T[21062]="Marécage d'Âprefange"
-T[21063]="Citadelle de Theramore"
-T[21064]="Marécage d'Âprefange"
-T[21065]="Les Docks"
-T[21066]="Les Docks"
-T[21067]="Citadelle de Theramore"
-T[21068]="Marécage d'Âprefange"
-T[21069]="Ile de Theramore"
-T[21070]="Halte de la Vigie"
-T[21071]="Tour de la halte nord"
-T[21072]="Les Tarides"
-T[21073]="Halte de la Vigie"
-T[21074]="Ile de Theramore"
-T[21075]="Tour de la halte nord"
-T[21076]="Les Tarides"
-T[21077]="Auberge du Repos ombragé"
-T[21078]="Tour de la halte nord"
-T[21079]="Ile de Theramore"
-T[21080]="Auberge du Repos ombragé"
-T[21081]="Les Tarides"
-T[21082]="Mur-de-Fougères"
-T[21083]="Les Tarides"
-T[21084]="Cognepierre"
-T[21085]="Les Tarides"
-T[21086]="Mur-de-Fougères"
-T[21087]="Cognepierre"
-T[21088]="ATTENTION !"
-T[21089]="Vous pénétrez dans le Cloaque aux dragons"
-T[21099]="quartier"
-T[21117]="Portail de Aku'Mai"
-T[21118]="Feu d'Aku'mai"
-T[21119]="Feu d'Aku'mai"
-T[21120]="Feu d'Aku'mai"
-T[21121]="Feu d'Aku'mai"
-T[21127]="Feu de camp"
-T[21128]="Rapport de l'espion orc"
-T[21277]="Caisse trouée"
-T[21282]="Feu de camp"
-T[21308]="Feu de camp"
-T[21327]="Feu de camp"
-T[21459]="Feu de camp"
-T[21509]="Auberge du Repos ombragé"
-T[21530]="Manuel d'utilisateur de Sniffetarin"
-T[21581]="Au lendemain de la Deuxième guerre"
-T[21582]="Au-delà de la Porte des ténèbres"
-T[21583]="Les Kaldorei et le Puits d'Eternité"
-T[21678]="Enclume"
-T[21679]="Forge"
-T[21701]="Enclume"
-T[22205]="Feu des nains"
-T[22207]="Feu des nains"
-T[22208]="Feu des nains"
-T[22216]="Brasero nain"
-T[22217]="Brasero nain"
-T[22218]="Brasero nain"
-T[22219]="Brasero nain"
-T[22220]="Brasero nain"
-T[22221]="Brasero nain"
-T[22222]="Brasero nain"
-T[22223]="Feu des nains"
-T[22229]="Feu des nains"
-T[22230]="Feu des nains"
-T[22231]="Feu des nains"
-T[22234]="Torche d'avertissement"
-T[22245]="Sac de viande"
-T[22246]="Larme de Theradras"
-T[22248]="Chaise de marchand"
-T[22250]="Siège en bois"
-T[22251]="Siège en bois"
-T[22253]="Chaise principale"
-T[22254]="Chaise de marchand"
-T[22255]="Chaise de marchand"
-T[22257]="Chaise de la salle de guerre"
-T[22258]="Chaise de la salle de guerre"
-T[22259]="Chaise de la salle de guerre"
-T[22260]="Chaise de la salle de guerre"
-T[22261]="Chaise de la salle de guerre"
-T[22262]="Chaise de la salle de guerre"
-T[22530]="Chaise en bois"
-T[22531]="Chaise en bois"
-T[22533]="Chaise en bois"
-T[22534]="Chaise en bois"
-T[22535]="Chaise en bois"
-T[22536]="Chaise en bois"
-T[22537]="Chaise en bois"
-T[22538]="Chaise en bois"
-T[22540]="Chaise en bois"
-T[22541]="Chaise en bois"
-T[22543]="Chaise en bois"
-T[22544]="Chaise en bois"
-T[22545]="Chaise en bois"
-T[22546]="Chaise en bois"
-T[22547]="Chaise en bois"
-T[22549]="Chaise en bois"
-T[22550]="Cristaux de draenéthyste"
-T[22563]="Feu douillet"
-T[22564]="Feu douillet"
-T[22565]="Feu douillet"
-T[22566]="Feu douillet"
-T[22567]="Feu douillet"
-T[22569]="Chaise en bois"
-T[22576]="Chaise en bois"
-T[22577]="Chaise en bois"
-T[22578]="Chaise en bois"
-T[22579]="Chaise en bois"
-T[22580]="Chaise en bois"
-T[22581]="Chaise en bois"
-T[22582]="Chaise en bois"
-T[22587]="Chaise en bois"
-T[22588]="Chaise en bois"
-T[22589]="Chaise en bois"
-T[22590]="Chaise à haut dossier"
-T[22591]="Chaise à haut dossier"
-T[22592]="Chaise à haut dossier"
-T[22593]="Chaise à haut dossier"
-T[22594]="Chaise à haut dossier"
-T[22595]="Chaise en bois"
-T[22598]="Chaise en bois"
-T[22599]="Chaise en bois"
-T[22600]="Chaise en bois"
-T[22602]="Feu douillet"
-T[22603]="Feu douillet"
-T[22604]="Feu douillet"
-T[22605]="Feu douillet"
-T[22606]="Feu douillet"
-T[22622]="Chaise en bois"
-T[22623]="Chaise en bois"
-T[22638]="Chaise en bois"
-T[22639]="Chaise en bois"
-T[22647]="Chaise en bois"
-T[22648]="Chaise en bois"
-T[22649]="Chaise en bois"
-T[22650]="Chaise en bois"
-T[22651]="Chaise en bois"
-T[22652]="Chaise en bois"
-T[22654]="Chaise en bois"
-T[22658]="Chaise en bois"
-T[22659]="Chaise à haut dossier"
-T[22660]="Chaise à haut dossier"
-T[22661]="Chaise à haut dossier"
-T[22662]="Chaise à haut dossier"
-T[22664]="Chaise en bois"
-T[22665]="Chaise en bois"
-T[22666]="Chaise en bois"
-T[22667]="Chaise en bois"
-T[22668]="Chaise en bois"
-T[22670]="Feu douillet"
-T[22671]="Feu douillet"
-T[22672]="Feu douillet"
-T[22673]="Feu douillet"
-T[22674]="Feu douillet"
-T[22684]="Chaise en bois"
-T[22685]="Chaise en bois"
-T[22706]="Trousse d'alchimie de Faustin"
-T[22707]="Feu douillet"
-T[22708]="Feu douillet"
-T[22709]="Feu douillet"
-T[22710]="Feu douillet"
-T[22711]="Feu douillet"
-T[22712]="Feu douillet"
-T[22719]="Chaise en bois"
-T[22727]="Chaise en bois"
-T[22732]="Chaise en bois"
-T[22733]="Chaise en bois"
-T[22734]="Chaise en bois"
-T[22735]="Chaise en bois"
-T[22736]="Chaise à haut dossier"
-T[22737]="Chaise à haut dossier"
-T[22738]="Chaise à haut dossier"
-T[22739]="Chaise en bois"
-T[22740]="Chaise en bois"
-T[22741]="Chaise en bois"
-T[22742]="Chaise en bois"
-T[22743]="Chaise en bois"
-T[22744]="Chaise en bois"
-T[22745]="Chaise en bois"
-T[22746]="Chaise en bois"
-T[22747]="Chaise en bois"
-T[22748]="Chaise en bois"
-T[22749]="Chaise en bois"
-T[22750]="Chaise en bois"
-T[22751]="Chaise en bois"
-T[22752]="Chaise en bois"
-T[22753]="Chaise à haut dossier"
-T[22754]="Chaise à haut dossier"
-T[22755]="Chaise à haut dossier"
-T[22772]="Feu douillet"
-T[22773]="Feu douillet"
-T[22774]="Feu douillet"
-T[22775]="Feu douillet"
-T[22776]="Feu douillet"
-T[22777]="Feu douillet"
-T[22783]="Chaise en bois"
-T[22803]="Chaise en bois"
-T[22804]="Chaise en bois"
-T[22806]="Chaise en bois"
-T[22811]="Chaise en bois"
-T[22812]="Chaise en bois"
-T[22813]="Chaise en bois"
-T[22831]="Feu douillet"
-T[22832]="Feu douillet"
-T[22833]="Feu douillet"
-T[22834]="Feu douillet"
-T[22835]="Feu douillet"
-T[22836]="Feu douillet"
-T[22854]="Chaise en bois"
-T[22855]="Chaise en bois"
-T[22856]="Chaise en bois"
-T[22858]="Chaise en bois"
-T[22860]="Chaise à haut dossier"
-T[22864]="Chaise en bois"
-T[22865]="Chaise en bois"
-T[22879]="Chaise à haut dossier"
-T[22880]="Chaise à haut dossier"
-T[22882]="Feu douillet"
-T[22883]="Feu douillet"
-T[22884]="Feu douillet"
-T[22885]="Feu douillet"
-T[22886]="Feu douillet"
-T[22887]="Feu douillet"
-T[22904]="Chaise en bois"
-T[22908]="Chaise en bois"
-T[22909]="Chaise à haut dossier"
-T[22910]="Chaise à haut dossier"
-T[22915]="Chaise en bois"
-T[22916]="Chaise en bois"
-T[22917]="Chaise en bois"
-T[22918]="Chaise en bois"
-T[22919]="Chaise en bois"
-T[22920]="Chaise en bois"
-T[22921]="Chaise en bois"
-T[22922]="Chaise en bois"
-T[22923]="Chaise en bois"
-T[22924]="Chaise en bois"
-T[22925]="Chaise en bois"
-T[22926]="Chaise en bois"
-T[22927]="Chaise à haut dossier"
-T[23013]="Chaise en bois"
-T[23014]="Chaise en bois"
-T[23015]="Chaise en bois"
-T[23016]="Chaise en bois"
-T[23017]="Chaise en bois"
-T[23018]="Chaise en bois"
-T[23295]="Tailleur et équipementier du canal"
-T[23296]="Couturiers Larson"
-T[23299]="Le Parc"
-T[23300]="Le Parc"
-T[23301]="Le Parc"
-T[23302]="Enclume"
-T[23303]="Enclume"
-T[23304]="Forge"
-T[23305]="Forge"
-T[23570]="Feu de joie"
-T[23571]="Feu de joie"
-T[23572]="Feu de joie"
-T[23573]="Feu de joie"
-T[23574]="Feu de joie"
-T[23575]="Feu de joie"
-T[23577]="Feu de joie"
-T[23879]="Feu de joie"
-T[23880]="Feu de joie"
-T[23881]="Feu de joie"
-T[24388]="Banc en pierre"
-T[24389]="Banc en pierre"
-T[24390]="Chaise à haut dossier"
-T[24391]="Chaise à haut dossier"
-T[24392]="Banc en pierre"
-T[24393]="Banc en pierre"
-T[24394]="Banc en pierre"
-T[24395]="Banc en pierre"
-T[24396]="Banc en pierre"
-T[24398]="Banc en pierre"
-T[24399]="Banc en pierre"
-T[24400]="Banc en pierre"
-T[24401]="Banc en pierre"
-T[24402]="Banc en pierre"
-T[24403]="Banc en pierre"
-T[24404]="Chaise en bois"
-T[24405]="Banc en pierre"
-T[24406]="Banc en pierre"
-T[24407]="Banc en pierre"
-T[24408]="Banc en pierre"
-T[24409]="Banc en pierre"
-T[24410]="Banc en pierre"
-T[24411]="Banc en pierre"
-T[24412]="Banc en pierre"
-T[24413]="Banc en pierre"
-T[24414]="Banc en pierre"
-T[24415]="Banc en pierre"
-T[24416]="Banc en pierre"
-T[24417]="Banc en pierre"
-T[24418]="Chaise en bois"
-T[24419]="Chaise en bois"
-T[24421]="Chaise en bois"
-T[24422]="Chaise en bois"
-T[24423]="Chaise en bois"
-T[24424]="Chaise en bois"
-T[24425]="Chaise en bois"
-T[24426]="Chaise en bois"
-T[24427]="Chaise en bois"
-T[24428]="Chaise en bois"
-T[24429]="Chaise en bois"
-T[24430]="Chaise en bois"
-T[24431]="Chaise en bois"
-T[24432]="Chaise en bois"
-T[24433]="Chaise en bois"
-T[24434]="Chaise en bois"
-T[24436]="Chaise en bois"
-T[24445]="Chaise en bois"
-T[24446]="Chaise en bois"
-T[24451]="Banc en pierre"
-T[24452]="Banc en pierre"
-T[24453]="Banc en pierre"
-T[24455]="Chaise en bois"
-T[24458]="Chaise en bois"
-T[24459]="Chaise en bois"
-T[24460]="Banc en pierre"
-T[24461]="Banc en pierre"
-T[24462]="Banc en pierre"
-T[24463]="Banc en pierre"
-T[24464]="Banc en pierre"
-T[24465]="Banc en pierre"
-T[24466]="Banc en pierre"
-T[24467]="Banc en pierre"
-T[24468]="Chaise en bois"
-T[24469]="Chaise en bois"
-T[24470]="Chaise en bois"
-T[24471]="Chaise en bois"
-T[24472]="Chaise en bois"
-T[24473]="Chaise en bois"
-T[24474]="Chaise en bois"
-T[24475]="Chaise en bois"
-T[24476]="Chaise en bois"
-T[24477]="Chaise en bois"
-T[24478]="Chaise en bois"
-T[24479]="Chaise en bois"
-T[24480]="Chaise en bois"
-T[24482]="Chaise en bois"
-T[24483]="Chaise en bois"
-T[24484]="Chaise en bois"
-T[24485]="Chaise en bois"
-T[24486]="Chaise en bois"
-T[24487]="Chaise en bois"
-T[24488]="Chaise en bois"
-T[24489]="Chaise en bois"
-T[24490]="Chaise en bois"
-T[24491]="Chaise en bois"
-T[24492]="Chaise en bois"
-T[24493]="Chaise en bois"
-T[24494]="Banc en pierre"
-T[24495]="Banc en pierre"
-T[24496]="Banc en pierre"
-T[24497]="Banc en pierre"
-T[24498]="Banc en pierre"
-T[24499]="Banc en pierre"
-T[24500]="Chaise en bois"
-T[24501]="Chaise en bois"
-T[24502]="Chaise en bois"
-T[24503]="Chaise en bois"
-T[24504]="Chaise en bois"
-T[24505]="Chaise en bois"
-T[24507]="Chaise en bois"
-T[24508]="Chaise en bois"
-T[24510]="Chaise en bois"
-T[24511]="Chaise en bois"
-T[24512]="Chaise en bois"
-T[24513]="Chaise en bois"
-T[24514]="Chaise en bois"
-T[24515]="Chaise en bois"
-T[24516]="Chaise en bois"
-T[24517]="Chaise en bois"
-T[24518]="Chaise en bois"
-T[24519]="Chaise à haut dossier"
-T[24520]="Chaise à haut dossier"
-T[24521]="Chaise à haut dossier"
-T[24525]="Chaise à haut dossier"
-T[24528]="Banc en pierre"
-T[24529]="Banc en pierre"
-T[24530]="Banc en pierre"
-T[24531]="Banc en pierre"
-T[24532]="Banc en pierre"
-T[24533]="Banc en pierre"
-T[24534]="Banc en pierre"
-T[24535]="Banc en pierre"
-T[24536]="Banc en pierre"
-T[24537]="Banc en pierre"
-T[24538]="Banc en bois"
-T[24539]="Banc en bois"
-T[24540]="Banc en bois"
-T[24541]="Banc en bois"
-T[24542]="Banc en bois"
-T[24543]="Banc en bois"
-T[24544]="Banc en bois"
-T[24545]="Banc en bois"
-T[24546]="Banc en bois"
-T[24547]="Banc en bois"
-T[24548]="Banc en bois"
-T[24549]="Banc en bois"
-T[24550]="Banc en bois"
-T[24551]="Banc en bois"
-T[24552]="Banc en bois"
-T[24553]="Banc en bois"
-T[24554]="Banc en bois"
-T[24555]="Banc en bois"
-T[24556]="Banc en bois"
-T[24557]="Chaise à haut dossier"
-T[24561]="Chaise à haut dossier"
-T[24562]="Chaise à haut dossier"
-T[24563]="Chaise à haut dossier"
-T[24564]="Chaise à haut dossier"
-T[24565]="Chaise à haut dossier"
-T[24566]="Chaise à haut dossier"
-T[24567]="Chaise à haut dossier"
-T[24568]="Chaise à haut dossier"
-T[24569]="Chaise à haut dossier"
-T[24570]="Chaise à haut dossier"
-T[24571]="Chaise à haut dossier"
-T[24572]="Chaise à haut dossier"
-T[24573]="Chaise à haut dossier"
-T[24574]="Chaise à haut dossier"
-T[24575]="Chaise à haut dossier"
-T[24576]="Chaise à haut dossier"
-T[24577]="Chaise à haut dossier"
-T[24578]="Chaise à haut dossier"
-T[24579]="Chaise à haut dossier"
-T[24580]="Chaise à haut dossier"
-T[24581]="Chaise à haut dossier"
-T[24582]="Chaise à haut dossier"
-T[24583]="Chaise à haut dossier"
-T[24584]="Chaise à haut dossier"
-T[24585]="Chaise à haut dossier"
-T[24586]="Chaise à haut dossier"
-T[24587]="Chaise à haut dossier"
-T[24588]="Chaise à haut dossier"
-T[24589]="Chaise à haut dossier"
-T[24590]="Chaise à haut dossier"
-T[24591]="Chaise à haut dossier"
-T[24592]="Chaise à haut dossier"
-T[24593]="Chaise à haut dossier"
-T[24594]="Chaise à haut dossier"
-T[24595]="Chaise à haut dossier"
-T[24596]="Chaise à haut dossier"
-T[24597]="Chaise en bois"
-T[24598]="Chaise en bois"
-T[24599]="Chaise en bois"
-T[24600]="Chaise en bois"
-T[24601]="Chaise en bois"
-T[24602]="Chaise en bois"
-T[24603]="Chaise en bois"
-T[24604]="Chaise en bois"
-T[24605]="Chaise en bois"
-T[24606]="Chaise en bois"
-T[24607]="Chaise en bois"
-T[24608]="Chaise en bois"
-T[24609]="Chaise à haut dossier"
-T[24610]="Chaise à haut dossier"
-T[24611]="Banc en pierre"
-T[24612]="Banc en pierre"
-T[24613]="Banc en pierre"
-T[24614]="Banc en pierre"
-T[24615]="Banc en pierre"
-T[24616]="Banc en pierre"
-T[24617]="Banc en pierre"
-T[24618]="Banc en pierre"
-T[24620]="Banc en pierre"
-T[24621]="Banc en pierre"
-T[24622]="Banc en pierre"
-T[24623]="Chaise en bois"
-T[24624]="Chaise en bois"
-T[24625]="Chaise en bois"
-T[24626]="Chaise en bois"
-T[24627]="Chaise en bois"
-T[24628]="Chaise en bois"
-T[24629]="Chaise en bois"
-T[24630]="Chaise en bois"
-T[24631]="Chaise en bois"
-T[24632]="Chaise en bois"
-T[24633]="Chaise en bois"
-T[24634]="Chaise en bois"
-T[24635]="Chaise en bois"
-T[24636]="Chaise en bois"
-T[24637]="Chaise en bois"
-T[24638]="Chaise en bois"
-T[24639]="Chaise en bois"
-T[24640]="Chaise en bois"
-T[24641]="Chaise en bois"
-T[24642]="Chaise en bois"
-T[24643]="Chaise en bois"
-T[24644]="Chaise en bois"
-T[24645]="Chaise en bois"
-T[24646]="Chaise en bois"
-T[24647]="Chaise en bois"
-T[24648]="Chaise en bois"
-T[24649]="Chaise en bois"
-T[24650]="Chaise en bois"
-T[24651]="Chaise en bois"
-T[24652]="Chaise en bois"
-T[24653]="Chaise en bois"
-T[24654]="Chaise en bois"
-T[24655]="Chaise en bois"
-T[24656]="Chaise en bois"
-T[24657]="Chaise à haut dossier"
-T[24658]="Chaise à haut dossier"
-T[24659]="Chaise en bois"
-T[24660]="Chaise en bois"
-T[24661]="Chaise en bois"
-T[24662]="Chaise en bois"
-T[24663]="Chaise en bois"
-T[24664]="Chaise en bois"
-T[24665]="Chaise en bois"
-T[24666]="Chaise en bois"
-T[24667]="Chaise en bois"
-T[24668]="Chaise en bois"
-T[24669]="Chaise en bois"
-T[24670]="Chaise en bois"
-T[24671]="Chaise en bois"
-T[24672]="Chaise en bois"
-T[24673]="Chaise en bois"
-T[24674]="Chaise en bois"
-T[24675]="Chaise en bois"
-T[24676]="Chaise en bois"
-T[24677]="Chaise en bois"
-T[24678]="Chaise en bois"
-T[24679]="Chaise en bois"
-T[24680]="Chaise en bois"
-T[24681]="Chaise en bois"
-T[24682]="Chaise en bois"
-T[24683]="Chaise en bois"
-T[24684]="Chaise en bois"
-T[24685]="Chaise en bois"
-T[24686]="Chaise en bois"
-T[24687]="Chaise en bois"
-T[24688]="Chaise en bois"
-T[24689]="Chaise en bois"
-T[24690]="Chaise en bois"
-T[24691]="Chaise en bois"
-T[24692]="Chaise en bois"
-T[24693]="Chaise en bois"
-T[24698]="Chaise en bois"
-T[24699]="Chaise en bois"
-T[24700]="Chaise en bois"
-T[24701]="Chaise en bois"
-T[24702]="Chaise en bois"
-T[24703]="Chaise en bois"
-T[24704]="Chaise en bois"
-T[24705]="Chaise en bois"
-T[24706]="Chaise en bois"
-T[24715]="Le Parc"
-T[24717]="Le Parc"
-T[24718]="Le Parc"
-T[24719]="Le Parc"
-T[24720]="Le Parc"
-T[24721]="Le Parc"
-T[24723]="Feu de joie"
-T[24724]="Feu de joie"
-T[24725]="Feu de joie"
-T[24726]="Feu de joie"
-T[24727]="Feu de joie"
-T[24728]="Feu de joie"
-T[24729]="Feu de joie"
-T[24745]="Forge"
-T[24746]="Forge"
-T[24760]="Feu chaleureux"
-T[24761]="Feu chaleureux"
-T[24762]="Feu chaleureux"
-T[24763]="Feu chaleureux"
-T[24764]="Feu chaleureux"
-T[24776]="Tombe de Yuriv"
-T[24777]="Tombe de Yuriv"
-T[24798]="Bois flotté séché au soleil"
-T[25328]="Apothicaires Pilon"
-T[25329]="Kurdran Marteau-hardi"
-T[25330]="Général Turalyon"
-T[25331]="Capitaine des forestiers Alleria Coursevent"
-T[25332]="Danath Trollemort"
-T[25333]="Archimage Khadgar du Kirin Tor"
-T[25336]="Vieille ville"
-T[25337]="Vieille ville"
-T[25338]="Place de la cathédrale"
-T[25339]="Place de la cathédrale"
-T[25340]="Place de la cathédrale"
-T[25341]="Le Parc"
-T[25342]="Le Parc"
-T[25346]="Vieille ville"
-T[25347]="Vieille ville"
-T[25348]="Quartier des mages"
-T[25349]="Quartier des mages"
-T[25350]="Quartier des mages"
-T[25351]="Quartier des mages"
-T[25352]="Le Parc"
-T[25353]="Le Parc"
-T[25354]="Le Parc"
-T[25355]="Place de la cathédrale"
-T[25356]="Place de la cathédrale"
-T[25357]="Place de la cathédrale"
-T[26449]="Recombobulateur"
-T[26494]="Brasero nain"
-T[26495]="Brasero nain"
-T[26496]="Brasero nain"
-T[26499]="Brasero nain"
-T[28024]="Coffre de la caravane"
-T[28027]="Quartier des nains"
-T[28028]="Quartier des nains"
-T[28029]="Quartier des nains"
-T[28030]="Quartier des nains"
-T[28031]="Quartier des nains"
-T[28032]="Quartier des nains"
-T[28033]="Quartier des nains"
-T[28034]="Quartier des nains"
-T[28035]="Portes de Hurlevent"
-T[28036]="Portes de Hurlevent"
-T[28037]="Portes de Hurlevent"
-T[28038]="Portes de Hurlevent"
-T[28039]="Portes de Hurlevent"
-T[28040]="Portes de Hurlevent"
-T[28041]="Portes de Hurlevent"
-T[28042]="Portes de Hurlevent"
-T[28043]="Portes de Hurlevent"
-T[28044]="Quartier des nains"
-T[28045]="Quartier des nains"
-T[28046]="Quartier des nains"
-T[28047]="Quartier des nains"
-T[28048]="Chaise en bois"
-T[28049]="Chaise en bois"
-T[28050]="Chaise en bois"
-T[28051]="Chaise en bois"
-T[28052]="Chaise en bois"
-T[28053]="Chaise en bois"
-T[28054]="Chaise en bois"
-T[28055]="Chaise en bois"
-T[28056]="Chaise en bois"
-T[28069]="Chaise en bois"
-T[28070]="Chaise en bois"
-T[28071]="Chaise en bois"
-T[28072]="Chaise en bois"
-T[28073]="Chaise en bois"
-T[28074]="Chaise en bois"
-T[28075]="Chaise en bois"
-T[28603]="Chaise en bois"
-T[28604]="Caisse éparpillée"
-T[28605]="Chaise en bois"
-T[28606]="Chaise en bois"
-T[28607]="Chaise en bois"
-T[28608]="Chaise en bois"
-T[28609]="Chaise en bois"
-T[28610]="Chaise en bois"
-T[28611]="Chaise de nains à haut dossier"
-T[28612]="Chaise de nains à haut dossier"
-T[28613]="Chaise en bois"
-T[29150]="Feu des nains"
-T[29151]="Feu des nains"
-T[29152]="Chaise en bois"
-T[29154]="Chaise en bois"
-T[29155]="Chaise en bois"
-T[29740]="Chaise en bois"
-T[29741]="Chaise en bois"
-T[29742]="Chaise en bois"
-T[29743]="Chaise en bois"
-T[29744]="Chaise en bois"
-T[29745]="Chaise en bois"
-T[29746]="Chaise en bois"
-T[29747]="Chaise en bois"
-T[29748]="Chaise en bois"
-T[29749]="Chaise en bois"
-T[29750]="Chaise en bois"
-T[29751]="Chaise en bois"
-T[29752]="Chaise en bois"
-T[29753]="Chaise en bois"
-T[29754]="Chaise en bois"
-T[29755]="Chaise en bois"
-T[29756]="Chaise en bois"
-T[29757]="Chaise en bois"
-T[29758]="Chaise en bois"
-T[29759]="Chaise en bois"
-T[29760]="Chaise en bois"
-T[29761]="Chaise en bois"
-T[29762]="Chaise en bois"
-T[29763]="Chaise en bois"
-T[29764]="Chaise en bois"
-T[29765]="Chaise en bois"
-T[29766]="Chaise en bois"
-T[29767]="Chaise en bois"
-T[29768]="Chaise en bois"
-T[29769]="Chaise en bois"
-T[29770]="Chaise en bois"
-T[29771]="Chaise en bois"
-T[29772]="Chaise en bois"
-T[29773]="Chaise en bois"
-T[29774]="Chaise en bois"
-T[29775]="Chaise en bois"
-T[29776]="Chaise en bois"
-T[29777]="Chaise en bois"
-T[29780]="Chaise en bois"
-T[29781]="Chaise en bois"
-T[29782]="Chaise en bois"
-T[29783]="Chaise en bois"
-T[31407]="Feu de joie rugissant"
-T[31408]="Feu de joie"
-T[31409]="Feu de joie ardent"
-T[31410]="Feu de joie"
-T[31411]="Feu de joie ardent"
-T[31504]="Chaise en bois"
-T[31507]="Chaise en bois"
-T[31508]="Chaise en bois"
-T[31509]="Chaise en bois"
-T[31511]="Feu de camp éclatant"
-T[31572]="Brasero moyen"
-T[31573]="Brasero moyen"
-T[31574]="Casier fumant"
-T[31575]="Grand brasero"
-T[31576]="Brasero moyen"
-T[31577]="Grand brasero"
-T[31578]="Grand brasero"
-T[31579]="Grand brasero"
-T[31580]="Chaudron bouillonnant"
-T[32107]="Flambée"
-T[32109]="Flambée"
-T[32110]="Feu de joie"
-T[32349]="Boîte aux lettres"
-T[32355]="Porte principale de Forgefer"
-T[32358]="Brasero nain"
-T[32383]="La Caverne lugubre"
-T[32385]="La Garde militaire"
-T[32389]="Brasero nain"
-T[32391]="Brasero nain"
-T[32404]="Brasero nain"
-T[32416]="Brasero nain"
-T[32424]="La Grande Forge"
-T[32425]="Brasero nain"
-T[32427]="La Garde mystique"
-T[32429]="Brasero nain"
-T[32431]="La Grande Forge"
-T[32569]="Coffre de Galen"
-T[32570]="Enclume"
-T[32571]="Enclume"
-T[32572]="Enclume"
-T[32573]="Enclume"
-T[32574]="Enclume"
-T[32578]="Enclume"
-T[32580]="Enclume"
-T[32581]="Enclume"
-T[32582]="Enclume"
-T[32583]="Enclume"
-T[32584]="Enclume"
-T[32585]="Enclume"
-T[32590]="Enclume"
-T[32591]="Enclume"
-T[32592]="Enclume"
-T[32593]="Enclume"
-T[32594]="Enclume"
-T[32595]="Enclume"
-T[32596]="Enclume"
-T[32833]="Chaise en bois"
-T[32834]="Chaise en bois"
-T[32835]="Chaise en bois"
-T[32842]="Chaise en bois"
-T[32843]="Chaise en bois"
-T[32844]="Chaise en bois"
-T[32845]="Chaise en bois"
-T[32846]="Chaise en bois"
-T[32847]="Enclume"
-T[32848]="Enclume"
-T[32849]="Enclume"
-T[32850]="Enclume"
-T[32851]="Enclume"
-T[32852]="Enclume"
-T[32853]="Chaise en bois"
-T[32854]="Chaise en bois"
-T[32855]="Chaise en bois"
-T[32856]="Chaise en bois"
-T[32857]="Chaise en bois"
-T[32858]="Chaise en bois"
-T[32859]="Chaise en bois"
-T[32860]="Chaise en bois"
-T[32861]="Chaise en bois"
-T[32862]="Chaise en bois"
-T[32863]="Chaise en bois"
-T[32878]="Feu de joie"
-T[32879]="Chaudron"
-T[32880]="Chaudron"
-T[32881]="Feu de joie rugissant"
-T[32882]="Feu violent"
-T[32883]="Feu de joie"
-T[32884]="Flambée"
-T[32885]="Feu de joie ardent"
-T[33998]="Égouts"
-T[33999]="Égouts"
-T[34012]="Égouts"
-T[34013]="Égouts"
-T[34025]="Enclume"
-T[34026]="Enclume"
-T[34027]="Enclume"
-T[34028]="Enclume"
-T[34029]="Enclume"
-T[34030]="Enclume"
-T[34031]="Enclume"
-T[34032]="Enclume"
-T[34033]="Enclume"
-T[34034]="Enclume"
-T[34035]="Enclume"
-T[34036]="Enclume"
-T[34037]="Enclume"
-T[34038]="Enclume"
-T[34167]="Chaise en bois"
-T[34168]="Chaise en bois"
-T[34360]="Brasero nain"
-T[34571]="Forge"
-T[34572]="Forge"
-T[35251]="Coffre de Karnitol"
-T[35252]="Relique ancienne"
-T[35593]="Flambée"
-T[35594]="Flambée"
-T[35595]="Flambée"
-T[35596]="Flambée"
-T[35597]="Flambée"
-T[35598]="Flambée"
-T[35844]="Feu de joie"
-T[36070]="Quartier de la guerre"
-T[36071]="Quartier de la guerre"
-T[36072]="L'Apothicarium"
-T[36073]="Quartier des voleurs"
-T[36077]="L'Apothicarium"
-T[36078]="Quartier des marchands"
-T[36079]="L'Apothicarium"
-T[36080]="Quartier des marchands"
-T[36082]="Quartier de la magie"
-T[36083]="Quartier des marchands"
-T[36085]="Quartier des marchands"
-T[36086]="Quartier de la magie"
-T[36090]="Quartier de la magie"
-T[36091]="Quartier des marchands"
-T[36092]="Quartier de la magie"
-T[36093]="Quartier de la magie"
-T[36094]="L'Apothicarium"
-T[36095]="Quartier des marchands"
-T[36096]="Quartier des marchands"
-T[36098]="L'Apothicarium"
-T[36102]="Quartier des marchands"
-T[36105]="Quartier des marchands"
-T[36113]="Quartier des marchands"
-T[36118]="Quartier des marchands"
-T[36126]="Quartier royal"
-T[36127]="Quartier royal"
-T[36396]="Chaudron"
-T[36397]="Quartier royal"
-T[36398]="Quartier royal"
-T[36645]="Feu de joie"
-T[36738]="Le Livre d'Ur"
-T[36977]="Chaise en bois"
-T[36979]="Chaise en bois"
-T[36980]="Chaise en bois"
-T[36981]="Chaise en bois"
-T[36982]="Chaise en bois"
-T[36983]="Chaise à haut dossier"
-T[36984]="Chaise à haut dossier"
-T[36985]="Chaise à haut dossier"
-T[36986]="Chaise à haut dossier"
-T[36987]="Chaise à haut dossier"
-T[36988]="Chaise à haut dossier"
-T[36989]="Chaise à haut dossier"
-T[36996]="Chaise en bois"
-T[36997]="Chaise en bois"
-T[36998]="Chaise en bois"
-T[37025]="Chaise en bois"
-T[37026]="Chaise en bois"
-T[37027]="Chaise en bois"
-T[37028]="Chaise en bois"
-T[37029]="Chaise en bois"
-T[37030]="Chaise en bois"
-T[37031]="Chaise en bois"
-T[37032]="Chaise à haut dossier"
-T[37033]="Chaise à haut dossier"
-T[37034]="Chaise à haut dossier"
-T[37035]="Chaise à haut dossier"
-T[37036]="Chaise à haut dossier"
-T[37037]="Chaise à haut dossier"
-T[37038]="Chaise à haut dossier"
-T[37051]="Chaise de la salle de guerre"
-T[37089]="Brasero ardent"
-T[37090]="Brasero ardent"
-T[37091]="Brasero ardent"
-T[37092]="Brasero ardent"
-T[37093]="Brasero ardent"
-T[37094]="Brasero ardent"
-T[37095]="Brasero ardent"
-T[37096]="Brasero ardent"
-T[37097]="Cercle d'invocation"
-T[37098]="Coffre de Perrine"
-T[37099]="Tablette atal'ai"
-T[37118]="Cage de Galen"
-T[37478]="Chaise en bois"
-T[38028]="Feu de camp"
-T[38029]="Feu de camp"
-T[38030]="Feu de camp"
-T[38147]="Chaise en bois"
-T[38491]="Forge"
-T[38492]="Enclume"
-T[38493]="Enclume"
-T[38494]="Enclume"
-T[38495]="Enclume"
-T[40197]="Feu de camp"
-T[40198]="Feu"
-T[40199]="Feu"
-T[40200]="Feu"
-T[40201]="Feu"
-T[40298]="Feu de camp"
-T[40299]="Feu de camp"
-T[40301]="Feu de camp"
-T[40303]="Enclume"
-T[41185]="Feu de camp"
-T[41186]="Feu de camp"
-T[41187]="Feu de camp"
-T[41188]="Feu de camp"
-T[41189]="Feu de camp"
-T[41190]="Feu de camp"
-T[41191]="Feu de camp"
-T[41192]="Feu de camp"
-T[41193]="Feu de camp"
-T[41194]="Feu de camp"
-T[41195]="Hôtel de ville d’Austrivage"
-T[43116]="Feu de joie"
-T[43117]="Feu de joie"
-T[43118]="Feu de joie"
-T[43119]="Feu de joie"
-T[43120]="Feu de joie"
-T[43121]="Feu de joie"
-T[43122]="Feu de joie"
-T[47296]="Ascenseur de Mesa"
-T[47297]="Ascenseur de Mesa"
-T[48403]="Petit siège en bois"
-T[48405]="Petit siège en bois"
-T[48406]="Petit siège en bois"
-T[48407]="Petit siège en bois"
-T[48408]="Petit siège en bois"
-T[48409]="Petit siège en bois"
-T[48410]="Petit siège en bois"
-T[48411]="Feu de camp de nains"
-T[48412]="Petit siège en bois"
-T[48413]="Petit siège en bois"
-T[48414]="Feu de camp de nains"
-T[48415]="Petit siège en bois"
-T[48416]="Petit siège en bois"
-T[48417]="Petit siège en bois"
-T[48418]="Petit siège en bois"
-T[48419]="Feu de camp de nains"
-T[48420]="Petit siège en bois"
-T[48421]="Petit siège en bois"
-T[48422]="Petit siège en bois"
-T[48423]="Petit siège en bois"
-T[48424]="Petit siège en bois"
-T[48425]="Petit siège en bois"
-T[48426]="Petit siège en bois"
-T[48427]="Petit siège en bois"
-T[48428]="Petit siège en bois"
-T[48429]="Feu de camp de nains"
-T[48430]="Petit siège en bois"
-T[48431]="Feu de camp de nains"
-T[48432]="Feu de camp de nains"
-T[48433]="Petit siège en bois"
-T[48434]="Petit siège en bois"
-T[48435]="Petit siège en bois"
-T[48436]="Petit siège en bois"
-T[48437]="Feu de camp de nains"
-T[48438]="Petit siège en bois"
-T[48439]="Petit siège en bois"
-T[48440]="Petit siège en bois"
-T[48442]="Petit siège en bois"
-T[48443]="Feu de camp de nains"
-T[48444]="Feu de camp de nains"
-T[48445]="Petit siège en bois"
-T[48446]="Petit siège en bois"
-T[48447]="Petit siège en bois"
-T[48448]="Petit siège en bois"
-T[48450]="Petit siège en bois"
-T[48451]="Feu de camp de nains"
-T[48452]="Petit siège en bois"
-T[48453]="Petit siège en bois"
-T[48454]="Petit siège en bois"
-T[48455]="Feu de camp de nains"
-T[48457]="Petit siège en bois"
-T[48458]="Petit siège en bois"
-T[48459]="Petit siège en bois"
-T[48460]="Feu de camp de nains"
-T[48461]="Petit siège en bois"
-T[48462]="Petit siège en bois"
-T[48463]="Feu de camp de nains"
-T[48464]="Petit siège en bois"
-T[48465]="Petit siège en bois"
-T[48466]="Feu de camp de nains"
-T[48467]="Petit siège en bois"
-T[48468]="Petit siège en bois"
-T[48469]="Petit siège en bois"
-T[48470]="Petit siège en bois"
-T[48471]="Feu de camp de nains"
-T[48472]="Feu de camp de nains"
-T[48473]="Petit siège en bois"
-T[48474]="Petit siège en bois"
-T[48475]="Petit siège en bois"
-T[48476]="Feu de camp de nains"
-T[48477]="Petit siège en bois"
-T[48478]="Petit siège en bois"
-T[48479]="Petit siège en bois"
-T[48480]="Feu de camp de nains"
-T[48481]="Petit siège en bois"
-T[48482]="Petit siège en bois"
-T[48483]="Petit siège en bois"
-T[48484]="Petit siège en bois"
-T[48485]="Petit siège en bois"
-T[48486]="Petit siège en bois"
-T[48487]="Feu de camp de nains"
-T[48488]="Petit siège en bois"
-T[48489]="Petit siège en bois"
-T[48490]="Feu de camp de nains"
-T[48491]="Petit siège en bois"
-T[48492]="Feu de camp de nains"
-T[48493]="Feu de camp de nains"
-T[48494]="Feu de camp de nains"
-T[48495]="Feu de camp de nains"
-T[48496]="Feu de camp de nains"
-T[48497]="Feu de camp de nains"
-T[48498]="Petit siège en bois"
-T[48500]="Petit siège en bois"
-T[48501]="Petit siège en bois"
-T[48502]="Petit siège en bois"
-T[48503]="Petit siège en bois"
-T[48504]="Petit siège en bois"
-T[48505]="Petit siège en bois"
-T[48506]="Petit siège en bois"
-T[48507]="Petit siège en bois"
-T[48508]="Feu de camp de nains"
-T[48509]="Petit siège en bois"
-T[48510]="Petit siège en bois"
-T[48511]="Petit siège en bois"
-T[48512]="Feu de camp de nains"
-T[48513]="Petit siège en bois"
-T[48514]="Petit siège en bois"
-T[48515]="Petit siège en bois"
-T[48516]="Programme de commande du maître"
-T[48517]="Feu de camp de nains"
-T[48518]="Feu de camp de nains"
-T[48519]="Feu de camp de nains"
-T[48520]="Petit siège en bois"
-T[48521]="Petit siège en bois"
-T[48522]="Petit siège en bois"
-T[48523]="Petit siège en bois"
-T[48524]="Petit siège en bois"
-T[48525]="Petit siège en bois"
-T[48526]="Feu de camp de nains"
-T[48527]="Petit siège en bois"
-T[48528]="Petit siège en bois"
-T[48529]="Petit siège en bois"
-T[48530]="Petit siège en bois"
-T[48531]="Feu de camp de nains"
-T[48532]="Feu de camp de nains"
-T[48533]="Petit siège en bois"
-T[48534]="Petit siège en bois"
-T[48535]="Feu de camp de nains"
-T[48536]="Petit siège en bois"
-T[48537]="Feu de camp de nains"
-T[48538]="Petit siège en bois"
-T[48539]="Petit siège en bois"
-T[48540]="Petit siège en bois"
-T[48541]="Petit siège en bois"
-T[48542]="Petit siège en bois"
-T[48543]="Feu de camp"
-T[48544]="Feu de camp"
-T[48545]="Petit siège en bois"
-T[48546]="Petit siège en bois"
-T[48547]="Feu de camp de nains"
-T[48548]="Petit siège en bois"
-T[48549]="Petit siège en bois"
-T[48550]="Petit siège en bois"
-T[48551]="Petit siège en bois"
-T[48552]="Feu de camp de nains"
-T[48553]="Petit siège en bois"
-T[48554]="Feu de camp de nains"
-T[48555]="Feu de camp de nains"
-T[48556]="Feu de camp de nains"
-T[48557]="Feu de camp de nains"
-T[48558]="Feu de camp de nains"
-T[48559]="Feu de camp de nains"
-T[48560]="Petit siège en bois"
-T[48561]="Petit siège en bois"
-T[48562]="Petit siège en bois"
-T[48563]="Petit siège en bois"
-T[48564]="Petit siège en bois"
-T[48565]="Petit siège en bois"
-T[48566]="Petit siège en bois"
-T[48567]="Petit siège en bois"
-T[48568]="Petit siège en bois"
-T[48569]="Petit siège en bois"
-T[48570]="Feu de camp de nains"
-T[48571]="Petit siège en bois"
-T[48572]="Petit siège en bois"
-T[48573]="Petit siège en bois"
-T[48574]="Petit siège en bois"
-T[48575]="Petit siège en bois"
-T[48576]="Feu de camp de nains"
-T[49485]="Feu chaleureux"
-T[49486]="Feu chaleureux"
-T[49487]="Braises enflammées"
-T[50445]="Braises enflammées"
-T[50446]="Braises enflammées"
-T[50447]="Braises enflammées"
-T[50448]="Braises enflammées"
-T[50449]="Braises enflammées"
-T[50450]="Braises enflammées"
-T[50468]="Enclume"
-T[50469]="Forge des Pitons du Tonnerre"
-T[50484]="Paniers de Tissenuées"
-T[50485]="Enchanteurs Aube-glorieuse"
-T[50486]="Alchimie de Bena"
-T[50487]="Herboristerie holistique"
-T[50488]="Armuriers des Pitons du Tonnerre"
-T[50489]="Arcs de Corne-tonnerre"
-T[50490]="Fruits et légumes"
-T[50491]="Pains et céréales"
-T[50492]="Banque des Pitons du Tonnerre"
-T[50493]="Forge de Karn"
-T[50494]="Cime des Chasseurs"
-T[50495]="Cime des Esprits"
-T[50496]="Ascenseur vers Mulgore"
-T[50497]="Cime des Esprits"
-T[50498]="Cime des Chasseurs"
-T[50499]="Ascenseur vers Mulgore"
-T[50500]="Cime des Esprits"
-T[50501]="Cime des Chasseurs"
-T[50502]="Ascenseur vers Mulgore"
-T[50503]="Armes des Pitons du Tonnerre"
-T[50504]="Géologie de Sabot-de-pierre"
-T[50505]="Information civique des Pitons du Tonnerre"
-T[50506]="Ascenseur vers Mulgore"
-T[50507]="Cime des Anciens"
-T[50508]="Cime des Anciens"
-T[50509]="Ascenseur vers Mulgore"
-T[50510]="Cime des Esprits"
-T[50511]="Cime des esprits"
-T[50512]="Cime des Anciens"
-T[50513]="Ascenseur vers Mulgore"
-T[50514]="Cime des Esprits"
-T[50515]="Cime des Chasseurs"
-T[50516]="Ascenseur vers Mulgore"
-T[50517]="Cime des Anciens"
-T[50518]="Cime des Esprits"
-T[50519]="Cime des Anciens"
-T[50520]="Tambours de la cime des Anciens"
-T[50521]="Steak et côtes de kodo"
-T[50522]="Appâts & équipement du sommet"
-T[50523]="Totems Sabot-d'hiver"
-T[50524]="Cuisine d'Aska"
-T[50525]="Armes à feu de Sabot-tonnerre"
-T[50526]="Cime des Esprits"
-T[50527]="Cime des Chasseurs"
-T[50528]="Ascenseur vers Mulgore"
-T[50529]="Cime des Anciens"
-T[50530]="Cime des Chasseurs"
-T[50531]="Cime des Chasseurs"
-T[50532]="Cime des Anciens"
-T[50533]="Cime des Chasseurs"
-T[50534]="Cime des Anciens"
-T[50535]="Bâtons de pluie"
-T[50536]="Hall du chasseur"
-T[50537]="Hall des Anciens"
-T[50538]="Hall des Esprits"
-T[50547]="Braises enflammées"
-T[50548]="Braises enflammées"
-T[50549]="Braises enflammées"
-T[50803]="Braises enflammées"
-T[50804]="Braises enflammées"
-T[50805]="Braises enflammées"
-T[50830]="Enclume en pierre"
-T[50831]="Forge"
-T[50910]="Feu de joie"
-T[50935]="Sac de maïs"
-T[50936]="Sac d'orge"
-T[50937]="Sac de seigle"
-T[50961]="Coffre de Malem"
-T[50982]="Le chêne carbonisé"
-T[50983]="Forge vive"
-T[50984]="Forge vive"
-T[50985]="Forge vive"
-T[50986]="Feu de joie"
-T[50987]="Feu de joie"
-T[50988]="Feu de joie"
-T[50989]="Feu de joie"
-T[51702]="Enclume"
-T[51703]="Enclume"
-T[51704]="Enclume"
-T[51705]="Enclume"
-T[51706]="Enclume"
-T[51707]="Enclume"
-T[51708]="Boue du tombeau d'Eliza"
-T[51948]="Enclume"
-T[51949]="Forge"
-T[51950]="Feu de joie"
-T[52175]="Forge"
-T[52176]="Forge"
-T[55250]="Grand brasero"
-T[55535]="Feu de camp"
-T[55615]="Feu de camp"
-T[55616]="Feu de joie"
-T[55774]="Armes de Totem-de-rage"
-T[56818]="Feu de camp"
-T[56819]="Feu de camp"
-T[56820]="Feu de camp"
-T[56821]="Feu de camp"
-T[56897]="Forge"
-T[56898]="Mailles & Plaques"
-T[56901]="Tanneries Tanne-Ta-Peau"
-T[56903]="Bonne nourriture"
-T[56905]="Vols rapides"
-T[56910]="La taverne du Loup de mer"
-T[56911]="Banque de Strangleronce"
-T[57708]="Réverbère"
-T[58369]="Coffre en fer dérobé"
-T[58388]="Brasero"
-T[58389]="Brasero"
-T[58595]="Planque de la Lame ardente"
-T[58596]="Armes"
-T[58597]="Éleveur de chauve-souris"
-T[58598]="Fournitures générales"
-T[58599]="Fournitures générales"
-T[58600]="Armures légères"
-T[58601]="Banque"
-T[58602]="Banque"
-T[58603]="Banque"
-T[58604]="Banque"
-T[58605]="Armures lourdes"
-T[58606]="Cuisinier"
-T[58607]="Tabards"
-T[58608]="Création de guildes"
-T[58609]="Ingénieurs"
-T[58610]="Alchimiste"
-T[58611]="Vendeur de reliques"
-T[58612]="Marchand de composants"
-T[58613]="Alchimiste"
-T[58614]="Enchantements"
-T[58615]="Herboriste"
-T[58616]="Marchands d'armes"
-T[58617]="Forgeron"
-T[58618]="Marchand d'arcs"
-T[58619]="Fabricant d'armes à feu"
-T[58620]="Minage"
-T[58621]="Dagues"
-T[58622]="Travail du cuir"
-T[58623]="Secourisme"
-T[58624]="Vendeur de sacs"
-T[58625]="Poisons"
-T[58626]="Cartographie"
-T[58627]="Libraire"
-T[58629]="Marchand de bâtons"
-T[59517]="Flore"
-T[59518]="Besoins maritimes"
-T[59529]="Chaudron"
-T[59530]="Chaudron"
-T[59845]="L'ancienne capitainerie"
-T[59846]="Compagnie Aérienne de Kalimdor"
-T[59847]="Plaies & Bosses SA"
-T[59848]="Plate-forme des Cieux du Sud"
-T[59850]="Le Chaudron du boucher"
-T[59851]="Un tailleur des villes"
-T[59852]="Le Flotteur Joyeux"
-T[59853]="Fourneau"
-T[59854]="Fourneau"
-T[59855]="Fourneau"
-T[59856]="Fourneau"
-T[59857]="Fourneau"
-T[59858]="Fourneau"
-T[59859]="Fourneau"
-T[59860]="Fourneau"
-T[59861]="Fourneau"
-T[59862]="Fourneau"
-T[59863]="Fourneau"
-T[59864]="Fourneau"
-T[59865]="Fourneau"
-T[59990]="Feu de camp"
-T[60393]="Feu de camp"
-T[60394]="Feu de camp"
-T[60395]="Chaise en bois"
-T[60438]="Chaise en bois"
-T[60439]="Chaise en bois"
-T[60440]="Chaise en bois"
-T[61035]="Enclume"
-T[61036]="Enclume"
-T[61037]="Feu des nains"
-T[61038]="Feu des nains"
-T[61039]="Feu des nains"
-T[61040]="Chaise en bois"
-T[61041]="Chaise en bois"
-T[61042]="Chaise en bois"
-T[61043]="Chaise en bois"
-T[61044]="Chaise en bois"
-T[61045]="Chaise en bois"
-T[61046]="Chaise en bois"
-T[61047]="Chaise en bois"
-T[61048]="Chaise en bois"
-T[61049]="Chaise en bois"
-T[61050]="Chaise en bois"
-T[61051]="Chaise en bois"
-T[61052]="Chaise en bois"
-T[61053]="Chaise en bois"
-T[61054]="Chaise en bois"
-T[61055]="Chaise en bois"
-T[61056]="Chaise en bois"
-T[61057]="Chaise en bois"
-T[61058]="Chaise en bois"
-T[61059]="Chaise en bois"
-T[61060]="Chaise en bois"
-T[61061]="Chaise en bois"
-T[61062]="Chaise en bois"
-T[61063]="Chaise en bois"
-T[61064]="Chaise en bois"
-T[61065]="Chaise en bois"
-T[61066]="Chaise en bois"
-T[61067]="Chaise en bois"
-T[61068]="Chaise en bois"
-T[61069]="Chaise en bois"
-T[61070]="Chaise en bois"
-T[61071]="Chaise en bois"
-T[61072]="Chaise en bois"
-T[61073]="Chaise en bois"
-T[61074]="Chaise en bois"
-T[61075]="Chaise en bois"
-T[61076]="Chaise en bois"
-T[61077]="Chaise en bois"
-T[61078]="Chaise en bois"
-T[61079]="Chaise en bois"
-T[61080]="Chaise en bois"
-T[61081]="Chaise en bois"
-T[61082]="Chaise en bois"
-T[61083]="Chaise en bois"
-T[61084]="Chaise en bois"
-T[61085]="Chaise en bois"
-T[61086]="Chaise en bois"
-T[61087]="Chaise en bois"
-T[61088]="Chaise en bois"
-T[61089]="Chaise en bois"
-T[61090]="Chaise en bois"
-T[61091]="Chaise en bois"
-T[61092]="Chaise en bois"
-T[61093]="Chaise en bois"
-T[61094]="Chaise en bois"
-T[61095]="Tabouret de mécanicien"
-T[61096]="Tabouret de mécanicien"
-T[61097]="Tabouret de mécanicien"
-T[61098]="Tabouret de mécanicien"
-T[61099]="Tabouret de mécanicien"
-T[61100]="Tabouret de mécanicien"
-T[61101]="Tabouret de mécanicien"
-T[61102]="Tabouret de mécanicien"
-T[61918]="Tannerie du Grand Sud"
-T[61919]="Chaise en bois"
-T[61920]="Chaise en bois"
-T[61921]="Chaise en bois"
-T[61922]="Chaise en bois"
-T[61923]="Chaise en bois"
-T[61924]="Chaise en bois"
-T[61925]="Chaise en bois"
-T[61927]="Feu de joie"
-T[61928]="Feu de joie"
-T[61929]="Feu de joie"
-T[61934]="Brasero de la Flamme Dormante"
-T[61935]="Valve de réglage"
-T[61936]="Valve de contrôle du carburant"
-T[61952]="Feu de camp"
-T[61953]="Brasero"
-T[63195]="Centre d'accueil des visiteurs de Hurlevent"
-T[63196]="Feu de joie"
-T[63197]="Place de la cathédrale"
-T[63198]="Place de la cathédrale"
-T[63674]="Autel de chaman"
-T[64856]="Chaise en bois"
-T[64857]="Chaise en bois"
-T[64858]="Chaise en bois"
-T[64859]="Chaise en bois"
-T[64860]="Chaise en bois"
-T[64861]="Chaise en bois"
-T[64862]="Chaise en bois"
-T[64863]="Chaise en bois"
-T[65407]="Machine de Graznab"
-T[66780]="Armurerie Cœur de Lion"
-T[67234]="Totem de feu"
-T[68865]="Bâtons de commandement de Sniffetarin"
-T[69282]="Feu de camp"
-T[69421]="Feu de camp"
-T[69422]="Feu de joie"
-T[69423]="Feu de camp"
-T[69424]="Feu de camp"
-T[69425]="Feu de joie"
-T[69426]="Feu de joie"
-T[69427]="Feu de joie"
-T[69428]="Feu de joie"
-T[69429]="Feu de camp"
-T[69430]="Feu de camp"
-T[69431]="Feu de camp"
-T[69432]="Feu de camp"
-T[69433]="Feu de camp"
-T[69434]="Feu de camp"
-T[69435]="Feu de camp"
-T[69436]="Feu de camp"
-T[69437]="Feu de camp"
-T[69438]="Feu de joie"
-T[70517]="Réverbère"
-T[74075]="Chaudron"
-T[74076]="Chaudron"
-T[74078]="Chaudron"
-T[74091]="La taverne du Loup de mer"
-T[74135]="Feu de camp"
-T[74138]="Brasero"
-T[74146]="Feu de joie"
-T[74439]="Brasero"
-T[74440]="Brasero"
-T[74441]="Brasero"
-T[74442]="Brasero"
-T[74443]="Casier de viande fumée"
-T[74444]="Brasero"
-T[74445]="Casier de viande fumée"
-T[74446]="Casier de viande fumée"
-T[74727]="Feu de joie"
-T[74728]="Casier de viande fumée"
-T[74729]="Brasero"
-T[74730]="Brasero"
-T[75293]="Grand coffre endommagé"
-T[77813]="Enclume"
-T[80022]="Ventouse"
-T[80023]="Ascenseur"
-T[82136]="Réverbère"
-T[82137]="Réverbère"
-T[82138]="Réverbère"
-T[82139]="Réverbère"
-T[82140]="Réverbère"
-T[83763]="Livres dérobés"
-T[85556]="Ascenseur2"
-T[85562]="Coffre de Baguefer"
-T[85563]="Coffre de Dent-Morte"
-T[86492]="Caisse d'élunite"
-T[88497]="Feu de camp"
-T[88498]="Feu de camp"
-T[89634]="Corail de fer"
-T[89635]="Coquille brûlée par le soleil"
-T[89931]="Chaudron de Bath'rah"
-T[90566]="Porte de l'Atelier"
-T[90567]="Levier"
-T[90858]="Porte de l'Atelier"
-T[91138]="Marteau de Jordan"
-T[91672]="Chaise en bois"
-T[91673]="Fourneau"
-T[91692]="Espingoles imports - est"
-T[91706]="Feu de camp"
-T[91737]="Feu de camp"
-T[91738]="Feu de camp"
-T[92011]="Enclume de Grimand"
-T[92013]="Tome de la Cabale"
-T[92015]="Cercle d'invocation"
-T[92065]="Feu de camp"
-T[92066]="Feu de joie"
-T[92067]="Feu de joie"
-T[92098]="Feu de joie"
-T[92099]="Chaudron"
-T[92140]="Feu de camp"
-T[92141]="Feu de camp"
-T[92142]="Feu de camp"
-T[92143]="Feu de camp"
-T[92252]="Cercle d'invocation de Strahad"
-T[92388]="Cercle d'invocation"
-T[92419]="Enclume"
-T[92420]="Minerai de Bailor"
-T[92423]="Coffre endommagé"
-T[92424]="Feu de camp"
-T[92426]="Boue saline"
-T[92427]="Casier de viande fumée"
-T[92458]="Feu de camp"
-T[92489]="Enclume"
-T[92490]="Forge"
-T[92524]="Guilde"
-T[92525]="Aube d'argent"
-T[92526]="Alchimie"
-T[92527]="Sacs"
-T[92528]="Fournitures générales"
-T[92529]="Enchantement"
-T[92530]="Enchantement"
-T[92531]="Robe"
-T[92532]="Bâton"
-T[92533]="Travail du cuir"
-T[92534]="Tailleur"
-T[92535]="Fournitures générales"
-T[92536]="Fournitures générales"
-T[92537]="Secourisme"
-T[92538]="Cuisinier"
-T[92539]="Armes"
-T[92540]="Armes"
-T[92541]="Armes"
-T[92542]="Armes"
-T[92543]="Armes de jet"
-T[92544]="Fléchier"
-T[92545]="Cottes de mailles"
-T[92546]="Boucliers"
-T[92547]="Boucliers"
-T[92548]="Cottes de mailles"
-T[92549]="Veste en tissu"
-T[92550]="Armures de cuir"
-T[92551]="Armes à deux mains"
-T[92552]="Armes à deux mains"
-T[92693]="Fournitures générales"
-T[92694]="Sacs"
-T[92695]="Fléchier"
-T[92696]="Armes de jet"
-T[92699]="Travail du cuir"
-T[92700]="Tailleur"
-T[92703]="Banc"
-T[93192]="Cœur du bois"
-T[94183]="Feu de joie"
-T[94184]="Feu de joie"
-T[94185]="Feu de joie"
-T[94186]="Feu de joie"
-T[94187]="Feu de joie"
-T[94188]="Feu de joie"
-T[94189]="Feu de joie"
-T[94190]="Feu de joie"
-T[94191]="Feu de joie"
-T[95449]="Veste en tissu"
-T[97700]="Porte secrète"
-T[97701]="Torche"
-T[97801]="Jolie chaise"
-T[97802]="Jolie chaise"
-T[97803]="Jolie chaise"
-T[98343]="Quartier de la guerre"
-T[98347]="Quartier des marchands"
-T[98348]="Quartier des marchands"
-T[98349]="Quartier de la guerre"
-T[98350]="Quartier des marchands"
-T[98351]="Quartier de la magie"
-T[98354]="Quartier des marchands"
-T[100028]="Autel du chaman"
-T[100035]="Autel du chaman"
-T[101748]="Autel du chaman"
-T[101749]="Autel du chaman"
-T[101750]="Autel du chaman"
-T[101751]="Autel de chaman"
-T[101766]="Chaise en bois"
-T[101767]="Chaise en bois"
-T[101768]="Chaise en bois"
-T[101769]="Chaise en bois"
-T[101770]="Chaise en bois"
-T[101771]="Chaise en bois"
-T[101772]="Chaise en bois"
-T[101773]="Chaise en bois"
-T[101774]="Chaise en bois"
-T[101775]="Chaise en bois"
-T[101776]="Chaise en bois"
-T[101777]="Chaise en bois"
-T[101778]="Chaise en bois"
-T[101779]="Chaise en bois"
-T[101811]="Levier"
-T[101812]="Levier"
-T[101831]="Levier de porte"
-T[101832]="Levier de porte"
-T[101833]="Levier de porte"
-T[101834]="Levier de porte"
-T[101835]="Chaise en bois"
-T[101836]="Chaise en bois"
-T[101837]="Chaise en bois"
-T[101838]="Chaise en bois"
-T[101839]="Chaise en bois"
-T[101840]="Chaise en bois"
-T[101841]="Chaise en bois"
-T[101842]="Chaise en bois"
-T[101844]="Chaise en bois"
-T[101845]="Chaise en bois"
-T[101846]="Chaise en bois"
-T[101847]="Chaise en bois"
-T[101848]="Chaise en bois"
-T[101849]="Chaise en bois"
-T[101850]="Porte de la cathédrale"
-T[101851]="Porte de l'Armurerie"
-T[101852]="Levier"
-T[101853]="Levier"
-T[101854]="Porte d'Hérode"
-T[101855]="Levier"
-T[102413]="Poing de Verigan"
-T[102984]="Boîte à outils de Bink"
-T[102985]="Gueules-de-loup de Balnir"
-T[102986]="Monceau Ju-Ju"
-T[102988]="Petit siège en bois"
-T[102989]="Petit siège en bois"
-T[102990]="Feu de camp de nains"
-T[102991]="Petit siège en bois"
-T[102992]="Petit siège en bois"
-T[102993]="Feu de camp de nains"
-T[102994]="Petit siège en bois"
-T[102995]="Petit siège en bois"
-T[102996]="Petit siège en bois"
-T[102997]="Petit siège en bois"
-T[102998]="Petit siège en bois"
-T[102999]="Petit siège en bois"
-T[103000]="Petit siège en bois"
-T[103001]="Petit siège en bois"
-T[103002]="Petit siège en bois"
-T[103003]="Feu de camp de nains"
-T[103004]="Petit siège en bois"
-T[103005]="Petit siège en bois"
-T[103006]="Petit siège en bois"
-T[103007]="Petit siège en bois"
-T[103009]="Petit siège en bois"
-T[103010]="Petit siège en bois"
-T[103011]="Feu de camp de nains"
-T[103012]="Petit siège en bois"
-T[103015]="Autel de Gelihast"
-T[103016]="Autel des profondeurs"
-T[103600]="Livres d'Andron"
-T[103628]="Traité d'Ur sur la Magie des Ombres"
-T[103663]="Chaudron"
-T[103664]="Rituels du Pouvoir"
-T[103680]="Faille de mana"
-T[103687]="Feu de camp"
-T[103694]="Feu de camp"
-T[103695]="Feu de camp"
-T[103711]="Filon d'étain"
-T[103713]="Filon de cuivre"
-T[103727]="Feu de camp"
-T[103728]="Feu de camp"
-T[103729]="Feu de camp"
-T[103748]="Feu de joie"
-T[103749]="Feu de joie"
-T[103750]="Feu de joie"
-T[103751]="Feu de joie"
-T[103770]="Feu de joie"
-T[103771]="Feu de joie"
-T[103772]="Chaudron"
-T[103793]="Quartier des mages"
-T[103794]="Place de la cathédrale"
-T[103795]="Nid de griffons"
-T[103796]="Vieille ville"
-T[103802]="Chaise en bois"
-T[103811]="Chaise en bois"
-T[103812]="Chaise en bois"
-T[103815]="Coffre-fort de Moulin-de-l'Ambre"
-T[103820]="Fusée rouge"
-T[103821]="Coffre de Doan"
-T[104555]="Enclume"
-T[104564]="Seau d'outils de Bingles"
-T[104569]="Seau d'outils de Bingles"
-T[104574]="Seau d'outils de Bingles"
-T[104575]="Capsuleur soufflant de Bingles"
-T[104589]="Levier"
-T[104591]="Porte de la Chapelle"
-T[104593]="Déclencheur du Mausolée"
-T[104600]="Porte du Haut Inquisiteur"
-T[105169]="Râtelier d'armes Agamand"
-T[105170]="Râtelier d'armes Agamand"
-T[105171]="Râtelier d'armes Agamand"
-T[105172]="Râtelier d'armes Agamand"
-T[105174]="Caisse de coffres de stockage"
-T[105175]="Chants de manifestation"
-T[105176]="Coffre de la KapitalRisk"
-T[105188]="Fromages de Trias"
-T[105568]="Tas de bois de paysan"
-T[105569]="Filon d'argent"
-T[105576]="Cercle d'invocation"
-T[105578]="Coffre en morceaux"
-T[105579]="Coffre en morceaux"
-T[105581]="Coffre en morceaux"
-T[106318]="Coffre endommagé"
-T[106319]="Coffre endommagé"
-T[106325]="Feu ardent"
-T[106326]="Feu ardent"
-T[106327]="Feu ardent"
-T[106335]="Feu ardent"
-T[106336]="Feu ardent"
-T[106528]="Effet de manifestation d'eau"
-T[106529]="Aura d'Eau de purification"
-T[106638]="Chaise en bois"
-T[106641]="Chaise en bois"
-T[107037]="Chaise en bois"
-T[107039]="Chaise en bois"
-T[107040]="Chaise en bois"
-T[107041]="Chaise en bois"
-T[107042]="Chaise en bois"
-T[110230]="Feu de joie"
-T[110231]="Feu de joie"
-T[110232]="Feu de joie"
-T[110233]="Feu de joie"
-T[110234]="Feu de joie"
-T[110235]="Feu de camp"
-T[110236]="Feu de camp"
-T[111094]="Vignoble de Gallina"
-T[111095]="Coffre en morceaux"
-T[111149]="Feu de camp"
-T[111202]="Feu des nains"
-T[111203]="Feu des nains"
-T[111204]="Feu des nains"
-T[111205]="Feu des nains"
-T[111206]="Feu des nains"
-T[111207]="Feu des nains"
-T[111212]="Chaise en bois"
-T[111215]="Chaise en bois"
-T[111216]="Chaise en bois"
-T[111217]="Chaise en bois"
-T[111220]="Chaise en bois"
-T[111221]="Chaise en bois"
-T[111222]="Chaise en bois"
-T[111223]="Chaise en bois"
-T[111224]="Chaise en bois"
-T[111225]="Chaise en bois"
-T[111226]="Chaise en bois"
-T[111227]="Chaise en bois"
-T[111254]="Feu des nains"
-T[111255]="Feu des nains"
-T[111256]="Feu des nains"
-T[111257]="Feu des nains"
-T[111258]="Feu des nains"
-T[111259]="Feu des nains"
-T[111260]="Chaise en bois"
-T[111261]="Chaise en bois"
-T[111262]="Chaise en bois"
-T[111265]="Chaise en bois"
-T[111266]="Chaise en bois"
-T[111268]="Chaise en bois"
-T[111269]="Chaise en bois"
-T[111271]="Chaise en bois"
-T[111942]="Chaise en bois"
-T[111943]="Chaise en bois"
-T[111945]="Chaise en bois"
-T[111946]="Chaise en bois"
-T[111948]="Chaise en bois"
-T[111949]="Chaise en bois"
-T[111950]="Chaise en bois"
-T[111969]="Chaise en bois"
-T[111973]="Chaise en bois"
-T[111974]="Chaise en bois"
-T[111979]="Chaise en bois"
-T[112012]="Chaise en bois"
-T[112042]="Chaise en bois"
-T[112043]="Chaise en bois"
-T[112044]="Chaise en bois"
-T[112045]="Chaise en bois"
-T[112048]="Chaise en bois"
-T[112049]="Chaise en bois"
-T[112050]="Chaise en bois"
-T[112051]="Chaise en bois"
-T[112052]="Chaise en bois"
-T[112053]="Chaise en bois"
-T[112054]="Chaise en bois"
-T[112055]="Chaise en bois"
-T[112058]="Chaise en bois"
-T[112059]="Chaise en bois"
-T[112060]="Chaise en bois"
-T[112061]="Chaise en bois"
-T[112062]="Chaise en bois"
-T[112065]="Chaise en bois"
-T[112066]="Chaise en bois"
-T[112070]="Chaise en bois"
-T[112071]="Chaise en bois"
-T[112072]="Chaise en bois"
-T[112073]="Chaise en bois"
-T[112074]="Chaise en bois"
-T[112079]="Chaise en bois"
-T[112192]="Chaise"
-T[112194]="Chaise"
-T[112195]="Chaise"
-T[112196]="Chaise"
-T[112197]="Chaise"
-T[112198]="Chaise"
-T[112199]="Chaise"
-T[112200]="Chaise"
-T[112201]="Chaise"
-T[112202]="Chaise"
-T[112204]="Chaise"
-T[112205]="Chaise"
-T[112215]="Chaise"
-T[112216]="Chaise"
-T[112217]="Chaise"
-T[112223]="Chaise"
-T[112231]="Chaise"
-T[112232]="Chaise"
-T[112234]="Chaise"
-T[112235]="Chaise"
-T[112236]="Chaise"
-T[112237]="Chaise"
-T[112238]="Chaise"
-T[112239]="Chaise"
-T[112241]="Chaise"
-T[112301]="Chaise en bois"
-T[112302]="Chaise en bois"
-T[112303]="Chaise en bois"
-T[112305]="Chaise en bois"
-T[112308]="Chaise en bois"
-T[112309]="Chaise en bois"
-T[112310]="Chaise en bois"
-T[112311]="Chaise en bois"
-T[112312]="Chaise en bois"
-T[112316]="Chaise en bois"
-T[112317]="Chaise en bois"
-T[112318]="Chaise en bois"
-T[112319]="Chaise en bois"
-T[112321]="Chaise en bois"
-T[112322]="Chaise en bois"
-T[112881]="Feu de cuisine"
-T[112888]="Étagère poussiéreuse"
-T[112898]="La Rose dorée"
-T[112901]="Chaise en bois"
-T[112902]="Chaise en bois"
-T[112903]="Chaise en bois"
-T[112904]="Chaise en bois"
-T[112905]="Chaise en bois"
-T[112906]="Chaise en bois"
-T[112907]="Chaise en bois"
-T[112948]="Coffre verrouillé de l'Intrépide"
-T[113528]="Soins spirituels"
-T[113529]="Feu du canon d'Arathi"
-T[113531]="Canon"
-T[113540]="Feu de camp"
-T[113568]="Quartier des voleurs"
-T[113569]="Quartier des voleurs"
-T[113570]="L'Apothicarium"
-T[113571]="L'Apothicarium"
-T[113572]="Quartier de la guerre"
-T[113574]="Quartier de la guerre"
-T[113575]="Quartier des voleurs"
-T[113576]="Quartier de la magie"
-T[113577]="Quartier des voleurs"
-T[113752]="Auberge"
-T[113753]="Enclume"
-T[113754]="Forge"
-T[113755]="Quartier des voleurs"
-T[113756]="Quartier des voleurs"
-T[113757]="Cachette d'Ombreforge"
-T[113772]="Oeuf de Pâques"
-T[113791]="Brasero de la Fontaine éternelle"
-T[120584]="Feu de camp"
-T[121264]="Coffret de Lucius"
-T[123207]="Chaudron gobelin"
-T[123208]="Chaudron gobelin"
-T[123209]="Chaudron gobelin"
-T[123210]="Chaudron gobelin"
-T[123211]="Enclume de fonderie"
-T[123212]="Enclume de fonderie"
-T[123213]="Enclume de fonderie"
-T[123214]="Coffre du bois de la Pénombre"
-T[123215]="Par ici"
-T[123216]="De l'autre côté"
-T[123217]="Par là"
-T[123244]="Enclume"
-T[123328]="Feu de camp"
-T[123329]="Coffre de Baelog"
-T[123330]="Coffre du boucanier"
-T[123331]="Coffre du boucanier"
-T[123333]="Coffre du boucanier"
-T[123462]="Le Joyau des mers du Sud"
-T[123463]="Journal de Baelog"
-T[124367]="Porte du temple"
-T[124368]="Porte du temple"
-T[124369]="La banque des Anciens"
-T[124370]="Porte Echomok"
-T[124371]="Clé cruciale"
-T[124372]="Sceau de Khaz'Mul"
-T[124374]="Horatio Montgomery, médecin"
-T[124388]="Coffre de la famille Garrett"
-T[124389]="Coffre de Krom Rudebras"
-T[125475]="Feu de joie"
-T[125477]="Urne ostentatoire"
-T[126046]="Quartier des nains"
-T[126050]="Banc"
-T[126051]="Banc"
-T[126052]="Banc"
-T[126053]="Banc"
-T[126158]="Commode de Tallonkai"
-T[126260]="Coffre ancien"
-T[126312]="Feu de joie"
-T[126313]="Feu de joie"
-T[126314]="Feu de joie"
-T[126335]="Feu de joie"
-T[129127]="Coffret de Bisbiwix"
-T[129206]="Feu de camp"
-T[130125]="Les cinq venins mortels"
-T[130511]="Autel des Gardiens"
-T[130666]="Enclume"
-T[130667]="Enclume"
-T[130668]="Forge"
-T[131474]="Les disques de Norgannon"
-T[131978]="Grand coffre cerclé de mithril"
-T[133234]="Autel d'Archaedas"
-T[133466]="Banc"
-T[133467]="Banc"
-T[133468]="Banc"
-T[133469]="Banc"
-T[136101]="Tailleur"
-T[136922]="Feu de joie"
-T[136923]="Feu de joie"
-T[136925]="Feu ardent"
-T[136926]="Feu ardent"
-T[136927]="Feu ardent"
-T[136928]="Feu ardent"
-T[136929]="Chaise"
-T[136930]="Chaise"
-T[136931]="Banc"
-T[136932]="Chaise"
-T[136933]="Chaise"
-T[136934]="Chaise"
-T[136935]="Chaise"
-T[136936]="Banc"
-T[136937]="Banc"
-T[136938]="Banc"
-T[136939]="Chaise"
-T[136940]="Chaise"
-T[136941]="Chaise"
-T[136942]="Chaise"
-T[136943]="Chaise"
-T[136944]="Chaise"
-T[136945]="Banc"
-T[136946]="Banc"
-T[136947]="Feu"
-T[136948]="Feu"
-T[136949]="Feu"
-T[136950]="Feu"
-T[136951]="Feu"
-T[136952]="Feu"
-T[136954]="Feu de joie"
-T[136955]="Feu"
-T[136957]="Feu de joie"
-T[136959]="Feu de joie"
-T[136961]="Feu de joie"
-T[136962]="Feu de joie"
-T[136963]="Feu de joie"
-T[136964]="Feu de joie"
-T[136965]="Feu de joie"
-T[136966]="Feu de joie"
-T[137167]="Rift du néant"
-T[137644]="La Caverne lugubre"
-T[137646]="La Garde militaire"
-T[137647]="Brasero nain"
-T[138316]="Enclume"
-T[138317]="Forge"
-T[138318]="Feu de joie"
-T[138492]="Fragments de Myzrael"
-T[138496]="HornCover"
-T[138497]="Support d'embouchure"
-T[138498]="Fontaine du Temple de la lune"
-T[138614]="Chaise en bois"
-T[139852]="Mémorial de Sully Balloo"
-T[140105]="Brasier ardent"
-T[140109]="Brasier ardent"
-T[140110]="Brasier ardent"
-T[140111]="Brasier ardent"
-T[140112]="Brasier ardent"
-T[140113]="Brasier ardent"
-T[140211]="Feu de camp"
-T[140212]="Feu de camp"
-T[140213]="Feu de camp"
-T[140214]="Feu de camp"
-T[140357]="Feu de camp"
-T[140358]="Charbons ardents"
-T[140359]="Charbons ardents"
-T[140360]="Feu de camp"
-T[140372]="Banc"
-T[140373]="Banc"
-T[140374]="Banc"
-T[140375]="Banc"
-T[140376]="Banc"
-T[140378]="Banc"
-T[140379]="Banc"
-T[140380]="Banc"
-T[140381]="Banc"
-T[140382]="Banc"
-T[140383]="Banc"
-T[140384]="Banc"
-T[140385]="Banc"
-T[140386]="Banc"
-T[140387]="Banc"
-T[140388]="Banc"
-T[140389]="Banc"
-T[140390]="Banc"
-T[140391]="Banc"
-T[140392]="Banc"
-T[140393]="Banc"
-T[140394]="Banc"
-T[140395]="Banc"
-T[140396]="Banc"
-T[140397]="Banc"
-T[140398]="Banc"
-T[140399]="Banc"
-T[140400]="Banc"
-T[140401]="Banc"
-T[140402]="Banc"
-T[140403]="Banc"
-T[140439]="Chaise"
-T[140911]="Bobine de fil de soie chartreuse"
-T[140931]="Feu de joie"
-T[140971]="Gahz'ridienne"
-T[141069]="Feu de camp"
-T[141070]="Cage trolle"
-T[141071]="Cage trolle"
-T[141072]="Cage trolle"
-T[141073]="Cage trolle"
-T[141074]="Cage trolle"
-T[141596]="Coffre du sorcier-docteur"
-T[141610]="Feu de joie"
-T[141611]="Feu de joie"
-T[141812]="Pierre de lien"
-T[141813]="Feu de camp"
-T[141832]="Gong de Zul'Farrak"
-T[141838]="Forge"
-T[141839]="Enclume"
-T[141840]="Enclume"
-T[141841]="Forge"
-T[141843]="Feu de joie"
-T[141844]="Feu de camp"
-T[141845]="Chaudron"
-T[141851]="Chaudron"
-T[141852]="Feu de joie"
-T[141853]="Tragan pourpre"
-T[141857]="Pierre de lien"
-T[141858]="Pierre de lien"
-T[141859]="Pierre de lien"
-T[141860]="Canon"
-T[141861]="Canon"
-T[141862]="Canon"
-T[141863]="Canon"
-T[141869]="Porte du temple"
-T[141870]="Feu de camp"
-T[141871]="Feu de camp"
-T[141931]="Oeuf d'hippogriffe"
-T[141971]="Feu de joie"
-T[141972]="Feu de joie"
-T[141979]="Trésor ancien"
-T[141980]="Coffret spectral"
-T[141981]="Particules de coffret spectral"
-T[142018]="Feu de camp"
-T[142019]="Feu de camp"
-T[142020]="Feu de camp"
-T[142021]="Feu de camp"
-T[142036]="Cage de Rin'ji"
-T[142071]="Oeuf-O-Matic"
-T[142073]="Feu de camp"
-T[142075]="Boîte aux lettres"
-T[142076]="Pommes fraîches de Clara"
-T[142077]="Enclume"
-T[142078]="Forge"
-T[142079]="Feu de camp"
-T[142088]="Tablette de volonté"
-T[142089]="Boîte aux lettres"
-T[142090]="Feu de joie"
-T[142091]="Feu de joie"
-T[142093]="Boîte aux lettres"
-T[142094]="Boîte aux lettres"
-T[142095]="Boîte aux lettres"
-T[142101]="Feu de joie"
-T[142102]="Boîte aux lettres"
-T[142103]="Boîte aux lettres"
-T[142109]="Boîte aux lettres"
-T[142110]="Boîte aux lettres"
-T[142111]="Boîte aux lettres"
-T[142117]="Boîte aux lettres"
-T[142118]="Chaudron bouillonnant"
-T[142119]="Boîte aux lettres"
-T[142121]="Feu de camp"
-T[142122]="Avis de recherche"
-T[142123]="Feu de camp"
-T[142124]="Feu de camp"
-T[142127]="Secret de Rin'ji"
-T[142131]="Feu de camp"
-T[142139]="Feu de camp crépitant"
-T[142140]="Lotus pourpre"
-T[142141]="Larmes d'Arthas"
-T[142142]="Soleillette"
-T[142143]="Aveuglette"
-T[142144]="Champignon fantôme"
-T[142145]="Gromsang"
-T[142151]="Tonneau scellé"
-T[142172]="Transpolyporteur BB"
-T[142175]="Portail de multitéléportation"
-T[142179]="Belvédère de Solarsal"
-T[142181]="Cargaison volée"
-T[142184]="Coffre du capitaine"
-T[142185]="Flamme de Byltan"
-T[142186]="Flamme de Lahassa"
-T[142187]="Flamme de Imbel"
-T[142188]="Flamme de Samha"
-T[142189]="Monument dissimulé"
-T[142191]="Caisse de ravitaillement de la Horde"
-T[142195]="Plan de bataille des Griffebois"
-T[142196]="Feu de camp"
-T[142197]="Feu de camp"
-T[142198]="Feu de camp"
-T[142207]="La dernière chambre"
-T[142208]="Visage gnome 04"
-T[142209]="Visage gnome 03"
-T[142210]="Visage gnome 02"
-T[142211]="Visage gnome 01"
-T[142212]="Visage gnome 06"
-T[142213]="Visage gnome 05"
-T[142214]="Bouton"
-T[142215]="Bouton"
-T[142216]="Bouton"
-T[142217]="Bouton"
-T[142218]="Bouton"
-T[142219]="Bouton"
-T[142339]="La Garde mystique"
-T[142340]="Brasero nain"
-T[142341]="Compléments mystiques de Maeva"
-T[142342]="Feu de camp"
-T[142343]="Socle d'Uldum"
-T[142344]="Extrapolateur artificiel"
-T[142345]="Matrice d'encodage 3005-A"
-T[142475]="Matrice d'encodage 3005-B"
-T[142476]="Matrice d'encodage 3005-C"
-T[142477]="Coffre de Thermojoncteur"
-T[142487]="Le Brille-o-Matic 5200"
-T[142488]="Doodad_G_HologramTrogg01"
-T[142689]="Feu de camp"
-T[142690]="Chaudron bouillonnant"
-T[142691]="Feu de camp"
-T[142692]="Feu de camp"
-T[142693]="Chaudron bouillonnant"
-T[142694]="Feu de camp"
-T[142695]="Feu de camp"
-T[142696]="Matrice d'encodage 3005-D"
-T[142702]="Bouteille de venin"
-T[142703]="Bouteille de venin"
-T[142704]="Bouteille de venin"
-T[142705]="Bouteille de venin"
-T[142706]="Bouteille de venin"
-T[142707]="Bouteille de venin"
-T[142708]="Bouteille de venin"
-T[142709]="Bouteille de venin"
-T[142710]="Bouteille de venin"
-T[142711]="Bouteille de venin"
-T[142712]="Bouteille de venin"
-T[142713]="Bouteille de venin"
-T[142714]="Bouteille de venin"
-T[142715]="Tablette de Theka"
-T[142837]="Feu de camp"
-T[142838]="La Garde mystique"
-T[142851]="Chaise en bois"
-T[142871]="Brasero nain"
-T[142872]="Brasero nain"
-T[142873]="Pêcheur itinérant"
-T[142874]="Chez Lame-en-pierre"
-T[142911]="Chaise en bois"
-T[142912]="Chaise en bois"
-T[142914]="Chaise en bois"
-T[142915]="Chaise en bois"
-T[142916]="Chaise en bois"
-T[142958]="Féralas : une histoire"
-T[142961]="Chaise"
-T[142964]="Chaise"
-T[142965]="Feu de joie"
-T[142966]="Feu de joie"
-T[142967]="Feu de joie"
-T[142968]="Feu de camp"
-T[142969]="Casier de viande fumée"
-T[142970]="Casier de viande fumée"
-T[142971]="Feu de camp"
-T[142972]="Casier de viande fumée"
-T[142973]="Feu de camp"
-T[142974]="Casier de viande fumée"
-T[142976]="Feu de camp"
-T[142977]="Feu de camp"
-T[142978]="Feu de camp"
-T[142979]="Casier de viande fumée"
-T[142980]="Feu de joie"
-T[143230]="Transpolyporteur DRBB"
-T[143242]="Brasero nain"
-T[143243]="Brasero nain"
-T[143244]="Brasero nain"
-T[143245]="Brasero nain"
-T[143246]="Brasero nain"
-T[143247]="Brasero nain"
-T[143249]="Plaques et mailles Combeheaume"
-T[143250]="Brasero nain"
-T[143251]="Fournitures de chasse de Furidor"
-T[143253]="Composants de Barim"
-T[143254]="Armes de Timberline"
-T[143255]="Chez Bruuk"
-T[143256]="Le sorcier combattant"
-T[143273]="Brasero nain"
-T[143295]="Brasero nain"
-T[143296]="Brasero nain"
-T[143297]="Chaise en bois"
-T[143298]="Chaise en bois"
-T[143299]="Chaise en bois"
-T[143301]="Brasero nain"
-T[143314]="Brasero nain"
-T[143317]="La taverne de Brûlepierre"
-T[143318]="Brasero nain"
-T[143319]="Brasero nain"
-T[143320]="Brasero nain"
-T[143321]="Fournitures générales Tourneflop"
-T[143322]="Centre des Visiteurs de Forgefer"
-T[143323]="Brasero nain"
-T[143324]="La Halle aux armes de Furie-d'acier"
-T[143325]="Brasero nain"
-T[143326]="Brasero nain"
-T[143328]="Brasero nain"
-T[143333]="La Bouilloire de bronze"
-T[143334]="Cuirs de Finfuseau"
-T[143336]="Médecin de Forgefer"
-T[143337]="Brasero nain"
-T[143338]="Arcanes de Duvechardon"
-T[143342]="Brasero nain"
-T[143343]="Vêtements de Front-de-pierre"
-T[143344]="Guilde des mineurs de la montagne profonde"
-T[143345]="Brasero nain"
-T[143346]="Brasero nain"
-T[143347]="Brasero nain"
-T[143348]="Brasero nain"
-T[143349]="Brasero nain"
-T[143362]="Brasero nain"
-T[143363]="Brasero nain"
-T[143397]="Feu de camp"
-T[143398]="Fourneau"
-T[143399]="Taverne de la quille brisée"
-T[143979]="Porte de la cage"
-T[143980]="Parchemin gordunni"
-T[143981]="Boîte aux lettres"
-T[143982]="Boîte aux lettres"
-T[143983]="Boîte aux lettres"
-T[143984]="Boîte aux lettres"
-T[143985]="Boîte aux lettres"
-T[143986]="Boîte aux lettres"
-T[143987]="Boîte aux lettres"
-T[143988]="Boîte aux lettres"
-T[143989]="Boîte aux lettres"
-T[143990]="Boîte aux lettres"
-T[143991]="Casier de viande fumée"
-T[144011]="Boîte aux lettres"
-T[144050]="Piège gordunni"
-T[144053]="Equipement d'analyse de Scrimshank"
-T[144054]="Coffre de Shay"
-T[144055]="Fourneau"
-T[144063]="Monolithe d'Equinex"
-T[144065]="Charge explosive"
-T[144066]="Première cage Fânécorce"
-T[144067]="Deuxième cage Fânécorce"
-T[144068]="Troisième cage Fânécorce"
-T[144069]="Vision de Sinissombre"
-T[144070]="Cage de Bec-tranchant"
-T[144071]="Registres du Haut-val"
-T[144072]="Notes du Haut-val"
-T[144073]="Rapport du Haut-val"
-T[144111]="Coffre de Châtiment"
-T[144112]="Boîte aux lettres"
-T[144125]="Boîte aux lettres"
-T[144126]="Boîte aux lettres"
-T[144127]="Boîte aux lettres"
-T[144128]="Boîte aux lettres"
-T[144129]="Boîte aux lettres"
-T[144131]="Boîte aux lettres"
-T[144132]="Enclume"
-T[144133]="Forge"
-T[144159]="Brasero nain"
-T[144162]="Gadgets de Fuseressort"
-T[144179]="Boîte aux lettres"
-T[144180]="Feu de camp"
-T[144181]="Epée du roi barbare"
-T[146079]="Maleterres"
-T[146080]="Fossoyeuse"
-T[146081]="Brill"
-T[146082]="Lumières 1 du Monolithe d'Equinex"
-T[146083]="Lumières 2 du Monolithe d'Equinex"
-T[146084]="Dernière porte"
-T[146085]="Éboulement"
-T[146086]="Éboulement"
-T[146088]="Feu de joie"
-T[146089]="Feu de joie"
-T[146090]="Feu de joie"
-T[146091]="Feu de joie"
-T[146096]="Dortoir des sentinelles"
-T[146441]="Enclume"
-T[147036]="Enclume"
-T[147037]="Enclume"
-T[147038]="Enclume"
-T[147039]="Enclume"
-T[147040]="Enclume"
-T[147041]="Enclume"
-T[147042]="Enclume"
-T[147043]="Enclume"
-T[147044]="Enclume"
-T[147045]="Enclume"
-T[147046]="Enclume"
-T[147047]="Enclume"
-T[147048]="Enclume"
-T[147049]="Enclume"
-T[147065]="Feu de camp"
-T[147136]="Corne de Margol l'Enragée"
-T[147279]="Enclume"
-T[147282]="Enclume"
-T[147283]="Enclume"
-T[147284]="Enclume"
-T[147285]="Forge"
-T[147435]="Banc"
-T[147436]="Banc"
-T[147437]="Banc"
-T[147438]="Banc"
-T[147439]="Banc"
-T[147440]="Banc"
-T[147441]="Banc"
-T[147442]="Banc"
-T[147443]="Banc"
-T[147444]="Banc"
-T[147445]="Banc"
-T[147446]="Banc"
-T[147447]="Banc"
-T[147448]="Banc"
-T[147449]="Banc"
-T[147450]="Banc"
-T[147516]="Sombrefer"
-T[147517]="Sombrefer"
-T[147536]="Feu de joie"
-T[147557]="Argent volé"
-T[147742]="Brasero rudimentaire"
-T[147743]="Brasero rudimentaire"
-T[147744]="Brasero rudimentaire"
-T[147745]="Brasero rudimentaire"
-T[147746]="Brasero rudimentaire"
-T[147747]="Brasero rudimentaire"
-T[147748]="Brasero rudimentaire"
-T[147749]="Brasero rudimentaire"
-T[147750]="Brasero rudimentaire"
-T[147751]="Brasero rudimentaire"
-T[147752]="Brasero rudimentaire"
-T[147753]="Brasero rudimentaire"
-T[147754]="Brasero rudimentaire"
-T[147755]="Brasero rudimentaire"
-T[147756]="Brasero rudimentaire"
-T[147757]="Brasero rudimentaire"
-T[147758]="Brasero rudimentaire"
-T[147759]="Brasero rudimentaire"
-T[147760]="Brasero rudimentaire"
-T[147761]="Brasero rudimentaire"
-T[147762]="Brasero rudimentaire"
-T[147763]="Brasero rudimentaire"
-T[147764]="Brasero rudimentaire"
-T[147765]="Brasero rudimentaire"
-T[147766]="Brasero rudimentaire"
-T[147767]="Brasero rudimentaire"
-T[147768]="Brasero rudimentaire"
-T[147769]="Brasero rudimentaire"
-T[147770]="Brasero rudimentaire"
-T[147771]="Brasero rudimentaire"
-T[147786]="Enclume"
-T[147787]="Enclume"
-T[147792]="Enclume"
-T[147793]="Enclume"
-T[147824]="Chaise en bois"
-T[148418]="Flamme éternelle"
-T[148419]="Flamme éternelle"
-T[148420]="Flamme éternelle"
-T[148421]="Flamme éternelle"
-T[148423]="Auberge"
-T[148424]="Fournitures de Kuruk"
-T[148425]="Fournitures d'artisanat"
-T[148426]="Armurerie de Hewa"
-T[148436]="Feu de camp"
-T[148437]="Feu de camp"
-T[148498]="Autel de Suntara"
-T[148499]="Boîte de Felix"
-T[148503]="Point chaud de la crête de la Fournaise"
-T[148504]="Une tombe ostentatoire"
-T[148506]="Artefact du crépuscule"
-T[148511]="Chaudron"
-T[148512]="Réceptacle d'essence"
-T[148513]="Tablette de Jin'yael"
-T[148514]="Tablette de Markri"
-T[148515]="Tablette de Sael'hai"
-T[148516]="Tablette de Beth'Amara"
-T[148540]="Chaise en bois"
-T[148544]="Chaise en bois"
-T[148547]="Chaise en bois"
-T[148549]="Chaise en bois"
-T[148550]="Chaise en bois"
-T[148551]="Chaise en bois"
-T[148554]="Chaise en bois"
-T[148556]="Chaise en bois"
-T[148557]="Chaise en bois"
-T[148567]="Chaise en bois"
-T[148658]="Chaise"
-T[148659]="Chaise"
-T[148660]="Chaise"
-T[148661]="Chaise"
-T[148662]="Chaise"
-T[148663]="Chaise"
-T[148664]="Chaise"
-T[148665]="Chaise"
-T[148666]="Chaise"
-T[148668]="Chaise"
-T[148669]="Chaise"
-T[148670]="Chaise"
-T[148671]="Chaise"
-T[148672]="Chaise"
-T[148673]="Chaise"
-T[148674]="Chaise"
-T[148675]="Chaise"
-T[148676]="Chaise"
-T[148677]="Chaise"
-T[148679]="Chaise"
-T[148680]="Chaise"
-T[148681]="Chaise"
-T[148682]="Chaise"
-T[148683]="Chaise"
-T[148684]="Chaise"
-T[148685]="Chaise"
-T[148686]="Chaise"
-T[148687]="Chaise"
-T[148688]="Chaise"
-T[148689]="Chaise"
-T[148691]="Chaise"
-T[148692]="Chaise"
-T[148693]="Chaise"
-T[148694]="Chaise"
-T[148695]="Chaise"
-T[148696]="Chaise"
-T[148697]="Chaise"
-T[148707]="Chaise"
-T[148714]="Chaise"
-T[148725]="Chaise"
-T[148728]="Chaise en bois"
-T[148729]="Chaise en bois"
-T[148730]="Chaise en bois"
-T[148731]="Chaise en bois"
-T[148732]="Chaise en bois"
-T[148733]="Chaise en bois"
-T[148734]="Chaise en bois"
-T[148736]="Chaise en bois"
-T[148737]="Chaise en bois"
-T[148738]="Chaise en bois"
-T[148739]="Chaise en bois"
-T[148740]="Chaise en bois"
-T[148741]="Chaise en bois"
-T[148742]="Chaise en bois"
-T[148743]="Chaise en bois"
-T[148744]="Chaise en bois"
-T[148745]="Chaise en bois"
-T[148748]="Chaise en bois"
-T[148749]="Chaise en bois"
-T[148751]="Chaise en bois"
-T[148752]="Chaise en bois"
-T[148754]="Chaise en bois"
-T[148755]="Chaise en bois"
-T[148758]="Chaise en bois"
-T[148761]="Chaise en bois"
-T[148762]="Chaise en bois"
-T[148764]="Chaise en bois"
-T[148765]="Chaise en bois"
-T[148766]="Chaise en bois"
-T[148767]="Chaise en bois"
-T[148768]="Chaise en bois"
-T[148769]="Chaise en bois"
-T[148771]="Chaise en bois"
-T[148772]="Chaise en bois"
-T[148773]="Chaise en bois"
-T[148774]="Chaise en bois"
-T[148781]="Chaise en bois"
-T[148782]="Chaise en bois"
-T[148790]="Chaise en bois"
-T[148795]="Chaise en bois"
-T[148796]="Chaise en bois"
-T[148801]="Chaise en bois"
-T[148807]="Chaise en bois"
-T[148811]="Chaise en bois"
-T[148812]="Chaise en bois"
-T[148813]="Chaise en bois"
-T[148814]="Chaise en bois"
-T[148815]="Chaise en bois"
-T[148816]="Chaise en bois"
-T[148817]="Chaise en bois"
-T[148818]="Chaise en bois"
-T[148830]="Statue atal'ai"
-T[148831]="Statue atal'ai"
-T[148832]="Statue atal'ai"
-T[148833]="Statue atal'ai"
-T[148834]="Statue atal'ai"
-T[148835]="Statue atal'ai"
-T[148836]="Autel d'Hakkar"
-T[148838]="Idole d'Hakkar"
-T[148840]="Feu de joie"
-T[148841]="Feu de joie"
-T[148842]="Gemme de mana de Roland"
-T[148843]="Feu"
-T[148844]="Feu"
-T[148845]="Feu"
-T[148846]="Feu"
-T[148847]="Feu"
-T[148848]="Feu"
-T[148849]="Feu"
-T[148850]="Feu"
-T[148851]="Feu"
-T[148852]="Feu"
-T[148853]="Feu"
-T[148854]="Feu"
-T[148855]="Feu"
-T[148856]="Feu"
-T[148857]="Feu"
-T[148858]="Feu"
-T[148859]="Feu"
-T[148860]="Feu"
-T[148861]="Feu"
-T[148862]="Feu"
-T[148863]="Feu"
-T[148864]="Feu"
-T[148865]="Feu de camp"
-T[148866]="Chaise en bois"
-T[148876]="Feu de camp"
-T[148877]="Feu de camp"
-T[148878]="Feu de camp"
-T[148879]="Feu de camp"
-T[148880]="Feu de camp"
-T[148883]="Lumière atal'ai PETITE (NPD)"
-T[148884]="Chaise en bois"
-T[148885]="Chaise en bois"
-T[148886]="Chaise en bois"
-T[148887]="Chaise en bois"
-T[148888]="Chaise en bois"
-T[148889]="Chaise en bois"
-T[148891]="Chaise en bois"
-T[148892]="Chaise en bois"
-T[148893]="Chaise en bois"
-T[148894]="Chaise en bois"
-T[148895]="Chaise en bois"
-T[148898]="Chaise en bois"
-T[148899]="Chaise en bois"
-T[148900]="Chaise en bois"
-T[148901]="Chaise en bois"
-T[148902]="Chaise en bois"
-T[148903]="Chaise en bois"
-T[148904]="Chaise en bois"
-T[148905]="Chaise en bois"
-T[148906]="Chaise en bois"
-T[148909]="Chaise en bois"
-T[148910]="Chaise en bois"
-T[148911]="Chaise en bois"
-T[148912]="Chaise en bois"
-T[148913]="Chaise en bois"
-T[148914]="Chaise en bois"
-T[148915]="Chaise en bois"
-T[148917]="Gong"
-T[148937]="Lumière atal'ai GRANDE (NPD)"
-T[148956]="Enclume"
-T[148957]="Enclume"
-T[148958]="Enclume"
-T[148959]="Enclume"
-T[148960]="Forge"
-T[148996]="Feu de la tour"
-T[148997]="Fumée de la tour"
-T[148998]="Cercle d'invocation du dieu malfaisant"
-T[149017]="Feu de la tour"
-T[149018]="Fumée de la tour"
-T[149019]="Feu de la tour"
-T[149020]="Feu de la tour"
-T[149021]="Fumée de la tour"
-T[149022]="Fumée de la tour"
-T[149024]="Carrière de Gol'Bolar"
-T[149025]="Brasero de sentinelle"
-T[149026]="Feu de joie"
-T[149027]="Etal de viande"
-T[149028]="Etal de viande"
-T[149029]="Chaudron"
-T[149030]="Brasero de sentinelle"
-T[149031]="Brasero de sentinelle"
-T[149032]="Brasero de sentinelle"
-T[149036]="Coffre de Marvon"
-T[149038]="Cuisinière de table"
-T[149045]="Chariots"
-T[149046]="Chariots"
-T[149047]="Torche de vindicte"
-T[149048]="Banc en bois"
-T[149049]="Banc en bois"
-T[149410]="Lumière de vindicte"
-T[149412]="Brasero nain"
-T[149413]="Brasero nain"
-T[149417]="Brasero nain"
-T[149418]="Brasero nain"
-T[149419]="Fumoir à viande"
-T[149420]="Ani"
-T[149424]="Chaise en bois"
-T[149431]="champ de force"
-T[149432]="PORTE1"
-T[149433]="PORTE2"
-T[149480]="Rune de Jin'yael"
-T[149481]="Rune de Beth'Amara"
-T[149482]="Rune de Markri"
-T[149483]="Rune de Sael'hai"
-T[149502]="Trésor du Vol noir"
-T[150075]="Avis de recherche"
-T[150079]="Gisement de mithril"
-T[150080]="Filon d'or"
-T[150081]="Gisement de vrai-argent"
-T[150082]="Petit filon de thorium"
-T[150086]="Hélistation de fortune"
-T[150087]="Fournitures de Burbik"
-T[150137]="Porte"
-T[150138]="Porte"
-T[150140]="Cristal de focalisation des arcanes"
-T[150713]="Feu de camp"
-T[151286]="Tome d'invocation kaldorei"
-T[151951]="Foyer de l'idole"
-T[151952]="Feu idolâtre de la coupe"
-T[151953]="Banc en bois"
-T[151954]="Banc en bois"
-T[151955]="Banc en bois"
-T[151956]="Banc en bois"
-T[151957]="Banc en bois"
-T[151958]="Banc en bois"
-T[151959]="Banc en bois"
-T[151960]="Banc en bois"
-T[151961]="Banc en bois"
-T[151962]="Banc en bois"
-T[151963]="Banc en bois"
-T[151964]="Banc en bois"
-T[151965]="Banc en bois"
-T[151966]="Banc en bois"
-T[151967]="Banc en bois"
-T[151968]="Banc en bois"
-T[151969]="Banc en bois"
-T[151970]="Banc en bois"
-T[151971]="Banc en bois"
-T[151972]="Banc en bois"
-T[151973]="Brasier de la gueule de l'idole"
-T[151974]="Gadgetzan"
-T[151975]="Port Gentepression"
-T[151976]="Les Salines"
-T[151977]="Les Salines"
-T[151978]="Gadgetzan"
-T[151979]="Port Gentepression"
-T[151980]="Les Salines"
-T[151981]="Port Gentepression"
-T[151982]="Gadgetzan"
-T[151983]="Gadgetzan"
-T[151984]="Port Gentepression"
-T[152032]="Enclume"
-T[152033]="Enclume en pierre"
-T[152034]="Forge"
-T[152035]="Feu de camp"
-T[152036]="Feu de camp"
-T[152037]="Feu de camp"
-T[152038]="Feu de camp"
-T[152039]="Feu de camp"
-T[152040]="Feu de camp"
-T[152041]="Enclume en pierre"
-T[152042]="Forge"
-T[152043]="Feu de camp"
-T[152044]="Feu de camp"
-T[152045]="Forge"
-T[152046]="Enclume en pierre"
-T[152094]="Champignon jacinthe"
-T[152095]="Lys pétale de lune"
-T[152097]="Brasero de Belnistrasz"
-T[152098]="Journal du magus Rimtori"
-T[152324]="Feu de camp"
-T[152325]="Brasero ardent"
-T[152326]="Brasero ardent"
-T[152327]="Brasero ardent"
-T[152328]="Brasero ardent"
-T[152329]="Brasero ardent"
-T[152330]="Brasero ardent"
-T[152331]="Brasero ardent"
-T[152332]="Brasero ardent"
-T[152574]="Les Colosses jumeaux"
-T[152575]="Désolace"
-T[152576]="Bastion de Pennelune"
-T[152577]="Plateaux sauvages"
-T[152578]="Étendues sauvages"
-T[152579]="Mille pointes"
-T[152580]="Vent-du-Corbeau"
-T[152581]="Bastion de Pennelune"
-T[152582]="Désolace"
-T[152584]="Plateaux sauvages"
-T[152585]="Les Colosses jumeaux"
-T[152586]="Désolace"
-T[152587]="Mille pointes"
-T[152608]="Butin des Kolkar"
-T[152614]="Ascenseur"
-T[152618]="Butin des Kolkar"
-T[152619]="Feu de camp"
-T[152620]="Formation d'Azsharite"
-T[152621]="Formation d'Azsharite"
-T[152622]="Formation d'Azsharite"
-T[152631]="Formation d'Azsharite"
-T[153123]="Equipement de Kim'jael"
-T[153124]="Chaudron"
-T[153125]="Chaudron"
-T[153126]="Feu de joie"
-T[153157]="Cadavre carbonisé de Sombrefer"
-T[153158]="Cadavre mutilé de Sombrefer"
-T[153159]="Cadavre mutilé de Sombrefer"
-T[153160]="Cadavre carbonisé de Sombrefer"
-T[153203]="Rune du Souilleur"
-T[153205]="Autel du Souilleur"
-T[153220]="Chaudron"
-T[153221]="Feu de camp"
-T[153239]="Plume d'Indomptable"
-T[153240]="Enclume en pierre"
-T[153241]="Feu de camp"
-T[153242]="Feu de camp"
-T[153350]="Feu de camp"
-T[153399]="Feu de camp"
-T[153400]="Feu de camp"
-T[153402]="Feu de camp"
-T[153451]="Coffre solide"
-T[153453]="Coffre solide"
-T[153454]="Coffre solide"
-T[153459]="Forge"
-T[153460]="Enclume"
-T[153463]="Grand coffre solide"
-T[153468]="Grand coffre cerclé de mithril"
-T[153470]="Caisse de nourriture"
-T[153471]="Caisse de nourriture"
-T[153482]="Feu de camp"
-T[153516]="Feu de camp"
-T[153556]="Relique de Thaurissan"
-T[153576]="Chaudron"
-T[153577]="Chaudron"
-T[153578]="Boîte aux lettres"
-T[153579]="Chaudron"
-T[153580]="Feu de camp"
-T[153581]="Feu de camp"
-T[153582]="Feu de camp"
-T[153583]="Feu de camp"
-T[153584]="Feu de camp"
-T[153695]="Feu de camp"
-T[153716]="Boîte aux lettres"
-T[153723]="Feu de joie"
-T[154357]="Boue luisante"
-T[156561]="Avis de recherche"
-T[157636]="Feu de camp"
-T[157637]="Boîte aux lettres"
-T[157816]="Enclos"
-T[157817]="Enclos"
-T[157818]="Enclos"
-T[157819]="Enclos"
-T[157820]="Enclos"
-T[157923]="Portes géantes"
-T[157936]="Tas de poussière d'Un'Goro"
-T[157968]="Feu de camp"
-T[157969]="Chaudron"
-T[158545]="Banc"
-T[158546]="Banc"
-T[158547]="Fauteuil"
-T[158548]="Banc"
-T[158549]="Banc"
-T[158550]="Banc"
-T[158551]="Banc"
-T[158552]="Banc"
-T[158553]="Banc"
-T[158554]="Banc"
-T[158555]="Banc"
-T[158556]="Banc"
-T[158557]="Banc"
-T[158558]="Banc"
-T[158559]="Banc"
-T[158560]="Banc"
-T[158561]="Banc"
-T[158562]="Banc"
-T[158563]="Banc"
-T[158564]="Banc"
-T[158565]="Banc"
-T[158566]="Banc"
-T[158567]="Banc"
-T[158568]="Banc"
-T[158569]="Banc"
-T[158570]="Banc"
-T[158571]="Fauteuil"
-T[158572]="Banc"
-T[158576]="Fauteuil"
-T[158579]="Fauteuil"
-T[158580]="Fauteuil"
-T[158581]="Fauteuil"
-T[158582]="Fauteuil"
-T[158583]="Banc"
-T[158584]="Banc"
-T[158585]="Banc"
-T[158599]="Banc"
-T[158608]="Banc"
-T[158674]="Banc"
-T[158678]="Fauteuil"
-T[158679]="Fauteuil"
-T[158680]="Fauteuil"
-T[160409]="Chaise"
-T[160410]="Fauteuil"
-T[160411]="Fourneau"
-T[160413]="Chaise"
-T[160414]="Chaise"
-T[160415]="Chaise"
-T[160416]="Chaise"
-T[160418]="Chaise"
-T[160419]="Fauteuil"
-T[160420]="Fourneau"
-T[160421]="Chaudron"
-T[160426]="Brasero"
-T[160436]="Chaise en bois"
-T[160437]="Chaise en bois"
-T[160438]="Chaise en bois"
-T[160439]="Chaise en bois"
-T[160440]="Chaise en bois"
-T[160441]="Fauteuil de bois"
-T[160442]="Chaise en bois"
-T[160443]="Chaise en bois"
-T[160444]="Chaise en bois"
-T[160445]="Restes de Sha'ni Fière-défense"
-T[160468]="Banc"
-T[160469]="Banc"
-T[160470]="Chaudron"
-T[160836]="Coffre aux reliques"
-T[160839]="Tête coupée de Gor'tesh"
-T[160840]="Monticule de terre"
-T[160845]="Coffre sombre"
-T[160866]="Banc"
-T[160867]="Banc"
-T[160868]="Banc"
-T[160869]="Banc"
-T[160870]="Banc"
-T[160871]="Banc"
-T[161456]="Portrait du Gardien noir"
-T[161457]="Portrait du Gardien noir"
-T[161458]="Portrait du Gardien noir"
-T[161459]="Portrait du Gardien noir"
-T[161460]="Le verrou d'Ombreforge"
-T[161461]="Mécanisme de la porte géante"
-T[161462]="Leurre de collision de la porte géante"
-T[161476]="Chaise en bois"
-T[161477]="Chaise en bois"
-T[161478]="Chaise en bois"
-T[161479]="Chaise en bois"
-T[161480]="Fauteuil de bois"
-T[161488]="Feu de joie"
-T[161489]="Enclume"
-T[161495]="Coffre secret"
-T[161504]="Un petit paquet"
-T[161505]="Une épave de radeau"
-T[161516]="BigDoorDummyCollision02"
-T[161521]="Equipement de recherche"
-T[161522]="ArenaGate02"
-T[161523]="ArenaGate04"
-T[161524]="ArenaGate03"
-T[161525]="ArenaGate01"
-T[161526]="Caisse de nourriture"
-T[161527]="Os de dinosaure"
-T[161536]="Porte de la carrière"
-T[161557]="Récolte de Milly"
-T[161752]="Seau d'outils"
-T[162024]="Samophlange"
-T[163313]="Boîte aux lettres"
-T[163645]="Boîte aux lettres"
-T[164618]="Boîte aux lettres"
-T[164658]="Cristal de puissance bleu"
-T[164659]="Cristal de puissance vert"
-T[164660]="Cristal de puissance rouge"
-T[164661]="Cristal de puissance jaune"
-T[164662]="Boîtes d'équipement"
-T[164688]="Souillefer"
-T[164689]="Monument de Franclorn Le Forgebusier"
-T[164704]="Feu ardent"
-T[164725]="Porte Epine-de-dragon"
-T[164726]="Doodad_PortcullisActive01"
-T[164728]="Feu de camp"
-T[164729]="Porte de Miblon"
-T[164778]="Cristal de puissance bleu"
-T[164779]="Cristal de puissance vert"
-T[164780]="Cristal de puissance rouge"
-T[164781]="Cristal de puissance jaune"
-T[164798]="Evoracine"
-T[164818]="Portrait du Gardien noir"
-T[164819]="Portrait du Gardien noir"
-T[164820]="Nom du Gardien noir"
-T[164821]="Nom du Gardien noir"
-T[164822]="Nom du Gardien noir"
-T[164823]="Nom du Gardien noir"
-T[164824]="Nom du Gardien noir"
-T[164825]="Nom du Gardien noir"
-T[164838]="Cristal rouge JD 1"
-T[164840]="Boîte aux lettres"
-T[164867]="AVIS DE RECHERCHE"
-T[164868]="TUER À VUE"
-T[164869]="Calice spectral"
-T[164870]="Lance-fumée 02"
-T[164881]="Dragon nocturne purifié"
-T[164882]="Fleur-de-chant purifiée"
-T[164883]="Navetille purifiée"
-T[164884]="Fleur-de-vent purifiée"
-T[164885]="Dragon nocturne corrompu"
-T[164886]="Fleur-de-chant corrompue"
-T[164887]="Fleur-de-vent corrompue"
-T[164888]="Navetille corrompue"
-T[164890]="Casier de viande fumée"
-T[164891]="Casier de viande fumée"
-T[164908]="Bottes de Thane"
-T[164909]="Épave de barque"
-T[164910]="Coffre orné"
-T[164911]="Tonneau de Tonnebière"
-T[164927]="Cristal jaune JD 1"
-T[164953]="Grands sacs à dos en cuir"
-T[164954]="Alvéole de Zukk'ash"
-T[164955]="Pylône de cristal nord"
-T[164956]="Pylône de cristal ouest"
-T[164957]="Pylône de cristal est"
-T[164958]="Pousse de Pétale-de-sang"
-T[165549]="Caprice de la vierge - Voyage vers Baie-du-Butin"
-T[165554]="Coeur de la montagne"
-T[165557]="Tour d'atterrissage des zeppelins"
-T[165558]="Arrivée des zeppelins"
-T[165618]="Chaise de monastère"
-T[165619]="Chaise de monastère"
-T[165620]="Chaise de monastère"
-T[165621]="Chaise de monastère"
-T[165622]="Chaise"
-T[165623]="Chaise"
-T[165624]="Chaise"
-T[165625]="Fauteuil"
-T[165626]="Fauteuil"
-T[165627]="Chaise"
-T[165628]="Chaise"
-T[165629]="Fauteuil"
-T[165630]="Chaise"
-T[165631]="Chaise"
-T[165632]="Fauteuil"
-T[165633]="Fauteuil"
-T[165637]="Cuisinière de table"
-T[165658]="Gisement de sombrefer"
-T[165738]="Chope de bière sombrefer"
-T[165739]="Sanglier du Sinistre écluseur"
-T[165740]="Brasero rudimentaire"
-T[165741]="Brasero rudimentaire"
-T[165742]="Brasero rudimentaire"
-T[165743]="Brasero rudimentaire"
-T[165744]="Brasero rudimentaire"
-T[165745]="Brasero rudimentaire"
-T[165746]="Brasero rudimentaire"
-T[165747]="Brasero rudimentaire"
-T[165748]="Brasero rudimentaire"
-T[165749]="Brasero rudimentaire"
-T[165750]="Brasero rudimentaire"
-T[165751]="Brasero rudimentaire"
-T[166863]="Carcasse fraîche de battrodon"
-T[166872]="Caisse de fournitures"
-T[167284]="Feu de joie"
-T[167285]="Feu de joie"
-T[167286]="Feu de joie"
-T[167287]="Feu de joie"
-T[167288]="Feu de joie"
-T[167289]="Feu de joie"
-T[167290]="Feu de joie"
-T[167291]="Feu de joie"
-T[169216]="Carcasse préservée de battrodon"
-T[169217]="Plateau d'Un'Goro"
-T[169243]="Coffre des sept"
-T[169264]="Chaise en bois"
-T[169265]="Chaise en bois"
-T[169266]="Chaise en bois"
-T[169267]="Chaise en bois"
-T[169268]="Chaise en bois"
-T[169269]="Chaise en bois"
-T[169270]="Chaise en bois"
-T[169271]="Chaise en bois"
-T[169272]="Chaise en bois"
-T[169273]="Chaise en bois"
-T[169274]="Chaise en bois"
-T[169275]="Chaise en bois"
-T[169276]="Chaise en bois"
-T[169277]="Chaise en bois"
-T[169278]="Chaise en bois"
-T[169279]="Chaise en bois"
-T[169280]="Chaise en bois"
-T[169281]="Chaise en bois"
-T[169282]="Chaise en bois"
-T[169283]="Chaise en bois"
-T[169284]="Chaise en bois"
-T[169285]="Chaise en bois"
-T[169287]="Chaise en bois"
-T[169288]="Chaise en bois"
-T[169289]="Chaise en bois"
-T[169290]="Chaise en bois"
-T[169291]="Chaise en bois"
-T[169292]="Chaise en bois"
-T[169293]="Chaise en bois"
-T[169294]="Tablette des Sept"
-T[169966]="Enclume"
-T[169967]="Forgeron de Baie-du-Butin"
-T[169968]="Enclume"
-T[169969]="Forge"
-T[169996]="Chaise en bois"
-T[169997]="Chaise en bois"
-T[169998]="Chaise en bois"
-T[169999]="Chaise en bois"
-T[170000]="Chaise en bois"
-T[170001]="Chaise en bois"
-T[170002]="Chaise en bois"
-T[170035]="Chaise en bois"
-T[170036]="Chaise en bois"
-T[170037]="Chaise en bois"
-T[170038]="Chaise en bois"
-T[170039]="Chaise en bois"
-T[170040]="Chaise en bois"
-T[170041]="Chaise en bois"
-T[170042]="Chaise en bois"
-T[170043]="Chaise en bois"
-T[170044]="Chaise en bois"
-T[170045]="Chaise en bois"
-T[170046]="Chaise en bois"
-T[170055]="Chaise en bois"
-T[170056]="Chaise en bois"
-T[170057]="Chaise en bois"
-T[170058]="Chaise en bois"
-T[170059]="Chaise en bois"
-T[170060]="Chaise en bois"
-T[170061]="Chaise en bois"
-T[170062]="Chaise en bois"
-T[170063]="Chaise en bois"
-T[170064]="Chaise en bois"
-T[170065]="Chaise en bois"
-T[170066]="Chaise en bois"
-T[170073]="Chaise en bois"
-T[170347]="Chaise"
-T[170348]="Chaise"
-T[170349]="Chaise"
-T[170350]="Chaise"
-T[170351]="Chaise"
-T[170353]="Doodad_G_HologramDwarf01"
-T[170354]="Quartier de la guerre"
-T[170355]="Quartier des marchands"
-T[170439]="Banc"
-T[170440]="Chaise"
-T[170441]="Chaise"
-T[170442]="Chaise"
-T[170443]="Chaise"
-T[170444]="Chaise"
-T[170445]="Chaise"
-T[170446]="Chaise"
-T[170447]="Chaise"
-T[170448]="Chaise"
-T[170449]="Chaise"
-T[170450]="Chaise"
-T[170451]="Chaise"
-T[170452]="Chaise"
-T[170453]="Chaise"
-T[170454]="Chaise"
-T[170455]="Chaise"
-T[170456]="Banc"
-T[170457]="Banc"
-T[170458]="Banc"
-T[170459]="Banc"
-T[170460]="Banc"
-T[170461]="Banc"
-T[170462]="Banc"
-T[170463]="Banc"
-T[170464]="Banc"
-T[170465]="Banc"
-T[170466]="Banc"
-T[170467]="Banc"
-T[170468]="Banc"
-T[170469]="Chaise"
-T[170470]="Chaise"
-T[170471]="Chaise"
-T[170472]="Banc"
-T[170473]="Chaise"
-T[170474]="Banc"
-T[170475]="Banc"
-T[170476]="Banc"
-T[170477]="Banc"
-T[170478]="Banc"
-T[170479]="Banc"
-T[170480]="Banc"
-T[170481]="Banc"
-T[170482]="Banc"
-T[170483]="Banc"
-T[170484]="Banc"
-T[170485]="Chaise"
-T[170486]="Chaise"
-T[170487]="Banc"
-T[170488]="Chaise"
-T[170489]="Chaise"
-T[170490]="Banc"
-T[170491]="Chaise"
-T[170492]="Banc"
-T[170493]="Banc"
-T[170494]="Banc"
-T[170495]="Banc"
-T[170496]="Banc"
-T[170497]="Banc"
-T[170498]="Banc"
-T[170499]="Banc"
-T[170500]="Banc"
-T[170501]="Banc"
-T[170502]="Banc"
-T[170503]="Banc"
-T[170504]="Banc"
-T[170505]="Banc"
-T[170506]="Banc"
-T[170507]="Banc"
-T[170508]="Banc"
-T[170509]="Banc"
-T[170510]="Banc"
-T[170511]="Banc"
-T[170512]="Banc"
-T[170513]="Banc"
-T[170514]="Banc"
-T[170515]="Banc"
-T[170516]="Banc"
-T[170517]="Banc"
-T[170518]="Banc"
-T[170519]="Banc"
-T[170520]="Banc"
-T[170521]="Banc"
-T[170522]="Banc"
-T[170523]="Banc"
-T[170524]="Banc"
-T[170525]="Banc"
-T[170526]="Banc"
-T[170527]="Banc"
-T[170528]="Banc"
-T[170529]="Banc"
-T[170530]="Banc"
-T[170531]="Banc"
-T[170532]="Banc"
-T[170533]="Banc"
-T[170534]="Banc"
-T[170535]="Banc"
-T[170536]="Banc"
-T[170537]="Banc"
-T[170538]="Banc"
-T[170539]="Banc"
-T[170540]="Banc"
-T[170541]="Banc"
-T[170542]="Banc"
-T[170543]="Banc"
-T[170544]="Banc"
-T[170545]="Banc"
-T[170546]="Banc"
-T[170547]="Banc"
-T[170548]="Banc"
-T[170549]="Banc"
-T[170550]="Banc"
-T[170551]="Chaise"
-T[170552]="Chaise"
-T[170553]="Chaise"
-T[170554]="Chaise"
-T[170555]="Doodad_BurningGiantWheel01"
-T[170556]="Doodad_BlackRockDoors01"
-T[170557]="Doodad_BlackRockDoorSingle01"
-T[170558]="Le Lyceum"
-T[170559]="Porte d'Ombreforge"
-T[170560]="Porte d'Ombreforge"
-T[170561]="Porte de l'entrepôt"
-T[170562]="Porte de cellule"
-T[170563]="Porte de cellule"
-T[170564]="Porte de cellule"
-T[170565]="Porte de cellule"
-T[170566]="Porte de cellule"
-T[170567]="Porte de cellule"
-T[170568]="Porte de cellule"
-T[170569]="Porte de cellule"
-T[170570]="Porte de la garnison de l'est"
-T[170571]="Porte barrée"
-T[170572]="Doodad_BlackRockIronDoor02"
-T[170573]="Salle des Golems nord"
-T[170574]="Salle des Golems sud"
-T[170575]="Portes de la salle du trône"
-T[170576]="Doodad_BlackRockDoors02"
-T[170577]="Doodad_BlackRockDoors03"
-T[170578]="Doodad_DarkIronDwarfRune_A01"
-T[170579]="Doodad_DarkIronDwarfRune_B01"
-T[170580]="Doodad_DarkIronDwarfRune_C01"
-T[170581]="Doodad_DarkIronDwarfRune_D01"
-T[170582]="Doodad_DarkIronDwarfRune_E01"
-T[170583]="Doodad_DarkIronDwarfRune_F01"
-T[170584]="Doodad_DarkIronDwarfRune_G01"
-T[170592]="Trône impérial"
-T[170607]="Tonneau de poudre sombrefer"
-T[171524]="Brikabrok"
-T[171525]="La Grande Forge"
-T[171526]="Porte principale de Forgefer"
-T[171527]="Brikabrok"
-T[171528]="Brikabrok"
-T[171529]="La Grande Forge"
-T[171530]="La Caverne lugubre"
-T[171531]="La Bibliothèque"
-T[171532]="Hall des Explorateurs"
-T[171533]="La Garde militaire"
-T[171534]="La Garde mystique"
-T[171535]="Brasero nain"
-T[171536]="Brasero nain"
-T[171537]="Brasero nain"
-T[171538]="Brasero nain"
-T[171539]="Brasero nain"
-T[171540]="Brasero nain"
-T[171541]="Brasero nain"
-T[171542]="Brasero nain"
-T[171543]="Brasero nain"
-T[171544]="Brasero nain"
-T[171545]="Brasero nain"
-T[171546]="Brasero nain"
-T[171547]="Brasero nain"
-T[171548]="Brasero nain"
-T[171549]="Brasero nain"
-T[171550]="Brasero nain"
-T[171551]="Brasero nain"
-T[171552]="Charbons rougeoyants"
-T[171553]="Brasero nain"
-T[171554]="Brasero nain"
-T[171555]="Brasero nain"
-T[171556]="Boîte aux lettres"
-T[171557]="Brasero nain"
-T[171558]="Brasero nain"
-T[171559]="Brasero nain"
-T[171560]="Brasero nain"
-T[171561]="Brasero nain"
-T[171562]="Brasero nain"
-T[171563]="Brasero nain"
-T[171564]="Brasero nain"
-T[171565]="Brasero nain"
-T[171566]="Brasero nain"
-T[171569]="Chaise en bois"
-T[171570]="Chaise en bois"
-T[171571]="Chaise en bois"
-T[171572]="Chaise en bois"
-T[171573]="Chaise en bois"
-T[171574]="Chaise en bois"
-T[171575]="Chaise en bois"
-T[171576]="Chaise en bois"
-T[171577]="Chaise en bois"
-T[171578]="Chaise en bois"
-T[171579]="Chaise en bois"
-T[171580]="Chaise en bois"
-T[171581]="Chaise en bois"
-T[171582]="Chaise en bois"
-T[171583]="Chaise en bois"
-T[171584]="Chaise en bois"
-T[171585]="Chaise en bois"
-T[171586]="Chaise en bois"
-T[171587]="Chaise de nains à haut dossier"
-T[171588]="Chaise de nains à haut dossier"
-T[171589]="Chaise en bois"
-T[171590]="Chaise en bois"
-T[171591]="Chaise en bois"
-T[171592]="Chaise en bois"
-T[171593]="Chaise en bois"
-T[171594]="Chaise en bois"
-T[171595]="Chaise en bois"
-T[171596]="Chaise en bois"
-T[171597]="Chaise en bois"
-T[171598]="Chaise en bois"
-T[171599]="Chaise en bois"
-T[171600]="Chaise de nains à haut dossier"
-T[171601]="Chaise de nains à haut dossier"
-T[171602]="Chaise en bois"
-T[171603]="Chaise en bois"
-T[171604]="Chaise en bois"
-T[171605]="Chaise en bois"
-T[171606]="Chaise en bois"
-T[171607]="Chaise en bois"
-T[171608]="Chaise en bois"
-T[171609]="Chaise en bois"
-T[171610]="Chaise en bois"
-T[171611]="Chaise en bois"
-T[171612]="Chaise en bois"
-T[171613]="Chaise en bois"
-T[171614]="Chaise en bois"
-T[171615]="Chaise de nains à haut dossier"
-T[171616]="Chaise de nains à haut dossier"
-T[171617]="Chaise de nains à haut dossier"
-T[171618]="Chaise de nains à haut dossier"
-T[171623]="Brasero nain"
-T[171624]="Brasero nain"
-T[171625]="Brasero nain"
-T[171626]="Brasero nain"
-T[171627]="Brasero nain"
-T[171628]="Brasero nain"
-T[171629]="Chaise en bois"
-T[171630]="Chaise en bois"
-T[171631]="Chaise en bois"
-T[171632]="Chaise en bois"
-T[171633]="Brasero nain"
-T[171634]="Brasero nain"
-T[171635]="Brasero nain"
-T[171636]="Brasero nain"
-T[171638]="Brasero nain"
-T[171639]="Brasero nain"
-T[171640]="Brasero nain"
-T[171641]="Brasero nain"
-T[171642]="Brasero nain"
-T[171643]="Brasero nain"
-T[171644]="Brasero nain"
-T[171645]="Brasero nain"
-T[171646]="Chaise en bois"
-T[171647]="Chaise en bois"
-T[171648]="Chaise de nains à haut dossier"
-T[171649]="Chaise de nains à haut dossier"
-T[171650]="Chaise en bois"
-T[171651]="Chaise en bois"
-T[171652]="Chaise de nains à haut dossier"
-T[171653]="Chaise de nains à haut dossier"
-T[171654]="Chaise en bois"
-T[171655]="Chaise en bois"
-T[171656]="Chaise en bois"
-T[171657]="Chaise en bois"
-T[171658]="Chaise en bois"
-T[171659]="Chaise en bois"
-T[171660]="Chaise en bois"
-T[171661]="Chaise en bois"
-T[171664]="Chaise en bois"
-T[171665]="Chaise en bois"
-T[171666]="Chaise en bois"
-T[171667]="Chaise en bois"
-T[171668]="Chaise en bois"
-T[171669]="Chaise en bois"
-T[171670]="Chaise en bois"
-T[171671]="Chaise en bois"
-T[171672]="Chaise en bois"
-T[171673]="Chaise en bois"
-T[171678]="Chaise en bois"
-T[171679]="Chaise en bois"
-T[171680]="Chaise de nains à haut dossier"
-T[171681]="Chaise de nains à haut dossier"
-T[171682]="Chaise en bois"
-T[171683]="Chaise en bois"
-T[171684]="Chaise en bois"
-T[171685]="Chaise en bois"
-T[171686]="Chaise en bois"
-T[171687]="Chaise en bois"
-T[171688]="Chaise en bois"
-T[171689]="Chaise en bois"
-T[171690]="Chaise en bois"
-T[171691]="Chaise en bois"
-T[171692]="Brasero nain"
-T[171693]="Brasero nain"
-T[171694]="Brasero nain"
-T[171695]="Brasero nain"
-T[171696]="Brasero nain"
-T[171697]="Brasero nain"
-T[171698]="Brasero nain"
-T[171699]="Boîte aux lettres"
-T[171700]="Brasero nain"
-T[171701]="Brasero nain"
-T[171702]="Brasero nain"
-T[171703]="Brasero nain"
-T[171704]="Armurerie de Forgefer"
-T[171705]="Brasero nain"
-T[171706]="Brasero nain"
-T[171707]="Brasero nain"
-T[171708]="La Garde militaire"
-T[171709]="Le Haut Siège"
-T[171710]="Hall des Explorateurs"
-T[171711]="Le Haut Siège"
-T[171712]="Hall des Explorateurs"
-T[171713]="Enclume"
-T[171714]="Enclume"
-T[171715]="La Grande Enclume"
-T[171716]="Forge"
-T[171717]="Forge"
-T[171722]="Chaise en bois"
-T[171723]="Chaise en bois"
-T[171724]="Chaise en bois"
-T[171725]="Chaise en bois"
-T[171726]="Chaise en bois"
-T[171727]="Chaise de nains à haut dossier"
-T[171728]="Chaise de nains à haut dossier"
-T[171729]="Chaise en bois"
-T[171730]="Chaise en bois"
-T[171731]="Chaise en bois"
-T[171732]="Chaise en bois"
-T[171733]="Chaise en bois"
-T[171734]="Chaise en bois"
-T[171735]="Chaise en bois"
-T[171736]="Chaise en bois"
-T[171737]="Chaise en bois"
-T[171738]="Chaise en bois"
-T[171739]="Chaise en bois"
-T[171740]="Chaise en bois"
-T[171741]="Chaise en bois"
-T[171742]="Poêle ventru"
-T[171743]="Poêle ventru"
-T[171744]="Chaise en bois"
-T[171745]="Chaise en bois"
-T[171746]="Chaise en bois"
-T[171747]="Chaise en bois"
-T[171748]="Potions et mixtures de Baiedesbulles"
-T[171749]="Les choses qui font boum !"
-T[171750]="Brasero nain"
-T[171751]="Brasero nain"
-T[171752]="Boîte aux lettres"
-T[171753]="Brasero nain"
-T[171754]="Brasero nain"
-T[171755]="Brasero nain"
-T[171756]="Brasero nain"
-T[171757]="Brasero nain"
-T[171758]="Brasero nain"
-T[171759]="Brasero nain"
-T[171760]="Brasero nain"
-T[171761]="Brasero nain"
-T[171762]="Brasero nain"
-T[171763]="Brasero nain"
-T[171764]="Brasero nain"
-T[171765]="Brasero nain"
-T[171766]="La Grande Forge"
-T[171767]="Brasero nain"
-T[171768]="Brasero nain"
-T[171769]="Brasero nain"
-T[171770]="Composants de Longuebaie"
-T[171771]="Chaise en bois"
-T[171772]="Chaise en bois"
-T[171773]="Chaise en bois"
-T[171774]="Chaise en bois"
-T[171775]="Chaise en bois"
-T[171776]="Chaise en bois"
-T[171938]="Pomme de cactus"
-T[171939]="Fleur-de-chant corrompue"
-T[171940]="Fleur-de-chant purifiée"
-T[171941]="Tonneau piège"
-T[171942]="Fleur-de-chant corrompue"
-T[171943]="Fleur-de-chant purifiée"
-T[172911]="L'Enclume noire"
-T[172941]="Brasier puissant"
-T[172942]="Brasier puissant"
-T[172944]="Brasier puissant"
-T[172945]="Brasier puissant"
-T[172946]="Brasier puissant"
-T[172947]="Brasier puissant"
-T[172948]="Brasier puissant"
-T[172949]="Brasier puissant"
-T[172950]="Brasier puissant"
-T[172951]="Brasier puissant"
-T[172952]="Brasier puissant"
-T[172953]="Brasier puissant"
-T[172954]="Brasier puissant"
-T[172955]="Brasier puissant"
-T[172956]="Brasier puissant"
-T[172957]="Vallée de la Sagesse"
-T[172958]="Vallée de l'Honneur"
-T[172959]="La Herse"
-T[172960]="La Faille de l'Ombre"
-T[172961]="Vallée des Esprits"
-T[172962]="Vallée de la Sagesse"
-T[172963]="La Herse"
-T[172964]="Vallée de l'Honneur"
-T[172965]="Vallée des Esprits"
-T[172966]="Vallée des Esprits"
-T[172967]="Vallée des Esprits"
-T[172968]="Vallée des Esprits"
-T[172969]="Vallée des Esprits"
-T[172970]="Vallée des Esprits"
-T[172971]="Porte des serres"
-T[172972]="Porte des serres"
-T[172973]="La Faille de l'Ombre"
-T[172974]="Vallée de la Sagesse"
-T[172975]="La Faille de l'Ombre"
-T[172976]="Vallée de la Sagesse"
-T[172977]="La Herse"
-T[172978]="La forteresse de Thrall"
-T[172979]="La Herse"
-T[172980]="La Faille de l'Ombre"
-T[172981]="Vallée de l'Honneur"
-T[172982]="Vallée de la Force"
-T[172983]="La Faille de l'Ombre"
-T[172984]="Vallée de l'Honneur"
-T[172985]="Vallée de la Sagesse"
-T[172986]="Porte principale d'Orgrimmar"
-T[172987]="La Faille de l'Ombre"
-T[172988]="Vallée de la Force"
-T[172989]="Vallée de l'Honneur"
-T[172990]="Vallée de la Sagesse"
-T[172991]="Porte principale d'Orgrimmar"
-T[172992]="La Herse"
-T[172993]="Vallée de la Force"
-T[172994]="Porte principale d'Orgrimmar"
-T[172995]="Vallée des Esprits"
-T[172996]="Vallée de la Force"
-T[172997]="Porte principale d'Orgrimmar"
-T[173006]="Composants Furie-des-esprits"
-T[173007]="Brasier puissant"
-T[173008]="Brasier puissant"
-T[173009]="Brasier puissant"
-T[173010]="Brasier puissant"
-T[173011]="Brasier puissant"
-T[173012]="Brasier puissant"
-T[173013]="Brasier puissant"
-T[173014]="Etal de viande"
-T[173015]="Etal de viande"
-T[173016]="Fosse à feu de Borstan"
-T[173017]="Equipement des voyageurs de Gotri"
-T[173018]="Les étoffes de Magar"
-T[173019]="Brasier puissant"
-T[173020]="Arboretum de Jandi"
-T[173021]="Chez Yelmak. Alchimie et potions"
-T[173022]="Runes de Godan"
-T[173023]="Brasier puissant"
-T[173024]="Récupération Droffers et fils"
-T[173025]="Fruits importés de Strangleronce"
-T[173026]="Etal de viande"
-T[173027]="Brasier puissant"
-T[173028]="Brasier puissant"
-T[173029]="Brasier puissant"
-T[173030]="Brasier puissant"
-T[173031]="Brasier puissant"
-T[173032]="Brasier puissant"
-T[173033]="Brasier puissant"
-T[173034]="Brasier puissant"
-T[173035]="Brasier puissant"
-T[173036]="Brasier puissant"
-T[173037]="Brasier puissant"
-T[173038]="Brasier puissant"
-T[173039]="Brasier puissant"
-T[173040]="Brasier puissant"
-T[173041]="Brasier puissant"
-T[173042]="Brasier puissant"
-T[173043]="Brasier puissant"
-T[173044]="Artisans du cuir de kodo"
-T[173045]="Brasier puissant"
-T[173046]="Brasier puissant"
-T[173047]="Boîte aux lettres"
-T[173048]="Brasier puissant"
-T[173049]="Brasier puissant"
-T[173050]="Brasier puissant"
-T[173051]="Brasier puissant"
-T[173052]="Brasier puissant"
-T[173053]="Brasier puissant"
-T[173054]="Brasier puissant"
-T[173055]="Brasier puissant"
-T[173056]="Marché d'Asoran"
-T[173057]="Brasier puissant"
-T[173058]="Brasier puissant"
-T[173059]="Brasier puissant"
-T[173060]="Brasier puissant"
-T[173061]="Brasier puissant"
-T[173062]="Brasier puissant"
-T[173063]="Forge"
-T[173064]="Forge"
-T[173065]="Enclume"
-T[173066]="Enclume"
-T[173067]="Brasier puissant"
-T[173068]="Brasier puissant"
-T[173069]="Brasier puissant"
-T[173070]="Brasier puissant"
-T[173071]="Brasier puissant"
-T[173072]="Brasier puissant"
-T[173073]="Brasier puissant"
-T[173074]="Brasier puissant"
-T[173075]="Brasier puissant"
-T[173076]="Brasier puissant"
-T[173077]="Brasier puissant"
-T[173078]="Armes de légende"
-T[173079]="Harnais de Kiro"
-T[173080]="Fabricant d'arcs d'Orgrimmar"
-T[173081]="Mine du Canyon rouge"
-T[173082]="Atelier de Nogg"
-T[173083]="L'Enclume ardente"
-T[173084]="Hall des braves"
-T[173085]="Hall du chasseur"
-T[173086]="Articles de pêche de Lumak"
-T[173087]="Brasier puissant"
-T[173088]="Brasier puissant"
-T[173089]="Brasier puissant"
-T[173090]="Brasier puissant"
-T[173091]="Brasier puissant"
-T[173092]="Brasier puissant"
-T[173093]="Brasier puissant"
-T[173094]="Enclume"
-T[173095]="Forge"
-T[173096]="Brasier puissant"
-T[173097]="Brasier puissant"
-T[173098]="Brasier puissant"
-T[173099]="Brasier puissant"
-T[173100]="Brasier puissant"
-T[173101]="Brasier puissant"
-T[173102]="Brasier puissant"
-T[173103]="Brasier puissant"
-T[173104]="Brasier puissant"
-T[173105]="Brasier puissant"
-T[173106]="Brasier puissant"
-T[173107]="Marmite orque"
-T[173108]="Etal de viande"
-T[173109]="Etal de viande"
-T[173110]="Brasier puissant"
-T[173111]="Brasier puissant"
-T[173112]="Brasier puissant"
-T[173113]="Brasier puissant"
-T[173114]="Brasier puissant"
-T[173115]="Brasier puissant"
-T[173116]="Brasier puissant"
-T[173117]="Brasier puissant"
-T[173118]="Brasier puissant"
-T[173119]="Brasier puissant"
-T[173120]="Brasier puissant"
-T[173121]="Brasier puissant"
-T[173122]="Brasier puissant"
-T[173123]="Brasier puissant"
-T[173125]="Brasier puissant"
-T[173127]="Brasier puissant"
-T[173128]="Brasier puissant"
-T[173129]="Brasier puissant"
-T[173130]="Brasier puissant"
-T[173131]="Brasier puissant"
-T[173132]="Brasier puissant"
-T[173133]="Brasier puissant"
-T[173134]="Brasier puissant"
-T[173135]="Brasier puissant"
-T[173136]="Brasier puissant"
-T[173137]="Brasier puissant"
-T[173138]="Brasier puissant"
-T[173139]="Brasier puissant"
-T[173140]="Brasier puissant"
-T[173141]="Brasier puissant"
-T[173142]="Brasier puissant"
-T[173143]="Brasier puissant"
-T[173144]="Brasier puissant"
-T[173145]="Brasier puissant"
-T[173146]="Brasier puissant"
-T[173147]="Brasier puissant"
-T[173148]="Brasier puissant"
-T[173149]="Brasier puissant"
-T[173150]="Brasier puissant"
-T[173151]="Brasier puissant"
-T[173152]="Brasier puissant"
-T[173153]="Brasier puissant"
-T[173154]="Brasier puissant"
-T[173155]="Brasier puissant"
-T[173156]="Brasier puissant"
-T[173157]="Bâtons Fureur-du-ciel"
-T[173158]="Brasier puissant"
-T[173159]="Brasier puissant"
-T[173160]="Autel des esprits"
-T[173161]="Pavillon de Buissombre"
-T[173162]="La survie du plus fort"
-T[173163]="Brasier puissant"
-T[173164]="Brasier puissant"
-T[173165]="Brasier puissant"
-T[173166]="Brasier puissant"
-T[173167]="Brasier puissant"
-T[173168]="La lente lame"
-T[173169]="Poisons de Rekkul"
-T[173170]="Confrérie Ombrevive"
-T[173171]="Brasier puissant"
-T[173172]="Brasier puissant"
-T[173173]="Composants d'Ombregouffre"
-T[173174]="Champignons de la terre noire"
-T[173175]="Brasier puissant"
-T[173176]="Brasier puissant"
-T[173177]="Bâtons et baguettes en bois de fer"
-T[173178]="Brasier puissant"
-T[173179]="Brasier puissant"
-T[173180]="Brasier puissant"
-T[173181]="Brasier puissant"
-T[173182]="Brasier puissant"
-T[173183]="Brasier puissant"
-T[173184]="Brasier puissant"
-T[173185]="Brasier puissant"
-T[173186]="Brasier puissant"
-T[173187]="Brasier puissant"
-T[173188]="Brasier puissant"
-T[173189]="Brasier puissant"
-T[173190]="Brasier puissant"
-T[173191]="Brasier puissant"
-T[173192]="Brasier puissant"
-T[173193]="Brasier puissant"
-T[173194]="Brasier puissant"
-T[173195]="Brasier puissant"
-T[173196]="Brasier puissant"
-T[173197]="Brasier puissant"
-T[173198]="Brasier puissant"
-T[173199]="Brasier puissant"
-T[173200]="Brasier puissant"
-T[173202]="Armures de cuir et d'acier de Soran"
-T[173203]="Fournitures générales d'Orgrimmar"
-T[173204]="Brasier puissant"
-T[173205]="Brasier puissant"
-T[173206]="Brasier puissant"
-T[173207]="Brasier puissant"
-T[173208]="Etal de viande"
-T[173209]="Etal de viande"
-T[173210]="Brasier puissant"
-T[173211]="Brasier puissant"
-T[173212]="Brasier puissant"
-T[173213]="Brasier puissant"
-T[173214]="Brasier puissant"
-T[173215]="La hache brisée"
-T[173216]="Banque d'Orgrimmar"
-T[173217]="La gargote"
-T[173218]="Espingoles imports"
-T[173219]="La Tour des cieux"
-T[173220]="Ambassade de la Horde"
-T[173221]="Boîte aux lettres"
-T[173222]="Hôtel des ventes d'Orgrimmar"
-T[173223]="Brasier puissant"
-T[173224]="Brasier puissant"
-T[173225]="Brasier puissant"
-T[173226]="Brasier puissant"
-T[173232]="Plans de forgeron"
-T[173234]="Plans de forgeron"
-T[173265]="Toilettes en bois"
-T[173266]="Livre de Bonnacier"
-T[173284]="Navetille corrompue"
-T[173324]="Dragon nocturne corrompu"
-T[173325]="Dragon nocturne purifié"
-T[173326]="Fleur-de-vent purifiée"
-T[173327]="Fleur-de-vent corrompue"
-T[174045]="La Forge noire"
-T[174407]="Chaise"
-T[174408]="Chaise"
-T[174409]="Chaise"
-T[174410]="Chaise"
-T[174411]="Chaise"
-T[174412]="Chaise"
-T[174413]="Chaise"
-T[174414]="Chaise"
-T[174415]="Chaise"
-T[174416]="Chaise"
-T[174417]="Chaise"
-T[174418]="Chaise"
-T[174419]="Chaise"
-T[174420]="Chaise"
-T[174421]="Chaise"
-T[174422]="Chaise"
-T[174423]="Chaise"
-T[174424]="Chaise"
-T[174425]="Chaise"
-T[174426]="Chaise"
-T[174427]="Chaise"
-T[174428]="Chaise"
-T[174429]="Chaise"
-T[174430]="Chaise"
-T[174431]="Chaise"
-T[174432]="Chaise"
-T[174433]="Chaise"
-T[174434]="Chaise"
-T[174435]="Chaise"
-T[174436]="Chaise"
-T[174437]="Chaise"
-T[174438]="Chaise"
-T[174439]="Chaise"
-T[174440]="Chaise"
-T[174441]="Chaise"
-T[174442]="Chaise"
-T[174443]="Chaise"
-T[174444]="Chaise"
-T[174445]="Chaise"
-T[174446]="Chaise"
-T[174447]="Chaise"
-T[174448]="Chaise"
-T[174449]="Chaise"
-T[174450]="Chaise"
-T[174451]="Chaise"
-T[174452]="Chaise"
-T[174453]="Chaise"
-T[174454]="Chaise"
-T[174455]="Chaise"
-T[174456]="Chaise"
-T[174457]="Chaise"
-T[174458]="Chaise"
-T[174459]="Chaise"
-T[174460]="Chaise"
-T[174461]="Chaise"
-T[174462]="Chaise"
-T[174463]="Chaise"
-T[174464]="Chaise"
-T[174465]="Chaise"
-T[174466]="Chaise"
-T[174467]="Chaise"
-T[174468]="Chaise"
-T[174469]="Chaise"
-T[174470]="Chaise"
-T[174471]="Chaise"
-T[174472]="Chaise"
-T[174473]="Chaise"
-T[174474]="Chaise"
-T[174475]="Chaise"
-T[174476]="Chaise"
-T[174477]="Chaise"
-T[174478]="Chaise"
-T[174479]="Chaise"
-T[174480]="Chaise"
-T[174481]="Chaise"
-T[174482]="Chaise"
-T[174483]="Chaise"
-T[174484]="Chaise"
-T[174485]="Chaise"
-T[174486]="Chaise"
-T[174487]="Chaise"
-T[174488]="Chaise"
-T[174489]="Chaise"
-T[174490]="Chaise"
-T[174491]="Chaise"
-T[174492]="Chaise"
-T[174493]="Chaise"
-T[174494]="Chaise"
-T[174495]="Chaise"
-T[174496]="Chaise"
-T[174497]="Chaise"
-T[174498]="Chaise"
-T[174499]="Chaise"
-T[174500]="Chaise"
-T[174501]="Chaise"
-T[174502]="Chaise"
-T[174503]="Chaise"
-T[174504]="Chaise"
-T[174505]="Chaise"
-T[174506]="Chaise"
-T[174507]="Chaise"
-T[174508]="Chaise"
-T[174509]="Chaise"
-T[174510]="Chaise"
-T[174511]="Chaise"
-T[174512]="Chaise"
-T[174513]="Chaise"
-T[174514]="Chaise"
-T[174515]="Chaise"
-T[174516]="Chaise"
-T[174517]="Chaise"
-T[174518]="Chaise"
-T[174519]="Chaise"
-T[174520]="Chaise"
-T[174521]="Chaise"
-T[174522]="Chaise"
-T[174523]="Chaise"
-T[174524]="Chaise"
-T[174525]="Chaise"
-T[174526]="Chaise"
-T[174527]="Chaise"
-T[174528]="Chaise"
-T[174529]="Chaise"
-T[174530]="Chaise"
-T[174531]="Chaise"
-T[174532]="Chaise"
-T[174533]="Chaise"
-T[174534]="Chaise"
-T[174535]="Chaise"
-T[174536]="Chaise"
-T[174537]="Chaise"
-T[174538]="Chaise"
-T[174539]="Chaise"
-T[174540]="Chaise"
-T[174541]="Chaise"
-T[174542]="Chaise"
-T[174543]="Chaise"
-T[174544]="Chaise"
-T[174545]="Chaise"
-T[174546]="Chaise"
-T[174547]="Chaise"
-T[174548]="Chaise"
-T[174549]="Chaise"
-T[174550]="Chaise"
-T[174551]="Chaise"
-T[174552]="Chaise"
-T[174553]="Porte secrète"
-T[174554]="Porte de coffre relique"
-T[174555]="Porte de coffre relique"
-T[174556]="Porte de coffre relique"
-T[174557]="Porte de coffre relique"
-T[174558]="Porte de coffre relique"
-T[174559]="Porte de coffre relique"
-T[174560]="Porte de coffre relique"
-T[174561]="Porte de coffre relique"
-T[174562]="Porte de coffre relique"
-T[174563]="Porte de coffre relique"
-T[174564]="Porte de coffre relique"
-T[174565]="Coffre sombre"
-T[174566]="Porte de coffre relique"
-T[174594]="Fleur-de-chant corrompue"
-T[174595]="Fleur-de-chant corrompue"
-T[174596]="Fleur-de-chant corrompue"
-T[174597]="Fleur-de-chant corrompue"
-T[174598]="Fleur-de-chant corrompue"
-T[174599]="Fleur-de-vent corrompue"
-T[174600]="Fleur-de-vent corrompue"
-T[174601]="Fleur-de-vent corrompue"
-T[174602]="Fleur-de-vent corrompue"
-T[174603]="Fleur-de-vent corrompue"
-T[174604]="Fleur-de-vent corrompue"
-T[174605]="Navetille corrompue"
-T[174606]="Navetille corrompue"
-T[174607]="Navetille corrompue"
-T[174608]="Dragon nocturne corrompu"
-T[174609]="Dragon nocturne purifié"
-T[174610]="Fleur-de-chant purifiée"
-T[174612]="Fleur-de-chant purifiée"
-T[174613]="Fleur-de-chant purifiée"
-T[174614]="Fleur-de-chant purifiée"
-T[174615]="Fleur-de-chant purifiée"
-T[174616]="Fleur-de-vent purifiée"
-T[174617]="Fleur-de-vent purifiée"
-T[174618]="Fleur-de-vent purifiée"
-T[174619]="Fleur-de-vent purifiée"
-T[174620]="Fleur-de-vent purifiée"
-T[174621]="Fleur-de-vent purifiée"
-T[174622]="Navetille purifiée"
-T[174623]="Navetille purifiée"
-T[174624]="Navetille purifiée"
-T[174625]="Navetille purifiée"
-T[174626]="Porte de la Scholomance"
-T[174682]="Attention aux pterreurdactyles"
-T[174683]="Manuel de J.D."
-T[174684]="Dragon nocturne corrompu"
-T[174685]="Dragon nocturne purifié"
-T[174686]="Navetille corrompue"
-T[174687]="Navetille purifiée"
-T[174698]="Chaise"
-T[174699]="Chaise"
-T[174708]="Fleur-de-vent corrompue"
-T[174709]="Fleur-de-vent corrompue"
-T[174710]="Fleur-de-vent purifiée"
-T[174711]="Fleur-de-vent purifiée"
-T[174712]="Fleur-de-chant corrompue"
-T[174713]="Fleur-de-chant corrompue"
-T[174714]="Fleur-de-chant purifiée"
-T[174715]="Fleur-de-chant purifiée"
-T[174728]="Caisse endommagée"
-T[174729]="Feu de joie"
-T[174730]="Feu de joie"
-T[174744]="Brasero d'Ombreforge"
-T[174745]="Brasero d'Ombreforge"
-T[174746]="Note gravée"
-T[174792]="Cristal de silithide Gorishi"
-T[174846]="Brasier ardent"
-T[174847]="Brasier puissant"
-T[174848]="Equipement de test"
-T[174857]="Fournitures générales de Jazzik"
-T[174858]="Armes importées de Ferronzar"
-T[174859]="Brasier ardent"
-T[174862]="Fourneau"
-T[174863]="Fourneau"
-T[174872]="Fourneau"
-T[174875]="Chaise"
-T[174876]="Chaise"
-T[174877]="Chaise"
-T[174878]="Chaise"
-T[174879]="Chaise"
-T[174880]="Chaise"
-T[174881]="Chaise"
-T[174882]="Chaise"
-T[174883]="Chaise"
-T[174884]="Chaise"
-T[174885]="Chaise"
-T[174886]="Chaise"
-T[174887]="Chaise"
-T[174888]="Chaise"
-T[174889]="Chaise"
-T[174890]="Chaise"
-T[174891]="Chaise"
-T[174892]="Chaise"
-T[174893]="Chaise"
-T[174894]="Chaise"
-T[174895]="Chaise"
-T[174896]="Chaise"
-T[174897]="Chaise"
-T[174898]="Chaise"
-T[174899]="Chaise"
-T[174900]="Chaise"
-T[174901]="Chaise"
-T[174902]="Chaise"
-T[174903]="Chaise"
-T[174904]="Chaise"
-T[174905]="Chaise"
-T[174906]="Chaise"
-T[174907]="Chaise"
-T[174908]="Chaise"
-T[174909]="Chaise"
-T[174910]="Chaise"
-T[174911]="Chaise"
-T[174932]="Chaise"
-T[174933]="Chaise"
-T[174934]="Chaise"
-T[174935]="Chaise"
-T[174936]="Chaise"
-T[174937]="Chaise"
-T[174938]="Chaise"
-T[174939]="Chaise"
-T[174940]="Chaise"
-T[174941]="Chaise"
-T[174942]="Chaise"
-T[174943]="Chaise"
-T[174944]="Chaise"
-T[174945]="Chaise"
-T[174954]="Chaise en bois"
-T[174955]="Chaise en bois"
-T[174956]="Chaise en bois"
-T[174957]="Chaise en bois"
-T[174958]="Chaise en bois"
-T[174959]="Chaise en bois"
-T[174960]="Chaise en bois"
-T[174961]="Chaise en bois"
-T[174962]="Chaise en bois"
-T[174963]="Chaise en bois"
-T[174964]="Chaise en bois"
-T[174965]="Chaise en bois"
-T[174966]="Chaise en bois"
-T[174967]="Chaise en bois"
-T[174994]="Chaise en bois"
-T[174995]="Chaise en bois"
-T[174996]="Chaise en bois"
-T[174997]="Chaise en bois"
-T[174998]="Chaise en bois"
-T[175075]="Brasero"
-T[175076]="Brasero"
-T[175078]="Enclume"
-T[175084]="Le Brille-o-Matic 5200"
-T[175085]="Le Brille-o-Matic 5200"
-T[175104]="Feu de camp"
-T[175124]="Oeuf de la colonie"
-T[175144]="Forge"
-T[175145]="Enclume"
-T[175146]="Brasero de cuisine"
-T[175148]="Doodad_UndeadCampFire25"
-T[175149]="Doodad_GeneralMedChair02"
-T[175150]="Doodad_GeneralMedChair03"
-T[175151]="Doodad_GeneralMedChair04"
-T[175153]="Prophète ardent Sortie"
-T[175165]="Coffret de l'Aube argentée"
-T[175166]="Coffret du Voile de brume"
-T[175167]="Porte de la Chambre des visions"
-T[175179]="Feu de camp"
-T[175180]="Feu de camp"
-T[175181]="Feu de camp"
-T[175185]="Doodad_Drake_Rider_portcullis"
-T[175186]="Doodad_Portcullis_TOBOSSROOMS"
-T[175187]="Doodad_DarkIronDwarfRune_A01"
-T[175194]="Rune de la salle 7"
-T[175195]="Rune de la salle 3"
-T[175196]="Rune de la salle 6"
-T[175197]="Rune de la salle 1"
-T[175198]="Rune de la salle 5"
-T[175199]="Rune de la salle 2"
-T[175200]="Rune de la salle 4"
-T[175207]="Créature marine échouée"
-T[175226]="Créature marine échouée"
-T[175227]="Créature marine échouée"
-T[175230]="Créature marine échouée"
-T[175233]="Créature marine échouée"
-T[175244]="Prophète ardent Entrée"
-T[175245]="Flamme du père"
-T[175246]="Cage de Kibler"
-T[175247]="Cage de Kibler"
-T[175248]="Cage de Kibler"
-T[175249]="Cage de Kibler"
-T[175265]="Equipement de test"
-T[175266]="Doodad_DarkIronDwarfRune_A01"
-T[175267]="Doodad_DarkIronDwarfRune_B01"
-T[175268]="Doodad_DarkIronDwarfRune_c01"
-T[175269]="Doodad_DarkIronDwarfRune_d01"
-T[175270]="Doodad_DarkIronDwarfRune_e01"
-T[175271]="Doodad_DarkIronDwarfRune_f01"
-T[175272]="Doodad_DarkIronDwarfRune_g01"
-T[175284]="Feu de camp"
-T[175285]="Feu de camp"
-T[175286]="Feu de camp"
-T[175287]="Brasero"
-T[175288]="Doodad_SmallBrazierPurple05"
-T[175289]="Doodad_MediumBrazierPurple05"
-T[175290]="Doodad_MediumBrazierPurple06"
-T[175291]="Doodad_MediumBrazierPurple07"
-T[175292]="Doodad_MediumBrazierPurple08"
-T[175293]="Doodad_MediumBrazierPurple09"
-T[175294]="Doodad_OrcSign_DarkfireEnclave"
-T[175298]="Brasero"
-T[175305]="Doodad_MediumBrazierPurple10"
-T[175307]="Doodad_OrcSign_ShadowdeepReagents"
-T[175308]="Doodad_OrcSign_DarkEarth"
-T[175310]="Doodad_MediumBrazierPurple13"
-T[175312]="Brasier puissant"
-T[175313]="Brasier puissant"
-T[175314]="Brasier puissant"
-T[175315]="Brasier puissant"
-T[175316]="Brasier puissant"
-T[175317]="Brasier puissant"
-T[175318]="Brasier puissant"
-T[175319]="Enclave de Sombrefeu"
-T[175320]="AVIS DE RECHERCHE : Fondeboue !"
-T[175324]="Eclats cognegivre"
-T[175329]="Réserves de noix des Noirbois"
-T[175330]="Réserves de fruits des Noirbois"
-T[175331]="Réserves de céréales des Noirbois"
-T[175334]="Affaires de Bijou"
-T[175335]="Feu de joie"
-T[175350]="Doodad_SmallPortcullis04"
-T[175351]="Doodad_SmallPortcullis03"
-T[175352]="Porte de la place du Roi"
-T[175353]="Porte de la place du Roi"
-T[175354]="Doodad_SmallPortcullis09"
-T[175355]="Doodad_SmallPortcullis08"
-T[175356]="Porte du Défi"
-T[175357]="Porte du Défi"
-T[175358]="Porte de la Place du massacre"
-T[175359]="Doodad_SmallPortcullis11"
-T[175368]="Porte de l'entrée de service"
-T[175369]="Entrée de service de la place des Anciens"
-T[175370]="Doodad_SmallPortcullis05"
-T[175372]="Doodad_LargePortcullis04"
-T[175373]="Doodad_LargePortcullis05"
-T[175374]="Doodad_LargePortcullis06"
-T[175375]="Doodad_LargePortcullis01"
-T[175376]="Doodad_LargePortcullis02"
-T[175377]="Doodad_LargePortcullis03"
-T[175379]="Doodad_ZigguratDoor02"
-T[175380]="Doodad_ZigguratDoor01"
-T[175381]="Doodad_ZigguratDoor03"
-T[175382]="Coffret de Frèteruine"
-T[175383]="Enclume"
-T[175384]="Oeuf de wyverne de Haut-perchoir"
-T[175385]="Tablette de Sombrepierre"
-T[175404]="Riche filon de thorium"
-T[175405]="Doodad_ZigguratDoor04"
-T[175407]="Plume de chouettard lunaire"
-T[175433]="Allée du Festival"
-T[175434]="Place des Croisés"
-T[175435]="Place du Roi"
-T[175436]="Allée du Festival"
-T[175437]="Place des Croisés"
-T[175438]="Allée du Marché"
-T[175439]="Place du Roi"
-T[175440]="Place des Anciens"
-T[175441]="Place des Anciens"
-T[175442]="Allée du Festival"
-T[175443]="Allée du Marché"
-T[175444]="Porte principale"
-T[175445]="Allée du Marché"
-T[175447]="Porte principale"
-T[175449]="Place du massacre"
-T[175450]="Place des Anciens"
-T[175454]="Place des Anciens"
-T[175455]="Place du massacre"
-T[175457]="Place des Croisés"
-T[175458]="Allée du Marché"
-T[175459]="Vers la vallée de Strangleronce"
-T[175460]="Allée du Marché"
-T[175461]="Entrée de service"
-T[175462]="Le Défi"
-T[175463]="Allée du Festival"
-T[175466]="Funérarium Kirtonos frères"
-T[175467]="Magasin général de Goodman"
-T[175469]="Pistolets de Pierce"
-T[175470]="Boutique d'Angelista"
-T[175471]="La taverne du Corbeau de pierre"
-T[175472]="Boucliers et masses de Leeka"
-T[175474]="Auberge Bayberry"
-T[175477]="Enoyls Ingénierie, Inc."
-T[175478]="Échoppe magique de Chilton"
-T[175479]="Héritage d'acier - Belles armes"
-end)
+if not (BayzUI_Data and BayzUI_Data._WantLocale and BayzUI_Data._WantLocale("frFR") and BayzUI_Data._RegisterPacked) then return end
+BayzUI_Data._RegisterPacked("Names-frFR", "sv", "npc", [=[
+3	Dévoreur
+6	Vermine kobold
+30	Araignée forestière
+36	Golem des moissons
+38	Nervi défias
+40	Mineur kobold
+43	Araignée minière
+48	Guerrier squelette
+54	Corina Steele
+60	Ruklar le trappeur
+61	Thuros Doigts-agiles
+66	Tharynn Bouden
+68	Guet de Hurlevent
+69	Loup des bois malade
+74	Kurran Steele
+78	Janos Maillepogne
+79	Narg le Sous-chef
+80	Travailleur kobold
+92	Elémentaire de roche
+94	Vide-gousset défias
+95	Contrebandier défias
+98	Sous-chef Rivepatte
+99	Morgaine la rusée
+100	Gruff Mord-vite
+103	Garrick Ladétrousse
+113	Sanglier Brocheroc
+114	Gardien des moissons
+115	Moissonneur
+116	Bandit défias
+117	Gnoll Rivepatte
+118	Rôdeur
+119	Longroin
+121	Eclaireur défias
+122	Malandrin défias
+123	Bâtard Rivepatte
+124	Brute Rivepatte
+125	Surveillant Rivepatte
+126	Cours-la-côte murloc
+127	Chasse-marée murloc
+151	Brog Lacouenne
+152	Frère Danil
+154	Grand déchireur
+157	Broche-tripes
+167	Morhan Langue-de-cuivre
+171	Guerrier murloc
+190	Dermot Johns
+193	Draconide bleu
+196	Eagan Tannepeau
+197	Maréchal McBride
+198	Khelden Bremen
+199	Jeune déchireur
+202	Squelette infernal
+203	Mage squelette
+205	Messager Plaie-de-nuit
+206	Croc noir Plaie-de-nuit
+210	Mâcheur d'os
+212	Guerrier Brisepoing
+213	Loup redoutable affamé
+215	Cours-la-nuit défias
+217	Araignée Tisse-venin
+218	Pilleur de tombes
+222	Nillen Andemar
+223	Dan Golthas
+225	Gavin Boinoueux
+226	Morg Boinoueux
+227	Mabel Solaj
+228	Avette Boichu
+232	Ray le fermier
+233	Saldean le fermier
+234	Gryan Roidemantel
+235	Salma Saldean
+237	Fermier Froncebouille
+238	Verna Froncebouille
+239	Tristevin Tonnebière
+240	Maréchal Dughan
+241	Remy « Deux fois »
+244	Maman Champierreux
+246	« Tatie » Bernice Champierreux
+247	Billy Maclure
+248	Mamie Champierreux
+250	Pa Maclure
+251	Maybell Maclure
+252	Tommy Joe Champierreux
+253	William Pilon
+255	Gerard Tiller
+257	Ouvrier kobold
+258	Joshua Maclure
+261	Garde Thomas
+263	Seigneur Ello Bouclenoire
+264	Commandant Althea Bouclenoire
+265	Madame Eva
+266	Wiley le noir
+267	Greffier Daltry
+268	Sirra Von'Indi
+269	Role Dreuger
+270	Conseiller Millstipe
+271	Ambassadeur Berrybuck
+272	Chef Grual
+273	Smitts l'aubergiste
+274	Hann le tavernier
+275	Whit Wantmal
+276	Viktori Prism'Antras
+277	Roberto Pupellyverbos
+278	Sara Timberlain
+279	Morgan Pilon
+285	Murloc
+288	La Tremblote
+289	Abercrombie
+294	Maréchal Haggard
+295	Aubergiste Farley
+297	Conservateur Folsom
+299	Jeune loup malade
+300	Zzarc' Vul
+302	Marie l'aveugle
+311	Sven Yorgen
+313	Theocritus
+315	Stalvan Mantebrume
+325	Hogan Ference
+327	Dent-d'or
+328	Zaldimar Wefhellt
+330	Princesse
+331	Maginor Dumas
+332	Maître Mathias Shaw
+334	Gath'Ilzogg
+335	Roussi
+338	Mazen Mac'Nadir
+340	Kendor Kabonka
+341	Contremaître Oslow
+342	Martie Jainrose
+343	Chef Breanna
+344	Magistrat Salomon
+345	Fouailleventre
+346	Tavernier Daniels
+347	Grison Demi-crin
+348	Zem Leeward
+349	Caporal Keeshan
+352	Dungar Grangodet
+372	Karm Plume-de-fer
+374	Rouage Clinquetourne
+375	Prêtresse Anetta
+376	Grande prêtresse Laurena
+377	Prêtresse Josetta
+379	Darcy
+381	Chef des docks Baren
+382	Maréchal Marris
+383	Jason Mathers
+384	Katie Hunter
+385	Cheval
+390	Entourage porcin
+391	Vieux Troubloeil
+392	Capitaine Grayson
+395	Markus
+397	Morganth
+415	Verner Bongoulot
+423	Bâtard des Carmines
+424	Braconnier des Carmines
+426	Brute des Carmines
+428	Condor redoutable
+429	Tisseur d'ombre Sombrepoil
+430	Mystique des Carmines
+431	Pourfendeur Sombrepoil
+432	Brute Sombrepoil
+433	Gnoll Sombrepoil
+434	Gnoll Sombrepoil enragé
+435	Champion Rochenoire
+436	Exhalombre Rochenoire
+437	Renégat Rochenoire
+440	Grunt Rochenoire
+441	Dragonnet noir
+442	Tarentule
+445	Alpha des Carmines
+446	Cogneur des Carmines
+448	Lardeur
+449	Truand défias
+450	Mage renégat défias
+452	Bandit Rivepatte
+453	Mystique Rivepatte
+454	Jeune Broche-tripes
+456	Oracle mineur murloc
+458	Chasseur murloc
+459	Drusilla La Salle
+460	Alamar Grimm
+461	Demisette Cloyce
+462	Vultros
+464	Garde Parker
+465	Dobbins le tavernier
+466	Général Marcus Jonathan
+467	Le traître défias
+468	Crieur public
+469	Lieutenant Doren
+471	Mère Croc
+472	Fenouillard
+473	Morgan le collecteur
+474	Sorcier-voleur défias
+475	Tunnelier kobold
+476	Géomancien kobold
+480	Golem des moissons rouillé
+481	Détrousseur défias
+482	Elling Trias
+483	Elaine Trias
+485	Estafette Rochenoire
+486	Tharil'zun
+487	Protecteur Bialon
+488	Protecteur Weaver
+489	Protecteur Dutfield
+490	Protecteur Gariel
+491	Intendant Lewis
+494	Gardienne Bukouris
+495	Gardienne Keefer
+499	Gardienne Paige
+500	Eclaireur Rivepatte
+501	Herboriste Rivepatte
+502	Benny Blaanco
+503	Seigneur Malathrom
+504	Trappeur défias
+505	Grande tarentule
+506	Sergent Promptegriffe
+507	Fenros
+511	Goule folle
+513	Lanceur de filet murloc
+514	Argus le forgeron
+515	Ecumeur murloc
+517	Oracle murloc
+518	Couineur
+519	Slark
+520	Brack
+521	Lupos
+522	Mor'Ladim
+523	Thor
+524	Sanglier Rochecuir
+525	Loup galeux
+531	Démon squelette
+533	Tisseur d'ombre Plaie-de-nuit
+534	Nefaru
+539	Araignée Tisse-venin pygmée
+543	Nalesette Portefauve
+544	Marcheur de l'ombre murloc
+547	Grand Broche-tripes
+550	Messager défias
+565	Loup redoutable enragé
+568	Guerrier Sombrepoil
+569	Solitaire verte
+570	Mangeur de cervelle
+572	Leprithus
+573	Découpeur 4000
+574	Naraxis
+576	Gardienne Ladimore
+579	Assassin Sombrepoil
+580	Manouvrier des Carmines
+582	Vieille Blanchette
+584	Kazon
+587	Guerrier Scalp-rouge
+588	Eclaireur Scalp-rouge
+589	Pilleur défias
+590	Pillard défias
+594	Malfrat défias
+595	Chasseur Scalp-rouge
+596	Noble manipulé
+597	Berserker Scalp-rouge
+598	Mineur défias
+599	Marisa du'Paige
+603	Mâchinistre
+604	Répandeur de peste
+615	Pisteur Rochenoire
+616	Cliqueteuse
+619	Adjurateur défias
+620	Poulet
+622	Ingénieur gobelin
+628	Ravageur noir
+633	Elaine Carevin
+634	Surveillant défias
+636	Canaille défias
+639	Edwin VanCleef
+641	Sculpteur gobelin
+642	Déchiqueteur de Sneed
+644	Rhahk'Zor
+645	Macaron
+646	M. Châtiment
+647	Capitaine Vertepeau
+656	Wilder Crispechardon
+657	Pirate défias
+658	Sten Rudebras
+660	Sorcier-docteur Scalp-rouge
+661	Jonathan Carevin
+663	Calor
+664	Benjamin Carevin
+669	Chasseur Casse-crâne
+670	Sorcier-docteur Casse-crâne
+671	Chasseur de têtes Scalp-rouge
+672	Chasseur d’esprit Casse-crâne
+674	Carrier de la KapitalRisk
+675	Contremaître de la KapitalRisk
+676	Géomètre de la KapitalRisk
+677	Bricoleur de la KapitalRisk
+678	Marteleur Mosh'Ogg
+679	Chaman Mosh'Ogg
+680	Seigneur Mosh'Ogg
+681	Jeune tigre de Strangleronce
+683	Jeune panthère
+685	Raptor de Strangleronce
+686	Raptor flagellant
+687	Traqueur de la jungle
+688	Basilic de pierre
+689	Basilic de cristal
+690	Basilic Oeil-de-glace
+691	Elémentaire d'eau inférieur
+694	Lanceur de haches Scalp-rouge
+697	Chaman Scalp-rouge
+699	Belluaire Scalp-rouge
+701	Mystique Scalp-rouge
+702	Charognard Scalp-rouge
+703	Lieutenant Tripecroc
+704	Loup des bois décharné
+705	Jeune loup décharné
+706	Jeune troll Crins-de-givre
+707	Trogg Mâcheroc
+708	Petit sanglier des rochers
+709	Combattant Mosh'Ogg
+710	Magicien Mosh'Ogg
+711	Ardo Crassepatte
+712	Vandale des Carmines
+713	Balir Martel-de-givre
+714	Talin Oeil-perçant
+715	Hemet Nesingwary Jr.
+716	Barnil Potepierre
+717	Ajeck Rouack
+718	Sire S. J. Erlgadin
+721	Lapin
+723	Boucher Mosh'Ogg
+724	Trogg Mâcheroc mastoc
+727	Montagnard de Forgefer
+728	Bhag'thera
+729	Sin'Dall
+730	Téthis
+731	Roi Bangalash
+733	Sergent Yohwa
+734	Caporal Bluth
+735	Ruisselier murloc
+737	Kebok
+738	Soldat Thorsen
+739	Frère Nimetz
+740	Jeune dragonnet
+741	Dragonnet rêveur
+742	Wyrmide vert
+743	Marcherêve wyrmide
+744	Plaiedécaille vert
+745	Capitaine Plaiedécaille
+746	Ancien draconien
+747	Murloc des marais
+750	Cracheur des marais
+751	Dévoreur des marais
+752	Oracle des marais
+754	Sentinelle rebelle
+755	Rôdeboue Perdu
+757	Pêcheur Perdu
+759	Chasseur Perdu
+760	Marche-boue Perdu
+763	Chef Perdu
+764	Maraistreur
+765	Ancien Maraistreur
+766	Horreur enchevêtrée
+767	Jaguar du marécage
+768	Panthère des ombres
+769	Tarentule mortelle
+770	Caporal Kaleb
+771	Commandant Gangretrombe
+773	Krazek
+777	Amy Davenport
+781	Chasseur de têtes Casse-crâne
+782	Eclaireur Casse-crâne
+783	Berserker Casse-crâne
+784	Belluaire Casse-crâne
+785	Gardien squelette
+786	Grelin Blanchebarbe
+787	Soigneur squelette
+789	Kimberly Hiett
+790	Karen Taylor
+791	Lindsay Bouclebise
+793	Kara Adams
+794	Matt
+795	Mark
+796	Joshua
+797	Bo
+798	Salomon
+799	Kevin
+800	Kyle
+801	Eric
+802	Jay
+804	Dana
+805	Cameron
+806	John
+807	Lisa
+808	Grik'nir le Froid
+810	Aaron
+811	Jose
+812	Alma Jainrose
+813	Colonel Kurzen
+814	Sergent Malthus
+815	Hérode la Paperasse
+818	Mai'Zoth
+819	Serviteur d’Ilgalar
+820	Eclaireur Riell
+821	Capitaine Danuvin
+822	Jeune ours des forêts
+823	Adjoint Willem
+824	Terrassier défias
+826	Gardien Jan
+827	Gardien Mocarski
+828	Gardien Petras
+829	Adlin Fièroblique
+830	Clampant des sables
+831	Clampant des mers
+832	Diable de poussière
+833	Chef de meute coyote
+834	Coyote
+836	Durnan Coupefourrure
+837	Branstock Khalder
+840	Gardien Backus
+842	Bûcheron
+843	Gina MacGregor
+844	Antonio Perelli
+846	Goule pourrie
+847	Nathan
+848	Madison
+849	Rachel
+850	Erin
+851	Hannah
+853	Montagnard des Frigères
+854	Jeune Traqueur de la jungle
+855	Jeune raptor de Strangleronce
+856	Jeune raptor flagellant
+857	Donal Bongoulot
+858	Tisseuse des pleurs
+859	Garde Berton
+861	Eclaireur de Pierrêche
+862	Explorateur de Pierrêche
+863	Chasseur de Pierrêche
+864	Orc de Pierrêche
+865	Pisteur de Pierrêche
+866	Grunt de Pierrêche
+867	Cartographe de Pierrêche
+868	Chaman de Pierrêche
+869	Protecteur Dorana
+870	Protecteur Deni
+871	Guerrier Selécaille
+873	Oracle Selécaille
+874	Protecteur Korelor
+875	Seigneur des marées Selécaille
+876	Protecteur Leick
+877	Fourrageur Selécaille
+878	Eclaireur Galiaan
+879	Chasseur Selécaille
+880	Erlan Trimelande
+881	Surena Caledon
+883	Daim
+885	Gardien Keller
+886	Gardien Hartin
+887	Gardien Jordan
+888	Gardien Dodds
+889	Ogre Brisepoing
+890	Faon
+892	Sous-chef Brisepoing
+893	Lars
+894	Homer Champierreux
+895	Thorgas Grimson
+896	Veldan Pied-léger
+898	Worgen Plaie-de-nuit
+900	Bailli Conacher
+903	Garde Howe
+905	Trancheur frénétique
+906	Maximillian Crowe
+907	Keras Cœur-de-loup
+908	Flora Vent-argent
+909	Lame nocturne défias
+910	Enchanteur défias
+911	Llane Beshere
+912	Thran Khorman
+913	Lyria Du Lac
+914	Ander Germaine
+915	Jorik Kerridan
+916	Solm Hargrin
+917	Keryn Sylvius
+918	Osborne l'homme de la nuit
+920	Contaminé Plaie-de-nuit
+921	Bûcheron de la KapitalRisk
+922	Clampant des vases
+923	Jeune Ravageur noir
+925	Frère Sammuel
+926	Bromos Grummneur
+927	Frère Wilhelm
+928	Seigneur Grayson Brisombre
+930	Jeune veuve noire
+931	Ariena Plumorage
+932	Garde Bouclebise
+933	Garde Hiett
+934	Garde Clarke
+935	Garde Pearce
+936	Garde Adams
+937	Guerrier de la jungle de Kurzen
+938	Commando de Kurzen
+939	Troupe d'élite de Kurzen
+940	Guérisseur de Kurzen
+941	Réducteur de tête de Kurzen
+942	Sorcier-docteur de Kurzen
+943	Fracasseur de Kurzen
+944	Marryk Nurribit
+945	Rybrad Rivefroide
+946	Novice Crins-de-givre
+947	Rohh le silencieux
+948	Pourri
+949	Solitaire putride
+950	Parleur des marécages
+951	Frère Paxton
+952	Frère Neals
+954	Kat Sampson
+955	Sergent De Vries
+956	Dorin Lame-chantante
+957	Dane Lindgren
+958	Aurore Brillétoile
+959	Morley Eberlein
+960	Gunder Brousseronce
+963	Adjoint Rainer
+976	Tigre de guerre de Kurzen
+977	Panthère de guerre de Kurzen
+978	Lieutenant de Kurzen
+979	Chasseur des ombres de Kurzen
+980	Grimnal
+981	Hartash
+982	Thultash
+983	Thultazor
+984	Thralosh
+985	Malosh
+986	Haromm
+987	Ogromm
+988	Kartosh
+989	Banalash
+999	Gardienne Royce
+1007	Gnoll Poil-moussu
+1008	Bâtard Poil-moussu
+1009	Tisseur de brumes Poil-moussu
+1010	Paludier Poil-moussu
+1011	Trappeur Poil-moussu
+1012	Brute Poil-moussu
+1013	Mystique Poil-moussu
+1014	Alpha Poil-moussu
+1015	Raptor des hautes-terres
+1016	Flagellant des hautes-terres
+1017	Faucheur des hautes-terres
+1018	Tranchegueule des hautes-terres
+1019	Ancien tranchegueule
+1020	Raptor tacheté
+1021	Hurleur tacheté
+1022	Faucheur tacheté
+1023	Tranchegueule tacheté
+1024	Murloc Branchie-bleue
+1025	Bondisseur Branchie-bleue
+1026	Fourrageur Branchie-bleue
+1027	Guerrier Branchie-bleue
+1028	Marche-boue Branchie-bleue
+1029	Oracle Branchie-bleue
+1030	Gelée noire
+1031	Limon cramoisi
+1032	Limon noir
+1033	Limon monstrueux
+1034	Ecumeur Gueule-de-dragon
+1035	Arpenteur Gueule-de-dragon
+1036	Centurion Gueule-de-dragon
+1037	Maître de guerre Gueule-de-dragon
+1038	Veilleur des ombres Gueule-de-dragon
+1039	Créature des tourbières
+1040	Rampant des tourbières
+1041	Seigneur des tourbières
+1042	Dragonnet rouge
+1043	Dragonnet égaré
+1044	Dragonnet crache-flammes
+1045	Draconide rouge
+1046	Wyrmide rouge
+1047	Plaiedécaille rouge
+1048	Lieutenant Plaiedécaille
+1049	Wyrmide de braise
+1050	Garde royal Plaiedécaille
+1051	Nain Sombrefer
+1052	Saboteur Sombrefer
+1053	Tunnelier Sombrefer
+1054	Démolisseur Sombrefer
+1057	Gardien Gueule-de-dragon
+1059	Ana'thek le Cruel
+1060	Mogh l'Immortel
+1061	Gan'zulah
+1062	Nezzliok le Redoutable
+1063	Jade
+1064	Grunt de Grom'gol
+1065	Chaman Rivepatte
+1068	Gorn
+1069	Dragonnet cramoisi
+1070	Adjoint Feldon
+1071	Tresse-longue le Macabre
+1072	Roggo Harletertre
+1073	Ashlan Rictus-de-pierre
+1074	Motley Garmaçon
+1075	Rhag Garmaçon
+1076	Merrin Tisseroche
+1077	Prospecteur Whelgar
+1078	Ormer Tressefer
+1081	Seigneur du bourbier
+1082	Crocilisque Dents-de-scie
+1083	Guerrier des rivages murloc
+1084	Jeune crocilisque Dents-de-scie
+1085	Ancien tigre de Strangleronce
+1087	Mordeur Dents-de-scie
+1088	Clampant monstrueux
+1089	Montagnard Pave-silex
+1090	Montagnard Cognemur
+1091	Montagnard Gravegalle
+1092	Capitaine Rudagite
+1093	Ingénieur en chef Hinderweir VII
+1094	Mineur de la KapitalRisk
+1095	Régisseur de la KapitalRisk
+1096	Géologue de la KapitalRisk
+1097	Mécanicien de la KapitalRisk
+1103	Eldrin
+1104	Grundel Harkin
+1105	Jern Casque-à-cornes
+1106	Cuisinier perdu
+1108	Gorille de Valbrume
+1109	Déchireur
+1110	Ecumeur squelette
+1111	Traqueuse sanguine
+1112	Veuve sanguine
+1114	Foudroyeur de la Jungle
+1115	Brise-crâne Mâcheroc
+1116	Embusqué Mâcheroc
+1117	Briseur d’os Mâcheroc
+1118	Brise-dos Mâcheroc
+1119	Martelléchine
+1120	Troll Crins-de-givre
+1121	Marche-neige Crins-de-givre
+1122	Ecorcheur Crins-de-givre
+1123	Chasseur de têtes Crins-de-givre
+1124	Exhalombre Crins-de-givre
+1125	Sanglier des rochers
+1126	Grand sanglier des rochers
+1127	Ancien sanglier des rochers
+1128	Jeune ours noir
+1129	Ours noir
+1130	Bjarn
+1131	Loup blanc
+1132	Grumeux
+1133	Loup blanc affamé
+1134	Jeune wendigo
+1135	Wendigo
+1137	Edan le Hurleur
+1138	Loup pisteur des neiges
+1139	Magistrat Courtnez
+1140	Matriarche tranchegueules
+1141	Angus Stern
+1146	Vharr
+1147	Hragran
+1148	Nerrist
+1149	Uthok
+1150	Crocilisque des rivières
+1151	Crocilisque marin
+1152	Crocilisque Gueule d'acier
+1153	Torren Gueule-carrée
+1154	Marek Cœur-de-fer
+1155	Kelt Thomasin
+1156	Vyrin Vent-vif
+1157	Marin maudit
+1158	Soldat de marine maudit
+1159	Premier officier Snellig
+1160	Capitaine Halyndor
+1161	Trogg Brisepierre
+1162	Eclaireur Brisepierre
+1163	Brise-crâne Brisepierre
+1164	Briseur d’os Brisepierre
+1165	Géomancien Brisepierre
+1166	Prophète Brisepierre
+1167	Terrassier Brisepierre
+1169	Insurgé Sombrefer
+1172	Vermine Rat des tunnels
+1173	Eclaireur Rat des tunnels
+1176	Fourrageur Rat des tunnels
+1178	Ogre Mo'grosh
+1179	Massacreur Mo'grosh
+1180	Brute Mo'grosh
+1181	Chaman Mo'grosh
+1182	Frère Anton
+1183	Mystique Mo'grosh
+1184	Rôdeuse des falaises
+1185	Rôdeuse des bois
+1186	Ancien ours noir
+1187	Daryl le Jeune
+1188	Vieil ours noir
+1189	Patriarche ours noir
+1190	Sanglier des montagnes
+1191	Sanglier des montagnes galeux
+1192	Ancien sanglier des montagnes
+1193	Furie du loch
+1194	Busard des montagnes
+1195	Rôdeuse des forêts
+1196	Ours Griffeglace
+1197	Chaman Brisepierre
+1198	Rallic Finn
+1199	Jeune Léopard des neiges
+1200	Morbent Lagangrène
+1201	Léopard des neiges
+1202	Kobold Rat des tunnels
+1205	Grawmug
+1206	Grinceur
+1207	Bagarreur
+1210	Chok'sul
+1211	Gnome lépreux
+1212	Evêque Farthing
+1213	Godric Rothgar
+1214	Aldren Cordon
+1215	Alchimiste Mallory
+1216	Clampant du rivage
+1217	Glorin Front-d'acier
+1218	Herboriste Pomeroy
+1222	Sapeur Sombrefer
+1224	Jeune Battrodon
+1225	Vieux Noiraud
+1226	Maxan Anvol
+1228	Magis Mantincelle
+1229	Granis Vivehache
+1231	Grif Cœur-sauvage
+1232	Azar Fortmartel
+1234	Hogral Bakkan
+1236	Terrassier kobold
+1237	Kazan Mogosh
+1238	Gamili Givrepeau
+1239	Premier officier Fitzsimmons
+1240	Boran Tintefer
+1241	Tognus Flammesilex
+1242	Karl Boran
+1243	Hegnar Grondetrait
+1244	Rethiel le Gouverneur vert
+1245	Kogan Pierreforge
+1246	Vosur Brakthel
+1247	Belm l'aubergiste
+1249	Intendant Hudson
+1250	Drake Lindgren
+1251	Incendiaire Brisepoing
+1252	Senir Blanchebarbe
+1253	Père Gavin
+1254	Contremaître Front-de-pierre
+1255	Prospecteur Gehn
+1256	Responsable Thesten
+1257	Keldric Boucher
+1258	Dogue Ravageur noir
+1259	Enfourneur
+1260	Grand-père Arctikus
+1261	Veron Distillambre
+1263	Yarlyn Distillambre
+1265	Rudra Distillambre
+1266	Tundra MacGrann
+1267	Ragnar Tonnebière
+1268	Ozzie Virevolt
+1269	Esbrouf Fulgurouage
+1270	Cadavre fétide
+1271	Vieux Barbeglace
+1273	Grawn Thromwyn
+1274	Sénateur Barin Rougepierre
+1275	Kyra Boucher
+1276	Montagnard Brokk
+1277	Montagnard Ganin
+1278	Montagnard Stenn
+1279	Montagnard Silex
+1280	Montagnard Droken
+1281	Montagnarde Zaren
+1282	Montagnard Veek
+1283	Montagnarde Kalmir
+1284	Archevêque Benedictus
+1285	Thurman Mullby
+1286	Edna Mullby
+1287	Marda Weller
+1289	Gunther Weller
+1291	Carla Granger
+1292	Maris Granger
+1294	Aldric Moore
+1295	Lara Moore
+1296	Felder Stover
+1297	Lina Stover
+1298	Frederick Stover
+1299	Lisbeth Schneider
+1300	Lawrence Schneider
+1301	Julia Gallina
+1302	Bernard Gump
+1303	Felicia Gump
+1304	Darian Singh
+1305	Jarel Moor
+1307	Charys Yserian
+1308	Owen Vaughn
+1309	Wynne Larson
+1310	Evan Larson
+1311	Joachim Brenlow
+1312	Ardwyn Cailen
+1313	Maria Lumere
+1314	Duncan Cullen
+1315	Allan Hafgan
+1316	Adair Gilroy
+1317	Lucan Cordell
+1318	Jessara Cordell
+1319	Bryan Lacroix
+1320	Seoman Griffith
+1321	Alyssa Griffith
+1322	Maxton Strang
+1323	Osric Strang
+1324	Heinrich Stone
+1325	Jasper Lagangrène
+1326	Sloan McCoy
+1327	Reese Langston
+1328	Elly Langston
+1329	Montagnard Naarth
+1330	Montagnard Tyraw
+1331	Montagnard Luxst
+1332	Montagnarde Morran
+1333	Gerik Koen
+1334	Montagnard Tombemartel
+1335	Montagnarde Yuttha
+1336	Montagnard Zwarn
+1337	Montagnarde Gwarth
+1338	Montagnard Dalk
+1339	Mayda Thane
+1340	Montagnard Kadrell
+1341	Wilhelm Strang
+1342	Montagnard Rochegar
+1343	Montagnard Foudrepique
+1344	Prospecteur Baguefer
+1345	Magmar Tombebranche
+1346	Georgio Bolero
+1347	Alexandra Bolero
+1348	Gregory Ardus
+1349	Agustus Moulaine
+1350	Theresa Moulaine
+1351	Frère Cassius
+1352	Tout-doux
+1353	Grondecroc
+1354	Apprenti Soren
+1355	Cuisinier Ghilm
+1356	Prospecteur Foudrepique
+1358	Mineur Grothor
+1360	Mineur Grumnal
+1362	Gothor Brumn
+1365	Goli Krumn
+1366	Adam
+1367	Billy
+1368	Justin
+1370	Brandon
+1371	Roman
+1373	Jarven Tonnebière
+1374	Rejold Brasselorge
+1375	Marleth Brasselorge
+1376	Beldin Grillacier
+1377	Pilote Engrepierre
+1378	Pilote Claquesoufflet
+1379	Miran
+1380	Saean
+1381	Krakk
+1382	Mudduk
+1383	Grond
+1385	Muscu
+1386	Rogvar
+1387	Thysta
+1388	Vagash
+1393	Trogg berserk
+1395	Vieux Beasley
+1397	Prophète Crins-de-givre
+1398	Boss Galgosh
+1399	Magosh
+1400	Crocilisque des Paluns
+1402	Topper McNabb
+1404	Kragg
+1405	Morris Lawry
+1407	Sranda
+1411	Ian Strom
+1412	Ecureuil
+1413	Janey Anship
+1414	Lisan Pierce
+1415	Suzanne
+1416	Grimand Elmore
+1417	Jeune crocilisque des Paluns
+1418	Ecumeur Branchie-bleue
+1419	Flopp
+1420	Crapaud
+1421	Soldat Merle
+1422	Caporal Sethman
+1423	Garde de Hurlevent
+1424	Maître Terrassier
+1426	Mineur Rivepatte
+1427	Harlan Bagley
+1428	Rema Schneider
+1429	Thurman Schneider
+1430	Tomas
+1431	Suzetta Gallina
+1432	Renato Gallina
+1434	Sentinelle de Menethil
+1435	Zardeth de la Griffe noire
+1437	Thomas Booker
+1439	Seigneur Baurles K. Wishock
+1440	Milton Sheaf
+1441	Brak Durnad
+1442	Helgrum l'Agile
+1443	Fel'zerul
+1444	Frère Kristoff
+1445	Jesse Halloran
+1446	Regina Halloran
+1447	Gimlok Rumdnul
+1448	Neal Allen
+1449	Sorcier-docteur Unbagwa
+1450	Brahnmar
+1451	Camerick le Jongleur
+1452	Gruham Rumdnul
+1453	Dewin Scintillaube
+1454	Jennabink Doublepiqûre
+1456	Kersok Prond
+1457	Samor Festivus
+1458	Telurinon Lunombre
+1459	Naela Trance
+1460	Unger Statforth
+1461	Murndan Derth
+1462	Edwina Monzor
+1463	Falkan Armonis
+1464	Helbrek l'aubergiste
+1465	Drac Taillebrute
+1466	Gretta Finfuseau
+1469	Vrok Tromblexplose
+1470	Ghak Touchesoins
+1471	Jannos Volonté-de-fer
+1472	Morgg Trait-tempête
+1473	Kali Touchesoins
+1474	Rann Tisseflamme
+1476	Hargin Mundar
+1477	Christoph Faral
+1478	Aedis Brom
+1479	Timothy Clark
+1480	Caitlin Grassman
+1481	Bart Aiguemer
+1482	Andrea Halloran
+1483	Murphy West
+1484	Derina Rumdnul
+1488	Zombie Zanzil
+1489	Chasseur Zanzil
+1490	Sorcier-docteur Zanzil
+1491	Naga Zanzil
+1492	Gorlash
+1493	Mok'rash
+1495	Nécrogarde Linnea
+1496	Nécrogarde Dillinger
+1497	Gunther Arcanus
+1498	Bethor Glacéclat
+1499	Magistrat Sevren
+1500	Coleman Farthing
+1501	Zombie décérébré
+1502	Zombie décharné
+1504	Jeune Tisse-nuit
+1505	Araignée Tisse-nuit
+1508	Jeune charognard
+1509	Charognard pouilleux
+1512	Chauve-souris du crépuscule
+1513	Chauve-souris du crépuscule galeuse
+1515	Exécuteur Zygand
+1518	Apothicaire Johaan
+1519	Nécrogarde Simmer
+1520	Soldat Cliquethorax
+1521	Gretchen Dedmar
+1522	Ossomancien Sombroeil
+1523	Soldat Squelette
+1525	Mort pourrissant
+1526	Cadavre décomposé
+1527	Mort affamé
+1528	Horreur titubante
+1529	Horreur sanguinolente
+1530	Ancêtre pourrissant
+1531	Ame égarée
+1532	Esprit vagabond
+1533	Esprit tourmenté
+1534	Ancêtre gémissante
+1535	Guerrier écarlate
+1536	Missionnaire écarlate
+1537	Zélote écarlate
+1538	Frère écarlate
+1539	Néophyte écarlate
+1540	Avant-garde écarlate
+1543	Bondisseur Aileron noir
+1544	Oracle mineur Aileron noir
+1545	Marche-boue Aileron noir
+1547	Sombredogue décrépit
+1548	Sombredogue maudit
+1549	Sombredogue vorace
+1550	Basilic flagelleur
+1551	Basilic gueule-de-fer
+1552	Ventrécaille
+1553	Grande chauve-souris du crépuscule
+1554	Chauve-souris du crépuscule vampirique
+1555	Tisse-nuit vicieuse
+1557	Ancien gorille de Valbrume
+1558	Patriarche Dos argenté
+1559	Roi Mukla
+1560	Yvette Farthing
+1561	Ecumeur de la Voile sanglante
+1562	Mage de la Voile sanglante
+1563	Bretteur de la Voile sanglante
+1564	Démoniste de la Voile sanglante
+1565	Loup de mer de la Voile sanglante
+1568	Fossoyeur Mordo
+1569	Prêtre des ombres Sarvis
+1570	Exécuteur Arren
+1571	Shellei Brondir
+1572	Thorgrum Borrelson
+1573	Gryth Thurden
+1632	Adele Fielder
+1642	Garde de Comté-du-nord
+1645	Intendant Hicks
+1646	Baros Alexston
+1650	Terry Palin
+1651	Lee Brown
+1652	Nécrogarde Burgess
+1653	Ancien magus de la Voile sanglante
+1654	Gregor Agamand
+1655	Nissa Agamand
+1656	Thurman Agamand
+1657	Devlin Agamand
+1658	Capitaine Dargol
+1660	Garde du corps écarlate
+1661	Novice Elreth
+1662	Capitaine Perrine
+1663	Dextren Ward
+1664	Capitaine Vachon
+1665	Capitaine Melrache
+1666	Kam Furie-du-fond
+1667	Meven Korgal
+1668	William MacGregor
+1669	Profiteur défias
+1670	Mike Miller
+1671	Lamar Veisilli
+1672	Lohgan Eva
+1673	Alyssa Eva
+1674	Gnoll Poil-Putride
+1675	Bâtard Poil-Putride
+1676	Finbus Grincebraquet
+1678	Vernon Hale
+1679	Avarus Kharag
+1680	Matthew Hooper
+1681	Brock Cherchepierre
+1682	Yanni Rudecoeur
+1683	Warg Eau-profonde
+1684	Khara Eau-profonde
+1685	Xandar Bonnebarbe
+1686	Irene Coup-sûr
+1687	Cliff Hadin
+1688	Matriarche Tisse-nuit
+1689	Sanglier des rochers balafré
+1690	Thrawn Boltar
+1691	Kreg Bilmn
+1692	Golorn Barbe-de-givre
+1693	Crocilisque du loch
+1694	Loslor Rudge
+1695	Rendow
+1696	Targorr le Terrifiant
+1697	Keeg Gibn
+1698	Frast Dokner
+1699	Gremlock Pilsnor
+1700	Paxton Ganter
+1701	Dank Coupebruine
+1702	Bronk Bâfrengin
+1703	Uthrar Threx
+1713	Ancienne panthère Ombregueule
+1715	Insurgé défias
+1716	Bazil Thredd
+1717	Hamhock
+1718	Ecumeur Mâcheroc
+1719	Gardien Thelwater
+1720	Bruegal Poing-de-fer
+1721	Nikova Raskol
+1725	Sentinelle défias
+1727	Ouvrier défias
+1729	Evocateur défias
+1731	Artisan gobelin
+1732	Forme-grain défias
+1733	Zggi
+1735	Nécrogarde Abraham
+1736	Nécrogarde Randolph
+1737	Nécrogarde Oliver
+1738	Nécrogarde Terrence
+1739	Nécrogarde Phillip
+1740	Nécrogarde Saltain
+1741	Nécrogarde Bartrand
+1742	Nécrogarde Bartholomew
+1743	Nécrogarde Lawrence
+1744	Nécrogarde Morth
+1745	Nécrogarde Morris
+1746	Nécrogarde Cyrus
+1747	Anduin Wrynn
+1748	Généralissime Bolvar Fordragon
+1749	Dame Katrana Prestor
+1750	Grand amiral Jes-Tereth
+1751	Mithras Colline-de-fer
+1752	Caledra Bisedelaube
+1753	Œil-de-ver
+1754	Seigneur Gregor Lescovar
+1756	Garde royal de Hurlevent
+1763	Gilnid
+1765	Worg
+1766	Worg chamarré
+1767	Déchiqueteur Aileron noir
+1768	Chasse-marée Aileron noir
+1769	Poil-blanc Ragelune
+1770	Coureur sombre Ragelune
+1772	Coureur des champs Poil-Putride
+1773	Mystique Poil-Putride
+1775	Zun'dartha
+1776	Magtoor
+1777	Dakk Tromblexplose
+1778	Vieil ours féroce
+1779	Glouton Ragelune
+1780	Traqueuse des mousses
+1781	Rampant des brumes
+1782	Ténébreux Ragelune
+1783	Ecorcheur Squelette
+1784	Ensorceleur squelette
+1785	Terreur Squelette
+1787	Bourreau Squelette
+1788	Chef de guerre Squelette
+1789	Acolyte Squelette
+1791	Goule écumante
+1793	Goule purulente
+1794	Goule dévastée
+1795	Goule incendiaire
+1796	Goule glaciale
+1797	Vieil ours géant
+1802	Ame en peine affamée
+1804	Morte gémissante
+1805	Golem de chair
+1806	Gelée maléfique
+1808	Limon dévorant
+1809	Vautour putride
+1812	Béhémoth pourrissant
+1813	Horreur décomposée
+1815	Ours noir malade
+1822	Rôdeuse venimeuse des brumes
+1826	Mage écarlate
+1827	Sentinelle écarlate
+1831	Chasseur écarlate
+1832	Magus écarlate
+1833	Chevalier écarlate
+1834	Paladin écarlate
+1835	Invocateur écarlate
+1836	Cavalier écarlate
+1837	Juge écarlate
+1838	Inquisiteur écarlate
+1839	Grand prêtre écarlate
+1841	Bourreau écarlate
+1842	Généralissime Taelan Fordring
+1843	Contremaître Jerris
+1844	Contremaître Marcrid
+1845	Haut Protecteur Tarsen
+1846	Haut Protecteur Lorik
+1847	Vilcrin
+1848	Seigneur Maldazzar
+1850	Putridius
+1851	La Bogue
+1852	Araj l'Invocateur
+1854	Grand prêtre Thel'danis
+1855	Tirion Fordring
+1865	Ecumeur Serres-de-corbeau
+1866	Esclave Serres-de-corbeau
+1867	Apprenti de Dalaran
+1868	Serviteur Serres-de-corbeau
+1869	Champion Serres-de-corbeau
+1870	Main de Serres-de-corbeau
+1872	Tharek Noirepierre
+1883	Ouvrier écarlate
+1884	Bûcheron écarlate
+1885	Forgeron écarlate
+1888	Guetteur de Dalaran
+1889	Sorcier de Dalaran
+1890	Squelette Cliquethorax
+1891	Gardien de Bois-du-Bûcher
+1894	Sentinelle de Bois-du-Bûcher
+1895	Ancien de Bois-du-Bûcher
+1901	Kelstrum Brise-pierres
+1907	Explorateur naga
+1908	Oracle Aileron noir
+1909	Rôdeur lacustre Aileron noir
+1910	Muad
+1911	Deeb
+1912	Protecteur de Dalaran
+1913	Garde de Dalaran
+1914	Mage de Dalaran
+1915	Conjurateur de Dalaran
+1916	Stephen Bhartec
+1917	Daniel Ulfman
+1918	Karrel Grayves
+1919	Samuel Fipps
+1920	Copiste de Dalaran
+1922	Loup forestier gris
+1923	Flaire-sang worg
+1924	Hurle-sang Ragelune
+1931	Zélote écarlate capturé
+1933	Mouton
+1934	Fermier de Tirisfal
+1935	Journalier de Tirisfal
+1936	Fermier de Solliden
+1937	Apothicaire Renferrel
+1938	Dalar Tisselaube
+1939	Brute Poil-Putride
+1940	Pestilentiel Poil-Putride
+1941	Profanateur Poil-Putride
+1942	Sauvage Poil-Putride
+1943	Déchaîné Poil-Putride
+1944	Cogneur Poil-Putride
+1947	Thule Serres-de-corbeau
+1948	Grondecrin
+1949	Serviteur d’Azora
+1950	Rane Yorick
+1951	Quinn Yorick
+1952	Grand exécuteur Hadrec
+1953	Furtif lacustre
+1954	Ancien Furtif lacustre
+1955	Rampant lacustre
+1956	Ancien Rampant lacustre
+1957	Rampeur des rives Aileron noir
+1958	Maître des flots Aileron noir
+1959	Montagnard Brasselorge
+1960	Pilote Martèlepied
+1961	Griffe galeuse
+1963	Vidra Poêlâtre
+1965	Montagnard Thalos
+1971	Ivar l'Infect
+1972	Grimson le Pâle
+1973	Gardien Serres-de-corbeau
+1974	Manouvrier Serres-de-corbeau
+1975	Bûcheron du Val d'est
+1976	Patrouilleur de Hurlevent
+1977	Sénateur Mehr Sacrepierre
+1978	Nécrotraqueur Erland
+1984	Jeune sanglier des chardons
+1985	Sanglier des chardons
+1986	Araignée Tissebois
+1988	Grell
+1989	Grellide
+1992	Tarindrella
+1993	Patte-verte
+1994	Githyiss la Vile
+1995	Hibou Strigid
+1996	Hurleur Strigid
+1997	Chasseur Strigid
+1998	Rôdeuse Tissebois
+1999	Croc-venin Tissebois
+2000	Tisse-soie Tissebois
+2001	Araignée Tissebois géante
+2002	Fée maudite
+2003	Fée des ombres
+2004	Fée sombre
+2005	Grell vicieux
+2006	Ursa Pin-tordu
+2007	Jardinier Pin-tordu
+2008	Guerrier Pin-tordu
+2009	Chaman Pin-tordu
+2010	Défenseur Pin-tordu
+2011	Augure Pin-tordu
+2012	Guide Pin-tordu
+2013	Vengeur Pin-tordu
+2014	Totémique Pin-tordu
+2015	Harpie Plumesang
+2017	Voleuse Plumesang
+2018	Ensorceleuse Plumesang
+2019	Furie Plumesang
+2020	Sorcière du vent Plumesang
+2021	Matriarche Plumesang
+2022	Sylvain
+2025	Ecorceur sylvain
+2027	Piétineur sylvain
+2029	Boueux sylvain
+2030	Ancien sylvain
+2031	Jeune sabre-de-nuit
+2032	Sabre-de-nuit galeux
+2033	Ancien sabre-de-nuit
+2034	Sabre-de-nuit farouche
+2038	Seigneur Melenas
+2039	Ursal le Marteleur
+2041	Ancien protecteur
+2042	Sabre-de-nuit
+2043	Rôdeur sabre-de-nuit
+2046	Andrew Krighton
+2050	Raleigh Andrean
+2053	Réfugié hâve
+2054	Réfugié malade
+2055	Maître apothicaire Faranell
+2057	Huldar
+2058	Nécrotraqueur Faerleia
+2069	Traquelune
+2070	Traquelune chétif
+2071	Matriarche traquelune
+2077	Melithar Forteramure
+2078	Athridas Mantelours
+2079	Conservateur Ilthalaine
+2080	Denalan
+2081	Sentinelle Kyra Chantétoile
+2082	Gilshalan Marche-vent
+2083	Syral Feuillelame
+2084	Natheril Mande-pluie
+2086	Valstag Gueule-de-fer
+2089	Crocilisque géant des Paluns
+2090	Ma'ruk Wyrmécaille
+2091	Chef Nek'rosh
+2092	Pilote Barbe-longue
+2093	Einar Poignepierre
+2094	James Halloran
+2096	Tarrel Tisseroche
+2097	Harlo Barnaby
+2098	Bélier
+2099	Matelot de la Jeune Vierge
+2102	Grunt Gueule-de-dragon
+2103	Eclaireur Gueule-de-dragon
+2104	Capitaine Rudepoing
+2105	Montagnard Dokkin
+2106	Apothicaire Berard
+2107	Gaerolas Talvethren
+2108	Garneg Grille-crâne
+2110	Rat noir
+2111	Sidonie
+2112	Farrin Daris
+2113	Archibald Kava
+2114	Faruza
+2115	Joshua Kien
+2116	Forgeron Rand
+2117	Harold Raims
+2118	Abigail Shiel
+2119	Dannal Stern
+2120	Archimage Ataeric
+2121	Prêtre des ombres Allister
+2122	David Trias
+2123	Sombre clerc Duesten
+2124	Isabella
+2126	Maximillion
+2127	Rupert Boch
+2128	Cain Chantefeu
+2129	Sombre clerc Beryl
+2130	Marion Call
+2131	Austil de Mon
+2132	Carolai Anise
+2134	Mme Winters
+2135	Abe Winters
+2136	Oliver Dwor
+2137	Eliza Callen
+2140	Edwin Harly
+2142	Gardien Callahan
+2150	Zenn Vilsabot
+2151	Prêtresse de la lune Amara
+2152	Embusqué Pin-tordu
+2153	Terl Arakor
+2155	Sentinelle Shayla Noctebrise
+2156	Golem lézardé
+2157	Béhémoth de pierre
+2162	Agal
+2163	Ours des chardons
+2164	Ours des chardons enragé
+2165	Vieil ours des chardons
+2166	Froncechêne
+2167	Guide Noirbois
+2168	Guerrier Noirbois
+2169	Totémique Noirbois
+2170	Ursa Noirbois
+2171	Chaman Noirbois
+2172	Matriarche trotteuse
+2173	Furie des récifs
+2174	Furie côtière
+2175	Ombregriffe
+2176	Bien-née maudite
+2177	Bien-né frémissant
+2178	Bien-née gémissante
+2179	Chevaucheur des vagues Tempécaille
+2180	Sirène Tempécaille
+2181	Myrmidon Tempécaille
+2182	Ensorceleuse Tempécaille
+2183	Guerrier Tempécaille
+2184	Dame Mirelune
+2185	Batteur de Sombrivage
+2186	Carnivous le Casseur
+2187	Ancien Batteur de Sombrivage
+2189	Fée vile
+2190	Grell sauvage
+2191	Licillin
+2192	Mandefeu Radison
+2198	Crieur Goodman
+2201	Ecumeur Grisebrume
+2202	Cours-la-côte Grisebrume
+2203	Prophète Grisebrume
+2204	Pêcheur Grisebrume
+2205	Guerrier Grisebrume
+2206	Chasseur Grisebrume
+2207	Oracle Grisebrume
+2208	Chasse-marée Grisebrume
+2209	Nécrogarde Gavin
+2210	Nécrogarde Royann
+2211	Montagnard capturé
+2212	Satyre Deth'ryll
+2214	Nécrotraqueur Lesh
+2215	Grande exécutrice Darthalia
+2216	Apothicaire Lydon
+2225	Zora Guthrek
+2226	Karos Razok
+2227	Sharlindra
+2228	Lieutenant Farren Orinelle
+2229	Krusk
+2230	Umpi
+2231	Clampant des marées pygmée
+2232	Clampant des marées
+2233	Clampant des marées incrusté
+2234	Jeune clampant des récifs
+2235	Clampant des récifs
+2236	Clampant des récifs déchaîné
+2237	Géniteur traquelune
+2238	Tog'thar
+2239	Drull
+2240	Détrousseur du Syndicat
+2241	Larron du Syndicat
+2242	Espion du Syndicat
+2243	Sentinelle du Syndicat
+2244	Mage de l'ombre du Syndicat
+2245	Saboteur du Syndicat
+2246	Assassin du Syndicat
+2247	Massacreur du Syndicat
+2248	Yéti des grottes
+2249	Yéti féroce
+2250	Yéti des montagnes
+2251	Yéti géant
+2252	Ogre Cassecrête
+2253	Brute Cassecrête
+2254	Marteleur Cassecrête
+2255	Mage Cassecrête
+2256	Massacreur Cassecrête
+2257	Mug'thol
+2258	Furie-de-pierre
+2260	Voleur du Syndicat
+2261	Sentinelle du Syndicat
+2263	Maréchal Senterouge
+2264	Tailleur de Hautebrande
+2265	Apprenti forgeron de Hautebrande
+2266	Fermier de Hautebrande
+2267	Paysan de Hautebrande
+2268	Fantassin de Hautebrande
+2269	Mineur de Hautebrande
+2270	Sentinelle de Hautebrande
+2271	Garde du bouclier de Dalaran
+2272	Théurge de Dalaran
+2274	Stanley
+2276	Magistrat Henry Maleb
+2277	Maître des traditions Dibbs
+2278	Melisara
+2283	Régent Serres-de-corbeau
+2284	Fermier capturé
+2285	Comte Remington Bellornière
+2287	Combattant Cassecrête
+2299	Borgus Rudebras
+2302	Aethalas
+2303	Lyranne Chanteplume
+2304	Capitaine Colline-de-fer
+2305	Contremaître Bonds
+2306	Baron Vardus
+2307	Fossoyeur Caice
+2308	Andrew Brownell
+2309	Thomas Arlento
+2310	Jamie Nore
+2311	Doreen Beltis
+2314	Sahvan Ombresang
+2315	Maquell Boidébène
+2316	Gol'dir
+2317	Elysa
+2318	Mage de l'ombre d'Argus
+2319	Sorcier du Syndicat
+2320	Nagaz
+2321	Jeune trotteur des forêts
+2322	Trotteur des forêts
+2323	Trotteur des forêts géant
+2324	Messager du Vent Noirbois
+2326	Thamner Pol
+2327	Shaina Fuller
+2329	Michelle Belle
+2330	Karlee Chaddis
+2331	Paige Chaddis
+2332	Valdred Moray
+2333	Valik le malfrat
+2334	Générateur d’événement 001
+2335	Magistrat Burnside
+2336	Fanatique de la Rive noire
+2337	Implorateur du Vide de la Rive noire
+2338	Disciple du crépuscule
+2339	Nervi du crépuscule
+2344	Montagnard de Dun Garok
+2345	Fusilier de Dun Garok
+2346	Prêtre de Dun Garok
+2347	Griffon sauvage
+2348	Ancienne Rampemousse
+2349	Rampemousse géante
+2350	Rampemousse forestière
+2351	Ours gris
+2352	Anderson l'aubergiste
+2354	Ours gris vicieux
+2356	Vieil ours gris
+2357	Merideth Carlson
+2358	Invocateur de Dalaran
+2359	Elémentaire asservi
+2360	Ouvrier agricole de Hautebrande
+2361	Tamara Armstrong
+2362	Hemmit Armstrong
+2363	Apprenti Miellepuits
+2364	Neema
+2365	Bront Taillefroid
+2366	Kelly le serveur
+2367	Donald Rabonne
+2368	Rôdeur du rivage Daguéchine
+2369	Chasseur du rivage Daguéchine
+2370	Hurleuse Daguéchine
+2371	Sirène Daguéchine
+2372	Gnoll Fangemufle
+2373	Chaman Fangemufle
+2374	Marche-boue Aileron déchiré
+2375	Cours-la-côte Aileron déchiré
+2376	Oracle Aileron déchiré
+2377	Chasse-marée Aileron déchiré
+2378	Kundric Zanden
+2379	Fossoyeur Smithers
+2380	Nandar Branson
+2381	Micha Yance
+2382	Darren Malvew
+2383	Lindea Rabonne
+2384	Lion des montagnes affamé
+2385	Lion des montagnes farouche
+2386	Garde d’Austrivage
+2387	Conseiller de Hautebrande
+2388	Shay l'aubergiste
+2389	Zarise
+2390	Aranae Sangvenime
+2391	Serge Hinott
+2392	Delia Verana
+2393	Christoph Jeffcoat
+2394	Mallen Legallant
+2395	Vinna Wayne
+2396	Hans Zandin
+2397	Derak Crépuscule
+2398	Tara Mirefroid
+2399	Daryl Stack
+2400	Craig Hewitt
+2401	Kayren Sanctesuie
+2402	Shara Blazen
+2403	Getz le fermier
+2404	Forgeron Verringtan
+2405	Nécrogarde de Moulin-de-Tarren
+2406	Lion des montagnes
+2407	Lion des montagnes massif
+2408	Gueule d'acier
+2409	Felicia Maline
+2410	Magus Wordeen Toisevide
+2411	Ricter
+2412	Alina
+2413	Dermot
+2414	Kegan Darkmar
+2415	Gardienne Belamoore
+2416	Pilleur Cassecrête
+2417	Grel'borg l'Avare
+2418	Nécrogarde Samsa
+2419	Nécrogarde Humbert
+2420	Targ
+2421	Fouilleboue
+2422	Glommus
+2423	Seigneur Aliden Perenolde
+2425	Varimathras
+2427	Geôlier Eston
+2428	Geôlier Marlgen
+2429	Novice Thaivand
+2430	Chef Jessen
+2431	Geôlier Borhuin
+2432	Darla Harris
+2436	Kent le fermier
+2437	Gardien Bel'varil
+2438	Bartolo Ginsetti
+2439	Major Samuelson
+2440	Détrousseur ivre
+2442	Vache
+2447	Narillasanz
+2448	Greffier Horrace Blancheval
+2449	Citoyen Wilkes
+2450	Mineur Hackett
+2451	Kalaba la fermière
+2452	Grybou
+2453	Lo'Grosh
+2455	Olivia Burnside
+2456	Newton Burnside
+2457	John Burnside
+2458	Randolph Montague
+2459	Mortimer Montague
+2460	Barnum Mantepierre
+2461	Bailey Mantepierre
+2464	Commandant Aggro'gosh
+2465	Prophète Mok'thardin
+2466	Montagnard Grugelm
+2468	Montagnard Thar
+2469	Montagnard Rharen
+2470	Gardien Fraizer
+2473	Granistad
+2474	Kurdros
+2476	Grand crocilisque du loch
+2477	Gradok
+2478	Haren Sabot-agile
+2480	Fra'kas
+2481	Bliztik
+2482	Zarena Cromwind
+2483	Jaquilina Dramet
+2485	Larimaine Purdue
+2486	Fin Bulboucan
+2487	Amiral Corne-de-mer
+2488	Deeg
+2489	Milituus Cyclonoeil
+2490	Premier officier Crazz
+2491	Whiskey Slim
+2492	Lexington Mortaim
+2493	Dizzy le Borgne
+2494	Corsaire Bloads
+2495	Drizzlik
+2496	Baron Revilgaz
+2497	Nimboya
+2498	Grincheux Bullévente
+2499	Markel Smythe
+2500	Capitaine Hecklebury Smotts
+2501	MacKinley « Loup des mers »
+2502	Phillippe le Chancelant
+2503	Contremaître de Hautebrande
+2504	Donyal Tovald
+2505	Gueule d'acier des mers
+2506	Montagnard Harn
+2507	Montagnard Uthan
+2508	Montagnard Wuar
+2509	Montagnard Cragg
+2510	Montagnard Ozmok
+2511	Montagnard Bludd
+2512	Montagnard Roghan
+2513	Montagnarde Janha
+2514	Montagnard Modax
+2515	Montagnard Fazgard
+2516	Montagnard Kamdar
+2517	Montagnard Langarr
+2518	Montagnard Basan
+2519	Kin'weelay
+2521	Gorille Crins-de-ciel
+2522	Traqueur jaguero
+2524	Montagnard Haggis
+2525	Montagnard Barn
+2526	Montagnard Morlic
+2527	Montagnard Angst
+2528	Montagnard Haggil
+2529	Fils d'Arugal
+2530	Yenniku
+2532	Donna
+2533	William
+2534	Zanzil le Paria
+2535	Maury « Pied bot » Wilkins
+2536	Jon-Jon le Corbeau
+2537	Chucky « Dix pouces »
+2541	Seigneur Sakrasis
+2542	Catelyn la Lame
+2543	Archimage Ansirem Tisserune
+2544	Clampant des sables du sud
+2545	Duncan « le Beau garçon »
+2546	Amiral Firallon
+2547	Oeil-de-fer
+2548	Capitaine Soulaquille
+2549	Garr Sabot-de-sel
+2550	Capitaine Eau-plate
+2551	Brutus
+2552	Troll Fânécorce
+2553	Exhalombre Fânécorce
+2554	Lanceur de haches Fânécorce
+2555	Sorcier-docteur Fânécorce
+2556	Chasseur de têtes Fânécorce
+2557	Chasseur des ombres Fânécorce
+2558	Berserker Fânécorce
+2559	Arpenteur des hautes-terres
+2560	Vandale des hautes-terres
+2561	Charognard des hautes-terres
+2562	Ogre Rochepoing
+2563	Rampant des plaines
+2564	Massacreur Rochepoing
+2565	Rampant des plaines géant
+2566	Brute Rochepoing
+2567	Magus Rochepoing
+2569	Marteleur Rochepoing
+2570	Chaman Rochepoing
+2571	Seigneur Rochepoing
+2572	Kobold Sèche-moustache
+2573	Géomètre Sèche-moustache
+2574	Terrassier Sèche-moustache
+2575	Fournisseur Sombrefer
+2577	Exhalombre Sombrefer
+2578	Jeune busard des mésas
+2579	Busard des mésas
+2580	Ancien busard des mésas
+2581	Milice des Dabyrie
+2582	Travailleur des Dabyrie
+2583	Chasseur de trolls de Stromgarde
+2584	Défenseur de Stromgarde
+2585	Redresseur de torts de Stromgarde
+2586	Malandrin du Syndicat
+2587	Eclaireur du Syndicat
+2588	Rôdeur du Syndicat
+2589	Mercenaire du Syndicat
+2590	Conjurateur du Syndicat
+2591	Magus du Syndicat
+2592	Exilé grondant
+2594	Bizutard
+2595	Ecumeur Daguéchine
+2596	Sorcière Daguéchine
+2597	Seigneur Lépervier
+2598	Darbel Montrose
+2599	Otto
+2600	Singer
+2601	Souillebedon
+2602	Ruul Unepierre
+2603	Kovork
+2604	Molok l’Anéantisseur
+2605	Zalas Fânécorce
+2606	Nimar le Pourfendeur
+2607	Prince Galen Trollemort
+2608	Commandant Amaren
+2609	Géomancien Dague-de-silex
+2610	Shakes O'Breen
+2611	Fozruk
+2612	Lieutenant Vaillehuche
+2616	Corsaire Groy
+2618	Péon de Trépas-d'Orgrim
+2619	Grunt de Trépas-d'Orgrim
+2620	Chien de prairie
+2621	Gardien de Trépas-d'Orgrim
+2622	Garrett le Matois
+2624	Gazban
+2625	Viznik Fouinelor
+2626	Vieil Heming
+2627	Grarnik Beaupiqué
+2628	Ouvrier de Dalaran
+2634	Princesse Poobah
+2635	Ancien crocilisque marin
+2636	Matelot des Flots noirs
+2639	Lanceur de haches Vilebranche
+2640	Sorcier-docteur Vilebranche
+2641	Chasseur de têtes Vilebranche
+2642	Exhalombre Vilebranche
+2643	Berserker Vilebranche
+2644	Ecorcheur Vilebranche
+2645	Chasseur des ombres Vilebranche
+2646	Sanguinaire Vilebranche
+2647	Mangeur d’âmes Vilebranche
+2648	Garde Aman'zasi Vilebranche
+2649	Scalpeur Fânécorce
+2650	Zélote Fânécorce
+2651	Ecorcheur Fânécorce
+2652	Sang-venin Fânécorce
+2653	Sadique Fânécorce
+2654	Implorateur Fânécorce
+2655	Limace verte
+2656	Limon de jade
+2657	Bec-rasoir apprivoisé
+2658	Griffon Bec-rasoir
+2659	Seigneur du ciel Bec-rasoir
+2663	Narkk
+2664	Kelsey Yance
+2668	Danielle Vivaiguille
+2669	Sheri Vivaiguille
+2670	Xizk Beaupiqué
+2672	Crosby la Trouille
+2679	Wenna Barbe-de-soie
+2680	Louveteau Vilebranche
+2681	Loup d'attaque Vilebranche
+2682	Fradd Vifembraye
+2683	Namdo Ventaperte
+2684	Rizz Court-boulon
+2685	Mazk Tiraubut
+2686	Garde du clan Fânécorce
+2687	Gnaz Bourdeflamme
+2688	Ruppo Filebobine
+2691	Estafette du Haut-val
+2692	Eclaireur du Haut-val
+2693	Tireur d'élite du Haut-val
+2694	Forestier du Haut-val
+2695	Sara Balloo
+2696	Foggy MacKreel
+2697	Clyde Ranthal
+2698	George Candarte
+2699	Rikqiz
+2700	Capitaine Nials
+2701	Ogre Crache-poussières
+2703	Zengu
+2704	Hanashi
+2705	Brasseur Sentine
+2706	Tor'gan
+2708	Archimage Malin
+2711	Phin Odelic
+2712	Quae
+2713	Kinelory
+2714	Messagère des Réprouvés
+2715	Brute Crache-poussières
+2716	Chasseur de wyrm Crache-poussières
+2717	Marteleur Crache-poussières
+2718	Chaman Crache-poussières
+2719	Seigneur Crache-poussières
+2720	Ogre-mage Crache-poussières
+2721	Garde du corps réprouvé
+2723	Golem de pierre
+2725	Dragonnet flamboyant
+2726	Gardien des terres brûlées
+2727	Coyote des rochers
+2728	Coyote farouche des rochers
+2729	Ancien coyote des rochers
+2730	Coyote des rochers enragé
+2731	Traqueur des crêtes
+2732	Chasseresse des crêtes
+2733	Apothicaire Jorell
+2734	Patriarche traqueur des crêtes
+2735	Elémentaire de roche inférieur
+2736	Elémentaire de roche supérieur
+2737	Durtham Greldon
+2738	Cavalier de Stromgarde
+2739	Tunnelier Ombreforge
+2740	Tisseur d’ombre Ombreforge
+2742	Psalmodieur Ombreforge
+2743	Guerrier Ombreforge
+2744	Commandant Ombreforge
+2745	Ambassadeur Infernus
+2748	Archaedas
+2749	Golem de siège
+2751	Golem de guerre
+2752	Grondeur
+2753	Barnabus
+2754	Anathemus
+2760	Exilé ardent
+2761	Exilé grimpeur
+2762	Exilé foudroyant
+2764	Sleeby
+2765	Znort
+2766	Lolo le Guetteur
+2767	Second Nilzlix
+2768	Professeur Phloppenthrope
+2769	Capitaine Tripacier
+2770	Suif
+2771	Drum Lagangrène
+2772	Korin Lagangrène
+2773	Or'Kalar
+2774	Docteur Draunessieu
+2778	Matelot Moishe
+2779	Prince Nazjak
+2780	Conservateur Nevlin
+2781	Conservateur Weston
+2782	Conservateur Alaric
+2783	Marez Capuche
+2784	Roi Magni Barbe-de-bronze
+2785	Theldurin l’Egaré
+2786	Gerrig Poigne-d'os
+2787	Zaruk
+2788	Apprenti Kryten
+2789	Skuerto
+2790	Maître-maçon Marbresten
+2791	Elémentaire de roche enragé
+2792	Gor'mul
+2793	Kor'gresh Froiderage
+2795	Lenny « Doigté » McCoy
+2796	Faelyssa
+2798	Pand Lieur-de-pierre
+2799	Lucian Fenner
+2802	Susan Tillinghast
+2803	Malygen
+2804	Kurden Griffe-de-sang
+2805	Deneb Walker
+2806	Bale
+2808	Vikki Lonsav
+2810	Hammon Karwn
+2812	Drovnar Fortebière
+2814	Narj Tranchefond
+2816	Androd Fadran
+2817	Rigglefuzz
+2818	Slagg
+2819	Tunkk
+2820	Graud
+2821	Keena
+2829	Busard affamé
+2830	Busard
+2831	Busard géant
+2832	Nixxrax Razlebock
+2834	Myizz Belleprise
+2835	Cedrik Prose
+2836	Brikk Belouvrage
+2837	Jaxin Chong
+2838	Crazk Escarbilles
+2839	Haren Kanmae
+2840	Kizz Kontondant
+2842	Wigcik
+2843	Jutak
+2844	Hurklor
+2845	Fargon Mortalak
+2846	Blixrez Beaupiqué
+2847	Jansen Sousbois
+2848	Glyx Bonbouilleur
+2849	Qixdi Beaupiqué
+2850	Brèchedent
+2851	Urda
+2852	Druide de la Serre asservi
+2855	Snang
+2856	Angrun
+2857	Thund
+2858	Gringer
+2859	Gyll
+2860	Sigrun Taillefer
+2861	Gorrik
+2878	Peria Lamenur
+2879	Karrina Mekenda
+2888	Garek
+2892	Prophète Cavepierre
+2893	Briseur d’os Cavepierre
+2894	Chaman Cavepierre
+2906	Guerrier Crache-poussières
+2907	Mystique Crache-poussières
+2908	Grawl
+2909	Martèlorteil Grez
+2910	Prospecteur Ryedol
+2911	Archéologue Outrepanse
+2912	Chef archéologue Grisemoustache
+2913	Archéologue Hollee
+2914	Serpent
+2916	Historien Karnik
+2917	Prospecteur Songerrance
+2918	Conseiller Belgrum
+2920	Lucien Torsaclef
+2921	Lotwil Veriatus
+2922	Servo
+2923	Crins-d'argent galeux
+2924	Loup Crins-d'argent
+2925	Hurleur Crins-d'argent
+2926	Traqueur Crins-d'argent
+2927	Chouettard vicieux
+2928	Chouettard primitif
+2929	Chouettard sauvage
+2930	Sentinelle Glynda Nal'Shea
+2931	Zaricotl
+2932	Magregan Fondombre
+2934	Gardien Bel'dugur
+2941	Lanie Roseau
+2943	Ransin Donner
+2944	Boss Tho'grun
+2945	Murdaloc
+2947	Harken Totem-de-vent
+2948	Mull Corne-tonnerre
+2949	Tanneur crin-pâle
+2950	Ecorcheur crin-pâle
+2951	Braconnier crin-pâle
+2952	Huran Dos-hirsute
+2953	Chaman Dos-hirsute
+2954	Sanglier de guerre Dos-hirsute
+2955	Trotteur des plaines
+2956	Trotteur des plaines adulte
+2957	Vieux trotteur des plaines
+2958	Loup des prairies
+2959	Traqueur des prairies
+2960	Loup Alpha des prairies
+2961	Puma des montagnes
+2962	Harpie Furie-des-vents
+2963	Sorcière du vent Furie-des-vents
+2964	Ensorceleuse Furie-des-vents
+2965	Matriarche Furie-des-vents
+2966	Sanglier de guerre
+2969	Rapace nerveux
+2970	Rapace
+2971	Rapace acéré
+2975	Journalier de la KapitalRisk
+2976	Travailleur de la KapitalRisk
+2977	Sous-chef de la KapitalRisk
+2978	Ouvrier de la KapitalRisk
+2979	Superviseur de la KapitalRisk
+2980	Grull Vent-du-faucon
+2981	Chef Vent-du-faucon
+2982	Voyant Langue-grise
+2984	Prophète Cours-avec-sagesse
+2985	Ruul Serre-d’aigle
+2986	Dorn Traqueur-des-plaines
+2987	Eyahn Serre-d’aigle
+2988	Morin Traqueur-de-nuage
+2989	Terrassier de Bael'dun
+2990	Expert de Bael'dun
+2991	Grande-mère Vent-du-faucon
+2993	Baine Sabot-de-sang
+2994	Esprit ancestral
+2995	Tal
+2996	Torn
+2997	Jyn Sabot-de-pierre
+2998	Karn Sabot-de-pierre
+2999	Taur Sabot-de-pierre
+3000	Gibbert
+3001	Brek Sabot-de-pierre
+3002	Kurm Sabot-de-pierre
+3003	Fyr Cours-la-brume
+3004	Tepa
+3005	Mahu
+3007	Una
+3008	Mak
+3009	Bena Sabot-d'hiver
+3010	Mani Sabot-d'hiver
+3011	Teg Aube-glorieuse
+3012	Nata Aube-glorieuse
+3013	Komin Sabot-d'hiver
+3014	Nida Sabot-d'hiver
+3015	Kuna Corne-tonnerre
+3016	Tand
+3017	Nan Cours-la-brume
+3018	Hogor Sabot-tonnerre
+3019	Delgo Totem-de-rage
+3020	Etu Totem-de-rage
+3021	Kard Totem-de-rage
+3022	Sunn Totem-de-rage
+3023	Sura Crin-sauvage
+3024	Tah Sabot-d'hiver
+3025	Kaga Cours-la-brume
+3026	Aska Cours-la-brume
+3027	Naal Cours-la-brume
+3028	Kah Cours-la-brume
+3029	Sewa Cours-la-brume
+3030	Siln Chasse-le-ciel
+3031	Tigor Chasse-le-ciel
+3032	Beram Chasse-le-ciel
+3033	Turak Totem-runique
+3034	Sheal Totem-runique
+3035	Puma des basses plaines
+3036	Kym Crin-sauvage
+3037	Sheza Crin-sauvage
+3038	Kary Corne-tonnerre
+3039	Holt Corne-tonnerre
+3040	Urek Corne-tonnerre
+3041	Torm Totem-de-rage
+3042	Sark Totem-de-rage
+3043	Ker Totem-de-rage
+3044	Miles Welsh
+3045	Malakai Lacroix
+3046	Père Cobb
+3047	Archimage Shymm
+3048	Ursyn Ghull
+3049	Thurston Xane
+3050	Veren Haut-trotteur
+3051	Superviseur Vibrouage
+3052	Skorn Nuage-blanc
+3053	Synge
+3054	Zarlman Deux-Lunes
+3055	Maur Mande-pluie
+3056	Hurleur fantomatique
+3057	Cairne Sabot-de-sang
+3058	Arra'chea
+3059	Harutt Corne-tonnerre
+3060	Gart Cours-la-brume
+3061	Lanka Vise-loin
+3062	Meela Aube-glorieuse
+3063	Krang Sabot-de-pierre
+3064	Gennia Totem-runique
+3065	Yaw Crin-tranchant
+3066	Narm Chasse-le-ciel
+3067	Pyall Sabots-feutrés
+3068	Mazzranache
+3069	Chaw Cuir-solide
+3072	Kawnie Douce-brise
+3073	Marjak Lame-fougueuse
+3074	Varia Cuir-coriace
+3075	Bronk Rage-d'acier
+3076	Moorat Long-pas
+3077	Mahnott Rude-blessure
+3078	Kennah Oeil-des-faucons
+3079	Varg Murmure-du-vent
+3080	Harant Poigne-de-fer
+3081	Wunna Sombre-crin
+3083	Garde d’honneur
+3084	Gardien des Hauts
+3085	Gloria Femmel
+3086	Gretchen Vogel
+3087	Crystal Lerameau
+3088	Henry Chapal
+3089	Sherman Femmel
+3090	Gerald Crawley
+3091	Franklin Hamar
+3092	Tagain
+3093	Grod
+3094	Invisible
+3095	Fela
+3096	Serviteur d’Azora capturé
+3097	Bernard Brubaker
+3098	Sanglier tacheté
+3099	Sanglier tacheté redoutable
+3100	Ancien sanglier tacheté
+3101	Vil quasit
+3102	Traqueur gangrené
+3103	Claqueur makrura
+3104	Coquillard makrura
+3105	Makrura claque-pinces
+3106	Clampant de l'écume pygmée
+3107	Clampant de l'écume
+3108	Clampant de l'écume incrusté
+3110	Crocilisque Gueule-d'effroi
+3111	Huran Tranchecrin
+3112	Eclaireur Tranchecrin
+3113	Lève-poussière Tranchecrin
+3114	Garde de guerre Tranchecrin
+3115	Harpie Terrevent
+3116	Pilleuse Terrevent
+3117	Terrevent sauvage
+3118	Sorcière des tempêtes Terrevent
+3119	Manoeuvre kolkar
+3120	Estafette kolkar
+3121	Tigre de Durotar
+3122	Fouette-queue Griffesang
+3123	Tranche-gueule Griffesang
+3124	Scorpide ouvrier
+3125	Scorpide cliquetant
+3126	Scorpide blindé
+3127	Scorpide queue-venin
+3128	Marin de Kul Tiras
+3129	Soldat de marine de Kul Tiras
+3130	Lézard-tonnerre
+3131	Foudroyant
+3133	Herbel Brimborion
+3134	Kzixx
+3135	Malissa
+3136	Clarise Boinoueux
+3137	Matt Johnson
+3138	Scott Carevin
+3139	Gar'Thok
+3140	Lar Fouinebroche
+3141	Ancien makrura
+3142	Orgnil Marque-l'âme
+3143	Gornek
+3144	Eitrigg
+3145	Zureetha Mireloin
+3147	Furl Morguefront
+3149	Nez'raz
+3150	Hin Denburg
+3153	Frang
+3154	Jen'shan
+3155	Rwag
+3156	Nartok
+3157	Shikrik
+3158	Duokna
+3159	Kzan Trancheronce
+3160	Huklah
+3161	Rarc
+3162	Burdrak Hargleheaume
+3163	Uhgar
+3164	Jark
+3165	Ghrawt
+3166	Cutac
+3167	Wuark
+3168	Flakk
+3169	Tarshaw Salbalafre
+3170	Kaplak
+3171	Thotar
+3172	Dhugru Soif-de-carnage
+3173	Swart
+3174	Dwukk
+3175	Krunn
+3177	Turuk Distillambre
+3178	Stuart Fleming
+3179	Harold Riggs
+3180	Entrepreneur Sombrefer
+3181	Fremal Bidutruc
+3182	Junder Brokk
+3183	Yarrog Plaie-d'ombre
+3184	Miao'zan
+3185	Mishiki
+3186	K'waii
+3187	Tai'tasi
+3188	Maître Gadrin
+3189	Kor'ghan
+3190	Rhinag
+3191	Cuisinier Torka
+3192	Lieutenant Benedict
+3193	Misha Tor'kren
+3194	Vel'rin Croc
+3195	Nervi de la Lame ardente
+3196	Néophyte de la Lame ardente
+3197	Fanatique de la Lame ardente
+3198	Apprenti de la Lame ardente
+3199	Sectateur de la Lame ardente
+3203	Féplouf Sombrorage
+3204	Gazz'uz
+3205	Zalazane
+3206	Troll vaudou
+3207	Troll maléficié
+3208	Margoz
+3209	Brave Plume-des-vents
+3210	Brave Mufle-fier
+3211	Brave Corne-de-foudre
+3212	Brave Corne-de-fer
+3213	Brave Cours-comme-le-loup
+3214	Brave Grand-sabot
+3215	Brave Frappe-fort
+3216	Neeru Lamefeu
+3217	Brave Aigle-de-l’aube
+3218	Brave Vent-vif
+3219	Brave Biche-bondissante
+3220	Brave Sombre-ciel
+3221	Brave Corne-de-roc
+3222	Brave Course-sauvage
+3223	Brave Chasseuse-de-pluie
+3224	Brave Crin-de-nuage
+3225	Sanglier tacheté corrompu
+3226	Scorpide corrompu
+3227	Tranche-gueule Griffesang corrompu
+3228	Clampant de l'écume corrompu
+3229	"Mouchard" Mantépine
+3230	Nazgrel
+3231	Crocilisque Gueule-d'effroi corrompu
+3232	Intrus Dos-hirsute
+3233	Gardien du savoir Totem-de-pluie
+3234	Kodo égaré des Tarides
+3236	Kodo des Tarides
+3238	Orageux
+3239	Tête-tonnerre
+3240	Groin-tempête
+3241	Patriarche des savanes
+3242	Messager zhévra
+3243	Grande crinière des savanes
+3244	Grand trotteur des plaines
+3245	Trotteur des plaines hargneux
+3246	Trotteur des plaines fugitif
+3247	Jeune faucon-tonnerre
+3248	Girafe des Tarides
+3249	Grand faucon-tonnerre
+3250	Rampant silithide
+3251	Larve silithide
+3252	Grouillant silithide
+3253	Moissonneur silithide
+3254	Flagellant solécaille
+3255	Hurleur solécaille
+3256	Faucheur solécaille
+3258	Chasseur Dos-hirsute
+3260	Sourcier Dos-hirsute
+3261	Tisseur d’épines Dos-hirsute
+3263	Géomancienne Dos-hirsute
+3265	Chasseur Tranchecrin
+3266	Défenseur Tranchecrin
+3267	Sourcier Tranchecrin
+3268	Tisseuse d’épines Tranchecrin
+3269	Géomancienne Tranchecrin
+3270	Ancienne mystique Tranchegroin
+3271	Mystique Tranchecrin
+3272	Querelleur kolkar
+3273	Légion-tempête kolkar
+3274	Coursier kolkar
+3275	Maraudeur kolkar
+3276	Harpie Ensorçaile
+3277	Volplume Ensorçaile
+3278	Tueuse Ensorçaile
+3279	Embusquée Ensorçaile
+3280	Imploratrice céleste Ensorçaile
+3281	Sarkoth
+3282	Mercenaire de la KapitalRisk
+3283	Massacreur de la KapitalRisk
+3284	Manouvrier de la KapitalRisk
+3285	Péon de la KapitalRisk
+3286	Surveillant de la KapitalRisk
+3287	Hana'zua
+3290	Deek Perlavente
+3291	Greishan Poêlefer
+3292	Brasseur Drohn
+3293	Rezlak
+3294	Ophek
+3295	Limace bestiale
+3296	Grunt d’Orgrimmar
+3297	Protecteur de Sen'jin
+3298	Gabrielle Chase
+3300	Aspic
+3304	Maître Vornal
+3305	Grisha
+3306	Keldas
+3309	Karus
+3310	Doras
+3312	Olvia
+3313	Trak'gen
+3314	Urtharo
+3315	Tor'phan
+3316	Handor
+3317	Ollanus
+3318	Koma
+3319	Sana
+3320	Soran
+3321	Morgum
+3322	Kaja
+3323	Horthus
+3324	Grol'dar
+3325	Mirket
+3326	Zevrost
+3327	Gest
+3328	Ormok
+3329	Kor'jus
+3330	Muragus
+3331	Kareth
+3332	Lumak
+3333	Shankys
+3334	Rekkul
+3335	Hagrus
+3336	Takrin Cherchevoie
+3337	Kargal Balafre-glorieuse
+3338	Sergra Sombreronce
+3339	Capitaine Thalo'thas Brillesoleil
+3341	Gann Cime-de-pierre
+3342	Shan'ti
+3343	Grelkor
+3344	Kardris Cherche-rêve
+3345	Godan
+3346	Kithas
+3347	Yelmak
+3348	Kor'geld
+3349	Ukra'nor
+3350	Asoran
+3351	Magenius
+3352	Ormak Trait-sinistre
+3353	Grezz Ragepoing
+3354	Sorek
+3355	Saru Furie-d'acier
+3356	Sumi
+3357	Makaru
+3358	Gorina
+3359	Kiro
+3360	Koru
+3361	Shoma
+3362	Ogunaro Mène-loup
+3363	Magar
+3364	Borya
+3365	Karolek
+3366	Tamar
+3367	Felika
+3368	Borstan
+3369	Gotri
+3370	Urtrun Porte-clan
+3371	Tamaro
+3372	Sarlek
+3373	Arnok
+3374	Excavateur de Bael'dun
+3375	Contremaître de Bael'dun
+3376	Soldat de Bael'dun
+3377	Fusilier de Bael'dun
+3378	Officier de Bael'dun
+3379	Cogneur de la Lame ardente
+3380	Acolyte de la Lame ardente
+3381	Brigand des mers du Sud
+3382	Canonnier des mers du Sud
+3383	Coupe-gorge des mers du Sud
+3384	Corsaire des mers du Sud
+3385	Soldat de marine de Theramore
+3386	Protectrice de Theramore
+3387	Jorn Oeil-des-cieux
+3388	Mahren Oeil-des-cieux
+3389	Regthar Seuil-de-mort
+3390	Apothicaire Helbrim
+3391	Gazleu
+3392	Prospecteur Khazgorm
+3393	Capitaine Beaumont
+3394	Barak Plaie-des-kodos
+3396	Hezrul Marque-de-sang
+3397	Sanguinaire kolkar
+3398	Gesharahan
+3399	Zamja
+3400	Xen'to
+3401	Shenthul
+3402	Zando'zan
+3403	Sian'tsu
+3404	Jandi
+3405	Zeal'aya
+3406	Xor'juul
+3407	Sian'dur
+3408	Zel'mak
+3409	Zendo'jian
+3410	Jin'sora
+3411	Denni'ka
+3412	Nogg
+3413	Sovik
+3414	Général Doublenattes
+3415	Chasseresse des savanes
+3416	Matriarche des savanes
+3418	Kirge Corne-sévère
+3419	Apothicaire Zamah
+3421	Feegly l’Exilé
+3424	Faucon-tonnerre des nuages
+3425	Rôdeur des savanes
+3426	Etalon zhévra
+3428	Korran
+3429	Thork
+3430	Mutiledent
+3431	Grenthar
+3432	Mankrik
+3433	Tatternack Forgacier
+3434	Nak
+3435	Lok Plaie-des-orcs
+3436	Kuz
+3438	Kreenig Grondegroin
+3439	Déchiqueteur de Crackelevier
+3441	Melor Sabot-de-pierre
+3442	Krachevalve
+3443	Boustiff'
+3444	Rat fouisseur
+3445	Superviseur Trimballast
+3446	Mebok Mizzyrix
+3447	Pawe Cours-la-brume
+3448	Tonga Totem-runique
+3449	Darsok Vivedague
+3452	Serena Plumesang
+3453	Maître des quais Tournoupette
+3454	Canonnier Smythe
+3455	Canonnier Whessan
+3456	Guide Tranchecrin
+3457	Traqueur Tranchecrin
+3458	Prophète Tranchecrin
+3459	Frénétique Tranchecrin
+3461	Gueule d'acier des oasis
+3463	Girafe errante des Tarides
+3464	Gazrog
+3465	Gilthares Ramefeu
+3466	Coursier zhévra
+3467	Baron de Longrivage
+3468	Ancien du savoir
+3469	Ancien de la guerre
+3470	Rathorian
+3471	Bricoleur Brokarde
+3472	Washte Pawne
+3473	Owatanka
+3474	Lakota'mani
+3476	Isha Awak
+3477	Hraq
+3478	Traugh
+3479	Nargal Oeil-de-mort
+3480	Moorane Blé-du-foyer
+3481	Barg
+3482	Tari'qa
+3483	Jahan Aile-de-faucon
+3484	Kil'hala
+3485	Wrahk
+3486	Halija Rôdeur-blanc
+3487	Kalyimah Kumulus
+3488	Uthrok
+3489	Zargh
+3490	Hula'mahi
+3491	Ferronzar
+3492	Fusquenouille
+3493	Grazlix
+3494	Brikol'as
+3495	Muserouage
+3496	Plipluche
+3497	Kilxx
+3498	Jazzik
+3499	Ranik
+3500	Tarhus
+3501	Garde de la Horde
+3502	Cogneur de Cabestan
+3503	Protecteur silithide
+3504	Gil
+3505	Pat
+3507	Andi
+3508	Mikey
+3509	Geoff
+3510	Twain
+3511	Steven
+3512	Jimmy
+3513	Mademoiselle Danna
+3514	Tenaron Poignorage
+3515	Corithras Ragelune
+3516	Archidruide Fandral Forteramure
+3517	Rellian Vertecime
+3518	Thomas Miller
+3519	Sentinelle Arynia Eclairciel
+3520	La vieille Emma
+3521	Ak'Zeloth
+3522	Constance Brisboise
+3523	Bowen Brisboise
+3528	Armurier de Bois-du-Bûcher
+3530	Tailleur de Bois-du-Bûcher
+3532	Travailleur du cuir de Bois-du-Bûcher
+3534	Wallace l’aveugle
+3535	Noiremousse le Fétide
+3536	Kris Legace
+3537	Zixil
+3538	Vigilant modèle 1
+3539	Ott
+3540	Hal McAllister
+3541	Sarah Raycroft
+3542	Jaysin Lanyda
+3543	Robert Aebischer
+3544	Jason Lemieux
+3545	Claude Erksine
+3546	Bernie Heisten
+3547	Hamlin Atkins
+3548	Selina Weston
+3549	Shelene Rhobart
+3550	Martine Tramblay
+3551	Patricia Dwyer
+3552	Alexandra Lefevre
+3553	Sebastian Meloche
+3554	Andrea Boynton
+3555	Johan Focht
+3556	Andrew Hilbert
+3557	Guillemette Sorouy
+3561	Kyrai
+3562	Alaindia
+3566	Rôdeur des basses plaines
+3567	Tallonkai Viveracine
+3568	Brume
+3571	Sentinelle de Teldrassil
+3572	Zizzek
+3577	Brasseur de Dalaran
+3578	Mineur de Dalaran
+3581	Bête des égouts
+3583	Barithras Lunombrage
+3584	Therylune
+3585	Therysil
+3586	Mineur Johnson
+3587	Lyrai
+3588	Khardan Fièrelame
+3589	Keina
+3590	Janna Brillelune
+3591	Freja Ailenuit
+3592	Andiss
+3593	Alyissia
+3594	Frahun Murmombre
+3595	Shanda
+3596	Ayanna Vassanfin
+3597	Mardant Chênefort
+3598	Kyra Lamevent
+3599	Jannok Chantebrise
+3600	Laurna Clairematin
+3601	Dazalar
+3602	Kal
+3603	Cyndra Murmegent
+3604	Malorne Feuillelame
+3605	Nadyia Tissecrin
+3606	Alanna Oeil-de-corbeau
+3607	Androl Chênemain
+3608	Aldia
+3609	Shalomon
+3610	Jeena Archeplume
+3611	Brannol Aiglelune
+3612	Sinda
+3613	Meri Tisse-fer
+3614	Narret Bosquombre
+3615	Devrak
+3616	Onu
+3617	Citoyen de Lordaeron
+3620	Harruk
+3621	Kurll
+3622	Grokor
+3624	Zudd
+3625	Rarck
+3626	Jenn Langston
+3627	Erich Lohan
+3628	Steven Lohan
+3629	David Langston
+3630	Embobineur déviant
+3631	Aiguillonneur déviant
+3632	Rampant déviant
+3633	Tueur déviant
+3634	Traqueur déviant
+3636	Ravageur déviant
+3637	Gardien déviant
+3638	Ectoplasme dévorant
+3639	Sentinelle Tysha Lamelune
+3640	Ectoplasme grandissant
+3641	Rôdeur déviant
+3644	Cerellean Blanchegriffe
+3649	Thundris Tissevent
+3650	Asterion
+3652	Trigore le Flagelleur
+3653	Kresh
+3655	Magglish le Dingue
+3657	Sentinelle Elissa Brise-stellaire
+3658	Lizzarik
+3659	Jorb
+3660	Athrikus Narassin
+3661	Balthule Frappelombre
+3662	Delmanis le Haï
+3663	Delgren le Purificateur
+3664	Ilkrud Magthrull
+3665	Grutier Bigglefuzz
+3666	Crackboum Tournelevier
+3667	Anaya Coursaurore
+3669	Seigneur Cobrahn
+3670	Seigneur Pythas
+3672	Boahn
+3673	Seigneur Serpentis
+3674	Skum
+3678	Disciple de Naralex
+3679	Naralex
+3681	Feu follet
+3682	Vrang Fauvétripe
+3683	Piéniklé
+3684	Dizzjointure
+3685	Harb Sabot-griffu
+3688	Reban Cours-en-liberté
+3689	Laer Cours-les-steppes
+3690	Kar Chante-l'orage
+3691	Raene Mène-loup
+3692	Volcor
+3693	Terenthis
+3695	Griffe-sinistre
+3696	Ran Dent-rouge
+3698	Bolyun
+3700	Jadenvis Guettemer
+3701	Tharnariun Soigneflore
+3702	Alanndarian Chantenuit
+3703	Krulmoo Pleine-lune
+3704	Mahani
+3705	Gahroot
+3706	Tai'jin
+3707	Ken'jai
+3708	Gruna
+3711	Myrmidon Irequeue
+3712	Rasoir Irequeue
+3713	Chevaucheur des vagues Irequeue
+3715	Sorcière des mers Irequeue
+3717	Ensorceleuse Irequeue
+3721	Hydre Fouettebrume
+3722	Ecorcheuse Fouettebrume
+3725	Sectateur de la Rive noire
+3727	Massacreur de la Rive noire
+3728	Adepte de la Rive noire
+3730	Excavateur de la Rive noire
+3732	Chercheur réprouvé
+3733	Herboriste réprouvé
+3734	Nervi réprouvé
+3735	Apothicaire Falthis
+3736	Assassin Mordenthal
+3737	Bondisseur Crache-sel
+3739	Guerrier Crache-sel
+3740	Marche-boue Crache-sel
+3742	Oracle Crache-sel
+3743	Guerrier Vile-sylve
+3745	Guide Vile-sylve
+3746	Protecteur Vile-sylve
+3748	Chaman Vile-sylve
+3749	Ursa Vile-sylve
+3750	Totémique Vile-sylve
+3752	Voleur de Xavian
+3754	Traître de Xavian
+3755	Gangrelige de Xavian
+3757	Implorateur de l’enfer de Xavian
+3758	Satyre Gangremusc
+3759	Voleur Gangremusc
+3762	Gangrelige Gangremusc
+3763	Traqueur des ombres Gangremusc
+3765	Satyre Mornecoeur
+3767	Entourloupeur Mornecoeur
+3770	Traqueur des ombres Mornecoeur
+3771	Implorateur de l’enfer Mornecoeur
+3772	Gangregarde inférieur
+3773	Akkrilus
+3774	Gangretueur
+3779	Syurana
+3780	Mange-mousse Sombretaillis
+3781	Forme-bois Sombretaillis
+3782	Bouge-pierre Sombretaillis
+3783	Invocateur de pluie Sombretaillis
+3784	Arracheur Sombretaillis
+3789	Déchireur Frayeloup
+3791	Tisseur des ombres Frayeloup
+3792	Chef de meute Frayeloup
+3797	Protecteur cénarien
+3799	Druide disjoint
+3801	Dormeur disjoint
+3802	Rêveur disjoint
+3803	Gardien disjoint
+3804	Intrus réprouvé
+3806	Infiltrateur réprouvé
+3807	Assassin réprouvé
+3808	Traqueur sombre réprouvé
+3809	Ours d’Orneval
+3810	Vieil ours d’Orneval
+3811	Ours d’Orneval géant
+3812	Clampant cliquetant
+3814	Clampant épineux
+3815	Dragon frappeur
+3816	Cerf sauvage
+3817	Cerf à corne noire
+3818	Vieux cerf à corne noire
+3819	Traqueuse Ronce-sauvage
+3820	Crache-venin Ronce-sauvage
+3821	Rôdeuse Ronce-sauvage
+3823	Coureur Patte-fantôme
+3824	Hurleur Patte-fantôme
+3825	Alpha Patte-fantôme
+3833	Redresseur de torts cénarien
+3834	Ancien affolé
+3835	Crapaud-bile
+3836	Montagnarde Minigravillon
+3838	Vesprystus
+3840	Druide du Croc
+3841	Caylais Plumelune
+3842	Brombar Higgleby
+3845	Shindrell Prestefeu
+3846	Talen
+3847	Orendil Largefeuille
+3848	Kayneth Mortebrise
+3849	Nécrotraqueur Adamant
+3850	Ensorceleur Ashcrombe
+3851	Poil-blanc Ombrecroc
+3853	Marche-lune d'Ombrecroc
+3854	Garde-loup d'Ombrecroc
+3855	Ténébreux d'Ombrecroc
+3857	Glouton d'Ombrecroc
+3859	Enragé d'Ombrecroc
+3861	Worg pâle
+3862	Worg écumant
+3863	Horreur Lupine
+3866	Chauve-souris vile
+3868	Sanguinaire
+3872	Capitaine Ligemort
+3873	Officier tourmenté
+3875	Serviteur hanté
+3877	Gardien gémissant
+3880	Sentinelle Melyria Ombregivre
+3881	Grimtak
+3882	Zlagk
+3883	Moodan Blé-du-soleil
+3884	Jhawna Vent-d'avoine
+3885	Sentinelle Velene Heurtétoile
+3886	Tranchegriffe le Boucher
+3887	Baron d'Argelaine
+3888	Korra
+3890	Brakgul Porte-mort
+3891	Cadavre de Teronis
+3892	Relara Blanchelune
+3894	Pelturas Blanchelune
+3897	Krolg
+3901	Illiyana
+3914	Rethiltripe
+3915	Dagri
+3916	Shael'dryn
+3917	Elémentaire d’eau souillé
+3919	Ancien flétri
+3920	Anilia
+3921	Ursa Crin-de-Chardon
+3922	Totémique Crin-de-Chardon
+3923	Protecteur Crin-de-Chardon
+3924	Chaman Crin-de-Chardon
+3925	Vengeur Crin-de-Chardon
+3926	Guide Crin-de-Chardon
+3927	Maître-loup Nandos
+3928	Gelée pourrissante
+3931	Oracle Sombretaillis
+3932	Garde de Dent-rouge
+3933	Hai'zan
+3934	Boorand Vent-des-plaines l'aubergiste
+3935	Toddrick
+3936	Shandris Pennelune
+3937	Kira Chantéclat
+3940	Taneel Sombrebois
+3941	Uthil Huchelune
+3942	Mavoris Eclairciel
+3943	Ruuzel
+3944	Prêtresse Irequeue
+3945	Caravanier Ruzzgot
+3947	Constructeur naval gobelin
+3948	Honni Doravoine
+3951	Bhaldaran Corvelombre
+3952	Aeolynn
+3953	Tandaan Clairecrin
+3954	Dalria
+3955	Shandrina
+3956	Harklan Bosquelune
+3958	Lardan
+3959	Nantar
+3960	Ulthaan
+3961	Maliynn
+3962	Haljan Chênecoeur
+3963	Danlaar Foulenuit
+3964	Kylanna
+3965	Cylania Traqueracine
+3967	Aayndia Florebise
+3969	Fahran Sourdelame
+3970	Llana
+3974	Maître-chien Loksey
+3975	Hérode
+3976	Commandant écarlate Mograine
+3977	Grande inquisitrice Blanchetête
+3978	Sage Recherche-la-vérité
+3979	Bibliothécaire Mae Blêmepoussière
+3980	Raleigh le Dévot
+3981	Vorrel Sengutz
+3982	Monika Sengutz
+3983	Interrogateur Vislar
+3984	Nancy Vislar
+3985	Grand-père Vislar
+3986	Sarilus Souillemporte
+3987	Dal Griffe-de-sang
+3988	Opérateur de la KapitalRisk
+3989	Déboiseur de la KapitalRisk
+3991	Défricheur de la KapitalRisk
+3992	Ingénieur de la KapitalRisk
+3993	Forgeur de machines de la KapitalRisk
+3994	Gardien Albagorm
+3995	Sorcier-docteur Jin'Zil
+3996	Faldreas Goeth'Shael
+3999	Terrassier des Cisailles
+4003	Géomancien des Cisailles
+4004	Seigneur des Cisailles
+4005	Rampant des mousses profondes
+4006	Tisseuse des mousses profondes
+4007	Venimeux des mousses profondes
+4008	Lézard-tempête des falaises
+4009	Lézard-tempête des falaises déchaîné
+4011	Jeune Aile-fière
+4012	Wyverne Aile-fière
+4013	Chasseresse céleste Aile-fière
+4014	Concubine Aile-fière
+4015	Patriarche Aile-fière
+4016	Dragon-faë
+4017	Dragon-faë rusé
+4018	Coursier à ramure
+4019	Grand coursier
+4020	Bête de sève
+4021	Bête de sève corrosive
+4022	Harpie Rougefurie
+4023	Volplume Rougefurie
+4024	Tueuse Rougefurie
+4025	Embusquée Rougefurie
+4026	Imploratrice céleste Rougefurie
+4027	Sorcière des tempêtes Rougefurie
+4028	Ancien calciné
+4029	Ancien noirci
+4030	Ancien vengeur
+4031	Petite chimère
+4032	Jeune chimère
+4034	Esprit rocheux enragé
+4035	Esprit rocheux furieux
+4036	Esprit flamboyant insoumis
+4037	Ravageur ardent
+4038	Destructeur ardent
+4040	Traqueuse des grottes
+4041	Basilic brûlé
+4042	Basilic flamboyant
+4043	Galthuk
+4044	Basilic noirci
+4046	Magatha Totem-sinistre
+4047	Zor Arbre-solitaire
+4048	Falfindel Gardevoie
+4049	Seereth Bris-de-pierre
+4050	Conservateur cénarien
+4051	Botaniste cénarien
+4052	Druide cénarien
+4053	Fille de Cénarius
+4054	Soeur rieuse
+4056	Gardien de Mirkfallon
+4057	Fils de Cénarius
+4061	Dryade de Mirkfallon
+4062	Bombardier Sombrefer
+4063	Feeboz
+4064	Eclaireur Rochenoire
+4065	Sentinelle Rochenoire
+4066	Nal'taszar
+4067	Coureur crépusculaire
+4070	Bâtisseur de la KapitalRisk
+4072	Prisonnier de Jin'Zil
+4073	XT4
+4074	XT9
+4075	Rat
+4076	Blatte
+4077	Gaxim Larguerouille
+4078	Collin Mauren
+4079	Sentinelle Thenysil
+4080	Kaela Ombrelance
+4081	Lomac Rubangrenage
+4082	Grawnal
+4083	Jeeda
+4084	Chylina
+4085	Nizzik
+4086	Veenix
+4087	Arias'ta Chantelame
+4088	Elanaria
+4089	Sildanair
+4090	Astarii Cherchétoile
+4091	Jandria
+4092	Lariia
+4100	Harpie hurlante
+4101	Volplume hurlante
+4104	Imploratrice céleste hurlante
+4107	Wyverne de Haut-perchoir
+4109	Concubine de Haut-perchoir
+4110	Patriarche de Haut-perchoir
+4111	Kobold Mufle-de-gravier
+4112	Vermine Mufle-de-gravier
+4113	Mineur Mufle-de-gravier
+4114	Fourrageur Mufle-de-gravier
+4116	Géomètre Mufle-de-gravier
+4117	Serpent-nuage
+4118	Serpent-nuage venimeux
+4119	Ancien serpent-nuage
+4120	Eboulide fulminant
+4124	Puma des pointes
+4126	Traqueur des combes
+4127	Hyène Jappecroc
+4128	Traqueuse Jappecroc
+4129	Grogneuse Jappecroc
+4130	Chercheur silithide
+4132	Ravageur silithide
+4133	Bourdon silithide
+4138	Jeen'ra Coursenuit
+4139	Scorpide terrifiant
+4140	Scorpide saccageur
+4142	Tortue nacrétoile
+4143	Mordeuse nacrétoile
+4144	Tortue fouisseuse nacrétoile
+4146	Jocaste
+4147	Basilic du sel gemme
+4150	Contemplateur du sel gemme
+4151	Peau de cristal du sel gemme
+4154	Charognard des Salines
+4155	Idriana
+4156	Astaia
+4158	Vautour des Salines
+4159	Me'lynn
+4160	Ainethil
+4161	Lysheana
+4163	Syurna
+4164	Cylania
+4165	Elissa Dumas
+4166	Gazelle
+4167	Dendrythis
+4168	Elynna
+4169	Jaeana
+4170	Ellandrieth
+4171	Merelyssa
+4172	Anadyia
+4173	Landria
+4175	Vinasia
+4177	Melea
+4180	Ealyshia Murmerosée
+4181	Fyrenna
+4182	Dalmond
+4183	Naram Longuegriffe
+4184	Geenia Ombresoleil
+4185	Shaldyn
+4186	Mavralyn
+4187	Harlon Garderonce
+4188	Illyanie
+4189	Valdaron
+4190	Kyndri
+4191	Allyndia
+4192	Taldan
+4193	Grondal Lunebise
+4194	Ullanna
+4195	Tiyani
+4197	Ken'zigla
+4198	Braelyn Brasemain
+4200	Laird
+4201	Ziz Fizzik
+4202	Gerenzo Siffleclef
+4203	Ariyell Ombreciel
+4204	Firodren Mandelune
+4205	Dorion
+4208	Lairn
+4209	Garryeth
+4210	Alegorn
+4211	Dannelor
+4212	Telonis
+4213	Taladan
+4214	Erion Murmombre
+4215	Anishar
+4216	Chardryn
+4217	Mathrengyl Pasdelours
+4218	Denatharion
+4219	Fylerian Ailenuit
+4220	Cyroen
+4221	Talaelar
+4222	Voloren
+4223	Fyldan
+4225	Saenorion
+4226	Ulthir
+4228	Vaean
+4229	Mythrin'dir
+4230	Yldan
+4231	Kieran
+4232	Glorandiir
+4233	Mythidan
+4234	Andrus
+4235	Turian
+4236	Cyridan
+4240	Caynrus
+4241	Mydrannul
+4242	Compagnon sabre-de-givre
+4243	Belladone
+4244	Ombre
+4248	Hyène Pestepoil
+4249	Grogneuse Pestepoil
+4250	Chien de meute galak
+4251	Bolide gobelin
+4252	Bolide gnome
+4254	Geofram Rochorteil
+4255	Brogus Tonnebière
+4256	Golnir Rochorteil
+4257	Lana Tonnebière
+4258	Bengus Forge-profonde
+4259	Thurgrum Forge-profonde
+4260	Déchiqueteur de la KapitalRisk
+4262	Sentinelle de Darnassus
+4265	Nyoma
+4266	Danlyia
+4267	Daelyshia
+4273	Gardien Ordanus
+4274	Fenrus le Dévoreur
+4275	Archimage Arugal
+4276	Piznik
+4278	Commandant Printeval
+4279	Odo l'Aveugle
+4280	Sauveur écarlate
+4281	Eclaireur écarlate
+4282	Magicien écarlate
+4283	Sentinelle écarlate
+4286	Soldat écarlate
+4287	Vaillant écarlate
+4288	Belluaire écarlate
+4289	Evocateur écarlate
+4290	Gardien écarlate
+4291	Devin écarlate
+4292	Protecteur écarlate
+4293	Clairvoyant écarlate
+4294	Ensorceleur écarlate
+4295	Myrmidon écarlate
+4296	Adepte écarlate
+4297	Conjurateur écarlate
+4298	Défenseur écarlate
+4299	Chapelain écarlate
+4300	Sorcier écarlate
+4301	Centurion écarlate
+4302	Champion écarlate
+4303	Abbé écarlate
+4304	Chien de chasse écarlate
+4305	Kriggon Talsone
+4306	Tortionnaire écarlate
+4307	Heldan Chantetrombe
+4308	Esprit libéré
+4309	Gorm Totem-sinistre
+4310	Cor Totem-sinistre
+4311	Holgar Hache-foudre
+4312	Tharm
+4314	Gorkas
+4316	Chien de meute kolkar
+4317	Nyse
+4319	Thyssiana
+4320	Caelyb
+4321	Baldruc
+4323	Jeune incendiaire
+4324	Dragonnet incendiaire
+4328	Plaiedécaille Crins-de-feu
+4329	Eclaireur Crins-de-feu
+4331	Queue-cendrée Crins-de-feu
+4334	Implorateur des flammes Crins-de-feu
+4339	Soufresang
+4341	Crocilisque Sèchefange
+4343	Mordeur Sèchefange
+4344	Crocilisque tacheté Sèchefange
+4345	Crocs-lames Sèchefange
+4346	Ecorcheur nocif
+4347	Saccageur nocif
+4348	Déchiqueteur nocif
+4351	Raptor Rougefange
+4352	Hurleur Rougefange
+4356	Tranchegueule rougefange
+4357	Flagellant Rougefange
+4359	Murloc Aileron boueux
+4361	Marche-boue Aileron boueux
+4362	Cours-la-côte Aileron boueux
+4363	Oracle Aileron boueux
+4364	Guerrier Strashaz
+4366	Garde-serpent Strashaz
+4368	Myrmidon Strashaz
+4370	Sorcière de Strashaz
+4371	Sirène Strashaz
+4374	Hydre Strashaz
+4376	Araignée de Sombrebrume
+4378	Solitaire de Sombrebrume
+4379	Tisseuse de Sombrebrume
+4380	Veuve de Sombrebrume
+4382	Rampant Fane-liane
+4385	Rageur Fane-liane
+4386	Arracheur Fane-liane
+4387	Marche-bourbier Fane-liane
+4388	Jeune batteur des boues
+4389	Batteur des boues
+4390	Ancien batteur des boues
+4392	Limon des marais corrosif
+4393	Limon des marais acide
+4394	Limon des marais bouillonnant
+4397	Epineuse Rochefange
+4401	Claqueur Bourbecoque
+4402	Claque-pinces Bourbecoque
+4403	Pinceur Bourbecoque
+4404	Fouilleur Bourbecoque
+4407	Teloren
+4409	Gardien de la porte Kordurus
+4412	Rampant Sombrecroc
+4414	Crache-venin Sombrecroc
+4415	Araignée Sombrecroc géante
+4416	Carrier défias
+4417	Sous-chef défias
+4418	Sorcier défias
+4419	Maître de course Kronkenfourche
+4420	Seigneur Brusquebroche
+4421	Charlga Trancheflanc
+4422	Agathelos le Déchaîné
+4423	Protecteur de Darnassus
+4424	Aggem Malépine
+4425	Chasseur aveugle
+4427	Gardien du sceau
+4428	Nécrorateur Jargba
+4429	Mécano gobelin
+4430	Mécano gnome
+4435	Guerrier de Tranchebauge
+4436	Garde-huran de Tranchebauge
+4437	Gardien de Tranchebauge
+4438	Lanceur de Tranchebauge
+4440	Totémique de Tranchebauge
+4442	Défenseur de Tranchebauge
+4444	Nécrotraqueur Vincent
+4451	Cime-de-pierre le Vieil
+4452	Kravel Koalbarbe
+4453	Lachnouf Zéboulon
+4454	Féplouf Zéboulon
+4455	Jack Flint le rouge
+4456	Fiora Grandes-oreilles
+4457	Fourrageur Branchie-bistre
+4458	Chasseur Branchie-bistre
+4459	Oracle Branchie-bistre
+4460	Seigneur Branchie-bistre
+4461	Guerrier Branchie-bistre
+4462	Chasseur Rochenoire
+4463	Invocateur Rochenoire
+4464	Gladiateur Rochenoire
+4465	Guerrier Vilebranche
+4466	Scalpeur Vilebranche
+4467	Devin Vilebranche
+4468	Limace de jade
+4469	Limon émeraude
+4472	Vision cauchemardesque
+4474	Cadavre pourrissant
+4475	Zombie corrompu
+4479	Fardel Dabyrie
+4480	Kenata Dabyrie
+4481	Marcel Dabyrie
+4483	Moktar Krin
+4484	Feero Main-de-fer
+4485	Belgrom Cogneroche
+4486	Genavie Callow
+4488	Parqual Fintallas
+4489	Braug Esprit-troublé
+4493	Vengeur écarlate
+4494	Lieur de sort écarlate
+4495	Chef-mécanicien gnome
+4496	Chef-mécanicien gobelin
+4498	Maurin Craquossement
+4499	Rok'Alim le Marteleur
+4500	Seigneur Mok'Morokk
+4501	Draz'Zilb
+4502	Tharg
+4503	Pilebou Piessale
+4505	Matelot de la Voile sanglante
+4506	Mousse de la Voile sanglante
+4507	Daisy
+4508	Willix l’Importateur
+4510	Heralath Ruissefriche
+4511	Agam'ar
+4512	Agam'ar décrépi
+4514	Agam'ar déchaîné
+4515	Acolyte de la Tête de Mort
+4516	Adepte de la Tête de Mort
+4517	Prêtre de la Tête de Mort
+4518	Sage de la Tête de Mort
+4519	Prophète de la Tête de Mort
+4520	Géomancienne de Tranchebauge
+4521	Treshala Ruissefriche
+4522	Lève-poussière de Tranchebauge
+4523	Tremble-terre de Tranchebauge
+4525	Brise-terre de Tranchebauge
+4530	Dresseur de Tranchebauge
+4531	Maître des bêtes de Tranchebauge
+4532	Belluaire de Tranchebauge
+4538	Chauve-souris du kraal
+4539	Grande chauve-souris du kraal
+4540	Moine écarlate
+4541	Sang d'Agamaggan
+4542	Grand Inquisiteur Fairbanks
+4543	Mage de sang Thalnos
+4544	Krueg Casse-crâne
+4545	Nag'zehn
+4546	Bor'zehn
+4547	Tarkreu Traqueur-des-ombres
+4549	William Montague
+4550	Ophelia Montague
+4551	Michael Garrett
+4552	Eunice Burch
+4553	Ronald Burch
+4554	Grisette Fauve
+4555	Eleanor Rusk
+4556	Gordon Wendham
+4557	Louis Warren
+4558	Lauren Newcomb
+4559	Timothy Weldon
+4560	Walter Ellingson
+4561	Daniel Bartlett
+4562	Thomas Mordan
+4563	Kaal Fauche-l'âme
+4564	Luther Pickman
+4565	Richard Kerwin
+4566	Kaelystia Porte-haine
+4567	Pierce Shackleton
+4568	Anastasia Hartwell
+4569	Charles Seaton
+4570	Sydney Upton
+4571	Morley Bates
+4572	Silas Zimmer
+4573	Armand Cromwell
+4574	Lizbeth Cromwell
+4575	Hannah Akeley
+4576	Josef Gregorian
+4577	Millie Gregorian
+4578	Josephine Lister
+4580	Lucille Castleton
+4581	Salazar Bloch
+4582	Carolyn Ward
+4583	Miles Dexter
+4584	Gregory Charles
+4585	Ezekiel Graves
+4586	Graham Van Talen
+4587	Elizabeth Van Talen
+4588	Arthur Moore
+4589	Joseph Moore
+4590	Jonathan Chambers
+4591	Mary Edras
+4592	Nathaniel Steenwick
+4593	Christoph Walker
+4594	Angela Curthas
+4595	Baltus Fowler
+4596	James Van Brunt
+4597	Samuel Van Brunt
+4598	Brom Killian
+4599	Sarah Killian
+4600	Geoffrey Hartwell
+4601	Francis Eliot
+4602	Benijah Fenner
+4603	Nicholas Atwood
+4604	Abigail Sawyer
+4605	Basil Frye
+4606	Aelthalyste
+4607	Père Lankester
+4608	Père Lazarus
+4609	Docteur Marsh
+4610	Algernon
+4611	Docteur Herbert Halsey
+4612	Boyle
+4613	Christopher Drakul
+4614	Martha Alliestar
+4615	Katrina Alliestar
+4616	Lavinia Crowe
+4617	Thaddeus Webb
+4618	Martek l'Exilé
+4619	Geltharis
+4620	Fobeed
+4623	Champion garde-huran
+4624	Cogneur de Baie-du-Butin
+4625	Gardien de la Tête de Mort
+4629	Maître pisteur Zherin
+4630	Pozzik
+4631	Maître des quais Lozouïe
+4632	Centaure kolkar
+4633	Eclaireur kolkar
+4634	Marteleur kolkar
+4635	Chasse-vent kolkar
+4636	Seigneur de bataille kolkar
+4637	Destructeur kolkar
+4638	Eclaireur magram
+4639	Estafette magram
+4640	Querelleur magram
+4641	Chasse-vent magram
+4642	Légion-tempête magram
+4643	Coursier magram
+4644	Maraudeur magram
+4645	Marteleur magram
+4646	Estafette gelkis
+4647	Eclaireur gelkis
+4648	Poinçonneur gelkis
+4649	Chasse-vent gelkis
+4651	Implorateur de la terre gelkis
+4652	Marteleur gelkis
+4653	Maraudeur gelkis
+4654	Eclaireur maraudine
+4655	Querelleur maraudine
+4656	Marteleur maraudine
+4657	Chasse-vent maraudine
+4658	Légion-tempête maraudine
+4659	Maraudeur maraudine
+4662	Pattes-d'os magram
+4663	Augure de la Lame ardente
+4664	Saccageur de la Lame ardente
+4665	Adepte de la Lame ardente
+4666	Gangrelige de la Lame ardente
+4667	Ombremage de la Lame ardente
+4668	Invocateur de la Lame ardente
+4670	Voleur Fielfurie
+4671	Entourloupeur Fielfurie
+4672	Gangrelige Fielfurie
+4673	Traître Fielfurie
+4674	Traqueur des ombres Fielfurie
+4675	Implorateur de l’enfer Fielfurie
+4676	Infernal mineur
+4677	Garde funeste
+4678	Mange-mana
+4679	Vierge du Néant
+4680	Capitaine de la Garde funeste
+4681	Chasseur de mages
+4682	Soeur du Néant
+4684	Ensorceleuse du Néant
+4685	Chasseur tellurique
+4686	Géant Arpentefonds
+4687	Chercheur Arpentefonds
+4688	Hyène Pattes-d'os
+4689	Pattes-d'os affamée
+4690	Pattes-d'os enragée
+4692	Rapace de l'effroi
+4693	Volant de l'effroi
+4694	Déchiqueteur de l’effroi
+4695	Horreur putride
+4696	Scorpashi mordeur
+4697	Flagellant scorpashi
+4699	Empoisonneur scorpashi
+4700	Vieux kodo
+4701	Kodo mourant
+4702	Ancien kodo
+4705	Invocateur de la Lame ardente
+4706	Razzeric
+4707	Zuzubee
+4708	Shreev
+4709	Zamek
+4711	Naga Ondulame
+4712	Sorcière Ondulame
+4713	Guerrier Ondulame
+4714	Myrmidon Ondulame
+4715	Queue-rasoir Ondulame
+4716	Chasse-marée Ondulame
+4718	Oracle Ondulame
+4719	Sorcière des mers Ondulame
+4720	Séhouf Zéboulon
+4721	Zangen Sabot-de-pierre
+4722	Rau Cours-les-falaises
+4723	Contremaître Cozzle
+4726	Lézard-tonnerre déchaîné
+4727	Ancien lézard-tonnerre
+4728	Basilic Mâchesable
+4729	Basilic Mâchesable massif
+4730	Lelanai
+4731	Zachariah Post
+4732	Randal Hunter
+4752	Kildar
+4753	Jartsam
+4772	Ultham Corne-de-fer
+4773	Velma Warnam
+4775	Felicia Doan
+4779	Bélier brun
+4782	Truk Barbe-hirsute
+4783	Veilleur de l'aube Selgorm
+4784	Garde d'argent Manados
+4786	Veilleur de l'aube Shaedlass
+4787	Garde d’argent Thaelrid
+4788	Satyre Sans-racines
+4789	Voleur Sans-racines
+4791	Nazeer Pique-sanglante
+4792	Jarl « Oeil-des-marais »
+4794	Morgan Stern
+4798	Traqueur des ombres Sans-racines
+4799	Invocateur infernal Sans-racines
+4802	Prêtresse des marées de Brassenoire
+4803	Oracle de Brassenoire
+4805	Sorcière des mers de Brassenoire
+4807	Myrmidon de Brassenoire
+4809	Acolyte du crépuscule
+4810	Saccageur du crépuscule
+4811	Aquamancien du crépuscule
+4812	Erudit du crépuscule
+4813	Ombremage du crépuscule
+4814	Elémentaliste du crépuscule
+4815	Claque-pinces Troublefond
+4818	Murloc Noctant
+4819	Marche-boue Noctant
+4820	Oracle Noctant
+4821	Crustacé luisant
+4822	Crustacé carnassier
+4823	Crustacé épineux
+4824	Pêcheur Aku'mai
+4825	Gueule d'acier d'Aku'mai
+4827	Battraileron du bassin profond
+4829	Aku'mai
+4830	Vieux Serra'kis
+4831	Dame Sarevess
+4832	Seigneur du crépuscule Kelris
+4834	Infiltrateur de Theramore
+4841	Mortebourbe
+4842	Implorateur de la terre Halmgar
+4844	Géomètre Ombreforge
+4845	Ruffian Ombreforge
+4846	Terrassier Ombreforge
+4847	Chasseur de reliques Ombreforge
+4848	Invocateur noir Ombreforge
+4849	Archéologue Ombreforge
+4850	Rôdeur des cavernes Cavepierre
+4851	Mange-roches Cavepierre
+4852	Oracle Cavepierre
+4853	Géomancien Cavepierre
+4854	Grimelok
+4855	Bagarreur Cavepierre
+4856	Chasseur Cavepierre
+4857	Gardien des pierres
+4860	Régisseur des pierres
+4861	Chauve-souris grièche
+4863	Basilic Jadéchine
+4872	Golem d’obsidienne
+4875	Turhaw
+4876	Jawn Haute-mesa
+4877	Jandia
+4878	Montarr
+4879	Ogg'marr
+4880	Ignatz « Puant »
+4883	Krak
+4884	Zulrg
+4885	Gregor MacVince
+4886	Hans Weston
+4887	Ghamoo-ra
+4888	Marie Holdston
+4889	Torq Explosefer
+4890	Piter Verance
+4891	Dwane Wertle
+4892	Jensen Farran
+4893	Tavernière Lillian
+4894	Craig Nollward
+4895	Jim le Souriant
+4896	Charity Mipsy
+4897	Helenia Olden
+4898	Brant Jaspeflore
+4899	Uma Bartulm
+4900	Alchimiste Narett
+4901	Sara Pierce
+4902	Mikal Pierce
+4921	Garde Byron
+4922	Garde Edward
+4923	Garde Jarad
+4924	Maître de guerre Criton
+4926	Krog
+4941	Caz Bi-douille
+4943	Mosarn
+4944	Capitaine Garran Vimaire
+4945	Chariot gobelin
+4946	Chariot gnome
+4947	Lieutenant de Theramore
+4948	Adjudant Tesoran
+4949	Thrall
+4950	Spot
+4951	Garde de Theramore à l'entraînement
+4952	Mannequin d'entraînement de Theramore
+4954	Uttnar
+4959	Jorgen
+4960	Evêque DeLavey
+4961	Dashel Poing-de-pierre
+4962	Tapoke « le Mince » Jahn
+4963	Mikhail
+4964	Commandant Samaul
+4965	Peine
+4966	Soldat Hendel
+4967	Archimage Tervosh
+4968	Dame Jaina Portvaillant
+4973	Garde Lasiter
+4974	Aldwin Laughlin
+4979	Garde de Theramore
+4980	Paval Reethe
+4981	Ben Trias
+4982	Thomas
+4983	Ogron
+4984	Argos Murmenuit
+4995	Garde de la prison
+4996	Garde de la prison blessé
+5042	Infirmière Lillian
+5043	Emeutier défias
+5047	Ellaercia
+5048	Aspic déviant
+5049	Lyesa Front-d'acier
+5052	Edward Remington
+5053	Crocilisque déviant
+5054	Krumn
+5055	Flagellant déviant
+5056	Croc-d'effroi déviant
+5057	Déserteur de Theramore
+5058	Garde-loup worg
+5081	Connor Rivers
+5082	Vincent Hyal
+5083	Greffier Lendry
+5085	Garde de la halte de la Vigie
+5086	Capitaine Wymor
+5087	Do'gol
+5089	Balos Jacken
+5090	Maître de Combat Szigeti
+5091	Garde Kahil
+5092	Garde Lana
+5093	Garde Narrisha
+5094	Garde Tark
+5095	Capitaine Andrews
+5096	Capitaine Thomas
+5099	Soleil Mantepierre
+5100	Fillius Tourneflop
+5101	Bryllia Marquefer
+5102	Dolman Furie-d'acier
+5103	Grenil Furie-d'acier
+5106	Bromiir Ormsen
+5107	Mangorn Martèlesilex
+5108	Raena Martèlesilex
+5109	Myra Tyrngaarde
+5110	Barim Jurgenstaad
+5111	Brassefeu l'aubergiste
+5112	Gwenna Brassefeu
+5113	Kelv Roidemartel
+5114	Bilban Cléamornifles
+5115	Daera Brillelance
+5116	Olmin Barbe-en-feu
+5117	Regnus Tonnegranit
+5118	Brogun Targe-pierre
+5119	Hegnar Vivehache
+5120	Brenwyn Hiémacier
+5121	Kelomir Main-de-fer
+5122	Skolmin Furidor
+5123	Bretta Furidor
+5124	Sognar Barbe-à-pic
+5125	Dolkin Combeheaume
+5126	Olthran Combeheaume
+5127	Fimble Finfuseau
+5128	Bombus Finfuseau
+5129	Lissyphus Finfuseau
+5130	Jondor Front-d'acier
+5132	Pithwick
+5133	Harick Tambourroc
+5134	Jonivera Mont-lointain
+5135	Svalbrad Mont-lointain
+5137	Reyna Branchepierre
+5138	Gwina Branchepierre
+5139	Kurdrum Barbe-d'orge
+5140	Edris Barbe-d'orge
+5141	Theodrus Barbe-de-givre
+5142	Braenna Combesilex
+5143	Toldren Fer-du-fond
+5144	Bink
+5145	Juli Cyclobouilloire
+5146	Nittegousse Pfutincelle
+5147	Valgar Forge-haute
+5148	Beldruk Ruinefront
+5149	Brandur Martel-de-fer
+5150	Nissa Pierre-de-feu
+5151	Ginny Longuebaie
+5152	Bingus
+5153	Jormund Front-de-pierre
+5154	Poranna Tresseneige
+5155	Ingrys Front-de-pierre
+5156	Maeva Tresseneige
+5157	Gimble Duvechardon
+5158	Tilli Duvechardon
+5159	Daryl Riknussun
+5160	Emrul Riknussun
+5161	Grimnur Brandepierre
+5162	Tansy Flaquabulle
+5163	Burbik Clépharnaüm
+5164	Grumnus Sculptacier
+5165	Hulfdan Barbe-noire
+5166	Ormyr Oeil-de-quartz
+5167	Phenwick
+5169	Tynnus Germevenin
+5170	Hjoldir Lame-en-pierre
+5171	Coeurdechardon
+5172	Eglantin
+5173	Alexander Calder
+5174	Fuseressort Pannengin
+5175	Coupebraquet Tournepignon
+5177	Tally Baiedesbulles
+5178	Soolie Baiedesbulles
+5184	Sentinelle de Theramore
+5185	Requin-marteau
+5186	Requin pèlerin
+5188	Garyl
+5189	Thrumn
+5190	Merill Pleasance
+5191	Shalumon
+5193	Rebecca Laughlin
+5195	Loup brun
+5198	Loup arctique
+5199	Docteur Tamberlyn
+5200	Docteur Helaina
+5202	Cible d'archer
+5204	Apothicaire Zinge
+5224	Siffleur des boues
+5225	Cracheur des boues
+5229	Ogre Gordunni
+5232	Brute Gordunni
+5234	Marteleur Gordunni
+5235	Limon fongique
+5236	Chaman Gordunni
+5237	Ogre-mage Gordunni
+5238	Maître de guerre Gordunni
+5239	Seigneur-mage Gordunni
+5240	Démoniste Gordunni
+5241	Seigneur de guerre Gordunni
+5243	Atal'ai maudit
+5244	Aiguillonneuse Zukk'ash
+5245	Guêpe Zukk'ash
+5246	Ouvrière Zukk'ash
+5247	Tunnelière Zukk'ash
+5249	Bâtard Griffebois
+5251	Trappeur Griffebois
+5253	Brute Griffebois
+5254	Mystique Griffebois
+5255	Saccageur Griffebois
+5256	Guerrier atal'ai
+5258	Alpha Griffebois
+5259	Sorcier-docteur atal'ai
+5260	Singe Groddoc
+5262	Foudroyeur Groddoc
+5263	Atal'ai momifié
+5267	Atal'ai non-vivant
+5268	Ours Ferpoil
+5270	Charognard atal'ai
+5271	Marche-mort atal'ai
+5272	Vieil ours Ferpoil
+5273	Grand prêtre atal'ai
+5274	Patriarche Ferpoil
+5276	Petit dragon féerique
+5278	Fée fléchetteuse
+5286	Coureur Longues-dents
+5287	Hurleur Longues-dents
+5288	Longues-dents enragé
+5292	Yéti Griffe farouche
+5293	Griffe farouche massif
+5295	Enragé Griffe farouche
+5296	Yéti Griffe féroce
+5297	Ancien Griffe féroce
+5299	Griffe féroce enragé
+5300	Hippogriffe Aigreplume
+5304	Cerf ailé Aigreplume
+5305	Tempétueux Aigreplume
+5306	Patriarche Aigreplume
+5307	Hurleur des vallées
+5308	Hurleur des vallées insoumis
+5312	Lethlas
+5314	Phantim
+5317	Oracle Jademir
+5319	Gardien sylvestre Jademir
+5320	Gardien des marais Jademir
+5327	Claque-pinces côtier
+5328	Enfouisseur côtier
+5331	Guerrier Hainecrête
+5332	Chevaucheur des vagues Hainecrête
+5333	Garde-serpent Hainecrête
+5334	Myrmidon Hainecrête
+5335	Hurleuse Hainecrête
+5336	Ensorceleuse Hainecrête
+5337	Sirène Hainecrête
+5343	Dame Szallah
+5345	Tête-de-diamant
+5346	Rugissang le Traqueur
+5347	Antilus le Planeur
+5349	Arash-ethis
+5350	Qirot
+5352	Vieux Grisebedaine
+5353	Itharius
+5354	Gnarl Frèrefeuilles
+5356	Grogneur
+5359	Marcheur des rivages
+5360	Marcheur des profondeurs
+5361	Marcheur des vagues
+5362	Harpie Ruissenord
+5363	Volplume Ruissenord
+5364	Pourfendeuse Ruissenord
+5366	Imploratrice céleste Ruissenord
+5384	Brohann Ventrabière
+5385	Gardien Mahar Ba
+5386	Acolyte Dellis
+5387	Grand Explorateur Magellas
+5388	Ingo Brousselaine
+5389	Prospecteur Gunstan
+5390	Sage Coureur-pâle
+5391	Galen Bonnegarde
+5392	Yarr Martèlepierre
+5393	Intendant Lungertz
+5394	Neeka Balafre-sanglante
+5395	Felgur Doublecoupe
+5396	Capitaine Pentigast
+5397	Uthek la Sage
+5398	Warug
+5399	Veyzhak le Cannibale
+5400	Zekkis
+5401	Kazkaz l'Impie
+5403	Etalon blanc de monte
+5404	Etalon noir
+5405	Pinto
+5406	Palomino
+5411	Froisse Bonnacier
+5412	Gurda Crin-sauvage
+5413	Furen Barbe-longue
+5414	Apothicaire Faustin
+5416	Infiltrateur Marksen
+5418	Nécrotraqueur Zraedus
+5419	Basilic Peau-de-verre
+5420	Contemplateur Peau-de-verre
+5421	Pétrificateur Peau-de-verre
+5422	Scorpide chasseur
+5423	Scorpide flagellant
+5424	Scorpide des sables
+5425	Brûlepatte affamée
+5426	Hyène Brûlepatte
+5427	Brûlepatte enragée
+5428	Roc
+5429	Roc de feu
+5430	Roc incendiaire
+5431	Glisseur
+5432	Glisseur géant
+5434	Requin du corail
+5435	Requin du sable
+5441	Guêpe Hazzali
+5450	Dard Hazzali
+5451	Traînard Hazzali
+5452	Ouvrier Hazzali
+5453	Tunnelière Hazzali
+5454	Saccageur des sables Hazzali
+5455	Guêpe Centipaar
+5456	Dard Centipaar
+5457	Traînard Centipaar
+5458	Ouvrier Centipaar
+5459	Tunnelière centipaar
+5460	Saccageur des sables Centipaar
+5461	Elémentaire marin
+5462	Embruns
+5464	Maître de guet Sorigal
+5465	Ravageur des landes
+5466	Marcheur des côtes
+5467	Etre des profondeurs
+5469	Compresseur
+5471	Ogre Cognedune
+5472	Massacreur Cognedune
+5473	Ogre-mage Cognedune
+5474	Brute Cognedune
+5475	Démoniste Cognedune
+5476	Gardien Biggs
+5477	Noboru le Gourdin
+5479	Wu Shen
+5480	Ilsa Corbin
+5481	Chardonnier collecteur de rosée
+5482	Stephen Ryback
+5483	Erika Tate
+5484	Frère Benjamin
+5485	Chardonnier taille-racine
+5489	Frère Joshua
+5490	Chardonnier noueux
+5491	Arthur le Fidèle
+5492	Katherine la Pure
+5493	Arnold Leland
+5494	Catherine Leland
+5495	Ursula Deline
+5496	Sandahl
+5497	Jennea Cannon
+5498	Elsharin
+5499	Lilyssia Noctebrise
+5500	Tel'Athir
+5501	Kaerbrus
+5502	Shylamiir
+5503	Eldraeith
+5504	Sheldras Arbrelune
+5505	Theridran
+5506	Maldryn
+5508	Strumner Talon-de-silex
+5509	Kathrum Hachemain
+5510	Thulman Combesilex
+5511	Therum Forge-profonde
+5512	Kaita Forge-profonde
+5513	Gelman Main-de-pierre
+5514	Brooke Tressepierre
+5515	Einris Brillelance
+5516	Ulfir Barbe-de-fer
+5517	Thorfin Targe-pierre
+5518	Lilliam Fusétincelle
+5519	Billibub Tournepignon
+5520	Crépi Roncebaie
+5523	Kodo de troupe
+5543	Clarice Foster
+5546	Grunt Zuul
+5547	Grunt Tharlak
+5564	Simon Tanner
+5565	Jillian Tanneur
+5566	Tannysa
+5567	Sellandus
+5568	Gnome lépreux capturé
+5569	Flopboum Boomz
+5570	Bruuk Barbe-d'orge
+5591	Dar
+5592	Tok'Kar
+5593	Katar
+5594	Alchimiste Pilonzugg
+5595	Garde de Forgefer
+5597	Grunt Komak
+5598	Exilé atal'ai
+5599	Kun Yeux-jaunes
+5600	Khan Dez'hepah
+5601	Khan Jehn
+5602	Khan Shaka
+5603	Grunt Mojka
+5605	Tisa Martine
+5606	Goma
+5607	Roger
+5608	Jamin
+5609	Zazo
+5610	Kozish
+5611	Morag le tavernier
+5612	Gimrizz Sombrouage
+5613	Doyo'da
+5614	Sarok
+5615	Voleur Bat-le-désert
+5616	Larron Bat-le-désert
+5617	Mage de l'ombre Bat-le-désert
+5618	Bandit Bat-le-désert
+5620	Wental le tavernier
+5622	Ongeku
+5623	Assassin Bat-le-désert
+5624	Garde de Fossoyeuse
+5634	Rhapsody Croquejarret
+5635	Falstad Marteau-hardi
+5636	Maître des griffons Hachegriffe
+5637	Roetten Martel-de-pierre
+5638	Kreldig Ungor
+5639	Drok le Pleutre
+5640	Keldran
+5641	Takata Lamacier
+5642	Vahlarriel Tueur-de-démons
+5643	Tyranis Malem
+5644	Dalinda Malem
+5645	Dépeceur Furie-des-sables
+5646	Lanceur de haches Furie-des-sables
+5647	Mandefeu Furie-des-sables
+5651	Patrick Garrett
+5652	Mannequin d’entraînement de Fossoyeuse
+5653	Tyler
+5654	Edward
+5655	Robert Gossom
+5656	Richard Van Brunt
+5657	Marla Fowler
+5658	Chloe Curthas
+5659	Andrew Hartwell
+5660	Riley Walker
+5661	Frère Malach
+5662	Sergent Houser
+5663	Travist Bosk
+5664	Eldin Partridge
+5665	Alyssa Blaye
+5667	Venya Marthand
+5668	Mattie Alred
+5669	Helena Atwood
+5670	Edrick Killian
+5674	Cible d'entraînement
+5675	Carendin Halgar
+5679	Lysta Bancroft
+5680	Captif humain
+5681	Captive humaine
+5682	Dalin Forgebusier
+5683	Comar Villard
+5685	Goule captive
+5686	Zombie captif
+5687	Abomination captive
+5688	Renée l'aubergiste
+5690	Clyde Kellen
+5693	Godrick Farsan
+5694	Grand sorcier Andromath
+5695	Vance Tristefosse
+5696	Gerard Abernathy
+5697	Theresa
+5698	Joanna Blancmanoir
+5699	Leona Tharpe
+5700	Samantha Shackleton
+5701	Selina Pickman
+5702	Jezelle Pruitt
+5703	Winifred Kerwin
+5704	Adrian Bartlett
+5705	Victor Bartholomew
+5706	Davitt Hickson
+5707	Reginald Grimsford
+5708	Rejeton d'Hakkar
+5709	Ombre d'Eranikus
+5710	Jammal'an le prophète
+5711	Ogom le Misérable
+5718	Rothos
+5719	Morphaz
+5722	Hazzas
+5724	Ageron Kargal
+5725	Nécrogarde Lundmark
+5731	Apothicaire Vallia
+5732	Apothicaire Katrina
+5733	Apothicaire Lycanus
+5734	Apothicaire Keever
+5735	Humaine en cage
+5736	Humain en cage
+5738	Nain en cage
+5739	Ecureuil en cage
+5744	Cedric Stumpel
+5747	Hepzibah Sedgewick
+5748	Killian Sanatha
+5749	Kayla Smithe
+5750	Gina Lang
+5752	Caporal Melkins
+5753	Martha Strain
+5754	Zane Bradford
+5755	Vipère déviante
+5756	Venimeux des airs déviant
+5757	Lilly
+5758	Leo Sarn
+5759	Infirmière Neela
+5760	Seigneur Azrethoc
+5761	Traînard déviant
+5765	Ruzan
+5766	Jeune lion des savanes
+5767	Nalpak
+5768	Ebru
+5769	Archidruide Hamuul Totem-runique
+5770	Nara Crin-sauvage
+5771	Jugkar Grim'rod
+5774	Loup
+5775	Verdan l'Immortel
+5782	Crildor
+5783	Kalldan Gangrelune
+5784	Waldor
+5785	Sœur Cinglehaine
+5786	Travépieu
+5787	Massacreur Emilgund
+5792	Maître Miglen
+5797	Aean Ondevive
+5798	Thora Pennelune
+5799	Hannah Feuillelame
+5800	Marcus Bel
+5806	Tréant allié
+5807	Le Griffu
+5808	Seigneur de guerre Kolkanis
+5809	Commandant de la garde Zalaphil
+5810	Uzzek
+5811	Kamari
+5812	Tumi
+5814	Aubergiste Thulbek
+5815	Kurgul
+5816	Katis
+5817	Shimra
+5819	Mirelle Tremayne
+5820	Gillian Moore
+5821	Sheldon Von Croy
+5822	Gangretisseur Arrogg
+5823	Ecorcheur mortel
+5824	Capitaine Plate-défense
+5826	Géomaîtresse Mouchette
+5827	Brontus
+5828	Humar le Fier
+5829	Nifle la Moqueuse
+5830	Sœur Rathtalon
+5831	Vif-crins
+5832	Grondeterre
+5833	Margol l'Enragée
+5834	Azzere la lame céleste
+5835	Contremaître Grills
+5836	Ingénieur Tourbicoton
+5837	Bras-de-pierre
+5838	Brise-épieu
+5839	Géologue Sombrefer
+5840	Forge-vapeur Sombrefer
+5841	Rochelance
+5842	Takk le Bondisseur
+5843	Esclave ouvrier
+5844	Esclavagiste Sombrefer
+5846	Sous-chef Sombrefer
+5847	Heggin Moustache-de-pierre
+5848	Malgin Brasselorge
+5849	Terrassier Forgeflamme
+5850	Elémentaire flamboyant
+5851	Capitaine Gerogg Martèlorteil
+5852	Elémentaire infernal
+5853	Golem de guerre
+5854	Golem de guerre lourd
+5855	Elémentaire de magma
+5856	Araignée verrière
+5857	Araignée de lave incendiaire
+5858	Grande araignée de lave
+5859	Hagg Plaie-des-taurens
+5860	Chaman noir du crépuscule
+5861	Gardefeu du crépuscule
+5862	Géomancien du crépuscule
+5863	Géoprêtresse Gukk'rok
+5864	Peau-piquante Pourcegart
+5865	Dishu
+5870	Krond
+5871	Larhka
+5875	Gan'rul Oeil-sanglant
+5878	Thun'grim Mirefeu
+5880	Un'Thuwa
+5881	Sycomore maudit
+5882	Pephredo
+5883	Enyo
+5884	Mai'ah
+5885	Deino
+5886	Gwyn Farrow
+5887	Canaga Hucheterre
+5888	Prophétesse Plume-de-corbeau
+5890	Esprit de la Terre des roches rouges
+5891	Manifestation de terre mineure
+5892	Searn Gardefeux
+5893	Manifestation de feu mineure
+5894	Manifestation d'eau corrompue mineure
+5897	Esprit de l'eau corrompu
+5899	Brine
+5900	Telf Joolam
+5901	Islen Oeil-des-rivières
+5905	Prate Oeil-des-nuages
+5906	Xanis Tisseur-de-flammes
+5907	Kranal Fiss
+5908	Grunt Dogran
+5909	Cazul
+5910	Zankaja
+5911	Grunt Logmar
+5912	Dragon féerique déviant
+5914	Cavale de cauchemar déviante
+5915	Frère Corvichêne
+5916	Sentinelle Amarassan
+5917	Clara Charles
+5928	Ailes du désespoir
+5930	Sœur Riven
+5931	Contremaître Gréeur
+5932	Sous-chef Fouettecroc
+5933	Achellios le Banni
+5934	Tranchecoeur
+5935	Ferregard l’Invincible
+5937	Dardeur
+5938	Uthan Eau-plate
+5939	Vira Jeune-sabot
+5940	Harn Jette-loin
+5941	Lau'Tiki
+5942	Zansoa
+5943	Rawrk
+5944	Yonada
+5951	Lièvre
+5952	Grunt de la tanière
+5953	Grunt de Tranchecolline
+5955	Tooga
+5957	Birgitte Cranston
+5958	Thuul
+5974	Ogre Cognepeur
+5975	Ogre-mage Cognepeur
+5976	Brute Cognepeur
+5981	Chercheur du portail
+5985	Hyène Raillecroc
+5991	Peau de cristal Rougepierre
+5993	Sanglier infernal
+5994	Zayus
+5996	Mineur de Rempart-du-Néant
+5997	Ingénieur de Rempart-du-Néant
+5998	Contremaître de Rempart-du-Néant
+5999	Soldat de Rempart-du-Néant
+6000	Clerc de Rempart-du-Néant
+6001	Analyste de Rempart-du-Néant
+6002	Guette-faille de Rempart-du-Néant
+6003	Officier de Rempart-du-Néant
+6010	Gangrechien
+6011	Gangregarde sentinelle
+6014	X'yera
+6015	Torta
+6018	Ur'kyo
+6019	Hornizz Razzkankan
+6020	Makrura à carapace gluante
+6026	Breyk
+6027	Kitha
+6028	Burkrum
+6030	Thorvald Forge-profonde
+6031	Tormus Forge-profonde
+6033	Furie lacustre
+6034	Lotherias
+6035	Traqueur de Tranchebauge
+6068	Garde du corps de Warug
+6073	Infernal incendiaire
+6086	Sentinelle d'Auberdine
+6087	Sentinelle d'Astranaar
+6089	Harry Burlguard
+6090	Bartleby
+6091	Dellylah
+6093	Jack Dent-Morte
+6094	Byancie
+6109	Azuregos
+6113	Vejrek
+6114	Muren Foudrepique
+6115	Gangregarde mobile
+6116	Apparition bien-née
+6117	Jeune liche bien-née
+6118	Fantôme de Varo'then
+6119	Tog Rouilletympan
+6120	Lago Tournevice
+6121	Remen Marcot
+6122	Gakin le Tisse-noir
+6123	Espion Sombrefer
+6124	Capitaine Beld
+6125	Satyre Haldarr
+6126	Entourloupeur Haldarr
+6127	Gangrelige Haldarr
+6128	Vorlus Vilsabot
+6129	Seigneur-mage draconique
+6130	Plaiedécaille bleu
+6131	Tisse-magie draconique
+6132	Serviteur de Tranchebauge
+6133	Ombre d'Elura
+6134	Seigneur Arkkoroc
+6135	Claqueur Arkkoran
+6136	Habitant du bourbier Arkkoran
+6137	Pinceur Arkkoran
+6138	Oracle Arkkoran
+6139	Planeur de Haut-perchoir
+6140	Hetaera
+6141	Planeur Aile-fière
+6142	Mathiel
+6143	Servant d’Arkkoroc
+6144	Fils d’Arkkoroc
+6145	Banc de poisson
+6146	Brise-falaises
+6147	Foudroyeur des falaises
+6148	Marcheur des falaises
+6166	Yorus Brasselorge
+6167	Matriarche chimère
+6168	Roogug
+6169	Pléthorloge Cléventail
+6170	Videssac
+6171	Duthorian Rall
+6172	Henze Faulk
+6173	Gazin Tenorm
+6174	Stephanie Turner
+6175	John Turner
+6176	Bath'rah la Vigie des vents
+6177	Narm Faulk
+6178	Muiredon Forgeguerre
+6179	Tiza Forgeguerre
+6181	Jordan Morpuits
+6182	Daphne Morpuits
+6184	Guide Grumegueule
+6185	Guerrier Grumegueule
+6186	Totémique Grumegueule
+6187	Protecteur Grumegueule
+6188	Chaman Grumegueule
+6189	Ursa Grumegueule
+6190	Guerrier Fouette-bile
+6193	Hurleuse Fouette-bile
+6194	Garde-serpent Fouette-bile
+6195	Sirène Fouette-bile
+6196	Myrmidon Fouette-bile
+6198	Géomètre elfe de sang
+6199	Vengeur elfe de sang
+6200	Satyre Legashi
+6201	Voleur Legashi
+6202	Prêtre noir Legashi
+6207	Embusqué des Basses-cavernes
+6208	Envahisseur des Basses-cavernes
+6209	Pillard des Basses-Cavernes
+6210	Pilleur des Basses-cavernes
+6212	Agent Sombrefer
+6213	Envahisseur irradié
+6221	Lépreux perturbé
+6222	Technicien lépreux
+6223	Défenseur lépreux
+6224	Forgeur de machines lépreux
+6225	Mécano-Tank
+6228	Ambassadeur Sombrefer
+6229	Faucheur de foule 9-60
+6230	Tenue de maintien de l'ordre
+6231	Techbot
+6233	Sentinelle mécanique
+6235	Electrocuteur 6000
+6236	Klannoc Macleod
+6237	Archer de la prison
+6241	Bailor Main-de-pierre
+6243	Gelihast
+6244	Takar le Prophète
+6247	Doan Karhan
+6248	Twiggy Tête-plate
+6249	Spectateur de la Dispute
+6251	Strahad Farsan
+6252	Acolyte Magaz
+6253	Acolyte Fenrick
+6254	Acolyte Wytula
+6266	Menara Taillevide
+6267	Acolyte Porena
+6271	Souris
+6272	Janene l'aubergiste
+6286	Zarrin
+6287	Radnaal Tissecrin
+6288	Jayla
+6289	Rand Rhobart
+6290	Yonn Entaille-profonde
+6291	Ecorchepierre Balthus
+6292	Eladriel
+6293	Jorah Annison
+6294	Krom Rudebras
+6295	Wilma Ranthal
+6297	Kurdram Martel-de-pierre
+6298	Thelgrum Martel-de-pierre
+6299	Delfrum Barbe-de-silex
+6300	Elisa Main-d'acier
+6301	Gorbold Main-d'acier
+6306	Helene Tannepeau
+6328	Dannie Bullegomme
+6329	Pilleur irradié
+6347	Jeune Vandale des flots
+6348	Vandale des flots
+6349	Grand Vandale des flots
+6350	Pince-tranchante Makrinni
+6351	Oracle de la baie des tempêtes
+6352	Rôdeuse corail
+6367	Donni Anthania
+6368	Chat
+6369	Tortue corail
+6370	Fouilleur Makrinni
+6371	Guerrier de la baie des tempêtes
+6372	Claque-pinces Makrinni
+6373	Dane Winslow
+6374	Cylina Sombrecoeur
+6375	Hippogriffe Tête-tonnerre
+6376	Wren Somb'ressort
+6377	Cerf ailé Tête-tonnerre
+6378	Tempétueux Tête-tonnerre
+6379	Patriarche Tête-tonnerre
+6380	Concubine Tête-tonnerre
+6382	Jubahl Cherchecadavre
+6387	Dranh
+6389	Nécrogarde Podrig
+6391	Guerrier du Hangar
+6392	Infirmier du Hangar
+6393	Henen Totem-de-rage
+6394	Ruga Totem-de-rage
+6395	Sergent Rutger
+6408	Ula'elek
+6410	Orm Sabot-de-pierre
+6411	Velora Nitely
+6426	Mort angoissé
+6427	Illusion spectrale
+6446	Therzok
+6466	Gamon
+6467	Mennet Carkad
+6487	Arcaniste Doan
+6491	Gardien des âmes
+6492	Rejeton de la faille
+6494	Tazan
+6495	Riznek
+6496	Bravorton
+6497	Astor Hadren
+6498	Diablosaure
+6499	Diablosaure Cuiracier
+6500	Diablosaure Rex
+6501	Stégodon
+6502	Stégodon cuirassé
+6503	Stégodon à pointes
+6504	Stégodon Grondeterre
+6505	Ravasaure
+6506	Ravasaure coureur
+6507	Ravasaure chasseur
+6508	Ravasaure peau-de-venin
+6509	Flagellant Pétale-de-sang
+6510	Ecorcheur Pétale-de-sang
+6511	Batteur Pétale-de-sang
+6512	Trappeur Pétale-de-sang
+6517	Bête du goudron
+6518	Rôdeur du goudron
+6519	Seigneur du goudron
+6520	Elémentaire de brûlure
+6521	Brasier vivant
+6522	Andron Gant
+6523	Fusilier Sombrefer
+6527	Rampeur du goudron
+6546	Tabetha
+6547	Victime agonisante
+6548	Magus Tirth
+6551	Guêpe Gorishi
+6552	Ouvrier Gorishi
+6553	Saccageur Gorishi
+6554	Dard Gorishi
+6555	Tunnelière Gorishi
+6556	Limon de mucus
+6557	Limon primitif
+6559	Limon gluant
+6560	Garde de pierre
+6566	Estelle Gendry
+6567	Ghok'kah
+6568	Vizzklick
+6569	Gnoarn
+6570	Fenwick Thatros
+6574	Jun'ha
+6576	Brienna Luisétoile
+6577	Bingles Explonheimer
+6579	Shoni la Silencieuse
+6581	Matriarche ravasaure
+6582	Matriarche Zavas
+6583	Gruff
+6584	Roi Mosh
+6585	Uhk'loc
+6586	Rokar Ombrelame
+6606	Surveillant Glibby
+6607	Harroc
+6626	Johnson « le Brave »
+6646	Monnos l’Ancien
+6647	Magistère Falcoiffe
+6648	Antilos
+6649	Dame Sesspira
+6650	Général Crocdangoiffe
+6651	Portier Hurlerage
+6652	Maître Trouilleffroi
+6667	Gelkak Gyromast
+6668	Seigneur Cyrik Forgenoire
+6669	Le Destructomembreur 4100
+6670	Bûcheron de la marche de l'Ouest
+6706	Baritanas Ruisseciel
+6707	Fahrad
+6726	Thalon
+6727	Brianna l'aubergiste
+6728	Narnie
+6730	Jinky Rafistépingle
+6731	Harlown Tisselombre
+6732	Amie Pierce
+6733	Cogneur Cavepierre
+6734	Poêlâtre l'aubergiste
+6735	Saelienne l'aubergiste
+6736	Keldamyr l'aubergiste
+6737	Shaussiy l'aubergiste
+6738	Kimlya l'aubergiste
+6739	Aubergiste Bates
+6740	Aubergiste Allison
+6741	Norman l'aubergiste
+6746	Pala l'aubergiste
+6747	Kauth l'aubergiste
+6749	Erma
+6766	Garde de Ravenholdt
+6768	Seigneur Jorach Ravenholdt
+6771	Assassin de Ravenholdt
+6774	Falkhaan Isenrôde
+6775	Antur Terre-des-friches
+6776	Magrin Crin-des-rivières
+6777	Zan Tympeustache
+6778	Melika Isenrôde
+6779	Smudge Tonnebois
+6780	Porthannius
+6781	Melarith
+6782	Mano Engrenaressort
+6784	Calvin Montague
+6785	Ratslin Maime
+6786	Ukor
+6787	Yelnagi Branoir
+6788	Mère de la tanière
+6789	Jeune chardon
+6790	Trelayne l'aubergiste
+6791	Wiley l'aubergiste
+6806	Tannok Martel-de-givre
+6807	Aubergiste Tôlardier
+6826	Talvash del Kissel
+6846	Maître des docks défias
+6868	Jarkal Fondemousse
+6886	Onin MacHammar
+6887	Yalda
+6906	Baelog
+6907	Eric "l'Agile"
+6908	Olaf
+6909	Sethir l’Ancien
+6910	Revelosh
+6912	Restes d’un paladin
+6927	Portefaix défias
+6928	Grosk l'aubergiste
+6929	Gryshka l'aubergiste
+6930	Karakul l'aubergiste
+6946	Renzik « le kriss »
+6966	Lucius
+6986	Dran Droffers
+6987	Malton Droffers
+7007	Tiev Mordune
+7009	Arantir
+7010	Zilzibin Kongadok
+7011	Brise-roc terrestre
+7012	Sculpteur terrestre
+7015	Flagglemurk le Cruel
+7016	Dame Vespira
+7017	Seigneur Salvassio
+7022	Scorpide empoisonneur
+7023	Sentinelle d'obsidienne
+7024	Agent Kearnen
+7025	Soldat Rochenoire
+7026	Ensorceleur Rochenoire
+7027	Pourfendeur Rochenoire
+7028	Démoniste Rochenoire
+7029	Maître de guerre Rochenoire
+7030	Géologue Ombreforge
+7031	Elémentaire d'obsidienne
+7032	Grand élémentaire d'obsidienne
+7033	Ogre Brûlentrailles
+7034	Ogre-mage Brûlentrailles
+7035	Brute Brûlentrailles
+7036	Espion de Thaurissan
+7037	Marchefeu de Thaurissan
+7038	Agent de Thaurissan
+7039	Saccageur de guerre
+7040	Draconide noir
+7041	Wyrmide noir
+7042	Draconide Flammécaille
+7043	Wyrmide Flammécaille
+7044	Drake noir
+7045	Drake brûlant
+7046	Drake torride
+7047	Rejeton noir
+7048	Rejeton brûlant
+7049	Rejeton Flammécaille
+7050	Pantin défias
+7051	Pantin défias déformé
+7052	Patrouilleur défias
+7053	Klaven Morteveille
+7055	Worg Rochenoire
+7056	Sentinelle défias de la tour
+7057	Maître des fouilles Pellaphlange
+7067	Pantin de la KapitalRisk
+7068	Acolyte condamné
+7069	Moine condamné
+7070	Clerc condamné
+7071	Paladin maudit
+7072	Justicier maudit
+7075	Mage frémissant
+7076	Gardien terrestre
+7077	Réformeur terrestre
+7078	Scorpide de la Faille
+7079	Retombée visqueuse
+7086	Limon maudit
+7087	Killian Hagey
+7088	Thuwd
+7089	Mooranta
+7092	Limon corrompu
+7093	Vil limon
+7097	Chouette Bec-de-fer
+7098	Hurleur Bec-de-fer
+7099	Chasseur Bec-de-fer
+7100	Ecorcheur Crochebois
+7101	Déchireur Crochebois
+7104	Dessecus
+7105	Satyre Jadefeu
+7106	Voleur Jadefeu
+7107	Entourloupeur Jadefeu
+7108	Traître Jadefeu
+7109	Gangrelige Jadefeu
+7110	Traqueur des ombres Jadefeu
+7111	Implorateur de l'enfer Jadefeu
+7112	Sectateur de Jaedenar
+7113	Gardien de Jaedenar
+7114	Massacreur de Jaedenar
+7115	Adepte de Jaedenar
+7118	Tisseur d'ombre de Jaedenar
+7120	Démoniste de Jaedenar
+7125	Molosse de Jaedenar
+7126	Chasseur de Jaedenar
+7132	Horreur toxique
+7137	Immolatus
+7138	Arbrefer errant
+7139	Arbrefer marteleur
+7149	Protecteur flétri
+7153	Guerrier Mort-bois
+7154	Jardinier Mort-bois
+7155	Guide Mort-bois
+7156	Protecteur Mort-bois
+7157	Vengeur Mort-bois
+7158	Chaman Mort-bois
+7161	Wrenix le Misérable
+7166	Appareil bidulotronique de Wrenix
+7170	Thragomm
+7175	Embusqué Cavepierre
+7206	Ancien gardien des pierres
+7207	Doc Mixilpixil
+7208	Noarm
+7230	Shayis Furie-d'acier
+7231	Kelgruk Hache-sanglante
+7232	Borgus Main-d'acier
+7233	Sous-chef Fizzule
+7234	Ferocitas le Mangeur de rêves
+7235	Mystique Pin-tordu
+7246	Chasseur des ombres Furie-des-sables
+7267	Chef Ukorz Scalpessable
+7268	Gardien Furie-des-sables
+7269	Scarabée
+7271	Sorcier-docteur Zum'rah
+7272	Theka le Martyr
+7274	Bourreau Furie-des-sables
+7287	Contremaître Silixiz
+7288	Grand contremaître Puzik Bisbiwix
+7290	Tireur d'élite Ombreforge
+7291	Galgann Martel-de-feu
+7292	Dinita Mantepierre
+7294	Shim'la
+7295	Shailiea
+7296	Corand
+7297	Gothard Winslow
+7298	Demnul Mont-lointain
+7307	Sentinelle de la KapitalRisk
+7308	Patrouilleur de la KapitalRisk
+7309	Protecteur terrestre
+7310	Pantin muté de la KapitalRisk
+7311	Uthel'nay
+7312	Dink
+7313	Prêtresse A'moora
+7315	Darnath Chantelame
+7316	Sœur Aquinne
+7317	Oben Grifferage
+7318	Grifferage
+7319	Dame Sathrah
+7320	Marteleur Cavepierre
+7321	Tisseur de flammes Cavepierre
+7323	Winstone Wolfe
+7324	Simone Cantrell
+7325	Maître Kang
+7327	Guerrier flétri
+7328	Saccageur flétri
+7329	Garde-huran flétri
+7332	Lanceur flétri
+7333	Sanglier de guerre corrompu
+7334	Horreur sanglier de guerre
+7335	Géomancienne de la Tête de Mort
+7337	Nécromancienne de la Tête de Mort
+7341	Tisseur de givre squelettique
+7342	Invocateur squelettique
+7343	Squelette Os-brisés
+7344	Guerrier Os-brisés
+7345	Capitaine Os-brisés
+7346	Centurion Os-brisés
+7347	Goule Ecorcheuse-d'os
+7348	Goule des épines
+7352	Ame glacée
+7353	Esprit glacial
+7354	Groinfendu
+7357	Mordresh Oeil-de-feu
+7358	Amnennar le Porte-froid
+7363	Kum'isha le collecteur
+7369	Brute de Deuillevent
+7370	Ame errante
+7371	Marteleur de Deuillevent
+7372	Démoniste de Deuillevent
+7376	Ombre céleste
+7379	Ogre-mage de Deuillevent
+7381	Chat tigré argenté
+7382	Chat tigré orangé
+7384	Rex de Cornouailles
+7385	Chat bombay
+7386	Chaton blanc
+7389	Sénégal
+7390	Cockatiel
+7395	Cafard
+7396	Brise-pierres terrestre
+7397	Grave-pierre terrestre
+7405	Scorpide de la Faille mortel
+7406	Orguignard Odipnoticus
+7407	Ingénieur en chef Vizisanie
+7408	Opérateur du robinet Trimballot
+7410	Thelman Poing-d'ardoise
+7427	Taim Totem-de-rage
+7428	Géant Cognegivre
+7429	Protecteur Cognegivre
+7430	Jeune sabre-de-givre
+7431	Sabre-de-givre
+7432	Traqueur sabre-de-givre
+7433	Chasseresse sabre-de-givre
+7434	Guetteur sabre-de-givre
+7435	Wyrmide cobalt
+7436	Plaiedécaille cobalt
+7437	Tisse-magie cobalt
+7438	Ursa Tombe-hiver
+7439	Chaman Tombe-hiver
+7440	Protecteur Tombe-hiver
+7441	Totémique Tombe-hiver
+7442	Guide Tombe-hiver
+7443	Marteleur Crocs acérés
+7444	Ours Crocs acérés
+7445	Ancien Croc acéré
+7446	Croc acéré enragé
+7447	Petite Noroît
+7448	Chimère Noroît
+7449	Ravageur Noroît
+7450	Chouettard éreinté
+7451	Chouettard déchaîné
+7452	Chouettard affolé
+7453	Chouettard lunaire
+7454	Chouettard berserk
+7455	Chouette du Berceau-de-l'Hiver
+7456	Hurleur du Berceau-de-l'Hiver
+7457	Chardon de glace insoumis
+7458	Yéti Chardon de glace
+7459	Matriarche Chardon de glace
+7460	Patriarche Chardon de glace
+7461	Initiée Hederine
+7462	Traque-mana Hederine
+7463	Pourfendeur Hederine
+7485	Nargatt
+7489	Nécrogarde des Pins argentés
+7505	Mage de sang Drazial
+7506	Mage de sang Lynnore
+7523	Bien-né souffrant
+7524	Bien-née angoissée
+7553	Grande chouette cornue
+7555	Chouette-faucon
+7562	Serpent brun
+7564	Marin Brouillecaboche
+7565	Cobra noir
+7567	Serpent cramoisi
+7572	Héros de la Horde tombé au combat
+7583	Saupoudr
+7584	Marcheur des bois errant
+7603	Assistant lépreux
+7604	Sergent Bly
+7605	Corbeau
+7606	Oro Crève-oeil
+7607	Gigoto Explomèche
+7608	Murta Mornentraille
+7623	Commandant d'ordonnance Ruag
+7643	Bengor
+7665	Grol le Destructeur
+7666	Archimage Allistarj
+7667	Dame Sevine
+7668	Serviteur de Razelikh
+7669	Serviteur de Grol
+7670	Serviteur d'Allistarj
+7671	Serviteur de Sevine
+7683	Alessandro Luca
+7714	Aubergiste Byula
+7724	Grand Géomètre Radiésthéflop
+7727	Chaman du Totem-sinistre
+7728	Kirith le Damné
+7730	Grunt des Serres-Rocheuses
+7731	Aubergiste Jayka
+7733	Aubergiste Rouspétille
+7736	Aubergiste Shyria
+7737	Aubergiste Greul
+7740	Gracina Forcesprit
+7744	Aubergiste Thulfram
+7763	Gruzouille Sautelevier
+7764	Troyas Lunebise
+7765	Croque-roc
+7766	Tyrion
+7770	Clignose
+7771	Marvon Chercherivet
+7772	Kalin Volevent
+7773	Marli Coursevise
+7774	Shay Coursefeuille
+7775	Gregan Gerbebière
+7776	Talo Sabot-de-ronce
+7777	Rok Orhan
+7778	Doran Aile-d'acier
+7780	Rin'ji
+7783	Loramus Thalipedes
+7784	Robot guidé OOX-17/TN
+7790	Orokk Omosh
+7792	Aturk l'Enclume
+7793	Boeuf
+7794	McGavan
+7795	Hydromancienne Velratha
+7797	Ruuzlu
+7798	Hank le Marteau
+7799	Vribleronce
+7800	Mekgénieur Thermojoncteur
+7801	Gilveradin Courresoleil
+7802	Galvan l'Ancien
+7804	Trenton Martelume
+7806	Robot guidé OOX-09/HL
+7807	Robot guidé OOX-22/FE
+7823	Bera Martel-de-pierre
+7824	Bulkrek Ragepoing
+7825	Oran Serpenroule
+7826	Ambassadeur Ardalan
+7843	Survivant de Gnomeregan
+7846	Teremus le Dévoreur
+7847	Caliph Dard-de-scorpide
+7849	Système d'alarme mobile
+7850	Kernobee
+7851	Elite de Rempart-du-Néant
+7852	Pratt McGrubben
+7853	Scooty
+7854	Jangdor Rôdeur-agile
+7855	Pirate des mers du Sud
+7856	Flibustier des mers du Sud
+7857	Portefaix des mers du Sud
+7858	Bretteur des mers du Sud
+7864	Bien-né survivant
+7865	Sentinelle marteau-hardi
+7866	Peter Galen
+7867	Thorkaf Oeil-de-dragon
+7868	Sarah Tanner
+7869	Brumn Sabot-d'hiver
+7870	Caryssia Chasselune
+7871	Se'Jib
+7872	Sectateur de la Tête de Mort
+7873	Garde de guerre de Tranchebauge
+7874	Tisseur d'épines de Tranchebauge
+7875	Hadoken Rôdeur-agile
+7876	Tran'rek
+7877	Latronicus Lancelune
+7878	Vestia Lancelune
+7879	Quintis Gentecime
+7880	Ginro Attisâtre
+7881	Stoley
+7882	Chef de la sécurité Vizisanie
+7883	André Barbe-en-feu
+7884	Fraggar Tonnemante
+7885	Maître de guerre Fouette-bile
+7886	Enchanteresse Fouette-bile
+7895	Ambassadeur Ragesang
+7897	Alarme-bombe 2600
+7900	Angelas Lunebise
+7903	Joyau
+7904	Jacob
+7907	Daryn Calmevent
+7916	Erelas Ambreciel
+7917	Frère Sarno
+7936	Lyon Coeur-de-montagne
+7937	Grand Bricoleur Mekkanivelle
+7939	Sentinelle de Pennelune
+7940	Darnall
+7941	Mardrack Puisevert
+7942	Faralorn
+7943	Harklane
+7944	Maître-bricoleur Suprétincelle
+7945	Savanne
+7946	Brannock
+7947	Vivianna
+7948	Kylanna Murmure-du-vent
+7949	Xylinnia Luisétoile
+7950	Maître mécanicien Fontuyau
+7951	Zas'Tysh
+7952	Zjolnir
+7953	Xar'Ti
+7954	Binjy Siffleplume
+7955	Milli Siffleplume
+7956	Kindal Tisselune
+7957	Jer'kai Tisselune
+7975	Protecteur de Mulgore
+7976	Thalgus Tonnepoing
+7977	Gammerita
+7978	Bimble Longuebaie
+7980	Nécrogarde d'élite
+7995	Vile prêtresse Maléficia
+7996	Qiaga la Gardienne
+7997	Fée fléchetteuse capturée
+7998	Maître-dynamiteur Emi Courtemèche
+7999	Tyrande Murmevent
+8015	Sentinelle d'Orneval
+8016	Garde des Tarides
+8018	Guthrum Tonnepoing
+8019	Fyldren Plumelune
+8020	Shyn
+8021	Orwin Azztuche
+8022	Thadius Sinissombre
+8023	Bec-tranchant
+8026	Thyn'tel Tisselame
+8095	Rampeur de Sul'lithuz
+8096	Protecteur du Peuple
+8115	Sorcier-docteur Uzer'i
+8119	Zikkel
+8120	Abomination Sul'lithuz
+8123	Rickle Fouinelor
+8124	Qizzik
+8125	Dirge Hachillico
+8126	Nixx Elastirouage
+8127	Antu'sul
+8128	Kornipiochon
+8129	Fronce Bonnacier
+8130	Jeune Sul'lithuz
+8131	Blizrik Chevrotine
+8136	Seigneur Shalzaru
+8137	Gikkix
+8139	Jabbey
+8140	Frère Karman
+8141	Capitaine Evencane
+8142	Jannos Sabot-léger
+8143	Loorana
+8144	Kulleg Corne-de-pierre
+8145	Sheendra Hautes-herbes
+8146	Ruw
+8147	Brave du Camp Mojache
+8150	Janet Hommers
+8151	Garde de la Combe de Nijel
+8152	Harnor
+8153	Narv Tanne-le-cuir
+8154	Brave de Rôdeur-fantôme
+8155	Grunt de Kargath
+8157	Logannas
+8158	Bronk
+8159	Worb Point-solide
+8160	Nioma
+8161	Harggan
+8176	Gharash
+8177	Rartar
+8178	Nina Bouillelume
+8196	Occulus
+8197	Chronalis
+8198	Tique
+8199	Chef de guerre Krazzilak
+8200	Jin'Zallah Porte-sable
+8201	Omgorn l'Egaré
+8202	Cyclok le Fol
+8203	Kregg Soulaquille
+8204	Soriid le Dévoreur
+8205	Haarka le Féroce
+8207	Grand oiseau de feu
+8208	Brûlepatte meurtrier
+8210	Trancheserre
+8211	Vieux Saute-falaise
+8212	Le Jonc
+8213	Dos-de-fer
+8214	Jalinde Drake-d'été
+8215	Grimungous
+8216	Retherokk le Berserker
+8217	Mith'rethis l'Enchanteur
+8218	Flétricoeur le Traqueur
+8219	Zul'arek Volaillaîne
+8236	Furie des marais
+8256	Conservateur en chef Thorius
+8257	Suinteux
+8276	Bec-rasoir jaillissant
+8277	Rekk'tilac
+8278	Fumar
+8279	Golem de guerre défaillant
+8280	Shleipnarr
+8281	Brûlar
+8282	Généralissime Mastrogonde
+8283	Maître des esclaves Coeur-noir
+8284	Dorius Soignepierre
+8296	Mojo le Tordu
+8297	Magronos l'Inflexible
+8298	Akubar le Prophète
+8300	Ravage
+8302	Oeil-de-mort
+8303	Grunter
+8305	Kixxle
+8306	Duhng
+8307	Tarban Blé-du-foyer
+8308	Alenndaar Lapidaar
+8309	Carlo Aurelius
+8310	Gardien Wollpert
+8311	Asticot gélatineux
+8318	Esclave atal'ai
+8320	Sproque
+8356	Chesmu
+8357	Atepa
+8358	Hewa
+8359	Ahanu
+8360	Elki
+8361	Chepi
+8362	Kuruk
+8363	Shadi Cours-la-brume
+8364	Pakwa
+8378	Alexandra Blazen
+8379	Archimage Xylem
+8380	Capitaine Vanessa Beltis
+8381	Lindros
+8382	Patrick Mills
+8383	Maître Wood
+8385	Mura Totem-runique
+8386	Marin de l'Horizon
+8387	Second de l'Horizon
+8388	Cuistot de l'Horizon
+8389	Ingénieur de l'Horizon
+8390	Chimiste Cuely
+8393	Thersa Chant-du-vent
+8394	Roland Fourbidouille
+8395	Sanath Lim-yo
+8396	Sentinelle Dalia Lamesoleil
+8397	Sentinelle Keldara Lamesoleil
+8398	Ohanko
+8399	Nyrill
+8400	Obsidion
+8401	Halpa
+8402	Archéologue asservi
+8403	Jeremiah Payson
+8404	Xan'tish
+8405	Ogtinc
+8408	Seigneur de guerre Krellian
+8409	Maître-caravanier Tset
+8416	Felix Chouineboulon
+8417	Archéologue mourant
+8418	Falla Vent-de-sagesse
+8419	Idolâtre du crépuscule
+8420	Kim'jael
+8436	Zamael Chardelune
+8439	Nilith Lokrav
+8441	Raze
+8442	Braconnier Ombresoie
+8444	Maître d'artisanat Kovic
+8447	Clonk
+8478	Quartier-maître Shandril
+8479	Kalaran Lamevent
+8496	Liv Rafistolier
+8503	Margouilleur
+8504	Sentinelle Sombrefer
+8507	Tymor
+8508	Gretta Ganter
+8509	Ecuyer Maltrake
+8516	Belnistrasz
+8517	Xiggs Allumèche
+8518	Rynthariel le Maître des clés
+8519	Vague chancreuse
+8520	Ravageur de la peste
+8521	Horreur corrompue
+8522	Monstruosité de la peste
+8523	Soldat du Fléau
+8524	Mage maudit
+8525	Gardien du Fléau
+8526	Magicien noir
+8527	Garde du Fléau
+8528	Tisseur d'effroi
+8529	Champion du Fléau
+8530	Goule cannibale
+8531	Goule bredouillante
+8532	Ecorcheur maladif
+8534	Gargouille putride
+8535	Hurleuse putride
+8538	Serviteur invisible
+8539	Gardien aveugle
+8540	Hurleuse déchirée
+8541	Hurleuse haineuse
+8542	Chante-mort
+8543	Horreur raccommodée
+8545	Golem raccommodé
+8547	Sectateur de la mort
+8548	Vil tuteur
+8551	Invocateur des ténèbres
+8553	Nécromancien
+8554	Chef Brochaigu Mantépine
+8555	Traqueur de crypte
+8556	Marcheur des cryptes
+8557	Horreur des cryptes
+8558	Pourfendeur des cryptes
+8560	Eclaireur Ecorchemousse
+8561	Chasseur des ténèbres Ecorchemousse
+8562	Cannibale Ecorchemousse
+8563	Bûcheron
+8564	Forestier
+8565	Eclaireur
+8566	Guetteur Sombrefer
+8567	Glouton
+8576	Ag'tor Poing-de-sang
+8579	Yeh'kinya
+8582	Kadrak
+8583	Dirania Brillargent
+8584	Iverron
+8586	Haggrum Poing-de-sang
+8587	Jediga
+8588	Umbranse l'Implorateur d'esprits
+8596	Chien pestiféré chétif
+8597	Chien pestiféré
+8598	Chien pestiféré frénétique
+8600	Chauve-souris pestiférée
+8601	Chauve-souris pestiférée nocive
+8602	Chauve-souris pestiférée monstrueuse
+8603	Larve putride
+8605	Dévoreur putride
+8606	Pourriture vivante
+8607	Vase pourrissante
+8609	Alexandra Constantine
+8610	Kroum
+8617	Zalashji
+8636	Morta'gya la Gardienne
+8637	Garde Sombrefer
+8659	Jes'rimon
+8660	L'Evalcharr
+8661	Commissaire-priseur Beardo
+8662	Cible Foyer de l'idole
+8664	Saern Cours-avec-fierté
+8665	Shylenai
+8666	Jeune Timmy
+8667	Vortex violent
+8669	Commissaire-priseur Tolon
+8670	Commissaire-priseur Chilton
+8671	Commissaire-priseur Latarge
+8672	Commissaire-priseur Leeka
+8673	Commissaire-priseur Thathung
+8674	Commissaire-priseur Stampi
+8675	Gangrebête
+8678	Jubie Gadgettaressort
+8679	Knaz Bourdeflamme
+8681	Eric le tailleur
+8696	Henry Stern
+8716	Seigneur de l'effroi
+8717	Gangregarde d'élite
+8718	Molosse de mana
+8719	Commissaire-priseur Fitch
+8720	Commissaire-priseur Songerouge
+8721	Commissaire-priseur Epitwee
+8722	Commissaire-priseur Gullem
+8723	Commissaire-priseur Golothas
+8724	Commissaire-priseur Wabang
+8736	Buzzek Braquéquerre
+8737	Linken
+8738	Vazario Grasmaillon
+8756	Raytaf
+8757	Shahiar
+8758	Zaman
+8759	Coureur Sabot-de-mousse
+8760	Cerf Sabot-de-mousse
+8761	Coursier Sabot-de-mousse
+8762	Grumetoile solitaire
+8763	Brumaile insoumis
+8764	Ravageur Brumaile
+8766	Limon forestier
+8767	Sah'rhee
+8816	Mort silencieuse
+8837	Eclabousseur des marais
+8856	Robot espion de Tyrion
+8878	Muuran
+8879	Historienne royale Archesonus
+8881	Bélier
+8882	Tigre
+8883	Cheval
+8884	Cheval squelette
+8885	Raptor
+8886	Python déviant
+8887	Une voix tourmentée
+8888	Franclorn Le Forgebusier
+8889	Surveillant Ragenclume
+8890	Gardien Ragenclume
+8891	Garde Ragenclume
+8892	Fantassin Ragenclume
+8893	Soldat Ragenclume
+8894	Médecin Ragenclume
+8895	Officier Ragenclume
+8896	Paysan Ombreforge
+8897	Artisan Forge-ruine
+8898	Maréchal Ragenclume
+8899	Dragon Forge-ruine
+8900	Forgeron des arcanes Forge-ruine
+8901	Réserviste Ragenclume
+8902	Citoyen Ombreforge
+8903	Capitaine Ragenclume
+8904	Sénateur Ombreforge
+8905	Assemblage porteguerre
+8906	Golem ravarage
+8907	Assemblage du marteau de colère
+8908	Golem de lave de guerre
+8909	Garde du feu
+8910	Garde du feu flamboyant
+8911	Destructeur Garde du feu
+8912	Tortionnaire du Marteau du crépuscule
+8913	Emissaire du crépuscule
+8914	Garde du corps du crépuscule
+8915	Ambassadeur du Marteau du crépuscule
+8916	Spectateur de l'arène
+8917	Esclave de la carrière
+8920	Ingénieur de siège
+8921	Limier
+8922	Limier mastiff
+8923	Panzor l'Invincible
+8924	Le Béhémoth
+8929	Princesse Moira Barbe-de-bronze
+8931	Aubergiste Heather
+8934	Christopher Hewen
+8956	Ours de la griffe colérique
+8957	Grizzly de la griffe colérique
+8958	Marteleur de la griffe colérique
+8959	Loup Gangrepatte
+8960	Charognard Gangrepatte
+8961	Ravageur Gangrepatte
+8962	Hilary
+8963	Effsee
+8964	Drake Rochenoire
+8965	Shawn
+8976	Hematos
+8977	Krom'Grul
+8978	Thauris Balgarr
+8979	Gruklash
+8981	Saccageur défectueux
+8982	Gardien Main-de-fer
+8983	Seigneur golem Argelmach
+8997	Gershala Murmenuit
+9016	Bael'Gar
+9017	Seigneur Incendius
+9018	Grande Interrogatrice Gerstahn
+9019	Empereur Dagran Thaurissan
+9020	Commandant Gor'shak
+9021	Kharan Force-martel
+9022	Dughal Aile-tempête
+9023	Maréchal Windsor
+9024	Pyromancien Blé-du-savoir
+9025	Seigneur Roccor
+9026	Grand seigneur Pyron
+9033	Général Forgehargne
+9034	Haine'rel
+9035	Colé'rel
+9036	Ignobl'rel
+9037	Funéb'rel
+9038	Fulmi'rel
+9039	Tragi'rel
+9040	Demeu'rel
+9041	Gardien Stilgiss
+9042	Verek
+9043	Grunt du Bouclier balafré
+9044	Sentinelle du Bouclier balafré
+9045	Acolyte du Bouclier balafré
+9046	Intendant du Bouclier balafré
+9047	Jenal
+9056	Fineous Sombrevire
+9076	Ghede
+9077	Seigneur de guerre Sangredent
+9078	Ombremage Vivian Lagrave
+9079	Hiérophante Theodora Mulvadania
+9080	Lexlort
+9081	Galamav le Tireur d'élite
+9082	Thal'trak Fière-défense
+9083	Razal'lame
+9084	Cœur-de-tonnerre
+9085	Initié Amakkar
+9086	Grunt Gargal
+9087	Bashana Totem-runique
+9096	Draconide de la Griffe enragée
+9097	Légionnaire du Bouclier balafré
+9098	Lieur de sort du Bouclier balafré
+9099	Sraaz
+9116	Eridan Ventebleu
+9117	J.D. Collie
+9118	Larion
+9119	Muigin
+9156	Ambassadeur Cinglefouet
+9162	Jeune dimeurtrodon
+9163	Dimeurtrodon
+9164	Ancien dimeurtrodon
+9165	Petit pterreurdactyle
+9166	Pterreurdactyle
+9167	Pterreurdactyle frénétique
+9176	Gor'tesh
+9177	Oralius
+9179	Jazzrik
+9196	Généralissime Omokk
+9197	Mage de bataille Pierre-du-pic
+9198	Mystique Pierre-du-pic
+9199	Massacreur Pierre-du-pic
+9200	Saccageur Pierre-du-pic
+9201	Ogre-magus Pierre-du-pic
+9216	Chef de guerre Pierre-du-pic
+9217	Seigneur magus Pierre-du-pic
+9218	Seigneur de bataille Pierre-du-pic
+9219	Boucher Pierre-du-pic
+9236	Chasseresse des ombres Vosh'gajin
+9237	Maître de guerre Voone
+9238	Quentin
+9239	Mystique Brûleronce
+9240	Prêtre des ombres Brûleronce
+9241	Chasseur de têtes Brûleronce
+9257	Démoniste du Bouclier balafré
+9258	Ecumeur du Bouclier balafré
+9259	Grunt de Brandefeu
+9260	Légionnaire de Brandefeu
+9261	Tisseur d’ombre de Brandefeu
+9262	Invocateur de Brandefeu
+9263	Tisseur d’effroi de Brandefeu
+9264	Pyromancien de Brandefeu
+9265	Chasseur d'ombre Brûleronce
+9266	Sorcier-docteur Brûleronce
+9267	Lanceur de haches Brûleronce
+9268	Berserker Brûleronce
+9269	Prophète Brûleronce
+9270	Williden Marshal
+9271	Hol'anyee Marshal
+9272	Etincelle Minerien
+9273	Petra Grossen
+9274	Dadanga
+9296	Milly Osworth
+9298	Donova Antreneige
+9299	Gaeriyan
+9316	Wenikee Bakaboulon
+9317	Rilli Grassougob
+9319	Maître-chien Grebmar
+9336	Chef Cuivroncteur
+9356	Aubergiste Shul'kar
+9376	Coursembrase
+9377	Vortex tourbillonnant
+9397	Tempête vivante
+9416	Worg du Bouclier balafré
+9447	Gardien écarlate
+9448	Prétorien écarlate
+9449	Clerc écarlate
+9450	Vicaire écarlate
+9451	Archimage écarlate
+9452	Enchanteur écarlate
+9454	Xavathras
+9459	Cyrus Lerepenti
+9460	Cogneur de Gadgetzan
+9462	Chef de clan Saignegueule
+9464	Seigneur Ror
+9465	Golhine l'Encapuchonné
+9467	Miblon Grondequenotte
+9499	Lanfiche Brouillecircuit
+9500	Gouvernante Nagmara
+9501	Aubergiste Adegwa
+9502	Phalange
+9503	Soldat Rochenoeud
+9516	Seigneur Creuseplaie
+9517	Seigneur des ténèbres Gangr'dan
+9518	Rakaiah
+9520	Grark Lorkrub
+9525	Brave de Librevent
+9528	Arathandris Argeciel
+9529	Maybess Brise-des-rivières
+9536	Maxwort Uberbrille
+9540	Enohar Tonnebière
+9543	Ribbly Fermevanne
+9544	Yuka Fermevanne
+9545	Client sinistre
+9547	Client assoiffé
+9548	Cawind Trait-précis
+9549	Borand
+9550	Furmund
+9551	Starn
+9552	Zanara
+9553	Nadia Vernon
+9554	Client fin saoul
+9555	Mu'uta
+9558	Rouspet
+9559	Grizzleu
+9560	Maréchal Maxwell
+9561	Jalinda Brindille
+9562	Helendis Ruissecorne
+9563	John le Loqueteux
+9564	Frezza
+9565	Mayara Luisaile
+9566	Zapetta
+9568	Seigneur Wyrmthalak
+9583	Vétéran Hache-sanglante
+9584	Jalane Ayrole
+9596	Bannok Hache-sinistre
+9600	Perroquet
+9602	Hahk'Zor
+9604	Gorgon'och
+9616	Laris Bringuefourbi
+9618	Karna Songerrance
+9619	Torwa le Guide
+9620	Dreka'Sur
+9622	U'cha
+9623	A-mi 01
+9636	Kireena
+9660	Agnar Domptebêtes
+9676	Bricolo Sifflepignon
+9677	Ograbisi
+9678	Shill Dinger
+9679	Tobias Seecher
+9680	Tueur des sommets
+9681	Jaz
+9690	Worg de braise
+9691	Scorpide dard-venin
+9692	Ecumeur Hache-sanglante
+9693	Evocateur Hache-sanglante
+9694	Worg de braise écumant
+9695	Scorpide fouet-mortel
+9696	Worg Hache-sanglante
+9697	Worg de braise géant
+9698	Scorpide queue-de-feu
+9699	Hanneton de feu
+9700	Crabe de lave
+9701	Scorpide du pic
+9706	Yorba Fermevanne
+9716	Combattant Hache-sanglante
+9717	Invocateur Hache-sanglante
+9718	Ghok Bounnebaffe
+9736	Intendant Zigris
+9776	Flammide cracheur
+9777	Fée Flammide
+9778	Flammide incendiaire
+9779	Flammide enragé
+9796	Galgar
+9816	Pyrogarde Prophète ardent
+9817	Tisseur d’effroi Main-noire
+9818	Invocateur Main-noire
+9819	Vétéran Main-noire
+9836	Mathredis Brasétoile
+9856	Commissaire-priseur Grimful
+9857	Commissaire-priseur Grizzlin
+9858	Commissaire-priseur Kresky
+9859	Commissaire-priseur Lympkin
+9860	Salia
+9861	Moora
+9862	Légionnaire de Jaedenar
+9877	Prince Xavalis
+9916	Jarquia
+9938	Magmus
+9956	Garde-flammes Ombreforge
+9976	Tharlidun
+9977	Sylista
+9978	Wesley
+9979	Sarah Goode
+9980	Shelby Pierre-à-feu
+9981	Sikwa
+9982	Penny
+9983	Kelsuwa
+9984	Ulbrek Brasemain
+9985	Laziphus
+9986	Shyrka Mène-loup
+9987	Shoja'my
+9988	Xon'cha
+9989	Lina Poêlâtre
+9990	Lanti'gah
+9996	Winna Hazzard
+9997	Spraggle Frock
+9998	Shizzle
+9999	Ringo
+10000	Arugal
+10016	Rat corrompu
+10017	Cafard corrompu
+10036	Massacreur de Mur-de-Fougères
+10038	Garde des Veilleurs
+10043	Compère de Ribbly
+10045	Kirk Maxwell
+10046	Bethaine Martèlesilex
+10047	Michael
+10048	Gereck
+10049	Hekkru
+10050	Seikwa
+10051	Seriadne
+10052	Maluressian
+10053	Anya Maulray
+10054	Bulrug
+10055	Morganus
+10056	Alassin
+10057	Theodore Mont Claire
+10058	Greth
+10059	Antarius
+10060	Galimatache
+10061	Killium Rochorteil
+10062	Steven Black
+10063	Reggifuz
+10077	Gueule-du-trépas
+10078	Lueur terrifiante
+10079	Brave Corne-de-lune
+10080	Sandarr Ravadune
+10081	Ame en peine poudreuse
+10082	Zerillis
+10083	Flammécaille de la Griffe enragée
+10085	Jaelysia
+10086	Hesuwa Corne-tonnerre
+10088	Xao'tsu
+10089	Silvaria
+10090	Belia Tonnegranit
+10116	Esclave
+10117	Esclave torturé
+10118	Nessa Chantelombre
+10119	Volchan
+10120	Garde de la Banque
+10136	Chimiste Fuely
+10157	Oracle sélénien
+10158	Sélénien
+10159	Jeune sélénien
+10160	Sélénien déchaîné
+10162	Seigneur Victor Nefarius
+10176	Kaltunk
+10177	Scarabée du pic
+10181	Dame Sylvanas Coursevent
+10182	Rokaro
+10184	Onyxia
+10196	Général Colbatann
+10197	Mezzir le hurleur
+10198	Kashoch le saccageur
+10199	Grison Neigepatte
+10200	Rak'shiri
+10201	Dame Hederine
+10202	Azurous
+10204	Misha
+10216	Gubber Blump
+10219	Gwennyth Bly'Leggonde
+10220	Halycon
+10221	Jeune worgen Hache-sanglante
+10257	Bijou
+10260	Kibler
+10262	Opus
+10266	Ug'thok
+10267	Brikolette Toutevapeur
+10276	Rotgath Barbe-de-pierre
+10277	Groum Barbe-de-pierre
+10278	Thrag Sabot-de-pierre
+10293	Dulciea Givrelune
+10299	Infiltrateur du Bouclier balafré
+10300	Ranshalla
+10301	Jaron Sculptepierre
+10302	Krakle
+10303	Storm Sabot-d'ombre
+10304	Aurora Mandeciel
+10305	Umi Sarcafroisse
+10306	Trull Faillemort
+10307	Sorcier-docteur Mau'ari
+10316	Geôlier Main-noire
+10317	Elite Main-noire
+10318	Assassin Main-noire
+10319	Garde de fer Main-noire
+10321	Brandeguerre
+10356	Bayne
+10357	Ressan le Harceleur
+10358	Ombre de Fellicent
+10359	Sri'skulk
+10360	Kergul Hache-sanglante
+10361	Gruul Sombrelame
+10363	Général Drakkisath
+10364	Yaelika Griffe-loin
+10366	Garde de la Griffe enragée
+10367	Shrye Ragepoing
+10369	Trayexir
+10371	Capitaine de la Griffe enragée
+10372	Langue de feu de la Griffe enragée
+10374	Araignée du pic
+10375	Jeune araignée du pic
+10376	Croc cristallin
+10377	Elu
+10378	Omusa Corne-tonnerre
+10379	Altsoba Totem-de-rage
+10380	Sanuye Totem-runique
+10381	Cadavre en décomposition
+10382	Cadavre mutilé
+10384	Citoyen spectral
+10385	Citoyen fantomatique
+10387	Fantôme vengeur
+10390	Gardien squelettique
+10391	Berserker squelettique
+10393	Krân
+10398	Exhalombre Thuzadin
+10399	Acolyte Thuzadin
+10400	Nécromancien Thuzadin
+10405	Goule pestilentielle
+10406	Goule vorace
+10407	Goule écorcheuse
+10411	Oeil de Naxxramas
+10412	Rampant des cryptes
+10413	Bête des cryptes
+10414	Horreur régénérée
+10415	Cristal Ash'ari
+10416	Cracheur de bile
+10417	Crache venin
+10418	Gardien cramoisi
+10419	Conjurateur cramoisi
+10421	Défenseur cramoisi
+10422	Ensorceleur cramoisi
+10424	Vaillant cramoisi
+10427	Pao'ka Montagne-agile
+10428	Motega Crin-de-feu
+10430	La Bête
+10431	Gregor Grispierre
+10432	Vectus
+10433	Marduk Noirétang
+10435	Magistrat Barthilas
+10436	Baronne Anastari
+10437	Nerub'enkan
+10438	Maleki le Blafard
+10440	Baron Vaillefendre
+10445	Selina Dourman
+10455	Binny Lamaressort
+10456	Prynne
+10460	Prospecteur Botte-de-fer
+10463	Banshee hurlante
+10464	Banshee gémissante
+10468	Felnok Ressordacier
+10469	Adepte de la Scholomance
+10470	Néophyte de la Scholomance
+10471	Acolyte de la Scholomance
+10472	Occultiste de la Scholomance
+10475	Etudiant de la Scholomance
+10476	Nécrolyte de la Scholomance
+10477	Nécromancien de la Scholomance
+10478	Squelette brisé
+10480	Corps instable
+10481	Cadavre réanimé
+10485	Aberration ressuscitée
+10486	Guerrier ressuscité
+10487	Protecteur ressuscité
+10488	Assemblage ressuscité
+10489	Garde ressuscité
+10491	Gardien d'os ressuscité
+10495	Goule infectée
+10498	Educateur spectral
+10499	Chercheur spectral
+10500	Professeur spectral
+10502	Dame Illucia Barov
+10503	Jandice Barov
+10504	Seigneur Alexei Barov
+10505	Instructeur Malicia
+10507	Le Voracien
+10508	Ras Murmegivre
+10509	Jed Guette-runes
+10516	Le Condamné
+10537	Garde-falaise Longue-corne
+10539	Hagar Sabot-de-foudre
+10540	Vol'jin
+10541	Thermomètre de Krakle
+10556	Péon fainéant
+10558	Chanteloge Forrestin
+10559	Dame Vespia
+10578	Bom'bay
+10580	Zombie fétide
+10582	Chien
+10583	Gryfe
+10596	Matriarche Couveuse
+10599	Hulfnar Totem-de-pierre
+10600	Thontek Sabot-grondeur
+10604	Chasseresse Nhemai
+10605	Médecin écarlate
+10606	Chasseresse Yaeliura
+10608	Prêtre écarlate
+10610	Angus
+10611	Courtebottes
+10612	Garde Wachabe
+10616	Superviseur Raelen
+10617	Messager galak
+10618	Rivern Givrevent
+10619	Glacier
+10636	Kodo de bât
+10637	Malyfous Sombremartel
+10638	Kanati Nuage-gris
+10639	Joufflu le croquant
+10640	Chênepatte
+10641	Brise-branche
+10642	Eck'alom
+10643	Moldaileron
+10644	Hurleur des brumes
+10645	Thalia Peau-d’ambre
+10646	Lakota Chant-du-vent
+10647	Prince Raze
+10648	Xavaric
+10658	Chaton de Winna
+10659	Dragonnet cobalt
+10660	Rejeton de cobalt
+10661	Dévoreur de sorts
+10662	Gueulesort
+10663	Griffemana
+10664	Clairvoyant
+10665	Apprenti apothicaire Holland
+10666	Gordo
+10667	Chromie
+10668	Cadavre battu
+10676	Ecumeur Jhash
+10678	Jeune pestiféré
+10682	Ecumeur Kerr
+10684	Bien-née pénitente
+10685	Pourceau
+10696	Défenseur du Refuge de l'Ornière
+10698	Zombie invoqué
+10721	Guerrier novice
+10738	Grand chef Tombe-hiver
+10739	Mulgris Rivière-profonde
+10740	Awbee
+10756	Elémentaire brûlant
+10757	Elémentaire bouillonnant
+10758	Bandit du Totem-sinistre
+10759	Marteleur du Totem-sinistre
+10760	Géomancien du Totem-sinistre
+10761	Saccageur du Totem-sinistre
+10762	Nervi Main-noire
+10778	Janice Gangrepierre
+10779	Ecureuil infecté
+10780	Daim infecté
+10781	Surveillant royal Bauhaus
+10782	Facteur royal Bathrilor
+10799	Warosh
+10801	Goule jacassante
+10802	Hitah'ya la Gardienne
+10803	Fusilier Charron
+10804	Fusilier Midecamp
+10805	Eclaireur Klemmy
+10806	Ursius
+10807	Brumeran
+10809	Echine-de-pierre
+10811	Archiviste Galford
+10812	Grand croisé Dathrohan
+10814	Garde d'élite chromatique
+10816	Squelette errant
+10817	Duggan Marteau-hardi
+10821	Hed'mush le Pourrissant
+10822	Seigneur de guerre Thresh'jin
+10823	Zul'Brin Voilebranche
+10824	Seigneur forestier Eperlance
+10825	Gish l'Immobile
+10826	Seigneur Sombrefaux
+10827	Nécrorateur Selendre
+10828	Grand général Abbendis
+10837	Grand exécuteur Derrington
+10838	Commandant Ashlam Vaillepoing
+10839	Officier de l'Aube d'argent Garush
+10840	Officier de l'Aube d'argent Purecarde
+10856	Intendante de l'Aube d'argent Hasana
+10857	Intendant de l'Aube d'argent Feuzopoudre
+10877	Messager Tombemartel
+10878	Héraut Traquelune
+10879	Messager Balthazad
+10880	Gorlach le Hurleguerre
+10881	Messager des Pitons Rôdeur-du-vent
+10896	Arnak Totem-sinistre
+10897	Sindrayl
+10899	Goraluk Brisenclume
+10901	Gardien du savoir Polkelt
+10902	Andorhal Tour un
+10903	Andorhal Tour deux
+10904	Andorhal Tour trois
+10905	Andorhal Tour quatre
+10916	Messager Tombe-hiver
+10917	Aurius
+10918	Lorax
+10919	Troll Briselance
+10920	Kelek Gardeciel
+10921	Taronn Plume-rouge
+10922	Greta Sabot-de-mousse
+10923	Tenell Coursefeuille
+10924	Ivy Coursefeuille
+10926	Pamela Senterouge
+10927	Marlene Senterouge
+10929	Haleh
+10930	Dargh Trait-précis
+10941	Wizlo Braquecoquard
+10942	Nessy
+10956	Sirène naga
+10976	Jeziba
+10977	Quixxil
+10978	Legacki
+10981	Loup de givre
+10982	Vermine Blanche-moustache
+10986	Harpie Brûleglace
+10987	Trogg de Gouffrefer
+10990	Bélier d'Alterac
+10991	Gnoll Follepatte
+10992	Panthère enragée
+10993	Twizwick Pulvérouage
+10997	Maître canonnier Willey
+11016	Arko'narin captive
+11017	Roxxik
+11019	Jessir Arquelune
+11020	Cadavre de Trey Sancteforge
+11022	Alexi Barov
+11023	Weldon Barov
+11024	Della
+11025	Mukdrak
+11026	Fée Dérailleur
+11028	Jemma Coupecircuit
+11029	Trixie Coupecircuit
+11031	Franklin Lloyd
+11032	Malor le Zélé
+11033	Smokey LaRue
+11034	Seigneur Maxwell Tyrosus
+11035	Betina Bigglezink
+11036	Leonid Barthalomew le Révéré
+11037	Jenna Lemkenilli
+11038	Conservateur Alen
+11039	Duc Nicholas Zverenhoff
+11040	Gardienne Brownell
+11041	Milla Bellancora
+11042	Sylvanna Sylvelune
+11043	Moine cramoisi
+11044	Docteur Martin Felben
+11046	Whuut
+11047	Kray
+11048	Victor Ward
+11049	Rhiannon Davis
+11050	Trianna
+11051	Vhan
+11052	Timothy Worthington
+11053	Grande prêtresse MacDonnell
+11055	Prêtresse des ombres Vandis
+11056	Alchimiste Arbington
+11057	Apothicaire Dithers
+11063	Carlin Senterouge
+11065	Thonys Pierrepilier
+11066	Jhag
+11067	Malcomb Wynn
+11068	Betty Quin
+11069	Jenova Targe-pierre
+11070	Lalina Lune-d'été
+11071	Mot Aube-glorieuse
+11072	Kitta Ventefeu
+11073	Annora
+11074	Hgarth
+11079	Wynd Pistenuit
+11081	Faldron
+11082	Messager de Stratholme
+11083	Darianna
+11084	Tarn
+11096	Randal Worth
+11097	Drakk Main-de-pierre
+11098	Hahrana Cuiracier
+11103	Aubergiste Lyshaerya
+11104	Shelgrayn
+11105	Aboda
+11106	Aubergiste Sikewa
+11116	Aubergiste Abeqwa
+11117	Awenasa
+11118	Aubergiste Vizzie
+11119	Azzleby
+11137	Xai'ander
+11138	Maethrya
+11139	Yugrek
+11140	Egan
+11145	Myolor Fractefurie
+11146	Ferronus Acier-froid
+11152	Le Chaudron du Fléau
+11156	Cheval de guerre squelette vert
+11176	Krathok Fontepoing
+11177	Okothos Ferrenrage
+11178	Borgosh Tord-noyau
+11180	Brave du Poste de la Vénéneuse
+11181	Shi'alune
+11182	Nixxrak
+11183	Blixxrak
+11184	Wixxrak
+11185	Xizzer Klaqueboulon
+11186	Lunnix Glisserouage
+11187	Himmik
+11188	Evie Tourbouillon
+11189	Qia
+11190	Cogneur de Long-guet
+11191	Lilith l'Agile
+11192	Kilram
+11193	Seril Plaie-du-Fléau
+11194	Défenseur de l'Aube d'argent
+11196	Tambour Briselance
+11198	Roué exilé
+11216	Eva Sarkhoff
+11217	Lucien Sarkhoff
+11218	Kerlonian Eternombre
+11219	Liladris Ondelune
+11257	Eleveur de la Scholomance
+11259	Nataka Longue-corne
+11260	Paysan de Comté-du-nord
+11261	Docteur Theolen Krastinov
+11276	Sentinelle d'Azshara
+11277	Citoyen de Caer Darrow
+11278	Magnus Givréveil
+11279	Garde de Caer Darrow
+11280	Canonnier de Caer Darrow
+11281	Cavalier de Caer Darrow
+11282	Melia
+11283	Sammy
+11286	Magistrat Marduke
+11287	Boulanger Masterson
+11288	Traître spectral
+11289	Défenseur spectral
+11290	Zombie Ecorchemousse
+11291	Non-vivant Ecorchemousse
+11316	Joseph Dirte
+11317	Jinar'Zillen
+11318	Trogg Ragefeu
+11319	Chaman Ragefeu
+11320	Fouisseur
+11321	Elémentaire de lave
+11322	Sectateur de la Lame brûlante
+11323	Massacreur de la Lame brûlante
+11324	Démoniste de la Lame brûlante
+11328	Paysan du Val d'est
+11338	Exhalombre Hakkari
+11339	Chasseur des ombres Hakkari
+11340	Grand prêtre Hakkari
+11346	Oracle Hakkari
+11347	Zélote Lor'Khan
+11348	Zélote Zath
+11350	Lanceur de haches Gurubashi
+11351	Chasseur de têtes Gurubashi
+11352	Berserker gurubashi
+11353	Buveur de sang Gurubashi
+11355	Guerrier Gurubashi
+11356	Champion Gurubashi
+11357	Fils d'Hakkar
+11359	Ecorcheur d'âmes
+11360	Jeune zulien
+11361	Tigre zulien
+11365	Panthère zulienne
+11368	Chauve-souris sanguinaire
+11370	Sombre-veuve Razzashi
+11371	Serpent Razzashi
+11372	Aspic Razzashi
+11373	Cobra Razzashi
+11374	Crochedents frénétique
+11378	Contremaître Thazz'ril
+11380	Jin'do le Maléficieur
+11382	Seigneur sanglant Mandokir
+11383	Grande prêtresse Hai'watna
+11387	Porte-parole Furie-des-sables
+11388	Porte-parole Fânécorce
+11389	Porte-parole Scalp-rouge
+11390	Porte-parole Casse-crâne
+11391	Porte-parole Vilebranche
+11397	Nara Meideros
+11401	Prêtresse Alathea
+11406	Grand prêtre Rohan
+11407	Var'jun
+11438	Bibbly F'ibulleur
+11440	Massacreur gordok
+11441	Brute gordok
+11442	Marteleur gordok
+11443	Ogre-mage gordok
+11444	Seigneur-mage gordok
+11445	Capitaine gordok
+11446	Esprit gordok
+11448	Démoniste gordok
+11450	Saccageur gordok
+11451	Satyre Follengeance
+11452	Voleur Follengeance
+11453	Entourloupeur Follengeance
+11454	Traître Follengeance
+11455	Gangrelige Follengeance
+11456	Traqueur des ombres Follengeance
+11457	Invocateur infernal Follengeance
+11458	Tréant pétrifié
+11459	Protecteur Ecorcefer
+11461	Gardien Crochebois
+11462	Tréant Crochebois
+11464	Noueur Crochebois
+11465	Ecraseur Crochebois
+11466	Invocateur bien-né
+11467	Tsu'zee
+11469	Rongé Eldreth
+11470	Ensorceleur Eldreth
+11471	Fantôme Eldreth
+11472	Esprit Eldreth
+11473	Spectre Eldreth
+11475	Fantasme Eldreth
+11476	Bien-né squelette
+11477	Bien-né pourrissant
+11480	Aberration des arcanes
+11483	Restes de mana
+11484	Monstruosité résiduelle
+11486	Prince Tortheldrin
+11487	Magistère Kalendris
+11488	Illyanna Corvichêne
+11489	Tendris Crochebois
+11490	Zevrim Sabot-de-ronce
+11491	Vieil Ecorcefer
+11492	Alzzin le Modeleur
+11496	Immol'thar
+11501	Roi Gordok
+11516	Garde Grumegueule
+11517	Lorgnesilex
+11518	Jergosh l'Invocateur
+11519	Bazzalan
+11520	Taragaman l'Affameur
+11536	Intendante Miranda Coinceculasse
+11546	Jack Sterling
+11548	Loh'atu
+11551	Nécrofiel
+11552	Mystique Grumegueule
+11553	Pliebois Grumegueule
+11554	Grifleur
+11555	Gorn le Borgne
+11556	Salfa
+11557	Meilosh
+11558	Kernda
+11559	Nécromancien renégat
+11561	Ravageur mort-vivant
+11562	Rampant Claquesec
+11563	Pinceur Claquesec
+11564	Kodo de la caravane de Gizelton
+11576	Tourbillon éventreur
+11577	Tourbillon Marchetempête
+11578	Tourbillon déchireur
+11582	Invocateur des ténèbres de la Scholomance
+11596	Smeed Fouillevis
+11600	Chaman de Gouffrefer
+11603	Terrassier Blanche-moustache
+11604	Géomancien Blanche-moustache
+11605	Surveillant Blanche-moustache
+11608	Bardu Oeil-vif
+11609	Alexia Coutel-de-fer
+11610	Kirsta Fondombre
+11611	Cavalier Durgen
+11613	Veneur Radley
+11614	Sanguin
+11615	Mickey Levine
+11616	Nathaniel Dumah
+11620	Maraudeur spectral
+11621	Cadavre spectral
+11622	Cliquettripes
+11624	Taiga Crin-sage
+11625	Cork Gizelton
+11626	Gréeur Gizelton
+11629	Jessica Senterouge
+11656	Péon chanteguerre
+11657	Morloch
+11658	Géant de lave
+11659	Destructeur de lave
+11661	Attise-flammes
+11662	Prêtre Attise-flammes
+11666	Marchefeu
+11667	Garde des flammes
+11669	Diablotin des flammes
+11671	Chien du Magma
+11672	Rageur du Magma
+11673	Ancien chien du Magma
+11675	Imploratrice céleste Brûleglace
+11677	Sous-chef Snivvle
+11678	Embusquée Brûleglace
+11680	Eclaireur de la Horde
+11681	Défricheur de la Horde
+11682	Grunt chanteguerre
+11683	Chaman chanteguerre
+11684	Déchireur chanteguerre
+11685	Prêtre maraudine
+11688	Centaure maudit
+11696	Chal Doucebrise
+11697	Flagellante de Mannoroc
+11698	Aiguillonneur de la Ruche'Ashi
+11700	Sarin Lumétoile
+11703	Graw Pierrangulaire
+11704	Kriss Lumedor
+11705	Rayan Montelaube
+11706	Adon
+11707	Joy Ar'nareth
+11708	Coral Trombelune
+11709	Jareth Boissauvage
+11710	Mirador
+11711	Sentinelle Aynasha
+11712	Lilyn Ondenoire
+11715	Talendria
+11716	Celes Terreporte
+11717	Bethan Aiguebleue
+11718	Sar Oeil-de-biche
+11720	Loruk Rôdeur-des-forêts
+11721	Ouvrière de la Ruche'Ashi
+11722	Défenseur de la Ruche'Ashi
+11723	Traqueuse des sables de la Ruche'Ashi
+11724	Grouillante de la Ruche'Ashi
+11725	Patrouilleuse de la Ruche'Zora
+11726	Tunnelière de la Ruche'Zora
+11727	Guêpe de la Ruche'Zora
+11728	Saccageuse de la Ruche'Zora
+11729	Sœur de la Ruche'Zora
+11730	Embusquée de la Ruche'Regal
+11731	Fouisseuse de la Ruche'Regal
+11732	Crache-feu de la Ruche'Regal
+11733	Esclavagiste de la Ruche'Regal
+11734	Seigneur de la Ruche'Regal
+11735	Scorpide Cinglepierre
+11736	Pinceur Cinglepierre
+11737	Ecorcheur Cinglepierre
+11738	Glisseuse du sable
+11739	Traqueuse des rochers
+11740	Frappeur térébrant
+11741	Ecraseur térébrant
+11744	Tempétueux de poussière
+11745	Guerrier cyclone
+11746	Grondeur du désert
+11747	Enragé du désert
+11748	Samantha Sabot-agile
+11749	Feran Vent-violent
+11750	Ganoosh
+11751	Rilan Howard
+11752	Blaise Montgomery
+11753	Gogo
+11754	Meggi Bringueballot
+11755	Harlo Valtrémousse
+11756	Quinn
+11757	Umaron Stragarelm
+11758	Andi Lynn
+11776	Salome
+11777	Grondeur Ombréclat
+11778	Fracasseur Ombréclat
+11781	Ecraseur Ambréclat
+11782	Destructeur Ambréclat
+11784	Gardien Theradrim
+11785	Basilic Oeil-d'ambre
+11786	Saccageur Oeil-d'ambre
+11787	Fouisseur des rochers
+11788	Ver des rochers
+11789	Fouisseur des profondeurs
+11790	Satyre Putridus
+11791	Entourloupeur Putridus
+11792	Traqueur des ombres Putridus
+11793	Dryade de Celebrian
+11794	Sœur de Celebrian
+11795	Mylentha Méandre-de-rivière
+11796	Bessany Vent-des-plaines
+11797	Moren Méandre-de-rivière
+11798	Bunthen Vent-des-plaines
+11799	Tajarri
+11800	Silva Fil'naveth
+11801	Rabine Saturna
+11802	Dendrite Brasétoile
+11803	Gardien du crépuscule Exeter
+11804	Gardien du crépuscule Havunth
+11805	Jarund Rôdeur-vaillant
+11806	Sentinelle Onaeya
+11807	Tristane Pierre-d'ombre
+11808	Grum Barbe-rouge
+11810	Howin Genteplume
+11811	Narain Divinambolesque
+11812	Claira Genteplume
+11813	Kerr Matefer
+11814	Kali Remik
+11815	Voriya
+11816	Una Ji'ro
+11817	Krah'ranik
+11818	Orik'ando
+11819	Jory Zaga
+11820	Locke Okarr
+11821	Darn Poignegriffe
+11822	Gardien de Reflet-de-Lune
+11823	Vark Balafre-glorieuse
+11824	Erik Felixe
+11825	Paige Felixe
+11826	Kristy Grant
+11829	Fahrak
+11830	Prêtre Hakkari
+11831	Sorcier-docteur Hakkari
+11832	Gardien Remulos
+11833	Rahauro
+11834	Maur Totem-sinistre
+11835	Theodore Griffs
+11837	Chaman Follepatte
+11838	Mystique Follepatte
+11839	Brute Follepatte
+11840	Alpha Follepatte
+11856	Kaya Sabot-plat
+11857	Makaba Sabot-plat
+11858	Grundig Noir-nuage
+11860	Maggran Lieur-de-terre
+11861	Mor'rogal
+11862	Tsunaman
+11863	Azore Aldamort
+11864	Tammra Champ-des-vents
+11865	Buliwyf Main-de-pierre
+11866	Ilyenia Lunéclat
+11867	Woo Ping
+11868	Sayoc
+11869	Ansekhwa
+11870	Archibald
+11871	Rictus
+11872	Myranda la Mégère
+11873	Domestique spectral
+11874	Masat T'andr
+11877	Roon Crin-sauvage
+11878	Nathanos le Flétrisseur
+11880	Vengeur du crépuscule
+11881	Géoseigneur du crépuscule
+11882	Invocateur des pierres du crépuscule
+11883	Maître du crépuscule
+11885	Chien chancreux
+11896	Creusechair
+11897	Crépuscaile
+11898	Seigneur croisé Valdelmar
+11899	Shardi
+11900	Brakkar
+11901	Andruk
+11910	Ruffian du Totem-sinistre
+11911	Mercenaire du Totem-sinistre
+11912	Brute du Totem-sinistre
+11913	Ensorceleur du Totem-sinistre
+11914	Tripesabot le Noir
+11915	Gardien des rochers de Gogger
+11916	Imelda
+11917	Géomancien de Gogger
+11918	Cassepierre de Gogger
+11921	Besseleth
+11936	Artiste Renfray
+11939	Umber
+11940	Merissa Morpuits
+11941	Yori Craqueheaume
+11942	Orenthil Murmevent
+11943	Magga
+11944	Vorn Oeil-des-cieux
+11945	Claire Willower
+11946	Drek'Thar
+11947	Capitaine Galvangar
+11948	Vanndar Foudrepique
+11949	Capitaine Balinda Gîtepierre
+11956	Esprit du Grand ours
+11957	Esprit du Grand félin
+11979	Kim Bridenbecker
+11981	Flamegor
+11982	Magmadar
+11983	Gueule-de-feu
+11988	Golemagg l'Incinérateur
+11994	Rob Bridenbecker
+11996	Ashley Bridenbecker
+11997	Héraut foudrepique
+11998	Héraut Loup-de-givre
+12017	Seigneur des couvées Lanistaire
+12019	Dargon
+12021	Daeolyn Feuille-d'été
+12022	Lorelae Chante-hiver
+12023	Kharedon
+12024	Meliri
+12025	Malvor
+12026	My'lanna
+12027	Tukk
+12028	Lah'Mawhani
+12029	Narianna
+12030	Malux
+12031	Mai'Lahii
+12032	Lui'Mala
+12033	Wulan
+12034	Koiter
+12037	Ursol'lok
+12042	Loganaar
+12043	Kulwia
+12045	Hae'Wilani
+12046	Gor'marok le Ravageur
+12047	Montagnard foudrepique
+12050	Défenseur foudrepique
+12051	Légionnaire loup-de-givre
+12053	Gardien loup-de-givre
+12056	Baron Geddon
+12057	Garr
+12076	Elémentaire de lave
+12096	Intendant foudrepique
+12097	Intendant loup-de-givre
+12098	Messager de Sulfuron
+12099	Lige du feu
+12100	Saccageur de lave
+12101	Surgisseur de lave
+12118	Lucifron
+12119	Protecteur Attise-flammes
+12121	Drakan
+12122	Duros
+12123	Requin des récifs
+12124	Grand requin
+12125	Requin mammouth
+12127	Garde foudrepique
+12129	Gardien onyxien
+12136	Snurk Frikfacile
+12137	Pétardin Surmouchette
+12150	Kodo (violet)
+12160	Sentinelle de Sombrevallon
+12178	Druide torturé
+12179	Sentinelle torturée
+12196	Aubergiste Kaylisk
+12197	Glordrum Barbe-d'acier
+12198	Martin Lindsey
+12199	Ombre d'Ambrelune
+12201	Princesse Theradras
+12202	Crâne humain
+12203	Glissement de terrain
+12206	Béhémoth primordial
+12207	Hydre de Thessala
+12216	Fée empoisonnante
+12217	Corrupteur
+12218	Larve maléfique
+12219	Flagellant barbelé
+12220	Liane étrangleuse
+12221	Gelée nocive
+12222	Vase rampante
+12223	Rôdeur des cavernes
+12224	Traînard des grottes
+12225	Celebras le Maudit
+12236	Seigneur Vylelangue
+12237	Meshlok le Moissonneur
+12239	Esprit de Gelk
+12240	Esprit de Kolk
+12241	Esprit de Magra
+12242	Esprit de Maraudos
+12243	Esprit de Veng
+12244	Marque de détonation (NO)
+12247	Bâtiment du Fléau
+12248	Infiltrateur Hameya
+12249	Marque de détonation (SO)
+12250	Zaeldarr le Banni
+12251	Marque de détonation (CLS)
+12252	Marque de détonation (CRS)
+12253	Marque de détonation (CSH)
+12254	Marque de détonation (NESH)
+12255	Marque de détonation (NE)
+12256	Marque de détonation (SE)
+12258	Tranchefouet
+12259	Gehennas
+12262	Protecteur de la ziggourat
+12263	Protecteur de l'abattoir
+12264	Shazzrah
+12277	Melizza Razzkankan
+12296	Gazelle malade
+12298	Daim malade
+12322	Protecteur Quel'Lithien
+12336	Frère Crowley
+12337	Messager cramoisi
+12338	Gardien de Proie-de-l'Ombre
+12339	Demetria
+12340	Drulzegar Krochekou
+12341	Cheval squelette bleu
+12342	Cheval squelette bai
+12343	Cheval squelette rouge
+12346	Raptor émeraude de monte
+12347	Clampant des récifs enragé
+12349	Raptor turquoise de monte
+12350	Raptor violet de monte
+12351	Loup redoutable de monte
+12352	Soldat écarlate
+12353	Loup forestier de monte
+12354	Kodo brun
+12355	Kodo gris
+12358	Sabre-de-givre rayé
+12359	Sabre-de-givre tacheté
+12360	Sabre-de-nuit rayé
+12363	Mécanotrotteur bleu
+12364	Mécanotrotteur bleu clair modèle A
+12365	Mécanotrotteur rouge
+12366	Mécanotrotteur brut X
+12367	Mécanotrotteur vert
+12372	Bélier brun
+12373	Bélier gris
+12374	Bélier blanc de monte
+12375	Jument alezane
+12376	Cheval bai
+12377	Spectre gémissant
+12378	Ame damnée
+12379	Fossoyeur non-vivant
+12380	Résident non vivant
+12383	Grignote
+12384	Augustus le Touché
+12387	Grande gelée maléfique
+12396	Commandant de la Garde funeste
+12397	Seigneur Kazzak
+12418	Hyène gordok
+12423	Garde Roberts
+12425	Flint Ombrelongue
+12427	Montagnard Dolf
+12428	Nécrogarde Kel
+12429	Sentinelle Shaya
+12430	Grunt Kor'ja
+12431	Croquetripe
+12432	Vieux Vile mâchoire
+12433	Krethis Tissombre
+12434	Générateur de monstres (Aile noire)
+12435	Tranchetripe l'Indompté
+12457	Lieur de sort de l'Aile noire
+12458	Sous-chef de l'Aile noire
+12459	Démoniste de l'Aile noire
+12460	Garde wyrm Griffemort
+12461	Surveillant Griffemort
+12463	Flammécaille Griffemort
+12464	Rongé Griffemort
+12465	Wyrmide Griffemort
+12467	Capitaine Griffemort
+12468	Eveilleur Griffemort
+12474	Gardien Emeraldon
+12475	Gardien sylvestre Emeraldon
+12476	Oracle Emeraldon
+12477	Gardien de Verdantis
+12478	Oracle de Verdantis
+12479	Gardien sylvestre de Verdantis
+12480	Melris Malagan
+12481	Justine Demalier
+12496	Cherche-rêve
+12497	Hurle-rêve
+12498	Traquerêve
+12557	Grethok le Contrôleur
+12576	Grish Long-coureur
+12577	Jarrodenus
+12578	Mishellena
+12579	Déchiqueteuse Rougefurie
+12596	Bibilfaz Siffleplume
+12616	Vhulgra
+12617	Khaelyn Aile-d'acier
+12636	Georgia
+12656	Thamarian
+12657	Don Pompa
+12658	Adam Lind
+12676	Serres-tranchantes
+12677	Shadumbra
+12678	Ursangous
+12696	Senani Cœur-de-tonnerre
+12716	Decedra Willham
+12717	Muglash
+12718	Gurda Ragentaille
+12719	Marukai
+12720	Framnali
+12721	Mitsuwa
+12722	Vera Belladone
+12723	Har'alen
+12724	Pixel
+12736	Je'neu Sancrea
+12737	Mastok Torvesiffle
+12738	Nori Fièroblique
+12740	Faustron
+12757	Karang Amakkar
+12758	Déclencheur d'Onyxia
+12759	Maréen
+12776	Hraug
+12777	Capitaine Dirgehammer
+12778	Lieutenant Rachel Vaccar
+12779	Archimage Gaiman
+12780	Sergent-major Ombreciel
+12781	Sergent-chef Socquet
+12782	Capitaine O'Neal
+12783	Lieutenant Karter
+12784	Lieutenant Elascric
+12785	Sergent-major Clate
+12786	Garde Quine
+12787	Garde Hammond
+12788	Légionnaire Teena
+12789	Garde sanglant Hini'Wana
+12790	Conseiller Willington
+12791	Chef Earthbind
+12792	Dame Palanseer
+12793	Brave Stonehide
+12794	Garde de pierre Zarg
+12795	Sergent Hola'mahi
+12796	Ecumeur Bork
+12797	Grunt Korf
+12798	Grunt Bek'rah
+12799	Sergent Ba'sha
+12800	Chimaerok
+12801	Chimaerok des arcanes
+12802	Dévoreur Chimaerok
+12803	Seigneur Lakmaeran
+12805	Officier Areyn
+12807	Greshka
+12816	Xen'Zilla
+12818	Ruul Sabot-de-neige
+12836	Protecteur errant
+12837	Yama Sabot-de-neige
+12856	Estafette d'Orneval
+12858	Torek
+12859	Ecumeur de Bois-brisé
+12862	Eclaireur chanteguerre
+12863	Messager chanteguerre
+12864	Voltigeur chanteguerre
+12865	Ambassadeur Malcin
+12866	Myriam Chantelune
+12867	Kuray'bin
+12877	Ertog Ragembroche
+12896	Sentinelle d'Aile-argent
+12897	Guerrier d'Aile-argent
+12899	Axtroz
+12900	Somnus
+12902	Lorgus Jett
+12903	Garde de Bois-brisé
+12919	Nat Pagle
+12920	Docteur Gregory Victor
+12939	Docteur Gustaf VanHowzen
+12941	Jase Farlane
+12942	Leonard Porter
+12943	Werg Largelame
+12944	Lokhtos Sombrescompte
+12956	Zannok Percecuir
+12957	Blimo Gadgettaressort
+12958	Giguette Filebobine
+12959	Nergal
+12960	Christi Galvanis
+12961	Kil'Hiwana
+12962	Wik'Tar
+12996	Montagnard monté de Forgefer
+12997	Monty
+12998	Fermier Nain
+12999	Déclencheur invisible universel
+13000	Ingénieur gnome
+13016	Rat des profondeurs
+13018	Nipsy
+13019	Prophète de la Lame ardente
+13020	Vaelastrasz le Corrompu
+13021	Cogneur Crochebois
+13022	Claque-fouet
+13036	Mastiff gordok
+13076	Montagnard de Dun Morogh
+13078	Umi Thorson
+13079	Keetar
+13080	Garde de Gouffrefer
+13084	Bixi Oscillognon
+13085	Myrokos Sourdeforme
+13086	Aggi Grondécrase
+13088	Masha Vivecoupe
+13089	Garde de Froidemine
+13096	Explorateur de Froidemine
+13097	Géomètre de Froidemine
+13099	Explorateur de Gouffrefer
+13116	Guide spirituel de l'Alliance
+13117	Guide spirituel de la Horde
+13118	Garde du corps cramoisi
+13138	Lieutenant Spencer
+13139	Commandant Randolph
+13141	Marteleur Sève-putride
+13142	Noueur Sève-putride
+13151	Maître du Syndicat Ryson
+13157	Makasgar
+13158	Lieutenant Sanders
+13159	James Clark
+13160	Grouillant putride
+13176	Forgeron Regzar
+13177	Vahgruk
+13179	Chef d'escadrille Guse
+13180	Chef d'escadrille Jeztor
+13181	Chef d'escadrille Mulverick
+13196	Flagellant phasique
+13197	Gangrefouet
+13216	Gaelden Forgemartel
+13217	Thanthaldis Luireneige
+13218	Grunnda Coeur-de-loup
+13219	Jekyll Flandring
+13220	Layo Heurtétoile
+13236	Primaliste Thurloga
+13257	Murgot Forge-profonde
+13276	Diablotin Follengeance
+13277	Dahne Pierce
+13278	Duc Hydraxis
+13280	Hydrogénos
+13282	Noxcion
+13283	Seigneur Tony Romano
+13284	Chaman loup-de-givre
+13285	Fouet-mortel
+13296	Lieutenant Largent
+13297	Lieutenant Rudemanche
+13298	Lieutenant Grisebaguette
+13299	Lieutenant Lonadin
+13300	Lieutenant Mancuso
+13316	Péon de Froidemine
+13317	Mineur de Froidemine
+13318	Commandant Mortimer
+13319	Commandant Duffy
+13320	Commandant Karl Philips
+13321	Grenouille
+13322	Garde d’honneur hydraxien
+13323	Dimeurtrodon souterrain
+13326	Défenseur aguerri
+13328	Gardien aguerri
+13331	Défenseur vétéran
+13332	Gardien vétéran
+13358	Franc-archer foudrepique
+13359	Franc-archer loup-de-givre
+13396	Mineur de Gouffrefer
+13397	Péon de Gouffrefer
+13417	Sagorne Rôdeur-des-crêtes
+13418	Béachevé Chipsou
+13420	Praintan Chipsou
+13421	Gardien champion
+13422	Défenseur champion
+13425	Légionnaire champion
+13429	Prijunic Chipsou
+13430	Chélio Chipsou
+13432	Sokyriel Chipsou
+13433	Karfour Tintinnabourse
+13434	Caloste Tintinnabourse
+13435	Samatiraine Tintinnabourse
+13436	Guchie Tintinnabourse
+13437	Chef d'escadrille Ichman
+13438	Chef d'escadrille Slidore
+13439	Chef d'escadrille Vipore
+13441	Commandant chevaucheur de loup loup-de-givre
+13442	Archidruide Ranfarouche
+13443	Druide du Bosquet
+13444	Grandpère Hiver
+13445	Grand-père Hiver
+13446	Grand maréchal Teravaine
+13447	Caporal Noreg Foudrepique
+13448	Sergent Yazra Gronde-sang
+13476	Balai Lok'Wein
+13525	Commando aguerri
+13536	Garde de Froidemine champion
+13539	Géomètre de Froidemine champion
+13545	Ecumeur de Gouffrefer champion
+13546	Explorateur de Froidemine aguerri
+13548	Explorateur de Froidemine champion
+13551	Envahisseur de Froidemine champion
+13554	Garde de Gouffrefer champion
+13557	Géomètre de Gouffrefer champion
+13577	Commandant chevaucheur de bélier foudrepique
+13596	Grippe-charogne
+13599	Gueule d'acier impassible
+13601	Bricoleur Kadenaz
+13602	L'abominable Grinche
+13616	Maître des écuries loup-de-givre
+13617	Maître des écuries foudrepique
+13618	Loup-de-givre à l'écurie
+13636	Etrange bonhomme de neige
+13656	Saule
+13676	Bélier d'Alterac à l'écurie
+13697	Cavindra
+13698	Gardien Marandis
+13699	Selendra
+13717	Paria centaure
+13718	Le Prophète sans nom
+13737	Soeur de Marandis
+13743	Force de la Nature corrompue
+13776	Caporal Teeka Gronde-sang
+13777	Sergent Durgen Foudrepique
+13797	Montagnard Souffleboum
+13798	Jotek
+13816	Prospectrice Taillepierre
+13817	Voggah Mortepoigne
+13836	Cavale de cauchemar de la Lame ardente
+13837	Etalon capturé
+13839	Gardeffroi royal
+13840	Maître de guerre Laggrond
+13841	Lieutenant Haggerdin
+13842	Ambassadrice Rokhstrom des Loups-de-givre
+13843	Lieutenant Rotimer
+13876	Déclencheur Mekgénieur
+13896	Barbe-d'écailles
+13916	Totem de cristal de Hache-tripes
+13917	Izzy Fauchsou
+13936	Ravenholdt
+13959	Yéti d'Alterac
+13976	Drake torturé
+13996	Technicien de l'Aile noire
+14020	Chromaggus
+14022	Dragonnet rouge corrompu
+14023	Dragonnet vert corrompu
+14024	Dragonnet bleu corrompu
+14025	Dragonnet bronze corrompu
+14041	Chipotard
+14121	Plongeur des profondeurs
+14123	Mordeuse mâchoire d'acier
+14182	Chasseur de primes Kolark
+14183	Artilleur Mitraillemine
+14185	Najak Maléficas
+14186	Ravak Totem-sinistre
+14187	Athramanis
+14188	Dirk Lembrouille
+14221	Gravis Lecollet
+14222	Araga
+14223	Benj le teigneux
+14224	7:XT
+14225	Prince Kellen
+14226	Kaskk
+14227	Hissperak
+14228	Glousse
+14229	Ondulame maudit
+14230	Pique-les-yeux
+14231	Drogoth le Vagabond
+14232	Flèche
+14233	Arrachécaille
+14234	Hayoc
+14235	La Pourriture
+14236	Seigneur Baudroie
+14237	Ver de limon
+14266	Shanda la Tisseuse
+14267	Emogg le Broyeur
+14268	Seigneur Condar
+14269	Aqualon le Chercheur
+14270	Squiddic
+14271	Chassecôtes
+14272	Grondefuse
+14273	Rochecoeur
+14275	Tamra Foudrepique
+14276	Scargil
+14277	Dame Zephris
+14278	Ro'Bark
+14279	Insinueuse
+14280	Gros Samras
+14281	Jimmy le Saignant
+14282	Limier loup-de-givre
+14283	Hibou foudrepique
+14284	Garde de guerre foudrepique
+14285	Garde de guerre loup-de-givre
+14301	Brinna Valanaar
+14303	Gardien pétrifié
+14304	Kor'kron d'élite
+14308	Ferra
+14321	Garde Fengus
+14322	Kreeg le Marteleur
+14323	Garde Slip'kik
+14324	Cho'Rush l'Observateur
+14325	Capitaine Kromcrush
+14326	Garde Mol'dar
+14327	Lethtendris
+14338	Noué Dédodevie
+14339	Hurlemort
+14340	Alshirr Souffléau
+14342	Ragepatte
+14343	Olm la Sage
+14344	Mongress
+14345	L'Ongar
+14347	Généralissime Demitrian
+14348	Implorateur de la terre Franzahl
+14349	Pimgib
+14354	Pusillin
+14355	Azj'Tordin
+14356	Nagescie frénétique
+14357	Batteur lacustre
+14358	Ancienne de Shen'Dralar
+14361	Feu follet de Shen'dralar
+14363	Grippe-larrons Fouillelombre
+14365	Grippe-larrons Mont-lointain
+14367	Grippe-larrons Tonnebière
+14368	Gardien du savoir Lydros
+14369	Zélote Shen'dralar
+14371	Approvisionneur Shen'dralar
+14373	Sage Korolusk
+14374	Erudite Roncerune
+14375	Eclaireur Fortemain
+14376	Eclaireur Tueuse-d'homme
+14377	Eclaireur Tharr
+14378	Chasseresse Crins-de-ciel
+14379	Chasseresse Corvichêne
+14380	Chasseresse Coursefeuille
+14381	Gardien du savoir Javon
+14382	Gardienne du savoir Mykos
+14383	Gardien du savoir Kildrath
+14386	Œil errant de Kilrogg
+14387	Lothos Ouvrefaille
+14388	Drake noir insoumis
+14390	Montagnard du corps expéditionnaire
+14392	Seigneur Runthak
+14393	Prêtre du corps expéditionnaire
+14394	Major Mattingly
+14395	Griniblix le Spectateur
+14398	Fléchetteuse Eldreth
+14399	Torrent arcanique
+14400	Réaction arcanique
+14401	Maître élémentaire Krixix le Sculpteur
+14402	Chercheur Cromwell
+14403	Chercheur Nahr
+14404	Chercheuse Thompson
+14423	Officier Jaxon
+14424	Bas-boueux
+14425	Ronge-les-os
+14426	Harb Mont-souillé
+14427	Margouilloche
+14428	Uruson
+14429	Mornegueule
+14430	Traqueur du crépuscule
+14431	Furie Shelda
+14432	Threggil
+14433	Bouillasseux
+14436	Mor'zul Porte-sang
+14437	Gorzeeki Fouregard
+14438	Officier Pomeroy
+14439	Officier Brady
+14440	Chasseur Vent-de-sagesse
+14441	Chasseur Totem-de-rage
+14442	Chasseur Corne-tonnerre
+14445	Seigneur-capitaine Wyrmak
+14446	Fingat
+14447	Gilmorian
+14448	Rougeronce
+14449	Déclencheur d'orbe de l'Aile noire
+14450	Directrice de l'orphelinat Rossignol
+14451	Directrice de l'orphelinat Plainteguerre
+14454	Le Déchirevent
+14455	Envahisseur tourbillonnant
+14456	Garde de l'Aile noire
+14457	Princesse Tempestria
+14458	Envahisseur aqueux
+14459	Soldat de Nefarian
+14460	Envahisseur flamboyant
+14461	Baron Charr
+14462	Envahisseur grondant
+14463	Daio le Décrépit
+14464	Avalanchion
+14467	Kroshius
+14469	Niby le Tout-puissant
+14470	Démonet
+14471	Setis
+14472	Gretheer
+14473	Lapress
+14474	Zora
+14475	Rex Ashil
+14476	Krellack
+14477	Grubthor
+14478	Ouraganien
+14479	Seigneur du crépuscule Everun
+14480	Alowicious Czervik
+14481	Emmithue Smails
+14487	Glougloug
+14488	Roloch
+14490	Rippa
+14491	Kurmokk
+14492	Drolatix
+14494	Eris Havrefeu
+14496	Orphelin de Hurlevent
+14497	Shellene
+14498	Tosamina
+14499	Orphelin de la Horde
+14507	Grand prêtre Venoxis
+14508	Court John Mithril
+14509	Grand prêtre Thekal
+14510	Grande prêtresse Mar'li
+14517	Grande prêtresse Jeklik
+14522	Ur'dan
+14523	Ulathek
+14527	Simona la Discrète
+14529	Franklin l'Amical
+14531	Artorius l'Aimable
+14532	Fils du venin Razzashi
+14536	Nelson le Gentil
+14539	Loup des bois rapide
+14540	Loup brun rapide
+14541	Loup gris rapide
+14542	Grand kodo blanc
+14543	Raptor vert olive rapide
+14544	Raptor orange rapide
+14545	Raptor bleu rapide
+14546	Bélier brun rapide
+14547	Bélier blanc rapide
+14548	Bélier gris rapide
+14549	Grand kodo brun
+14550	Grand kodo gris
+14551	Mécanotrotteur jaune rapide
+14552	Mécanotrotteur blanc rapide
+14553	Mécanotrotteur vert rapide
+14555	Sabre-de-brume rapide
+14556	Sabre-de-givre rapide
+14558	Cheval de guerre squelette violet
+14559	Palomino rapide
+14560	Palefroi blanc rapide
+14561	Palefroi bai rapide
+14567	Derotain Siroteboue
+14581	Sergent Corne-tonnerre
+14601	Rochébène
+14602	Sabre-tempête rapide
+14621	Surveillant Maltorius
+14622	Guetteur de la Confrérie du thorium
+14624	Maître forgeron Brûlotin
+14625	Surveillant Huilepoing
+14626	Sous-chef Scrange
+14627	Hansel Lourdemains
+14628	Evonice Fumesuie
+14634	Capitaine de guet Lolo Heurteloin
+14637	Zorbin Poudrozieu
+14646	Déclencheur de Stratholme
+14661	Fouet-cuisant
+14682	Sectionneur
+14684	Balzaphon
+14686	Dame Falther'ess
+14690	Revanchion
+14695	Seigneur Noirbois
+14715	Soldat d'élite d'Aile-argent
+14717	Soldat d'élite de la Horde
+14718	Travailleur de la Horde
+14720	Haut seigneur Saurcroc
+14721	Grand maréchal Afrasiabi
+14722	Clavicus Knavingham
+14723	Mistina Targe-acier
+14724	Bubulo Acerbus
+14725	Raedon Heurtebrune
+14726	Rashona Traîne-lanière
+14727	Vehena
+14728	Rumstag Fier-rôdeur
+14729	Ralston Farnsley
+14730	Gardien Vengebroche
+14731	Lard
+14733	Sentinelle Chanteloin
+14734	Tambour Vengebroche
+14736	L'Aînée Brocherompue
+14737	Forgeron Boiscorie
+14738	Otho Moji'ko
+14739	Yayo'jin la Mystique
+14740	Katoom le pêcheur
+14741	Veneur Markhor
+14742	Zap Flanqueloin
+14743	Jhordy Lanforge
+14750	Chevaucheur de sanguinaire
+14753	Illiyana Braselune
+14754	Kelm Hargunth
+14757	L'Ancien Brocherompue
+14758	Déclencheur Zul'Gurub
+14762	Maréchal de Dun Baldar nord
+14763	Maréchal de Dun Baldar sud
+14764	Maréchal de l'Aile de glace
+14765	Maréchal de Gîtepierre
+14772	Maître de guerre loup-de-givre est
+14773	Maître de guerre de Glace-sang
+14776	Maître de guerre de la Tour de la halte
+14777	Maître de guerre loup-de-givre ouest
+14781	Capitaine Fracasse-crâne
+14821	Raptor Razzashi
+14822	Sayge
+14823	Silas Sombrelune
+14825	Maîtresse desséchée
+14826	Troll sacrifié
+14827	Burth
+14828	Gelvas Crasseporte
+14829	Yebb Becquabrach
+14832	Kerri Hicks
+14833	Chronos
+14834	Hakkar
+14841	Rinling
+14842	Melnan Sombrepierre
+14843	Kruban Sombrelame
+14844	Sylannia
+14845	Stamp Corne-tonnerre
+14846	Lhara
+14847	Professeur Thaddeus Paleo
+14848	Héraut
+14849	Forain de Sombrelune
+14850	Gruk
+14857	Erk
+14859	Garde Taruc
+14860	Flik
+14861	Régisseuse sanglante de Kirtonos
+14864	Bélier de Khaz Modan
+14865	Felinni
+14866	Grenouille de Flik
+14867	Jubjub
+14868	Hornsley
+14869	Coquatrix pygmée
+14871	Morja
+14872	Trok
+14873	Okla
+14874	Karu
+14875	Molthor
+14876	Réducteur de têtes Zandalar
+14880	Glisseuse Razzashi
+14881	Araignée
+14882	Maîtresse atal'ai
+14883	Esclave vaudou
+14892	Croc
+14893	Garde Kurall
+14894	Essaim d'abeilles
+14901	Péon
+14902	Jin'rokh le Briseur
+14903	Al'tabim Qui-voit-tout
+14904	Maywiki de Zuldazar
+14905	Falthir le Sans-vue
+14908	Mogg
+14909	Pooka
+14910	Exzhal
+14911	Massacreur Zandalar
+14912	Zélote Hakkari capturé
+14921	Rin'wosho le marchand
+14942	Kartra Gronde-sang
+14961	Layaphette Tintinnabourse
+14962	Cnaf Chipsou
+14963	Gapp Tintinnabourse
+14964	Hecht Chipsou
+14981	Elfarran
+14982	Lylandris
+14983	Grand maréchal Oslight
+14984	Sergent Maclear
+14990	Emissaire des Profanateurs
+14991	Emissaire de la Ligue d'Arathor
+14994	Générateur d'événement zandalarien
+15006	Deze Plaie-des-neiges
+15007	Sire Malory Charron
+15008	Dame Hoteshem
+15011	Wagner Frappemartel
+15012	Javnir Nashak
+15021	Nécromaître Dwire
+15022	Nécrotraqueur Mortis
+15042	Zanza le Sans-Repos
+15043	Crocilisque zulien
+15045	Fermier d'Arathi
+15046	Fermier réprouvé
+15062	Bûcheron d'Arathi
+15063	Forgeron d'Arathi
+15064	Forgeron réprouvé
+15065	Dame
+15066	Cléo
+15067	Traqueur zulien
+15070	Vinchaxa
+15071	Casse-pieds
+15072	Pointe
+15074	Mineur d'Arathi
+15075	Mineur réprouvé
+15076	Emissaire zandalarien
+15077	Riggle Perchappât
+15078	Jang
+15079	Pêchebot 5000
+15080	Serviteur de la Main
+15086	Palefrenier d'Arathi
+15087	Palefrenier réprouvé
+15088	Elite de Baie-du-Butin
+15089	Bûcheron réprouvé
+15091	Déclencheur Panthère de Zul'Gurub
+15102	Emissaire d'Aile-argent
+15103	Emissaire foudrepique
+15105	Emissaire chanteguerre
+15106	Emissaire loup-de-givre
+15107	Cheval d'Arathi
+15108	Cheval réprouvé
+15111	Serviteur fou
+15113	Héros honoré
+15115	Ancêtre honoré
+15116	Grinkle
+15119	Barrus
+15124	Primono Tintinnabourse
+15125	Draty Chipsou
+15126	Rutherford Twing
+15127	Samuel Hawke
+15128	Profanateur d'élite
+15130	Soldat d'élite de la Ligue d'Arathor
+15131	Qeeju
+15162	Inquisiteur écarlate
+15164	Déclencheur Mulgore
+15165	Hautaine Lamodiste
+15168	Scarabée vil
+15169	Ralo'shan, la Gardienne éternelle
+15170	Rutgar Formeglyphe
+15171	Frankal Pont-de-pierre
+15172	Glibb
+15174	Calandrath
+15175	Khur Sonneur-de-corne
+15176	Vargus
+15177	Nébul Danseciel
+15178	Runk Dompte-le-vent
+15179	Mishta
+15180	Baristolth des Sables changeants
+15181	Commandant Mar'alith
+15182	Vish Kozus
+15183	Géologue Fablemort
+15184	Soldat d'infanterie du Fort cénarien
+15185	Progéniture de Nozdormu
+15186	Bourbie
+15187	Emissaire cénarienne Jadelune
+15188	Emissaire cénarien Sabot-noir
+15189	Beetix Kalefragile
+15190	Noggle Kalefragile
+15191	Imploratrice céleste Corne-fière
+15192	Anachronos
+15194	Ortell l'ermite
+15195	Gardien de l'homme d'osier
+15197	Sombre imploratrice Yanka
+15199	Sergent Hartman
+15200	Gardienne du crépuscule Mayna
+15201	Flamme ravageuse du crépuscule
+15202	Vyral le Vil
+15213	Suzerain du crépuscule
+15214	Traqueur invisible
+15215	Dame Natalia Mar'alith
+15218	Déclencheur du canon de la foire
+15221	Déclencheur invisible de Frankal
+15222	Déclencheur invisible de Rutgar
+15229	Soldat vekniss
+15230	Patrouilleur vekniss
+15233	Gardien vekniss
+15235	Flagellant vekniss
+15236	Guêpe vekniss
+15240	Rampant de la ruche vekniss
+15247	Lave-cerveaux qiraji
+15252	Champion qiraji
+15262	Eradicateur d'obsidienne
+15263	Le Prophète Skeram
+15264	Sentinelle Anubisath
+15270	Huum Crin-sauvage
+15275	Empereur Vek'nilash
+15276	Empereur Vek'lor
+15277	Défenseur Anubisath
+15282	Aurel Feuilledor
+15293	Aendel Lancevent
+15299	Viscidus
+15300	Bourdon vekniss
+15303	Maxima Explonheimer
+15306	Bor Crin-sauvage
+15308	Prophète du crépuscule
+15309	Spoops
+15310	Jesper
+15311	Garde Anubisath
+15312	Annulateur d'obsidienne
+15315	Mylini Givrelune
+15316	Scarabée qiraji
+15317	Scorpion qiraji
+15318	Bourdon de la Ruche'Zara
+15319	Collecteur de la Ruche'Zara
+15320	Soldat de la Ruche'Zara
+15323	Traqueur des sables de la Ruche'Zara
+15324	Gladiateur qiraji
+15325	Guêpe de la Ruche'Zara
+15327	Aiguillonneur de la Ruche'Zara
+15333	Nourrisseur silicieux
+15335	Chasse-chair
+15336	Fouette-queue de la Ruche'Zara
+15338	Destructeur d'obsidienne
+15339	Ossirian l'Intouché
+15340	Moam
+15341	Général Rajaxx
+15343	Garde-essaim qiraji
+15344	Piqueur garde-essaim
+15348	Kurinnaxx
+15350	Porteguerre de la Horde
+15351	Général de brigade de l'Alliance
+15353	Katrina Rutilétoile
+15354	Rachelle Gothena
+15355	Gardien Anubisath
+15369	Ayamiss le Chasseur
+15370	Buru Grandgosier
+15378	Merithra du Rêve
+15379	Caelestrasz
+15380	Arygos
+15383	Sergent Front-de-pierre
+15384	Déclencheur universel
+15385	Colonel Zerran
+15386	Major Yeggeth
+15387	Guerrier qiraji
+15388	Major Parron
+15389	Capitaine Drenn
+15390	Capitaine Xurrem
+15391	Capitaine Qeez
+15392	Capitaine Tuubid
+15395	Nafien
+15414	Guêpe qiraji
+15415	Compteur de boules puantes d’Austrivage
+15419	Kania
+15421	Bourdon qiraji
+15422	Blindé qiraji
+15423	Soldat d'infanterie kaldorei
+15424	Conquérant Anubisath
+15426	Déclencheur Ahn'Qiraj
+15431	Caporal Carnes
+15432	Dame Doublenattes
+15434	Soldat Draunessieu
+15437	Maître Chantenuit
+15441	Fusilier de la brigade de Forgefer
+15442	Fantassin de la brigade de Forgefer
+15443	Janela Rudemartel
+15444	Arcaniste Tuyèraressort
+15445	Sergent-major Germaine
+15446	Bonnie Ecorchepierre
+15448	Soldat Porter
+15450	Marta Finfuseau
+15451	Sentinelle Argeciel
+15452	Infirmière Champierreux
+15453	Gardien Lunombrage
+15454	Déclencheur invisible quête Anachronos
+15455	Khirry le Gastrognome
+15456	Sarah Tristesifflet
+15457	Chasseresse Ondevive
+15458	Commandant Fortmartel
+15459	Mineur Cromwell
+15460	Grunt Maug
+15461	Scarabée hurleur
+15462	Scarabée cracheur
+15469	Sergent-chef T'kelah
+15475	Hanneton
+15477	Herboriste Plume-fière
+15481	Esprit d'Azuregos
+15498	Imploratrice céleste Yessendra
+15499	Gardien Haro
+15500	Keyl Vivegriffe
+15502	Andorgos
+15503	Kandrostrasz
+15504	Vethsera
+15505	Furie des canaux
+15508	Chevaucheur de chauve-souris Pele'keki
+15509	Princesse Huhuran
+15510	Fankriss l'Inflexible
+15511	Seigneur Kri
+15512	Apothicaire Jezel
+15514	Œuf de Buru
+15515	Dépeceuse Jamani
+15516	Garde de guerre Sartura
+15520	O'Reily
+15522	Sergent Umala
+15525	Docteur Serratus
+15526	Meridith la Vierge de mer
+15528	Guérisseur Longue-course
+15529	Dame Callow
+15532	Garde de pierre Sabot-d'argile
+15533	Garde de sang Brutepoix
+15534	Pêcheur Lin'do
+15535	Chef Griffe-tranchante
+15539	Général Zog
+15540	Implorateur céleste Kaldon
+15541	Maraudeuse du crépuscule Morna
+15542	Maraudeur du crépuscule
+15543	Princesse Yauj
+15544	Vem
+15545	Voltigeur cénarien
+15549	Ancien Gouffre-du-matin
+15552	Docteur Dwenfer
+15553	Machine volante du docteur Dwenfer
+15556	Ancien Pierre-fendue
+15557	Ancien Pierre-grondante
+15558	Ancien Veine-argent
+15559	Ancien Haut-pic
+15560	Ancien Fort-de-pierre
+15561	Ancien Obsidien
+15562	Ancien Cri-du-marteau
+15563	Ancien Soufflet-de-rage
+15564	Ancien Sombre-noyau
+15565	Ancien Front-de-tempête
+15566	Ancien Couronne-de-neige
+15567	Ancien Baguefer
+15568	Ancien Né-au-tombeau
+15569	Ancien Puits-doré
+15570	Ancien Prime-pierre
+15572	Ancienne Totem-runique
+15573	Ancienne Totem-de-rage
+15574	Ancien Cime-de-pierre
+15575	Ancien Sabot-de-sang
+15576	Ancien Sabot-d'hiver
+15577	Ancienne Chasse-le-ciel
+15578	Ancienne Crin-sauvage
+15579	Ancienne Sombre-corne
+15580	Ancien Ezra Sabot-de-blé
+15581	Ancien Totem-sinistre
+15582	Ancienne Totem-de-vent
+15583	Ancien Corne-tonnerre
+15584	Ancien Oeil-des-cieux
+15585	Ancienne Aube-glorieuse
+15586	Ancien Oeil-des-rêves
+15587	Ancienne Marche-brume
+15588	Ancien Haute-montagne
+15589	Œil de C'Thun
+15590	Déclencheur du cristal d'Ossiran
+15591	Séide de Dwenfer
+15592	Ancien Tracevent
+15593	Ancienne Chantétoile
+15594	Ancienne Heurtelune
+15595	Ancien Feuillelame
+15596	Ancien Reflet-d'étoile
+15597	Ancien Gardelune
+15598	Ancien Lamevive
+15599	Ancienne Lamechant
+15600	Ancien Luireciel
+15601	Ancienne Tissétoile
+15602	Ancienne Courresteppe
+15603	Ancien Ventenuit
+15604	Ancienne Rosée-du-matin
+15605	Ancienne Chantelonde
+15606	Ancienne Brillelance
+15607	Ancien Murmeloin
+15609	Eclaireur cénarien Landion
+15610	Eclaireur cénarien Azenel
+15611	Eclaireur cénarien Jalia
+15612	Krug Caskrâne
+15613	Merok Long-pas
+15614	J.D. Chantombrage
+15615	Prêtresse des ombres Shai
+15616	Grunt de la Légion d'Orgrimmar
+15617	Lanceur de haches de la Légion d'Orgrimmar
+15624	Feu follet forestier
+15659	Commissaire-priseur Jaxon
+15663	Volontaire de l'effort de guerre
+15664	Metzen le Renne
+15675	Commissaire-priseur Stockton
+15676	Commissaire-priseur Yarly
+15677	Commissaire-priseur Graves
+15678	Commissaire-priseur Silva'las
+15679	Commissaire-priseur Cazarez
+15681	Commissaire-priseur O'reely
+15682	Commissaire-priseur Cain
+15683	Commissaire-priseur Naxxremis
+15684	Commissaire-priseur Tricket
+15685	Kidnappeur des mers du Sud
+15686	Commissaire-priseur Rhyker
+15692	Kindnappeur Sombrefer
+15693	Jonathan le Révélateur
+15694	Fêtard de Hurlevent
+15695	Déclencheur des jumeaux vek
+15696	Recrue de l'effort de guerre
+15700	Seigneur de guerre Gorchuk
+15701	Grand maréchal Tombeneige
+15702	Sergent-chef Taiga
+15703	Sergent-chef Grimsford
+15704	Sergent-chef Kai'jin
+15707	Sergent-chef Perrunboulon
+15708	Sergent-chef Maclure
+15709	Sergent-chef Lunombre
+15719	Fêtard des Pitons du Tonnerre
+15722	Ecuyer Leoren Mal'derath
+15723	Fêtard de Baie-du-Butin
+15727	C'Thun
+15730	Type nuage de neige de Pat
+15731	Officier du mérite de Darnassus
+15732	Technicien du Fabuloforme
+15733	Officier du mérite de Gnomeregan
+15734	Officier du mérite de Forgefer
+15735	Officier du mérite de Hurlevent
+15736	Officier du mérite d'Orgrimmar
+15737	Officier du mérite des Sombrelances
+15738	Officier du mérite de Fossoyeuse
+15739	Officier du mérite des Pitons du Tonnerre
+15740	Colosse de Zora
+15741	Colosse de Regal
+15742	Colosse d'Ashi
+15743	Porteguerre anubisath colossal
+15744	Destructeur impérial qiraji
+15748	Porteguerre anubisath inférieur
+15749	Ecorcheuse silithide inférieure
+15751	Porteguerre anubisath
+15752	Ecorcheuse silithide
+15754	Porteguerre anubisath supérieur
+15756	Ecorcheuse silithide supérieure
+15758	Porteguerre anubisath suprême
+15759	Ecorcheur silithide suprême
+15760	Fêtard de l'Hiver
+15761	Officier Vu'Shalay
+15762	Officier Lunelume
+15763	Officier Tournedos
+15764	Officier Barbe-de-fer
+15765	Officier Rougelame
+15766	Officier Maloof
+15767	Officier Marche-sous-le-tonnerre
+15768	Officier Gothena
+15769	Cristal de résonance
+15770	Cristal de résonance supérieur
+15771	Cristal de résonance majeur
+15797	Chercheuse du colosse Sophia
+15798	Chercheur du colosse Nestor
+15799	Chercheur du colosse Eazel
+15800	Tentacule de sortie
+15801	GONG BOY DND DNR
+15804	Cristal de résonance inférieur
+15805	Cristal de résonance mineur
+15807	Porteguerre anubisath mineur
+15808	Ecorcheuse silithide mineure
+15810	Porteguerre anubisath érodé
+15811	Ecorcheuse silithide chancelante
+15853	Infanterie d'élite d'Orgrimmar
+15861	Fantassin de Forgefer
+15864	Valadar Chantétoile
+15871	Ancien Barbe-de-bronze
+15878	Finster le Hurleguerre
+15891	Héraut de la fête lunaire
+15892	Emissaire de la fête lunaire
+15893	Lunar Firework Credit Marker
+15894	Lunar Cluster Credit Marker
+15895	Messagère de la fête lunaire
+15896	Portail de C'Thun
+15897	Grand projecteur
+15898	Marchand de la fête lunaire
+15903	Sergent Carnes
+15905	Fêtard de Darnassus
+15906	Fêtard de Forgefer
+15907	Fêtard de Fossoyeuse
+15908	Fêtard d'Orgrimmar
+15909	Fariel Chantétoile
+15928	Thaddius
+15929	Stalagg
+15930	Feugen
+15931	Grobbulus
+15932	Gluth
+15936	Heigan l'Impur
+15952	Maexxna
+15953	Grande veuve Faerlina
+15954	Noth le Porte-peste
+15956	Anub'Rekhan
+15957	Générateur d'Ouro
+15961	Sentinelle de la fête lunaire
+15963	L'Œil du Maître
+15974	Rampant de l'effroi
+15975	Tisse-charogne
+15976	Traque-venin
+15977	Glisseuse venimeuse
+15978	Saccageur des cryptes
+15979	Horreur des tombes
+15980	Sectateur de Naxxramas
+15981	Acolyte de Naxxramas
+15984	Garde royal de Sartura
+15990	Kel'Thuzad
+16001	Aldris Quartenues
+16002	Colara Dean
+16003	Nécrogarde Tor
+16004	Elenia Haydon
+16005	Lieutenant Jocryn Heldric
+16007	Orok Plaie-de-mort
+16008	Temma des Puits
+16009	Tormek Rivepierre
+16011	Horreb
+16012	Mokvar
+16013	Deliana
+16014	Mux Brouillemana
+16015	Vi'el
+16016	Anthion Harmon
+16017	Golem recousu
+16018	Vomisseur de bile
+16020	Savant fou
+16021	Monstruosité vivante
+16022	Assistant en chirurgie
+16024	Gelée d'embaumement
+16025	Géant raccommodé
+16028	Le Recousu
+16030	Asticot
+16032	Falrin Sculpteflore
+16033	Bodley
+16034	Bête de peste
+16036	Chauve-souris frénétique
+16037	Chauve-souris pesteuse
+16043	Seigneur-magma Bokk
+16044	Déclencheur de Mor Sabot-gris
+16045	Déclencheur d'Isalien
+16046	Déclencheur de Jarien et Sothos
+16047	Déclencheur de Kormok
+16048	Déclencheur du seigneur Valthalak
+16056	Asticot malade
+16057	Asticot pourrissant
+16060	Gothik le Moissonneur
+16061	Instructeur Razuvious
+16062	Généralissime Mograine
+16063	Sire Zeliek
+16064	Thane Korth'azz
+16065	Dame Blaumeux
+16067	Palefroi de la mort
+16068	Larve
+16069	Gloubie
+16070	Garel Rougeroche
+16072	Seigneur-marées Rrurgaz
+16075	Kalin Colportecoeur
+16076	Tharl Saignepierre
+16079	Déclencheur de Theldren
+16082	Déclencheur de Naxxramas
+16090	Rousch
+16091	Dirk Tonnebois
+16094	Durik
+16096	Cogneur de Gentepression
+16100	Déclencheur d'Ysida
+16105	Aristan Mottar
+16106	Evert Sorisam
+16107	Apothicaire Staffron Lerent
+16108	Fenstad Argyle
+16109	Mara Rennick
+16112	Korfax, Champion de la Lumière
+16113	Père Inigo Montoy
+16114	Commandant écarlate Marjhan
+16115	Commandant Eligor Portelaube
+16116	Archimage Angela Dosantos
+16117	Pourceau pestiféré
+16131	Rohan l'Assassin
+16132	Veneur Leopold
+16133	Mataus la Voix du courroux
+16134	Rimblat Brise-terre
+16135	Rayne
+16137	Déclencheur du sous-boss militaire de Naxxramas
+16145	Capitaine des chevaliers de la mort
+16146	Chevalier de la mort
+16154	Ecuyer ressuscité
+16156	Guerrier touché par l'obscurité
+16157	Guerrier touché par le destin
+16158	Guerrier touché par la mort
+16163	Cavalier de la mort
+16164	Ombre de Naxxramas
+16165	Nécrochevalier
+16167	Assemblage osseux
+16168	Gargouille peau de pierre
+16184	Surveillant nérubien
+16193	Forgeron squelettique
+16211	Leurre de combat de Naxxramas
+16212	Commandant d'ordonnance Metz
+16218	Bobine de Tesla
+16225	Mule de bât
+16227	Bragok
+16228	Soldat d'infanterie de l'Aube d'argent
+16229	Soldat d'infanterie de l'Aube d'argent blessé
+16236	Oeil pédonculé
+16241	Recruteur de l'Aube d'argent
+16243	Gelée de la peste
+16244	Goule infectieuse
+16255	Eclaireur de l'Aube d'argent
+16256	Jessica Chambers
+16281	Gardien des registres
+16283	Maître-fourrier Navrepierre
+16284	Infirmier de l'Aube d'argent
+16285	Emissaire de l'Aube d'argent
+16297	Larve mutante
+16356	Générateur séide invasion du Fléau, trouveur
+16359	Messager de l'Aube d'argent
+16361	Commandant Thomas Helleran
+16365	Maître-artisan Omarion
+16368	Acolyte de la nécropole
+16376	Artisan Wilhelm
+16378	Factionnaire de l'Aube d'argent
+16381	Archimage Tarsis Kir-Moldir
+16384	Initié de l'Aube d'argent
+16386	Relais de la nécropole
+16392	Capitaine Armando Ossex
+16395	Paladin de l'Aube d'argent
+16398	Mandataire de la nécropole
+16399	Traître de la Voile sanglante
+16400	Tunnel toxique
+16401	Nécropole
+16416	Bronn Fisseclef
+16417	Rumsen Ratsaume
+16418	Mupsi Dizzenchaîne
+16421	Points de vie de la nécropole
+16422	Soldat squelettique
+16423	Apparition spectrale
+16433	Croisé de l'Aube d'argent
+16434	Champion de l'Aube d'argent
+16435	Clerc de l'Aube d'argent
+16436	Prêtre de l'Aube d'argent
+16437	Esprit spectral
+16438	Troupier squelettique
+16446	Gargouille pestiférée
+16447	Goule pestiférée
+16448	Doguemort pestiféré
+16449	Esprit de Naxxramas
+16451	Chevalier de la mort justicier
+16452	Nécro-chevalier garde
+16453	Nécro-traqueuse
+16458	Aubergiste Faralia
+16478	Lieutenant Orrin
+16484	Lieutenant Nevell
+16490	Lieutenant Lisande
+16493	Lieutenant Dagel
+16494	Lieutenant Rukag
+16495	Lieutenant Beitha
+16505	Suivant de Naxxramas
+16506	Adorateur de Naxxramas
+16543	Garon Hutchins
+16573	Gardien des cryptes
+16604	Marqueur de sort de l'Aile noire
+16781	Noceur du solstice d'été
+16786	Intendant de l'Aube d'argent
+16787	Tailleur de l'Aube d'argent
+16788	Gardien des flammes de la fête
+16803	Doublure de chevalier de la mort
+16817	Maître des traditions de la fête
+16818	Conteur de la fête
+16861	Seigneur de la mort
+16980	Le roi-liche
+16995	Bouche de Kel'Thuzad
+16998	M. Bigglesworth
+17038	Cracheur de feu de Stromwind
+17041	Avaleur de feu d'Orgrimmar
+17048	Cracheur de feu de Forgefer
+17049	Cracheur de feu de Darnassus
+17050	Avaleur de feu des Pitons du Tonnerre
+17051	Avaleur de feu de Fossoyeuse
+17066	Cible débug de mât enrubanné
+17068	Responsable-chef des réquisitions Enkles
+17069	Emissaire Blanchebarbe
+17070	Apothicaire Quinard
+17072	Emissaire Gormok
+17074	Eclaireur cénarien
+17079	Général Kirika
+17080	Maréchal Murbleu
+17081	Eclaireur Poing-de-sang
+17082	Fusilier Torrig
+17090	Doodad de remise de quête Silitus
+17231	Gaz de jardin
+17249	Landro
+17598	Renn'az
+17689	Doodad de prise de la tour de la Couronne (Alliance)
+17690	Doodad de prise du Mur d'est (Alliance)
+17696	Doodad de prise du Col du nord (Alliance)
+17698	Doodad de prise de Pestebois (Alliance)
+17765	Sentinelle de silithyste, Alliance
+17766	Sentinelle de silithyste, Horde
+17795	Améliorateur, tour Horde
+17804	Ecuyer Rowe
+18199	Silithus Dust Turnin Quest Doodad Horde
+]=])

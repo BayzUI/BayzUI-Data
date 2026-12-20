@@ -167,8 +167,31 @@ end
 
 local SHOWN_ROUTES = 3
 
-local function itemSource(id, shift)
+local function peekField(mod, tbl, key)
+    local t = D.Peek(mod, tbl)
+    if type(t) == "table" then return t[key], true end
+    if D._PeekPacked then return D._PeekPacked(mod, tbl, key) end
+    return nil, false
+end
+
+local function routesOf(id)
     local open, closed = D.Routes(id)
+    if open then return open, closed end
+    if not (D._PeekPacked and D._Route) then return nil end
+    local records, has = D._PeekPacked("ItemSources", "sources", id)
+    if not has then return nil end
+    open, closed = {}, {}
+    if type(records) == "string" then
+        for record in records:gmatch("[^;]+") do
+            local r = D._Route(record)
+            if r.closed then closed[#closed + 1] = r else open[#open + 1] = r end
+        end
+    end
+    return open, closed
+end
+
+local function itemSource(id, shift)
+    local open, closed = routesOf(id)
     if not open then return nil, true end
     local label = T("획득처", "Source")
     if open[1] == nil then
@@ -218,9 +241,8 @@ local function craftHead(r)
 end
 
 local function itemCraft(id, shift)
-    local crafted = D.Peek("Crafting", "crafted")
-    if not crafted then return nil, true end
-    local record = crafted[id]
+    local record, hasCrafted = peekField("Crafting", "crafted", id)
+    if not hasCrafted then return nil, true end
     local r = type(record) == "string" and recipe(record) or nil
     if r and r.spell and D.IsCurrent("spell", r.spell) then
         local names, n = reagents(r.reagents)
@@ -233,18 +255,16 @@ local function itemCraft(id, shift)
         return answer(T("제작", "Crafted"), value)
     end
 
-    local teaches = D.Peek("Crafting", "recipeItems")
-    local spellID = teaches and teaches[id]
-    local spells = D.Peek("Crafting", "spells")
-    local taught = spellID and spells and type(spells[spellID]) == "string" and recipe(spells[spellID]) or nil
+    local spellID = peekField("Crafting", "recipeItems", id)
+    local spellRecord = spellID and peekField("Crafting", "spells", spellID) or nil
+    local taught = type(spellRecord) == "string" and recipe(spellRecord) or nil
     if taught and D.IsCurrent("spell", spellID) then
         local value = craftHead(taught)
         if shift then value = join(value, (reagents(taught.reagents))) end
         return answer(T("제조법", "Recipe"), value)
     end
 
-    local usage = D.Peek("Crafting", "reagentUsage")
-    local used = usage and usage[id]
+    local used = peekField("Crafting", "reagentUsage", id)
     if type(used) == "string" then
         local parts = {}
         for line, count in used:gmatch("(%d+):(%d+)") do
@@ -257,9 +277,9 @@ local function itemCraft(id, shift)
 end
 
 local function spellCraft(id, shift)
-    local spells = D.Peek("Crafting", "spells")
-    if not spells then return nil, true end
-    local r = type(spells[id]) == "string" and recipe(spells[id]) or nil
+    local raw, hasSpells = peekField("Crafting", "spells", id)
+    if not hasSpells then return nil, true end
+    local r = type(raw) == "string" and recipe(raw) or nil
     if not r then return nil end
     local names = reagents(r.reagents)
     if not names then return nil end
@@ -267,9 +287,8 @@ local function spellCraft(id, shift)
 end
 
 local function unitNpc(id, shift)
-    local info = D.Peek("NpcInfo", "npcInfo")
-    if not info then return nil, true end
-    local record = info[id]
+    local record, hasInfo = peekField("NpcInfo", "npcInfo", id)
+    if not hasInfo then return nil, true end
     if type(record) ~= "string" then return nil end
     local _, drops, quests = record:match("^([^|]*)|([^|]*)|(.*)$")
     local rows = {}
@@ -309,9 +328,8 @@ end
 local function questStart(id)
     local verdict, reason, gate = D.Verdict("quest", id)
     if verdict == "excluded" then return answer(T("시작", "Starts"), D.ReasonText(reason, gate)) end
-    local sources = D.Peek("NpcInfo", "questSources")
-    if not sources then return nil, true end
-    local record = sources[id]
+    local record, hasSources = peekField("NpcInfo", "questSources", id)
+    if not hasSources then return nil, true end
     if type(record) ~= "string" then return nil end
     local loc, npc, _, where = record:match("^(%-?%d*):(%d*):([^:]*):?(.*)$")
     npc = tonumber(npc)
@@ -381,8 +399,7 @@ end)
 
 D._On("PLAYER_LOGIN", function()
     if not tooltip() then return end
-    warming = true
-    for _, name in ipairs(WANT) do D.Load(name) end
+    warm()
 end)
 
 local ASK = {

@@ -1,2465 +1,8445 @@
-if not (BayzUI_Data and BayzUI_Data._RegisterChunk) then return end
-BayzUI_Data._RegisterChunk("Names-enUS", function()
-local T
-T = BayzUI_Data._Table("Names-enUS", "subname")
-T[269]="Deputy Mayor of Darkshire"
-T[270]="Council of Darkshire"
-T[271]="Council of Darkshire"
-T[274]="Bartender"
-T[277]="Merlot Connoisseur"
-T[280]="Area Trigger"
-T[289]="The Hermit"
-T[290]="Area Trigger"
-T[291]="Placeholder!"
-T[295]="Innkeeper"
-T[298]="<Needs Texture>"
-T[303]="Use Your Imagination"
-T[313]="Mage of Tower Azora"
-T[314]="Bride of the Embalmer"
-T[328]="Mage Trainer"
-T[331]="Master Mage"
-T[332]="Leader of SI:7"
-T[334]="Warlord of the Blackrock Clan"
-T[338]="Academy of Arcane Arts and Sciences"
-T[340]="Master of Cooking Recipes"
-T[347]="Alterac Valley Battlemaster"
-T[352]="Gryphon Master"
-T[353]="iCoke Redemption Vendor"
-T[354]="Shaman Trainer"
-T[372]="Mining Supplies"
-T[373]="Shaman Trainer"
-T[375]="Priest Trainer"
-T[376]="Priest Trainer"
-T[377]="Priest Trainer"
-T[379]="Waitress"
-T[383]="Fishmonger"
-T[384]="Horse Breeder"
-T[386]="Wolf Merchant"
-T[387]="Master Paladin"
-T[388]="Master Paladin"
-T[389]="Master Paladin"
-T[412]="Gift from the Embalmer"
-T[459]="Warlock Trainer"
-T[460]="Warlock Trainer"
-T[461]="Warlock Trainer"
-T[465]="Bartender"
-T[466]="High Commander of Stormwind Defense"
-T[482]="Master of Cheese"
-T[483]="Mistress of Cheese"
-T[487]="The People's Militia"
-T[488]="The People's Militia"
-T[489]="The People's Militia"
-T[490]="The People's Militia"
-T[491]="Quartermaster"
-T[494]="The Night Watch"
-T[495]="The Night Watch"
-T[499]="The Night Watch"
-T[514]="Journeyman Blacksmith"
-T[523]="Gryphon Master"
-T[542]="Druid Trainer"
-T[543]="Pet Trainer"
-T[576]="The Night Watch"
-T[639]="Defias Kingpin"
-T[642]="Lumbermaster"
-T[643]="Lumbermaster"
-T[644]="The Foreman"
-T[645]="The Ship's Cook"
-T[646]="The Ship's First Mate"
-T[659]="The Black Chicken of Death"
-T[693]="Trainer"
-T[734]="Camp Trader"
-T[777]="Tradeswoman"
-T[789]="Fletcher"
-T[790]="Mining and Smithing Supplies"
-T[791]="General Supplies"
-T[793]="Shield Crafter"
-T[809]="Weapon Merchant"
-T[812]="Herbalism Trainer"
-T[820]="The People's Militia"
-T[821]="The People's Militia"
-T[826]="The Night Watch"
-T[827]="The Night Watch"
-T[828]="The Night Watch"
-T[829]="General Supplies"
-T[836]="Cloth & Leather Armor Merchant"
-T[837]="Priest Trainer"
-T[840]="The Night Watch"
-T[841]="Woodcrafting Supplier"
-T[843]="Trade Supplies"
-T[844]="Traveling Salesman"
-T[857]="Arathi Basin Battlemaster"
-T[869]="The People's Militia"
-T[870]="The People's Militia"
-T[874]="The People's Militia"
-T[876]="The People's Militia"
-T[878]="The People's Militia"
-T[885]="The Night Watch"
-T[886]="The Night Watch"
-T[887]="The Night Watch"
-T[888]="The Night Watch"
-T[894]="Fruit Seller"
-T[895]="Hunter Trainer"
-T[896]="Leather Armor Merchant"
-T[897]="Hunter Trainer"
-T[904]="Gunsmith"
-T[906]="Warlock Trainer"
-T[907]="Arathi Basin Battlemaster"
-T[908]="Superior Herbalist"
-T[911]="Warrior Trainer"
-T[912]="Warrior Trainer"
-T[913]="Warrior Trainer"
-T[914]="Warrior Trainer"
-T[915]="Rogue Trainer"
-T[916]="Rogue Trainer"
-T[917]="Rogue Trainer"
-T[918]="Rogue Trainer"
-T[919]="Shaman Trainer *Temp*"
-T[925]="Paladin Trainer"
-T[926]="Paladin Trainer"
-T[927]="Paladin Trainer"
-T[928]="Paladin Trainer"
-T[929]="Overfiend"
-T[931]="Gryphon Master"
-T[944]="Mage Trainer"
-T[945]="Weaponsmith"
-T[951]="Librarian"
-T[953]="TEST MOB"
-T[954]="Leather Armor Merchant"
-T[955]="Morale Officer"
-T[956]="Armorer"
-T[957]="Journeyman Blacksmith"
-T[958]="Arcane Goods"
-T[959]="Clothier"
-T[960]="Tradesman"
-T[980]="Mail & Plate Merchant"
-T[981]="Weapon Merchant"
-T[982]="Food & Drink Vendor"
-T[983]="Arcane Goods Vendor"
-T[984]="Cloth & Leather Armor Merchant"
-T[985]="Warrior Trainer"
-T[986]="Shaman Trainer"
-T[987]="Hunter Trainer"
-T[988]="Warlock Trainer"
-T[989]="Trade Goods"
-T[996]="Cheesy Test Tailor"
-T[999]="The Night Watch"
-T[1000]="The Night Watch"
-T[1001]="The Night Watch"
-T[1059]="Skullsplitter Chief"
-T[1060]="Skullsplitter Clan Witchdoctor"
-T[1061]="Bloodscalp Chief"
-T[1062]="Bloodscalp Clan Witchdoctor"
-T[1066]="UNUSED"
-T[1076]="Explorers' League"
-T[1077]="Explorers' League"
-T[1098]="The Night Watch"
-T[1099]="The Night Watch"
-T[1100]="The Night Watch"
-T[1101]="The Night Watch"
-T[1103]="Journeyman Tailor"
-T[1104]="Armorer"
-T[1105]="Explorers' League"
-T[1141]="Head Chef"
-T[1146]="Superior Weaponsmith"
-T[1147]="Cloth & Leather Armor Merchant"
-T[1148]="Trade Goods"
-T[1149]="General Supplies"
-T[1153]="Explorers' League"
-T[1182]="Scarlet Crusade Emissary"
-T[1198]="Bowyer"
-T[1203]="The Night Watch"
-T[1204]="The Night Watch"
-T[1213]="Armorer & Shieldcrafter"
-T[1214]="Clothier"
-T[1215]="Journeyman Alchemist"
-T[1218]="Herbalism Trainer"
-T[1226]="Priest Trainer"
-T[1227]="iCoke Redemption Vendor"
-T[1228]="Mage Trainer"
-T[1229]="Warrior Trainer"
-T[1230]="Warlock Trainer *Temp*"
-T[1231]="Hunter Trainer"
-T[1232]="Paladin Trainer"
-T[1233]="Hippogryph Master"
-T[1234]="Rogue Trainer"
-T[1235]="Food Merchant"
-T[1237]="Food & Drink Merchant"
-T[1238]="Cloth & Leather Armor Merchant"
-T[1240]="Armorer"
-T[1241]="Journeyman Blacksmith"
-T[1243]="Gunsmith"
-T[1246]="Journeyman Alchemist"
-T[1247]="Innkeeper"
-T[1249]="Armorer & Shieldcrafter"
-T[1250]="General & Trade Supplies"
-T[1253]="The Argent Dawn"
-T[1254]="Miners' League"
-T[1255]="Explorers' League"
-T[1256]="Miners' League"
-T[1257]="Arcane Goods Vendor"
-T[1261]="Ram Breeder"
-T[1273]="Weaponsmith"
-T[1275]="Reagent Vendor"
-T[1285]="General Goods Vendor"
-T[1286]="Trade Supplier"
-T[1287]="Weapons Merchant"
-T[1288]="Mace & Staff Merchant"
-T[1289]="Weapons Merchant"
-T[1290]="Cloth Armor Merchant"
-T[1291]="Cloth Armor Merchant"
-T[1292]="Skinning Trainer"
-T[1293]="Mail Armor Merchant"
-T[1294]="Mail Armor Merchant"
-T[1295]="Leather Armor Merchant"
-T[1296]="Weaponsmith"
-T[1297]="Bow & Gun Merchant"
-T[1298]="Bow & Arrow Merchant"
-T[1299]="Clothier"
-T[1300]="Journeyman Tailor"
-T[1301]="Wine Vendor"
-T[1302]="Florist"
-T[1303]="Herbalism Supplier"
-T[1304]="Fireworks Vendor"
-T[1305]="Bartender"
-T[1306]="Reagent Vendor"
-T[1307]="Arcane Trinkets Vendor"
-T[1308]="Reagent Vendor"
-T[1309]="Robe Merchant"
-T[1310]="Hatter"
-T[1311]="Bartender"
-T[1312]="Wand Merchant"
-T[1313]="Alchemy Supplies"
-T[1314]="Light Armor Merchant"
-T[1315]="Staves Merchant"
-T[1316]="Librarian"
-T[1317]="Expert Enchanter"
-T[1318]="Enchanting Supplies"
-T[1319]="Shield Merchant"
-T[1320]="Leather Armor Merchant"
-T[1321]="Bag Vendor"
-T[1322]="Mail Armor Merchant"
-T[1323]="Heavy Armor Merchant"
-T[1324]="Blade Merchant"
-T[1325]="Shady Dealer"
-T[1326]="Poison Supplier"
-T[1327]="Tavernkeeper"
-T[1328]="Barmaid"
-T[1333]="Two Handed Weapon Merchant"
-T[1339]="Cobbler"
-T[1341]="Mail Armor Merchant"
-T[1346]="Artisan Tailor"
-T[1347]="Tailoring Supplies"
-T[1348]="Staff & Mace Merchant"
-T[1349]="Mail Armor Merchant"
-T[1350]="Robe Vendor"
-T[1351]="Reagent Vendor"
-T[1355]="Cooking Trainer"
-T[1362]="Armorer"
-T[1381]="Superior Armorer"
-T[1382]="Superior Cook"
-T[1383]="Expert Blacksmith"
-T[1384]="Superior Miner"
-T[1385]="Expert Leatherworker"
-T[1386]="Master Alchemist"
-T[1387]="Wind Rider Master"
-T[1398]="Stonesplinter Chieftain"
-T[1399]="Stonesplinter Tribal Shaman"
-T[1403]="Warrior Trainer"
-T[1404]="Hunter Trainer"
-T[1406]="Shaman Trainer"
-T[1407]="Light Armor & Weapons Merchant"
-T[1408]="Warlock Trainer"
-T[1409]="Druid Trainer"
-T[1410]="Priest Trainer"
-T[1411]="Rogue Trainer"
-T[1421]="Rebel Soldier"
-T[1430]="Cook"
-T[1436]="The Night Watch"
-T[1439]="House of Nobles"
-T[1440]="Librarian"
-T[1441]="Weaponsmith"
-T[1448]="Engineering & General Goods Supplier"
-T[1450]="Armorer"
-T[1451]="Wandering Minstrel"
-T[1452]="General Supplies"
-T[1453]="Alchemy Supplies"
-T[1454]="Tailoring Supplies & Specialty Goods"
-T[1455]="Fletching Supplier"
-T[1456]="Tradesman"
-T[1457]="Shady Dealer"
-T[1458]="Herbalism Trainer"
-T[1459]="Bowyer"
-T[1460]="Horse Breeder"
-T[1461]="Gunsmith"
-T[1462]="Fletcher"
-T[1463]="Reagent Vendor"
-T[1464]="Innkeeper"
-T[1465]="Tradesman"
-T[1466]="Journeyman Leatherworker"
-T[1467]="Weaponsmith <Temp>"
-T[1468]="Armorer"
-T[1469]="Gunsmith"
-T[1470]="Journeyman Alchemist"
-T[1471]="Superior Macecrafter"
-T[1473]="Herbalist"
-T[1474]="Tailoring Supplies"
-T[1481]="Captain of the Maiden's Virtue"
-T[1485]="Florist"
-T[1518]="Royal Apothecary Society"
-T[1546]="Herbalism Trainer"
-T[1567]="Miner <Temp>"
-T[1571]="Gryphon Master"
-T[1572]="Gryphon Master"
-T[1573]="Gryphon Master"
-T[1632]="Journeyman Leatherworker"
-T[1645]="Master Weaponsmith"
-T[1646]="City Architect"
-T[1649]="Reuse Me"
-T[1650]="Lumberjack"
-T[1651]="Fisherman"
-T[1659]="NEEDS MODEL"
-T[1668]="Bowyer"
-T[1669]="Free Wheeling Merchant"
-T[1670]="Bread Merchant"
-T[1671]="Fruit Seller"
-T[1672]="Tailoring Supplies"
-T[1673]="Reagent Vendor"
-T[1676]="Expert Engineer"
-T[1677]="Cook"
-T[1678]="Bait and Tackle Supplier"
-T[1680]="Fishing Trainer"
-T[1681]="Mining Trainer"
-T[1682]="General Supplies"
-T[1683]="Fisherman"
-T[1684]="Fishing Supplies"
-T[1685]="General Supplies"
-T[1686]="Gunsmith"
-T[1687]="Bowyer"
-T[1690]="Blacksmithing Supplies"
-T[1691]="General Supplies"
-T[1692]="Tradesman"
-T[1694]="Engineering Supplies"
-T[1695]="Leather Armor Merchant"
-T[1697]="Ale and Wine"
-T[1698]="Apprentice Weaponsmith"
-T[1699]="Cooking Trainer"
-T[1700]="Fisherman"
-T[1701]="Mining Trainer"
-T[1702]="Journeyman Engineer"
-T[1703]="Journeyman Tailor"
-T[1723]="Placeholder"
-T[1724]="Placeholder"
-T[1733]="Zardeth's Minion"
-T[1747]="King of Stormwind"
-T[1763]="The Smelter"
-T[1842]="Highlord of the Scarlet Crusade"
-T[1857]="Pissed Vendor"
-T[1858]="Pissed Vendor"
-T[1859]="Bowyer *Temp*"
-T[1901]="Warrior Trainer"
-T[1925]="Immune to Fire"
-T[1926]="Immune to Frost"
-T[1927]="Immune to Holy"
-T[1928]="Immune to Shadow"
-T[1929]="Immune to Nature"
-T[1930]="Immune to Physical"
-T[1937]="Royal Apothecary Society"
-T[1950]="Deathstalker"
-T[1951]="Deathstalker"
-T[2046]="Armorer & Shieldcrafter"
-T[2050]="Ex-Chef"
-T[2051]="Model and Texture"
-T[2055]="Royal Apothecary Society"
-T[2060]="Pyrewood Council"
-T[2061]="Pyrewood Council"
-T[2062]="Pyrewood Council"
-T[2063]="Pyrewood Council"
-T[2064]="Pyrewood Council"
-T[2065]="Pyrewood Council"
-T[2066]="Pyrewood Council"
-T[2067]="Pyrewood Council"
-T[2068]="Pyrewood Council Leader"
-T[2084]="General Goods"
-T[2090]="Dragonmaw Warlord"
-T[2092]="Ironforge Siege Brigade"
-T[2095]="Don't trust me! I'm named Billy!"
-T[2113]="Cloth & Leather Armor Merchant"
-T[2114]="Apprentice Herbalist"
-T[2115]="General Supplies"
-T[2116]="Apprentice Armorer"
-T[2117]="Apprentice Weaponsmith"
-T[2118]="Trade Supplies"
-T[2119]="Warrior Trainer"
-T[2122]="Rogue Trainer"
-T[2123]="Priest Trainer"
-T[2124]="Mage Trainer"
-T[2126]="Warlock Trainer"
-T[2127]="Warlock Trainer"
-T[2128]="Mage Trainer"
-T[2129]="Priest Trainer"
-T[2130]="Rogue Trainer"
-T[2131]="Warrior Trainer"
-T[2132]="Journeyman Alchemist"
-T[2133]="Apprentice Herbalist"
-T[2134]="General Supplies"
-T[2135]="Apprentice Armorer"
-T[2136]="Apprentice Weaponsmith"
-T[2137]="Leather Armor Merchant"
-T[2140]="General Supplies"
-T[2142]="The Night Watch"
-T[2154]="Model and Texture"
-T[2216]="Royal Apothecary Society"
-T[2217]="Druid Trainer"
-T[2218]="Hunter Trainer"
-T[2219]="Shaman Trainer"
-T[2220]="Blacksmith Trainer"
-T[2221]="Tailor Trainer"
-T[2222]="Mining Trainer"
-T[2223]="Cooking Trainer"
-T[2225]="Trade Goods"
-T[2226]="Bat Handler"
-T[2281]="Spirit Healer"
-T[2282]="Spirit Healer"
-T[2285]="House of Nobles"
-T[2289]="Spirit Healer"
-T[2290]="Spirit Healer"
-T[2291]="Spirit Healer"
-T[2292]="Spirit Healer"
-T[2293]="Spirit Healer"
-T[2294]="Spirit Healer"
-T[2295]="Spirit Healer"
-T[2296]="Spirit Healer"
-T[2297]="Spirit Healer"
-T[2298]="Spirit Healer"
-T[2299]="Gryphon Master"
-T[2300]="Spirit Healer"
-T[2301]="Spirit Healer"
-T[2302]="Warsong Gulch Battlemaster"
-T[2303]="Food & Drink"
-T[2312]="<Needs Model>"
-T[2325]="First Aid Trainer"
-T[2326]="Physician"
-T[2327]="First Aid Trainer"
-T[2329]="Physician"
-T[2352]="Innkeeper"
-T[2357]="Horse Breeder"
-T[2364]="Waitress"
-T[2365]="Butcher"
-T[2366]="Bartender"
-T[2367]="Fisherman"
-T[2378]="Town Historian"
-T[2380]="Alchemy Supplies"
-T[2381]="Trade Goods"
-T[2382]="Stablehand"
-T[2383]="Tackle and Bait"
-T[2388]="Innkeeper"
-T[2389]="Bat Handler"
-T[2390]="Herbalist"
-T[2391]="Expert Alchemist"
-T[2393]="Tradesman"
-T[2394]="Tailoring Supplies"
-T[2397]="Cook"
-T[2399]="Master Tailor"
-T[2401]="General Goods"
-T[2409]="Gryphon Master"
-T[2432]="Gryphon Master"
-T[2439]="Stormwind City Guard"
-T[2455]="Banker"
-T[2456]="Banker"
-T[2457]="Banker"
-T[2458]="Banker"
-T[2459]="Banker"
-T[2460]="Banker"
-T[2461]="Banker"
-T[2470]="The Night Watch"
-T[2477]="Horde Runner"
-T[2478]="Horde Runner"
-T[2480]="Alchemy Supplies"
-T[2481]="Alchemy Supplies"
-T[2482]="Superior Weaponsmith"
-T[2483]="Superior Axecrafter"
-T[2485]="Portal Trainer"
-T[2486]="Blackwater Raiders"
-T[2487]="Blackwater Raiders"
-T[2488]="Blackwater Raiders"
-T[2489]="Portal Trainer"
-T[2490]="Blackwater Raiders"
-T[2491]="Blackwater Raiders"
-T[2492]="Portal Trainer"
-T[2493]="Blackwater Raiders"
-T[2504]="Librarian"
-T[2530]="Darkspear Hostage"
-T[2542]="Blackwater Raiders"
-T[2543]="Kirin Tor"
-T[2597]="Syndicate Leader"
-T[2598]="Shadow Council Warlock"
-T[2599]="Bodyguard"
-T[2605]="Warband Leader"
-T[2606]="Warband Leader"
-T[2610]="Blackwater Raiders"
-T[2622]="Shady Goods"
-T[2625]="Banker"
-T[2626]="Fisherman"
-T[2627]="Expert Tailor"
-T[2662]="Boat Vendor"
-T[2663]="Pirate Supplies"
-T[2664]="Cook"
-T[2668]="Tailoring Supplies"
-T[2669]="Tailoring Supplies"
-T[2670]="Tailoring Supplies"
-T[2672]="Tailoring Supplies"
-T[2679]="Special Goods Dealer"
-T[2682]="Engineering Supplies"
-T[2683]="Engineering Supplies"
-T[2684]="Engineering Supplies"
-T[2685]="Engineering Supplies"
-T[2687]="Engineering Supplies"
-T[2688]="Engineering Supplies"
-T[2697]="Leatherworking Supplies"
-T[2698]="Leatherworking Supplies"
-T[2699]="Leatherworking Supplies"
-T[2702]="UNUSED"
-T[2704]="Weapon Master"
-T[2707]="The Venom Queen"
-T[2709]="UNUSED"
-T[2710]="UNUSED"
-T[2748]="Ancient Stone Watcher"
-T[2756]="Reuse Me"
-T[2766]="Blackwater Raiders"
-T[2767]="Blackwater Raiders"
-T[2768]="Blackwater Raiders"
-T[2769]="Blackwater Raiders"
-T[2774]="Blackwater Raiders"
-T[2778]="Blackwater Raiders"
-T[2784]="Lord of Ironforge"
-T[2790]="Royal Stonecutters Union"
-T[2797]="iCoke Redemption Vendor"
-T[2798]="First Aid Trainer"
-T[2801]="iCoke Redemption Vendor"
-T[2803]="General Goods"
-T[2804]="Warsong Gulch Battlemaster"
-T[2805]="Scrolls & Potions"
-T[2806]="General Goods"
-T[2808]="General Goods"
-T[2810]="Superior Tradesman"
-T[2812]="Alchemy Supplies"
-T[2813]="Spirit Healer"
-T[2814]="Butcher"
-T[2815]="Spirit Healer"
-T[2816]="Leatherworking Supplies"
-T[2818]="Superior Butcher"
-T[2819]="Leatherworking Supplies"
-T[2820]="General Goods"
-T[2821]="Trade Goods"
-T[2832]="Food and Drink"
-T[2833]="Gryphon Master"
-T[2834]="Superior Fisherman"
-T[2835]="Gryphon Master"
-T[2836]="Master Blacksmith"
-T[2837]="Expert Alchemist"
-T[2838]="Fireworks Merchant"
-T[2839]="Superior Bowyer"
-T[2840]="Macecrafter"
-T[2842]="Superior Fisherman"
-T[2843]="Blade Trader"
-T[2844]="Blacksmithing Supplies"
-T[2845]="Superior Armorer"
-T[2846]="Leatherworking Supplies"
-T[2847]="Blacksmithing Supplies"
-T[2848]="Alchemy Supplies"
-T[2849]="Cloth Armor and Accessories"
-T[2851]="Wind Rider Master"
-T[2855]="Journeyman Tailor"
-T[2856]="Superior Herbalist"
-T[2857]="Journeyman Engineer"
-T[2858]="Wind Rider Master"
-T[2859]="Gryphon Master"
-T[2861]="Wind Rider Master"
-T[2870]="Wolf Trainer"
-T[2872]="Spider Trainer"
-T[2878]="Pet Trainer"
-T[2879]="Pet Trainer"
-T[2880]="Boar Trainer"
-T[2881]="Bear Trainer"
-T[2883]="Monster Slayer Trainer"
-T[2885]="Magic Skills Trainer"
-T[2886]="Ranged Skills Trainer"
-T[2896]="Magic Skill Trainer *Temp*"
-T[2899]="Toughness/Resist Trainer *Temp*"
-T[2908]="General Goods"
-T[2910]="Explorers' League"
-T[2911]="Explorers' League"
-T[2912]="Explorers' League"
-T[2913]="Explorers' League"
-T[2917]="Explorers' League"
-T[2935]="Demon Trainer"
-T[2938]="Bear Trainer"
-T[2939]="Boar Trainer"
-T[2940]="Bird Trainer"
-T[2941]="Gryphon Master"
-T[2942]="Wolf Trainer"
-T[2995]="Wind Rider Master"
-T[2996]="Banker"
-T[2997]="Weapons Merchant"
-T[2998]="Expert Blacksmith"
-T[2999]="Blacksmithing Supplies"
-T[3000]="Weapon Merchant"
-T[3001]="Mining Trainer"
-T[3002]="Mining Supplier"
-T[3003]="Bread Vendor"
-T[3004]="Expert Tailor"
-T[3005]="Leatherworking & Tailoring Supplies"
-T[3007]="Artisan Leatherworker"
-T[3008]="Journeyman Leatherworker"
-T[3009]="Expert Alchemist"
-T[3010]="Alchemy Supplies"
-T[3011]="Expert Enchanter"
-T[3012]="Enchanting Supplies"
-T[3013]="Herbalism Trainer"
-T[3014]="Herbalism Supplier"
-T[3015]="Bowyer & Fletching Goods"
-T[3016]="Basket Weaver"
-T[3017]="Fruit Vendor"
-T[3018]="Guns Merchant"
-T[3019]="Axe Merchant"
-T[3020]="Mace & Staff Merchant"
-T[3021]="Sword and Dagger Merchant"
-T[3022]="Staff Merchant"
-T[3023]="War Harness Vendor"
-T[3025]="Meat Vendor"
-T[3026]="Cooking Trainer"
-T[3027]="Cooking Supplier"
-T[3028]="Fishing Trainer"
-T[3029]="Fishing Supplier"
-T[3030]="Shaman Trainer"
-T[3031]="Shaman Trainer"
-T[3032]="Shaman Trainer"
-T[3033]="Druid Trainer"
-T[3034]="Druid Trainer"
-T[3036]="Druid Trainer"
-T[3038]="Hunter Trainer"
-T[3039]="Hunter Trainer"
-T[3040]="Hunter Trainer"
-T[3041]="Warrior Trainer"
-T[3042]="Warrior Trainer"
-T[3043]="Warrior Trainer"
-T[3044]="Priest Trainer"
-T[3045]="Priest Trainer"
-T[3046]="Priest Trainer"
-T[3047]="Mage Trainer"
-T[3048]="Mage Trainer"
-T[3049]="Mage Trainer"
-T[3053]="Gun Merchant"
-T[3057]="High Chieftain"
-T[3059]="Warrior Trainer"
-T[3060]="Druid Trainer"
-T[3061]="Hunter Trainer"
-T[3062]="Shaman Trainer"
-T[3063]="Warrior Trainer"
-T[3064]="Druid Trainer"
-T[3065]="Hunter Trainer"
-T[3066]="Shaman Trainer"
-T[3067]="Cook"
-T[3069]="Journeyman Leatherworker"
-T[3070]="Alchemist <Needs Model>"
-T[3071]="Herbalist <Needs Model>"
-T[3072]="General Goods"
-T[3073]="Weaponsmith"
-T[3074]="Leather Armor Merchant"
-T[3075]="Armorer and Shieldcrafter"
-T[3076]="General Goods"
-T[3077]="Weaponsmith"
-T[3078]="Gunsmith"
-T[3079]="Leather Armor Merchant"
-T[3080]="Armorer and Shieldcrafter"
-T[3081]="Trade Goods"
-T[3085]="Cooking Supplies"
-T[3086]="Waitress"
-T[3087]="Cooking Trainer"
-T[3088]="Gunsmith"
-T[3089]="Butcher"
-T[3090]="Poison Supplier"
-T[3091]="Tailoring Supplies"
-T[3092]="Cloth Armor Merchant"
-T[3093]="Leather Armor Merchant"
-T[3095]="Heavy Armor Merchant"
-T[3096]="Specialist Tailoring Supplies"
-T[3097]="Leather Armor Merchant"
-T[3133]="Engineering and Mining Supplies"
-T[3134]="Rare Goods"
-T[3135]="Poison Supplier"
-T[3136]="Expert Blacksmith"
-T[3137]="Mining Trainer"
-T[3138]="Mushroom Seller"
-T[3146]="Spirit Healer"
-T[3148]="Zeppelin Operator"
-T[3149]="Zeppelin Master"
-T[3150]="Zeppelin Master"
-T[3151]="Boat Operator"
-T[3152]="Boat Operator"
-T[3153]="Warrior Trainer"
-T[3154]="Hunter Trainer"
-T[3155]="Rogue Trainer"
-T[3156]="Warlock Trainer"
-T[3157]="Shaman Trainer"
-T[3158]="General Goods"
-T[3159]="Weaponsmith"
-T[3160]="Cloth & Leather Armor Merchant"
-T[3161]="Armorer & Shieldcrafter"
-T[3162]="Leather Armor Merchant"
-T[3163]="Weaponsmith"
-T[3164]="General Goods"
-T[3165]="Bowyer"
-T[3166]="Cloth & Leather Armor Merchant"
-T[3167]="Armorer & Shieldcrafter"
-T[3168]="Trade Supplies"
-T[3169]="Warrior Trainer"
-T[3170]="Rogue Trainer"
-T[3171]="Hunter Trainer"
-T[3172]="Warlock Trainer"
-T[3173]="Shaman Trainer"
-T[3174]="Journeyman Blacksmith"
-T[3175]="Miner"
-T[3176]="Miner"
-T[3177]="Dwarven Weaponsmith"
-T[3178]="Fisherman"
-T[3179]="Fishing Trainer"
-T[3180]="Speciality Goods"
-T[3181]="First Aid Trainer"
-T[3184]="Journeyman Alchemist"
-T[3185]="Herbalist"
-T[3186]="General Goods"
-T[3187]="Trade Supplies"
-T[3202]="NPCTEST"
-T[3230]="Advisor to Thrall"
-T[3290]="Journeyman Engineer"
-T[3291]="Traveling Merchant"
-T[3293]="Tinkers' Union"
-T[3298]="Food & Drink"
-T[3299]="Trade Supplier"
-T[3302]="Spirit Healer"
-T[3303]="Spirit Healer"
-T[3305]="Wind Rider Master"
-T[3306]="Pet Trainer"
-T[3307]="Spirit Healer"
-T[3309]="Banker"
-T[3310]="Wind Rider Master"
-T[3312]="Meat Vendor"
-T[3313]="General Goods Merchant"
-T[3314]="Weapon Merchant"
-T[3315]="Cloth & Leather Armor Merchant"
-T[3316]="Cloth & Leather Armor Merchant"
-T[3317]="Light Armor Merchant"
-T[3318]="Banker"
-T[3319]="Mail Armor Merchant"
-T[3320]="Banker"
-T[3321]="Leather Armor Merchant"
-T[3322]="Guns and Ammo Merchant"
-T[3323]="Reagents Vendor"
-T[3324]="Warlock Trainer"
-T[3325]="Warlock Trainer"
-T[3326]="Warlock Trainer"
-T[3327]="Rogue Trainer"
-T[3328]="Rogue Trainer"
-T[3329]="Mushroom Vendor"
-T[3330]="Staff Merchant"
-T[3331]="Blade Merchant"
-T[3332]="Fishing Trainer"
-T[3333]="Fishing Supplies"
-T[3334]="Poison Vendor"
-T[3335]="Reagents Vendor"
-T[3342]="Fruit Vendor"
-T[3343]="Blacksmithing Supplies"
-T[3344]="Shaman Trainer"
-T[3345]="Expert Enchanter"
-T[3346]="Enchanting Supplies"
-T[3347]="Expert Alchemist"
-T[3348]="Alchemy Supplies"
-T[3349]="Staff Merchant"
-T[3350]="General Goods Vendor"
-T[3351]="Reagents Vendor"
-T[3352]="Hunter Trainer"
-T[3353]="Warrior Trainer"
-T[3354]="Warrior Trainer"
-T[3355]="Artisan Blacksmith"
-T[3356]="Blacksmithing Supplier"
-T[3357]="Mining Trainer"
-T[3358]="Mining Supplier"
-T[3359]="War Harness Maker"
-T[3360]="Mace & Staves Vendor"
-T[3361]="Weapon Vendor"
-T[3362]="Kennel Master"
-T[3363]="Expert Tailor"
-T[3364]="Tailoring Supplies"
-T[3365]="Expert Leatherworker"
-T[3366]="Leatherworking Supplies"
-T[3367]="General Trade Goods Merchant"
-T[3368]="Meat Vendor"
-T[3369]="Bag Vendor"
-T[3370]="Guild Master"
-T[3373]="First Aid Trainer"
-T[3392]="Explorers' League"
-T[3399]="Cooking Trainer"
-T[3400]="Cooking Supplier"
-T[3401]="Rogue Trainer"
-T[3403]="Shaman Trainer"
-T[3404]="Herbalism Trainer"
-T[3405]="Herbalism Supplier"
-T[3406]="Hunter Trainer"
-T[3407]="Hunter Trainer"
-T[3408]="Warrior Trainer"
-T[3409]="Weapon Vendor"
-T[3410]="Bow Merchant"
-T[3411]="Butcher"
-T[3412]="Expert Engineer"
-T[3413]="Engineering Supplies"
-T[3419]="Royal Apothecary Society"
-T[3442]="Tinkers' Union"
-T[3467]="Southsea Freebooters"
-T[3477]="Blacksmithing Supplier"
-T[3478]="Expert Blacksmith"
-T[3479]="Weaponsmith"
-T[3480]="Baker"
-T[3481]="General Supplies"
-T[3482]="Trade Supplies"
-T[3483]="Leather & Mail Armor Merchant"
-T[3484]="Journeyman Tailor"
-T[3485]="Tailoring Supplies"
-T[3486]="Clothier"
-T[3487]="Bags & Sacks"
-T[3488]="Bowyer & Gunsmith"
-T[3489]="Butcher"
-T[3490]="Reagents and Herbs"
-T[3491]="Weaponsmith"
-T[3492]="Cloth & Leather Armor Merchant"
-T[3493]="Armorer & Shieldcrafter"
-T[3494]="Journeyman Engineer"
-T[3495]="Engineering Goods"
-T[3496]="Banker"
-T[3497]="Fisherman"
-T[3498]="General Supplies"
-T[3499]="Trade Supplies"
-T[3500]="Reagent Vendor"
-T[3513]="School Mistress"
-T[3518]="Baker"
-T[3522]="Apprentice Clothier"
-T[3523]="Journeyman Tailor"
-T[3525]="Turtle Trainer"
-T[3534]="Weaponsmith"
-T[3536]="Freewheeling Tradeswoman"
-T[3537]="Merchant Supreme"
-T[3538]="Protector"
-T[3539]="Weaponsmith"
-T[3540]="Fish Merchant"
-T[3541]="General Goods"
-T[3542]="Poisons & Reagents"
-T[3543]="Superior Armorsmith"
-T[3544]="Mushroom Seller"
-T[3545]="Pet Trainer"
-T[3546]="Food & Drink"
-T[3547]="Mushroom Farmer"
-T[3548]="Alchemy & Herbalism Supplies"
-T[3549]="Journeyman Leatherworker"
-T[3550]="Fishing Supplies"
-T[3551]="Poison Supplies"
-T[3552]="Leather Armor Merchant"
-T[3553]="Armorer"
-T[3554]="Clothier"
-T[3555]="Miner"
-T[3556]="Trade Goods"
-T[3557]="Journeyman Blacksmith"
-T[3558]="Poison Vendor"
-T[3559]="Poison Vendor"
-T[3561]="Poison Vendor"
-T[3562]="Reagent Vendor"
-T[3564]="Reagent Vendor"
-T[3565]="Reagent Vendor"
-T[3572]="Fisherman"
-T[3575]="Bat Handler"
-T[3587]="General Supplies"
-T[3588]="Weaponsmith"
-T[3589]="Bowyer"
-T[3590]="Clothier"
-T[3591]="Leather Armor Merchant"
-T[3592]="Armorer & Shieldcrafter"
-T[3593]="Warrior Trainer"
-T[3594]="Rogue Trainer"
-T[3595]="Priest Trainer"
-T[3596]="Hunter Trainer"
-T[3597]="Druid Trainer"
-T[3598]="Warrior Trainer"
-T[3599]="Rogue Trainer"
-T[3600]="Priest Trainer"
-T[3601]="Hunter Trainer"
-T[3602]="Druid Trainer"
-T[3603]="Journeyman Alchemist"
-T[3604]="Herbalist"
-T[3605]="Journeyman Leatherworker"
-T[3606]="Journeyman Enchanter"
-T[3607]="Fisherman"
-T[3608]="General Supplies"
-T[3609]="Weaponsmith"
-T[3610]="Bowyer"
-T[3611]="Clothier"
-T[3612]="Leather Armor Merchant"
-T[3613]="Armorer & Shieldcrafter"
-T[3614]="Trade Supplies"
-T[3615]="Wind Rider Master"
-T[3616]="Ancient of Lore"
-T[3620]="Pet Trainer"
-T[3621]="Food & Drink"
-T[3622]="Pet Trainer"
-T[3623]="Crawler Trainer"
-T[3624]="Pet Trainer"
-T[3625]="General Goods"
-T[3658]="Weapon Dealer"
-T[3659]="Lizzarik's Bodyguard"
-T[3660]="Cult of the Dark Strand"
-T[3669]="Fanglord"
-T[3670]="Fanglord"
-T[3671]="Fanglord"
-T[3672]="Druid of the Fang"
-T[3673]="Fanglord"
-T[3682]="Weaponsmith & Armorcrafter"
-T[3683]="Stylish Clothier"
-T[3684]="Leather Armor Merchant"
-T[3685]="Kodo Mounts"
-T[3688]="Pet Trainer"
-T[3689]="Food & Drink"
-T[3690]="Kodo Riding Instructor"
-T[3697]="Boar Trainer"
-T[3698]="Pet Trainer"
-T[3699]="Cat Trainer"
-T[3700]="Reagent Vendor"
-T[3703]="Expert Leatherworker"
-T[3704]="Expert Tailor"
-T[3705]="Butcher"
-T[3706]="Priest Trainer"
-T[3707]="Priest Trainer"
-T[3708]="Food & Drink"
-T[3777]="Spirit Healer"
-T[3778]="Spirit Healer"
-T[3779]="Trade Goods Supplies"
-T[3831]="NEED MODEL"
-T[3838]="Hippogryph Master"
-T[3841]="Hippogryph Master"
-T[3842]="The Keymaster"
-T[3881]="Butcher"
-T[3882]="Butcher"
-T[3883]="Baker"
-T[3884]="Baker"
-T[3890]="Warsong Gulch Battlemaster"
-T[3895]="Boat Operator"
-T[3896]="Boat Operator"
-T[3914]="The Cell Keeper"
-T[3915]="Raene's Pet"
-T[3933]="Butcher"
-T[3934]="Innkeeper"
-T[3935]="Butcher"
-T[3936]="General of the Sentinel Army"
-T[3937]="Traveling Baker"
-T[3938]="Kira's Guard"
-T[3948]="Baker"
-T[3951]="Bowyer"
-T[3952]="Clothier"
-T[3953]="Leather Armor Merchant"
-T[3954]="Trade Goods"
-T[3955]="Trade Goods"
-T[3956]="Alchemy Supplies"
-T[3957]="Cooking Supplies"
-T[3958]="Leatherworking Supplies"
-T[3959]="Baker"
-T[3960]="Butcher"
-T[3961]="Food & Drink Vendor"
-T[3962]="General Goods"
-T[3963]="Hunter Trainer"
-T[3964]="Expert Alchemist"
-T[3965]="Herbalist"
-T[3966]="Cook"
-T[3967]="Expert Leatherworker"
-T[3969]="Tools & Supplies"
-T[3970]="Reagent Supplies"
-T[3975]="The Scarlet Champion"
-T[3979]="Explorers' League"
-T[4039]="Spirit Healer"
-T[4043]="Two-Handed Weapons Merchant"
-T[4045]="No Clothes NPC"
-T[4046]="Elder Crone"
-T[4047]="Elder Far Seer"
-T[4082]="General Goods"
-T[4083]="Apprentice Witch Doctor"
-T[4084]="General Supplies"
-T[4085]="Venture Armor Salesman"
-T[4086]="Venture Co. Merchant"
-T[4087]="Warrior Trainer"
-T[4089]="Warrior Trainer"
-T[4090]="Priest Trainer"
-T[4091]="Priest Trainer"
-T[4092]="Priest Trainer"
-T[4115]="<Needs Scale>"
-T[4138]="Hunter Trainer"
-T[4146]="Hunter Trainer"
-T[4149]="Foraging Trainer"
-T[4153]="Cat Trainer"
-T[4155]="Banker"
-T[4156]="Fishing Trainer"
-T[4157]="Cartography Trainer"
-T[4159]="Expert Tailor"
-T[4160]="Artisan Alchemist"
-T[4161]="Guild Master"
-T[4163]="Rogue Trainer"
-T[4164]="Night Elf Armorer"
-T[4165]="Portal Trainer"
-T[4167]="Food & Drink Vendor"
-T[4168]="Tailoring Supplies"
-T[4169]="Meat Vendor"
-T[4170]="General Goods Vendor"
-T[4171]="Blade Merchant"
-T[4172]="Robe Vendor"
-T[4173]="Bow Merchant"
-T[4174]="Arrow Merchant"
-T[4175]="Cloth Armor Merchant"
-T[4176]="Cloth Armor Merchant"
-T[4177]="Mail Armor Merchant"
-T[4178]="Mail Armor Merchant"
-T[4179]="Shield Merchant"
-T[4180]="Two Handed Weapon Merchant"
-T[4181]="Food & Drink Vendor"
-T[4182]="General Goods"
-T[4183]="Weaponsmith"
-T[4184]="Speciality Dress Maker"
-T[4185]="Clothier"
-T[4186]="Leather Armor & Leatherworking Supplies"
-T[4187]="Armorer & Shieldsmith"
-T[4188]="Cloth Armor Merchant"
-T[4189]="Tailoring Supplies"
-T[4190]="Baker"
-T[4191]="Food & Drink Vendor"
-T[4192]="Drink Vendor"
-T[4193]="Journeyman Tailor"
-T[4194]="Trade Supplies"
-T[4195]="Food & Drink Vendor"
-T[4200]="Fish Vendor"
-T[4203]="Weapon Merchant"
-T[4204]="Herbalism Trainer"
-T[4205]="Hunter Trainer"
-T[4206]="Bear Trainer"
-T[4207]="Wolf Trainer"
-T[4208]="Banker"
-T[4209]="Banker"
-T[4210]="Cooking Trainer"
-T[4211]="First Aid Trainer"
-T[4212]="Artisan Leatherworker"
-T[4213]="Expert Enchanter"
-T[4214]="Rogue Trainer"
-T[4215]="Rogue Trainer"
-T[4216]="Herbalism Supplier"
-T[4217]="Druid Trainer"
-T[4218]="Druid Trainer"
-T[4219]="Druid Trainer"
-T[4220]="Reagent Vendor"
-T[4221]="Fish Vendor"
-T[4222]="Fishing Supplier"
-T[4223]="Cooking Supplier"
-T[4224]="Cartography Supplier"
-T[4225]="Leatherworking Supplies"
-T[4226]="Alchemy Supplies"
-T[4228]="Enchanting Supplies"
-T[4229]="General Trade Supplier"
-T[4230]="Bag Merchant"
-T[4231]="Weapon Merchant"
-T[4232]="Axe Merchant"
-T[4233]="Mace & Staff Merchant"
-T[4234]="Staff Merchant"
-T[4235]="Thrown Weapons Merchant"
-T[4236]="Leather Armor Merchant"
-T[4237]="Leather Armor Merchant"
-T[4239]="Leather Armor Merchant"
-T[4240]="Shield Merchant"
-T[4241]="General Goods Vendor"
-T[4243]="Jeen'ra's Pet"
-T[4244]="Dorion's Pet"
-T[4245]="Valyen's Pet"
-T[4246]="Kysandia's Pet"
-T[4247]="Talar's Pet"
-T[4254]="Mining Trainer"
-T[4255]="Food and Drink"
-T[4256]="Mining Supplier"
-T[4257]="Blacksmithing Supplies"
-T[4258]="Artisan Blacksmith"
-T[4259]="Blacksmithing Supplies"
-T[4265]="Cooking Supplies"
-T[4266]="Food & Drink Vendor"
-T[4267]="Hippogryph Master"
-T[4276]="Venture Co."
-T[4305]="Fisherman"
-T[4307]="Fisherman"
-T[4312]="Wind Rider Master"
-T[4314]="Wind Rider Master"
-T[4317]="Wind Rider Master"
-T[4318]="Spirit Healer"
-T[4319]="Hippogryph Master"
-T[4320]="Pet Trainer"
-T[4321]="Gryphon Master"
-T[4322]="Spirit Healer"
-T[4340]="Spirit Healer"
-T[4407]="Hippogryph Master"
-T[4421]="The Crone"
-T[4424]="Death's Head Prophet"
-T[4428]="Death's Head Captain"
-T[4443]="Totem Merchent"
-T[4445]="Race Vendor"
-T[4446]="Race Vendor"
-T[4449]="Gnome Ticket Redeemer"
-T[4450]="Goblin Ticket Redeemer"
-T[4497]="Boat Operator"
-T[4507]="Race Starter Girl"
-T[4549]="Banker"
-T[4550]="Banker"
-T[4551]="Bat Handler"
-T[4552]="Cooking Trainer"
-T[4553]="Cooking Supplier"
-T[4554]="Mushroom Vendor"
-T[4555]="General Goods Vendor"
-T[4556]="Weapons Merchant"
-T[4557]="Weapons Merchant"
-T[4558]="Light Armor Merchant"
-T[4559]="Heavy Armor Merchant"
-T[4560]="Heavy Armor Merchant"
-T[4561]="General Trade Supplier"
-T[4562]="Reagent Vendor"
-T[4563]="Warlock Trainer"
-T[4564]="Warlock Trainer"
-T[4565]="Warlock Trainer"
-T[4566]="Mage Trainer"
-T[4567]="Mage Trainer"
-T[4568]="Mage Trainer"
-T[4569]="Blade Merchant"
-T[4570]="Staff Merchant"
-T[4571]="Fungus Vendor"
-T[4573]="Fishing Trainer"
-T[4574]="Fishing Supplier"
-T[4575]="Reagent Supplier"
-T[4576]="Artisan Tailor"
-T[4577]="Tailoring Supplies"
-T[4578]="Master Shadoweave Tailor"
-T[4579]="Cartography Trainer"
-T[4580]="Robe Vendor"
-T[4581]="Book Dealer"
-T[4582]="Rogue Trainer"
-T[4583]="Rogue Trainer"
-T[4584]="Rogue Trainer"
-T[4585]="Poison Vendor"
-T[4586]="Journeyman Engineer"
-T[4587]="Engineering Supplier"
-T[4588]="Expert Leatherworker"
-T[4589]="Leatherworking Supplies"
-T[4590]="Bag Vendor"
-T[4591]="First Aid Trainer"
-T[4592]="Thrown Weapons Merchant"
-T[4593]="Warrior Trainer"
-T[4594]="Warrior Trainer"
-T[4595]="Warrior Trainer"
-T[4596]="Expert Blacksmith"
-T[4597]="Blacksmithing Supplier"
-T[4598]="Mining Trainer"
-T[4599]="Mining Supplier"
-T[4600]="Weapon Merchant"
-T[4601]="Weapon Merchant"
-T[4602]="Weapon Merchant"
-T[4603]="Gun Merchant"
-T[4604]="Bow Merchant"
-T[4605]="Journeyman Blacksmith"
-T[4606]="Priest Trainer"
-T[4607]="Priest Trainer"
-T[4608]="Priest Trainer"
-T[4609]="Expert Alchemist"
-T[4610]="Alchemy Supplies"
-T[4611]="Artisan Alchemist"
-T[4613]="Guild Master"
-T[4614]="Herbalism Trainer"
-T[4615]="Herbalism Supplier"
-T[4616]="Expert Enchanter"
-T[4617]="Enchanting Supplies"
-T[4620]="Race Announcer"
-T[4621]="Raptor Trainer"
-T[4707]="Race Announcer"
-T[4730]="Saber Handler"
-T[4731]="Undead Horse Merchant"
-T[4732]="Horse Riding Instructor"
-T[4752]="Wolf Riding Instructor"
-T[4753]="Nightsaber Riding Instructor"
-T[4772]="Ram Riding Instructor"
-T[4773]="Undead Horse Riding Instructor"
-T[4775]="General Trade Goods Vendor"
-T[4782]="Bartender"
-T[4783]="The Argent Dawn"
-T[4784]="The Argent Dawn"
-T[4786]="The Argent Dawn"
-T[4787]="The Argent Dawn"
-T[4854]="Stonevault Chieftain"
-T[4875]="Butcher"
-T[4876]="General Goods"
-T[4877]="Trade Supplies"
-T[4878]="Lorekeeper"
-T[4879]="Butcher"
-T[4881]="Turtle Trainer"
-T[4882]="Spider Trainer"
-T[4883]="Armorer"
-T[4884]="Weaponsmith"
-T[4885]="Horse Breeder"
-T[4886]="Armorer & Shieldsmith"
-T[4888]="Weaponsmith"
-T[4889]="Gunsmith"
-T[4890]="Weaponsmith & Armorer"
-T[4891]="Chef"
-T[4892]="Bowyer"
-T[4893]="Bartender"
-T[4894]="Cook"
-T[4896]="General Goods"
-T[4897]="Trade Supplies"
-T[4898]="Herbalist"
-T[4899]="Herbalism & Alchemy Supplies"
-T[4900]="Expert Alchemist"
-T[4942]="Test"
-T[4949]="Warchief"
-T[4954]="Butcher"
-T[4963]="Bartender"
-T[4968]="Ruler of Theramore"
-T[4974]="Guild Master"
-T[4976]="Guild Tabard Designer"
-T[4981]="Apprentice of Cheese"
-T[4982]="Altar Boy"
-T[4985]="Druid Trainer"
-T[4986]="Hunter Trainer"
-T[4987]="Mage Trainer"
-T[4988]="Paladin Trainer"
-T[4989]="Priest Trainer"
-T[4990]="Rogue Trainer"
-T[4991]="Shaman Trainer"
-T[4992]="Warrior Trainer"
-T[4993]="Warlock Trainer"
-T[4994]="Wolf Pet Trainer"
-T[4997]="Fishing Trainer"
-T[4998]="Herbalism Trainer"
-T[4999]="Mining Trainer"
-T[5000]="Hunter Beast Trainer"
-T[5001]="Bird Pet Trainer"
-T[5002]="Boar Pet Trainer"
-T[5003]="Cat Pet Trainer"
-T[5004]="Crawler Pet Trainer"
-T[5005]="Crocodile Pet Trainer"
-T[5006]="Demon Trainer"
-T[5007]="UNUSED"
-T[5008]="Gorilla Pet Trainer"
-T[5009]="Horse Pet Trainer"
-T[5010]="UNUSED"
-T[5011]="Raptor Pet Trainer"
-T[5012]="Scorpid Pet Trainer"
-T[5013]="Spider Pet Trainer"
-T[5014]="UNUSED"
-T[5015]="Tallstrider Pet Trainer"
-T[5016]="UNUSED"
-T[5017]="Turtle Pet Trainer"
-T[5018]="Portal: Darnassus Trainer"
-T[5019]="Portal: Ironforge Trainer"
-T[5020]="Portal: Orgrimmar Trainer"
-T[5021]="Portal: Stormwind Trainer"
-T[5022]="Portal: Thunder Bluff Trainer"
-T[5023]="Portal: Undercity Trainer"
-T[5024]="First Aid Trainer"
-T[5026]="Horse Riding Trainer"
-T[5027]="Lockpicking Trainer"
-T[5028]="Ram Riding Trainer"
-T[5029]="Survival Trainer"
-T[5030]="Tiger Riding Trainer"
-T[5031]="Wolf Riding Trainer"
-T[5032]="Alchemy Trainer"
-T[5033]="Blacksmith Trainer"
-T[5034]="Brewing Trainer"
-T[5035]="Cartography Trainer"
-T[5036]="Cooking Trainer"
-T[5037]="Engineering Trainer"
-T[5038]="Enchanting Trainer"
-T[5039]="Tracking Trainer"
-T[5040]="Leatherworking Trainer"
-T[5041]="Tailoring Trainer"
-T[5047]="Tabard Designer"
-T[5049]="Guild Tabard Vendor"
-T[5050]="Guild Tabard Designer"
-T[5051]="Guild Tabard Designer"
-T[5052]="Guild Tabard Designer"
-T[5054]="Guild Master"
-T[5060]="Banker"
-T[5061]="Guild Tabard Vendor"
-T[5062]="Reagents/Totems Vendor"
-T[5064]="Trade Supplies"
-T[5081]="Apprentice Chef"
-T[5095]="Red Team Captain"
-T[5096]="Blue Team Captain"
-T[5098]="Spirit Healer"
-T[5099]="Banker"
-T[5100]="Trade Supplier"
-T[5101]="General Goods Vendor"
-T[5102]="Weapon Merchant"
-T[5103]="Weapon Merchant"
-T[5104]="Gun Trainer"
-T[5105]="Light Armor Merchant"
-T[5106]="Heavy Armor Merchant"
-T[5107]="Heavy Armor Merchant"
-T[5108]="Light Armor Merchant"
-T[5109]="Bread Vendor"
-T[5110]="Reagent Vendor"
-T[5111]="Innkeeper"
-T[5112]="Barmaid"
-T[5113]="Warrior Trainer"
-T[5114]="Warrior Trainer"
-T[5115]="Hunter Trainer"
-T[5116]="Hunter Trainer"
-T[5117]="Hunter Trainer"
-T[5118]="Alterac Valley Battlemaster"
-T[5119]="Axe Merchant"
-T[5120]="Blade Merchant"
-T[5121]="Maces & Staves"
-T[5122]="Bow Merchant"
-T[5123]="Gun Merchant"
-T[5124]="Meat Vendor"
-T[5125]="Mail Armor Merchant"
-T[5126]="Heavy Armor Merchant"
-T[5127]="Expert Leatherworker"
-T[5128]="Leatherworking Supplies"
-T[5129]="Light Armor Merchant"
-T[5130]="Guild Master"
-T[5131]="Bread Vendor"
-T[5132]="Bag Vendor"
-T[5133]="Wands Merchant"
-T[5134]="General Goods"
-T[5135]="Trade Goods"
-T[5137]="Herbalism Trainer"
-T[5138]="Herbalism Supplier"
-T[5139]="Reagents & Poisons"
-T[5140]="Barmaid"
-T[5141]="Priest Trainer"
-T[5142]="Priest Trainer"
-T[5143]="Priest Trainer"
-T[5144]="Mage Trainer"
-T[5145]="Mage Trainer"
-T[5146]="Mage Trainer"
-T[5147]="Paladin Trainer"
-T[5148]="Paladin Trainer"
-T[5149]="Paladin Trainer"
-T[5150]="First Aid Trainer"
-T[5151]="Reagent Vendor"
-T[5152]="Weapon Merchant"
-T[5153]="Expert Tailor"
-T[5154]="Tailoring Supplies"
-T[5155]="Cloth Armor Merchant"
-T[5156]="Robe Merchant"
-T[5157]="Expert Enchanter"
-T[5158]="Enchanting Supplies"
-T[5159]="Cooking Trainer"
-T[5160]="Cooking Supplier"
-T[5161]="Fishing Trainer"
-T[5162]="Fishing Supplier"
-T[5163]="Trade Supplier"
-T[5164]="Armor Crafter"
-T[5165]="Rogue Trainer"
-T[5166]="Rogue Trainer"
-T[5167]="Rogue Trainer"
-T[5169]="Shady Dealer"
-T[5170]="Blade Merchant"
-T[5171]="Warlock Trainer"
-T[5172]="Warlock Trainer"
-T[5173]="Warlock Trainer"
-T[5174]="Artisan Engineer"
-T[5175]="Engineering Supplies"
-T[5177]="Expert Alchemist"
-T[5178]="Alchemy Supplies"
-T[5188]="Tabard Vendor"
-T[5189]="Tabard Vendor"
-T[5190]="Tabard Vendor"
-T[5191]="Tabard Vendor"
-T[5192]="Tabard Vendor"
-T[5193]="Tabard Vendor"
-T[5204]="Royal Apothecary Society"
-T[5384]="Explorers' League"
-T[5387]="Explorers' League"
-T[5388]="Explorers' League"
-T[5389]="Explorers' League"
-T[5392]="Mining Trainer"
-T[5411]="Blacksmithing Supplies"
-T[5414]="Royal Apothecary Society"
-T[5479]="Warrior Trainer"
-T[5480]="Warrior Trainer"
-T[5482]="Cooking Trainer"
-T[5483]="Cooking Supplier"
-T[5484]="Priest Trainer"
-T[5489]="Priest Trainer"
-T[5491]="Paladin Trainer"
-T[5492]="Paladin Trainer"
-T[5493]="Fishing Trainer"
-T[5494]="Fishing Supplier"
-T[5495]="Warlock Trainer"
-T[5496]="Warlock Trainer"
-T[5497]="Mage Trainer"
-T[5498]="Mage Trainer"
-T[5499]="Expert Alchemist"
-T[5500]="Journeyman Alchemist"
-T[5501]="Hunter Trainer"
-T[5502]="Herbalism Trainer"
-T[5503]="Herbalism Supplier"
-T[5504]="Druid Trainer"
-T[5505]="Druid Trainer"
-T[5506]="Druid Trainer"
-T[5507]="Tallstrider Trainer"
-T[5508]="Armor Crafter"
-T[5509]="Axe Merchant"
-T[5510]="Guns Vendor"
-T[5511]="Expert Blacksmith"
-T[5512]="Blacksmithing Supplies"
-T[5513]="Mining Trainer"
-T[5514]="Mining Supplier"
-T[5515]="Hunter Trainer"
-T[5516]="Hunter Trainer"
-T[5517]="Hunter Trainer"
-T[5518]="Expert Engineer"
-T[5519]="Engineering Supplier"
-T[5520]="Demon Trainer"
-T[5521]="Celmoridan's Pet"
-T[5522]="Strumner's Pet"
-T[5564]="Expert Leatherworker"
-T[5565]="Leatherworking Supplies"
-T[5566]="Herbalism Trainer"
-T[5567]="Expert Tailor"
-T[5569]="Fireworks Vendor"
-T[5570]="Bartender"
-T[5594]="Alchemy Supplies"
-T[5612]="Warlock Trainer"
-T[5620]="Food and Drinks"
-T[5635]="High Thane"
-T[5637]="Reclaimers Inc."
-T[5638]="Reclaimers Inc."
-T[5662]="Sergeant"
-T[5688]="Innkeeper"
-T[5690]="Fisherman"
-T[5695]="Journeyman Enchanter"
-T[5697]="Gerard's Mindslave"
-T[5731]="Royal Apothecary Society"
-T[5732]="Royal Apothecary Society"
-T[5733]="Royal Apothecary Society"
-T[5734]="Royal Apothecary Society"
-T[5748]="Fisherman"
-T[5749]="Demon Trainer"
-T[5750]="Demon Trainer"
-T[5753]="Demon Trainer"
-T[5754]="Wand Vendor"
-T[5757]="Enchanting Supplies"
-T[5758]="Enchanting Supplies"
-T[5759]="First Aid Trainer"
-T[5767]="Disciple of Naralex"
-T[5768]="Disciple of Naralex"
-T[5783]="Specialist Leatherworking Supplies"
-T[5784]="Journeyman Leatherworker"
-T[5788]="Ironforge Surveyor"
-T[5789]="Ironforge Surveyor"
-T[5790]="Ironforge Surveyor"
-T[5791]="Druid of the Fang"
-T[5793]="Alliance Peacekeeper"
-T[5794]="Alliance Peacekeeper"
-T[5795]="Alliance Peacekeeper"
-T[5796]="Grash Thunderbrew's Pet"
-T[5797]="Alliance Outrunner"
-T[5798]="Alliance Outrunner"
-T[5799]="Alliance Outrunner"
-T[5800]="Alliance Outrunner"
-T[5811]="Journeyman Leatherworker"
-T[5812]="Heavy Armor Merchant"
-T[5813]="Light Armor Merchant"
-T[5814]="Innkeeper"
-T[5815]="Demon Trainer"
-T[5816]="Wand Merchant"
-T[5817]="General Trade Goods Merchant"
-T[5818]="Spirit Healer"
-T[5819]="Heavy Armor Merchant"
-T[5820]="Leather Armor Merchant"
-T[5821]="Cloth Armor Merchant"
-T[5824]="Captain of the Battleguard"
-T[5847]="Bael'dun Chief Engineer"
-T[5848]="Bael'dun Morale Officer"
-T[5849]="Excavation Specialist"
-T[5851]="Bael'dun Captain of the Guard"
-T[5859]="Razormane Champion"
-T[5870]="Butcher"
-T[5871]="Beverage Merchant"
-T[5876]="Far Watch Sparrer"
-T[5877]="Far Watch Sparrer"
-T[5880]="Mage Trainer"
-T[5882]="Mage Trainer"
-T[5883]="Mage Trainer"
-T[5884]="Mage Trainer"
-T[5885]="Mage Trainer"
-T[5886]="Mushroom Merchant"
-T[5903]="iCoke Redemption Vendor"
-T[5938]="Fisherman"
-T[5939]="First Aid Trainer"
-T[5940]="Fishing Supplies"
-T[5941]="Fisherman"
-T[5942]="Fishing Supplies"
-T[5943]="First Aid Trainer"
-T[5944]="Tailoring & Leatherworking Supplies"
-T[5957]="Portal Trainer"
-T[5958]="Portal Trainer"
-T[5959]="Warrior Trainer"
-T[5960]="Rogue Trainer"
-T[5961]="Mage Trainer"
-T[5962]="Warlock Trainer"
-T[5963]="Druid Trainer"
-T[5964]="Priest Trainer"
-T[5965]="Shaman Trainer"
-T[5966]="Warrior Trainer"
-T[5967]="Warrior Trainer"
-T[5968]="Rogue Trainer"
-T[5969]="Mage Trainer"
-T[5970]="Warlock Trainer"
-T[5971]="Shaman Trainer"
-T[5972]="Druid Trainer"
-T[5973]="Priest Trainer"
-T[5994]="High Priest"
-T[6014]="Priest Trainer"
-T[6018]="Priest Trainer"
-T[6026]="Wind Rider Master"
-T[6027]="Demon Trainer"
-T[6028]="Heavy Armor Merchant"
-T[6032]="Spirit Healer"
-T[6090]="Drunk"
-T[6091]="Food & Drink Vendor"
-T[6094]="First Aid Trainer"
-T[6124]="Dark Iron Captain"
-T[6236]="The Islander"
-T[6242]="Skinning Trainer"
-T[6248]="The Announcer"
-T[6272]="Innkeeper"
-T[6286]="Cook"
-T[6287]="Skinner"
-T[6288]="Skinner"
-T[6289]="Skinner"
-T[6290]="Skinner"
-T[6291]="Skinning Trainer"
-T[6292]="Skinning Trainer"
-T[6295]="Skinning Trainer"
-T[6297]="Mining Trainer"
-T[6298]="Mining Supplier"
-T[6299]="Journeyman Blacksmith"
-T[6300]="Blacksmithing Supplies"
-T[6301]="General Trade Supplier"
-T[6306]="Skinner"
-T[6326]="Wargryphon Master"
-T[6327]="Wargryphon Master"
-T[6328]="Demon Trainer"
-T[6367]="Crazy Cat Lady"
-T[6373]="Demon Trainer"
-T[6374]="Demon Trainer"
-T[6376]="Demon Trainer"
-T[6382]="Demon Trainer"
-T[6387]="Skinner"
-T[6395]="Sergeant"
-T[6495]="Drink Vendor"
-T[6496]="Ice Cream Vendor"
-T[6567]="Tailoring Supplies"
-T[6568]="Tailoring Supplies"
-T[6574]="Tailoring Supplies"
-T[6576]="Tailoring Supplies"
-T[6669]="The First Mate"
-T[6706]="Hippogryph Master"
-T[6707]="Grand Master Rogue"
-T[6726]="Wind Rider Master"
-T[6727]="Innkeeper"
-T[6730]="Engineering Supplies"
-T[6731]="Leatherworking Supplies"
-T[6734]="Innkeeper"
-T[6735]="Innkeeper"
-T[6736]="Innkeeper"
-T[6737]="Innkeeper"
-T[6738]="Innkeeper"
-T[6739]="Innkeeper"
-T[6740]="Innkeeper"
-T[6741]="Innkeeper"
-T[6746]="Innkeeper"
-T[6747]="Innkeeper"
-T[6749]="Stable Master"
-T[6766]="Assassin's League"
-T[6767]="Grand Master of the Assassin's League"
-T[6768]="Lord of the Assassin's League"
-T[6769]="Assassin's League"
-T[6770]="Assassin's League"
-T[6771]="Assassin's League"
-T[6777]="Speciality Engineer"
-T[6778]="Assistant Innkeeper"
-T[6779]="Poison Vendor"
-T[6790]="Innkeeper"
-T[6791]="Innkeeper"
-T[6806]="Innkeeper Assistant"
-T[6807]="Innkeeper"
-T[6928]="Innkeeper"
-T[6929]="Innkeeper"
-T[6930]="Innkeeper"
-T[6931]="Free Bug 001"
-T[6946]="SI:7 Operative"
-T[6986]="Droffers and Son Salvage"
-T[6987]="Droffers and Son Salvage"
-T[7009]="The Hand of Chaos"
-T[7087]="Skinning Trainer"
-T[7088]="Skinning Trainer"
-T[7089]="Skinning Trainer"
-T[7170]="Horde Runner"
-T[7173]="Weaponsmith Trainer"
-T[7174]="Armorsmithing Trainer"
-T[7230]="Armor Crafter"
-T[7231]="Weapon Crafter"
-T[7232]="Weapon Crafter"
-T[7236]="I am a test, don't bug me"
-T[7292]="Vault Administrator"
-T[7311]="Mage Trainer"
-T[7312]="Mage Trainer"
-T[7314]="Battle Master"
-T[7315]="Warrior Trainer"
-T[7316]="Novice Priestess"
-T[7323]="The Wolf"
-T[7324]="Landscape Architect"
-T[7406]="Master Gnome Engineer"
-T[7407]="Gadgetzan Water Co."
-T[7408]="Gadgetzan Water Co."
-T[7410]="Alterac Valley Battlemaster"
-T[7427]="Alterac Valley Battlemaster"
-T[7485]="Food & Drink"
-T[7488]="Mage Trainer"
-T[7525]="Dragonscale Leatherworking Trainer"
-T[7526]="Elemental Leatherworking Trainer"
-T[7528]="Tribal Leatherworking Trainer"
-T[7683]="Blue Moon Odds and Ends"
-T[7714]="Innkeeper"
-T[7724]="Gadgetzan Water Co."
-T[7731]="Innkeeper"
-T[7733]="Innkeeper"
-T[7734]="Keeper of Souls"
-T[7735]="Champion of Razelikh"
-T[7736]="Innkeeper"
-T[7737]="Innkeeper"
-T[7743]="Undead Horse Riding Trainer"
-T[7744]="Innkeeper"
-T[7745]="Raptor Riding Trainer"
-T[7746]="Mechastrider Riding Trainer"
-T[7747]="Mount Vendor"
-T[7748]="Horse Vendor"
-T[7780]="Witherbark Troll"
-T[7793]="The Mithril Order"
-T[7794]="The Mithril Order"
-T[7798]="The Mithril Order"
-T[7799]="Banker"
-T[7802]="Artisan Blacksmith of the Mithril Order"
-T[7804]="The Mithril Order"
-T[7823]="Gryphon Master"
-T[7824]="Wind Rider Master"
-T[7852]="Leatherworking Supplies"
-T[7853]="Chief Engineer"
-T[7854]="Leatherworking Supplies"
-T[7866]="Master Dragonscale Leatherworker"
-T[7867]="Master Dragonscale Leatherworker"
-T[7868]="Master Elemental Leatherworker"
-T[7869]="Master Elemental Leatherworker"
-T[7870]="Tribal Leatherworking Trainer"
-T[7871]="Master Tribal Leatherworker"
-T[7882]="Water Co. Security"
-T[7903]="Troyas' Pet"
-T[7904]="Angelas' Pet"
-T[7907]="Cenarion Lore Keeper"
-T[7937]="King of Gnomes"
-T[7940]="Tailoring Supplies"
-T[7941]="Food & Drink"
-T[7942]="General Supplies"
-T[7943]="Fish Vendor"
-T[7944]="Master Gnome Engineer"
-T[7945]="Fishing Supplies"
-T[7946]="Fisherman"
-T[7947]="Trade Supplies"
-T[7948]="Master Alchemist"
-T[7949]="Expert Enchanter"
-T[7952]="Raptor Handler"
-T[7953]="Raptor Riding Trainer"
-T[7954]="Mechanostrider Pilot"
-T[7955]="Mechanostrider Merchant"
-T[7976]="Weapon Merchant"
-T[7978]="Fruit Vendor"
-T[7999]="High Priestess of Elune"
-T[8018]="Gryphon Master"
-T[8019]="Hippogryph Master"
-T[8020]="Wind Rider Master"
-T[8096]="The People's Militia"
-T[8116]="Holiday Fireworks Vendor"
-T[8117]="Holiday Fireworks Vendor"
-T[8118]="Holiday Fireworks Vendor"
-T[8119]="Banker"
-T[8121]="Holiday Fireworks Vendor"
-T[8122]="Holiday Fireworks Vendor"
-T[8123]="Banker"
-T[8124]="Banker"
-T[8125]="Butcher"
-T[8126]="Master Goblin Engineer"
-T[8127]="Overseer of Sul"
-T[8128]="Miner"
-T[8129]="Superior Armor Crafter"
-T[8131]="Gunsmith"
-T[8137]="Fisherman"
-T[8139]="General Goods"
-T[8140]="Paladin Trainer"
-T[8141]="Warrior Trainer"
-T[8142]="Druid Trainer"
-T[8143]="Food & Drink"
-T[8144]="Skinning Trainer"
-T[8145]="Trade Supplies"
-T[8146]="Herbalism Trainer"
-T[8148]="Food & Drink"
-T[8150]="Food & Drink"
-T[8152]="Food & Drink"
-T[8153]="Expert Leathercrafter"
-T[8157]="Alchemy Supplies"
-T[8158]="Alchemy Supplies"
-T[8159]="Light Armor Merchant"
-T[8160]="Leatherworking Supplies"
-T[8161]="Blacksmithing Supplies"
-T[8176]="Blacksmithing Supplies"
-T[8177]="Alchemy Supplies"
-T[8178]="Alchemy Supplies"
-T[8305]="Potions & Herbs"
-T[8306]="Cook"
-T[8307]="Baker"
-T[8308]="Hunter Trainer"
-T[8309]="Assassin"
-T[8310]="The Night Watch"
-T[8320]="Away Team"
-T[8356]="Banker"
-T[8357]="Banker"
-T[8358]="Cloth Armor Merchant"
-T[8359]="Leather Armor Merchant"
-T[8360]="Mail Armor Merchant"
-T[8361]="Reagent Vendor"
-T[8362]="General Goods Vendor"
-T[8363]="Trade Goods Supplier"
-T[8364]="Bag Vendor"
-T[8398]="Two Handed Weapon Merchant"
-T[8399]="Xylem's Apprentice"
-T[8401]="Prairie Dog Vendor"
-T[8403]="Cockroach Vendor"
-T[8404]="Snake Vendor"
-T[8441]="Nilith's Guardian"
-T[8442]="The Undermarket"
-T[8444]="The Undermarket"
-T[8447]="The Undermarket"
-T[8496]="Workshop Assistant"
-T[8508]="Fisherman Supplies"
-T[8546]="Cult of the Damned"
-T[8547]="Cult of the Damned"
-T[8548]="Cult of the Damned"
-T[8549]="Cult of the Damned"
-T[8550]="Cult of the Damned"
-T[8551]="Cult of the Damned"
-T[8552]="Cult of the Damned"
-T[8553]="Cult of the Damned"
-T[8580]="Guardian of the Idol"
-T[8609]="Gryphon Master"
-T[8610]="Wind Rider Master"
-T[8665]="Owl Trainer"
-T[8666]="Boy with kittens"
-T[8676]="Gnome Engineering Trainer"
-T[8677]="Goblin Engineering Trainer"
-T[8678]="Engineering Supplier"
-T[8679]="Engineering Supplies"
-T[8681]="Speciality Tailoring Supplies"
-T[8736]="Master Engineer"
-T[8738]="Master Goblin Engineer"
-T[8756]="Loramus's Guardian"
-T[8757]="Loramus's Guardian"
-T[8758]="Loramus's Guardian"
-T[8777]="Skinning Trainer"
-T[8878]="Superior Macecrafter"
-T[8929]="Princess of Ironforge"
-T[8931]="Innkeeper"
-T[8934]="General Trade Goods Vendor"
-T[9018]="Twilight's Hammer Interrogator"
-T[9020]="Kargath Expeditionary Force"
-T[9043]="Scarshield Legion"
-T[9044]="Scarshield Legion"
-T[9045]="Scarshield Legion"
-T[9046]="Scarshield Legion"
-T[9047]="Ditch Digger"
-T[9056]="Chief Architect"
-T[9077]="Kargath Expeditionary Force"
-T[9078]="Kargath Expeditionary Force"
-T[9079]="Kargath Expeditionary Force"
-T[9080]="Kargath Expeditionary Force"
-T[9081]="Kargath Expeditionary Force"
-T[9082]="Kargath Expeditionary Force"
-T[9083]="Kargath Expeditionary Force"
-T[9084]="Kargath Expeditionary Force"
-T[9085]="Kargath Expeditionary Force"
-T[9086]="Kargath Expeditionary Force"
-T[9097]="Scarshield Legion"
-T[9098]="Scarshield Legion"
-T[9099]="Pie Vendor"
-T[9116]="Emerald Circle"
-T[9179]="Blacksmithing Supplies"
-T[9257]="Scarshield Legion"
-T[9258]="Scarshield Legion"
-T[9259]="Firebrand Legion"
-T[9260]="Firebrand Legion"
-T[9261]="Firebrand Legion"
-T[9262]="Firebrand Legion"
-T[9263]="Firebrand Legion"
-T[9264]="Firebrand Legion"
-T[9356]="Innkeeper"
-T[9416]="Scarshield Legion"
-T[9461]="Cyrus's Minion"
-T[9465]="Druid Trainer"
-T[9501]="Innkeeper"
-T[9528]="Emerald Circle"
-T[9529]="Emerald Circle"
-T[9538]="Kargath Expeditionary Force"
-T[9539]="Kargath Expeditionary Force"
-T[9548]="Gunsmith & Bowyer"
-T[9549]="Bowyer"
-T[9551]="Gunsmith & Bowyer"
-T[9552]="Bowyer"
-T[9553]="Bowyer"
-T[9555]="Bowyer"
-T[9558]="Shipmaster"
-T[9559]="Shipmaster"
-T[9564]="Zeppelin Master"
-T[9566]="Zeppelin Master"
-T[9576]="Talent Master"
-T[9578]="Talent Master"
-T[9579]="Talent Master"
-T[9580]="Talent Master"
-T[9581]="Talent Master"
-T[9582]="Talent Master"
-T[9583]="Bloodaxe Legion"
-T[9584]="Master Shadoweave Tailor"
-T[9596]="Firebrand Legion Champion"
-T[9636]="Trade Goods"
-T[9676]="Engineering Supplies"
-T[9692]="Bloodaxe Legion"
-T[9693]="Bloodaxe Legion"
-T[9696]="Scarshield Legion"
-T[9716]="Bloodaxe Legion"
-T[9717]="Bloodaxe Legion"
-T[9718]="Bloodaxe Champion"
-T[9736]="Bloodaxe Legion"
-T[9817]="Blackhand Legion"
-T[9818]="Blackhand Legion"
-T[9819]="Blackhand Legion"
-T[9896]="Stable Master"
-T[9976]="Stable Master"
-T[9977]="Stable Master"
-T[9978]="Stable Master"
-T[9979]="Stable Master"
-T[9980]="Stable Master"
-T[9981]="Stable Master"
-T[9982]="Stable Master"
-T[9983]="Stable Master"
-T[9984]="Stable Master"
-T[9985]="Stable Master"
-T[9986]="Stable Master"
-T[9987]="Stable Master"
-T[9988]="Stable Master"
-T[9989]="Stable Master"
-T[10038]="The Night Watch"
-T[10045]="Stable Master"
-T[10046]="Stable Master"
-T[10047]="Stable Master"
-T[10048]="Stable Master"
-T[10049]="Stable Master"
-T[10050]="Stable Master"
-T[10051]="Stable Master"
-T[10052]="Stable Master"
-T[10053]="Stable Master"
-T[10054]="Stable Master"
-T[10055]="Stable Master"
-T[10056]="Stable Master"
-T[10057]="Stable Master"
-T[10058]="Stable Master"
-T[10059]="Stable Master"
-T[10060]="Stable Master"
-T[10061]="Stable Master"
-T[10062]="Stable Master"
-T[10063]="Stable Master"
-T[10085]="Stable Master"
-T[10086]="Pet Trainer"
-T[10088]="Pet Trainer"
-T[10089]="Pet Trainer"
-T[10090]="Pet Trainer"
-T[10118]="Fishing Supplies"
-T[10156]="TEST, Don't BUG"
-T[10162]="Lord of Blackrock"
-T[10181]="Banshee Queen"
-T[10182]="Champion of the Horde"
-T[10256]="Weapon Master"
-T[10266]="Journeyman Blacksmith"
-T[10276]="Expert Blacksmith"
-T[10277]="Journeyman Blacksmith"
-T[10278]="Journeyman Blacksmith"
-T[10291]="Warrior Trainer"
-T[10292]="Dagger Trainer"
-T[10293]="Cloth Armor Merchant"
-T[10294]="Fist Weapons Trainer"
-T[10295]="Staves Trainer"
-T[10297]="Bow Trainer"
-T[10298]="Thrown Weapons Trainer"
-T[10299]="Scarshield Legion"
-T[10301]="Explorers' League"
-T[10316]="Blackhand Legion"
-T[10317]="Blackhand Legion"
-T[10318]="Blackhand Legion"
-T[10319]="Blackhand Legion"
-T[10339]="Rend Blackhand's Mount"
-T[10360]="Warsong Gulch Battlemaster"
-T[10361]="Weaponsmith"
-T[10362]="Thrown Weapon Trainer"
-T[10364]="Reagents & Poisons"
-T[10365]="Weapon Master"
-T[10367]="Food and Drink"
-T[10368]="Staves Trainer"
-T[10369]="Weapon Merchant"
-T[10377]="Wind Rider Apprentice"
-T[10378]="Wind Rider Master"
-T[10379]="Weapon Merchant"
-T[10380]="Leather Armor Merchant"
-T[10431]="The Argent Dawn"
-T[10443]="Sword Trainer"
-T[10444]="Polearm Trainer"
-T[10445]="Darkmoon Faire Information"
-T[10446]="Crossbow Trainer"
-T[10448]="Sword Trainer"
-T[10449]="Polearm Trainer"
-T[10450]="Crossbow Trainer"
-T[10451]="Staves Trainer"
-T[10452]="Mace Trainer"
-T[10453]="Axe Trainer"
-T[10454]="Crossbow Trainer"
-T[10466]="Exotic Item Vendor"
-T[10509]="Blackhand Legion"
-T[10578]="Witch Doctor in Training"
-T[10582]="Sire"
-T[10583]="Flight Master"
-T[10610]="Dwarven Mortar Team"
-T[10611]="Dwarven Mortar Team"
-T[10618]="Wintersaber Trainers"
-T[10619]="Rivern's Guardian"
-T[10637]="The Thorium Brotherhood"
-T[10665]="Royal Apothecary Society"
-T[10680]="Blackhand Legion"
-T[10681]="Blackhand Legion"
-T[10742]="Blackhand Legion"
-T[10781]="Undercity Census"
-T[10782]="Stormwind Census"
-T[10799]="The Cursed"
-T[10827]="Cult of the Damned"
-T[10839]="The Argent Dawn"
-T[10840]="The Argent Dawn"
-T[10856]="The Argent Dawn"
-T[10857]="The Argent Dawn"
-T[10882]="Vengeance"
-T[10897]="Hippogryph Master"
-T[10898]="Blackhand Legion"
-T[10899]="Blackhand Legion Armorsmith"
-T[10920]="Emerald Circle"
-T[10921]="Emerald Circle"
-T[10922]="Emerald Circle"
-T[10923]="Emerald Circle"
-T[10924]="Emerald Circle"
-T[10930]="Hunter Trainer"
-T[10993]="Journeyman Engineer"
-T[11017]="Artisan Engineer"
-T[11022]="House of Barov"
-T[11023]="House of Barov"
-T[11024]="Jessir's Pet"
-T[11025]="Journeyman Engineer"
-T[11026]="Journeyman Engineer"
-T[11028]="Journeyman Engineer"
-T[11029]="Expert Engineer"
-T[11031]="Expert Engineer"
-T[11034]="The Argent Dawn"
-T[11035]="The Argent Dawn"
-T[11036]="The Argent Dawn"
-T[11037]="Journeyman Engineer"
-T[11038]="The Argent Dawn"
-T[11039]="The Argent Dawn"
-T[11040]="The Night Watch"
-T[11041]="Journeyman Alchemist"
-T[11042]="Expert Alchemist"
-T[11044]="Journeyman Alchemist Trainer"
-T[11046]="Journeyman Alchemist"
-T[11047]="Journeyman Alchemist"
-T[11048]="Journeyman Tailor"
-T[11049]="Expert Tailor"
-T[11050]="Journeyman Tailor"
-T[11051]="Journeyman Tailor"
-T[11052]="Master Tailor"
-T[11063]="The Argent Dawn"
-T[11065]="Journeyman Enchanter"
-T[11066]="Journeyman Enchanter"
-T[11067]="Journeyman Enchanter"
-T[11068]="Journeyman Enchanter"
-T[11069]="Stable Master"
-T[11070]="Journeyman Enchanter"
-T[11071]="Journeyman Enchanter"
-T[11072]="Artisan Enchanter"
-T[11073]="Master Enchanter"
-T[11074]="Artisan Enchanter"
-T[11081]="Expert Leatherworker"
-T[11083]="Journeyman Leatherworker"
-T[11084]="Expert Leatherworker"
-T[11096]="Journeyman Leatherworker"
-T[11097]="Master Leatherworking Trainer"
-T[11098]="Master Leatherworker"
-T[11099]="The Argent Dawn"
-T[11102]="The Argent Dawn"
-T[11103]="Innkeeper"
-T[11104]="Stable Master"
-T[11105]="Stable Master"
-T[11106]="Innkeeper"
-T[11116]="Innkeeper"
-T[11117]="Stable Master"
-T[11118]="Innkeeper"
-T[11119]="Stable Master"
-T[11137]="Weaponsmith"
-T[11138]="Hippogryph Master"
-T[11139]="Wind Rider Master"
-T[11146]="Special Weapon Crafter"
-T[11177]="Armorsmith"
-T[11178]="Weaponsmith"
-T[11181]="Kaerbrus' Pet"
-T[11182]="Heavy Armor Merchant"
-T[11183]="Light Armor Merchant"
-T[11184]="Weaponsmith & Gunsmith"
-T[11185]="Engineering Supplies"
-T[11186]="Mining Supplies"
-T[11187]="Food & Drink"
-T[11188]="Alchemy Supplies"
-T[11189]="Trade Goods Supplies"
-T[11194]="The Argent Dawn"
-T[11218]="Druid of the Claw"
-T[11261]="The Butcher"
-T[11316]="Waste Management"
-T[11326]="Lord of Terror"
-T[11387]="Sandfury Troll Ambassador"
-T[11388]="Witherbark Troll Ambassador"
-T[11389]="Bloodscalp Troll Ambassador"
-T[11390]="Skullsplitter Troll Ambassador"
-T[11391]="Vilebranch Troll Ambassador"
-T[11397]="Priest Trainer"
-T[11401]="Priest Trainer"
-T[11406]="Priest Trainer"
-T[11517]="Ragefire Chieftain"
-T[11536]="The Argent Dawn"
-T[11696]="Wintersaber Trainers"
-T[11699]="King of Stormwind"
-T[11701]="Ravasaur Trainers"
-T[11702]="Ravasaur Trainers"
-T[11703]="Mail Armor Merchant"
-T[11798]="Thunder Bluff Flight Master"
-T[11800]="Darnassus Flight Master"
-T[11803]="Twilight's Hammer"
-T[11804]="Twilight's Hammer"
-T[11805]="The Cenarion Circle"
-T[11833]="Magatha's Servant"
-T[11863]="The Argent Dawn"
-T[11865]="Weapon Master"
-T[11866]="Weapon Master"
-T[11867]="Weapon Master"
-T[11868]="Weapon Master"
-T[11869]="Weapon Master"
-T[11870]="Weapon Master"
-T[11874]="Superior Leatherworker"
-T[11878]="Champion of the Banshee Queen"
-T[11880]="Twilight's Hammer"
-T[11881]="Twilight's Hammer"
-T[11882]="Twilight's Hammer"
-T[11883]="Twilight's Hammer"
-T[11899]="Wind Rider Master"
-T[11900]="Wind Rider Master"
-T[11901]="Wind Rider Master"
-T[11946]="Frostwolf General"
-T[11947]="Frostwolf Captain"
-T[11948]="Stormpike General"
-T[11949]="Stormpike Captain"
-T[11958]="Argent Dawn"
-T[11980]="Dragonmaw Chieftain"
-T[12019]="Food & Drink Merchant"
-T[12020]="Artisan Alchemist"
-T[12021]="General Goods"
-T[12022]="Trade Supplies"
-T[12023]="Light Armor Merchant"
-T[12024]="Weaponsmith"
-T[12025]="Herbalist"
-T[12026]="Food & Drink Merchant"
-T[12027]="General Goods Vendor"
-T[12028]="Trade Supplies"
-T[12029]="Bowyer"
-T[12030]="Skinning Trainer"
-T[12031]="Fishing Supplies"
-T[12032]="Fisherman"
-T[12033]="Cooking Supplies"
-T[12035]="Miner"
-T[12036]="General Goods"
-T[12038]="Cooking Supplies"
-T[12039]="Butcher"
-T[12040]="Armorsmith"
-T[12042]="Druid Trainer"
-T[12043]="Trade Supplies"
-T[12044]="Blacksmithing & Mining Supplies"
-T[12045]="Axecrafter"
-T[12126]="Order of the Silver Hand"
-T[12136]="Zeppelin Master"
-T[12137]="Zeppelin Master"
-T[12196]="Innkeeper"
-T[12197]="Alterac Valley Battlemaster"
-T[12198]="Arathi Basin Battlemaster"
-T[12239]="The Second Kahn"
-T[12240]="The First Kahn"
-T[12241]="The Third Kahn"
-T[12242]="The Fourth Kahn"
-T[12243]="The Fifth Kahn"
-T[12336]="Scarlet Crusade Emissary"
-T[12339]="The Scarlet Oracle"
-T[12383]="Prairie Dog"
-T[12425]="SI:7"
-T[12480]="Captain of the Guard"
-T[12481]="Stormwind Recruiter"
-T[12577]="Hippogryph Master"
-T[12578]="Hippogryph Master"
-T[12596]="Gryphon Master"
-T[12616]="Wind Rider Master"
-T[12617]="Gryphon Master"
-T[12636]="Bat Handler"
-T[12736]="The Earthen Ring"
-T[12740]="Wind Rider Master"
-T[12776]="Demon Trainer"
-T[12777]="Armor Quartermaster"
-T[12781]="Officer Accessories Quartermaster"
-T[12782]="Weapons Quartermaster"
-T[12783]="Mount Vendor"
-T[12784]="Reagent Vendor"
-T[12785]="Food and Drink"
-T[12792]="Armor Quartermaster"
-T[12793]="Officer Accessories Quartermaster"
-T[12794]="Food and Drink"
-T[12795]="Reagent Vendor"
-T[12796]="Mount Quartermaster"
-T[12799]="Accessories Quartermaster"
-T[12805]="Accessories Quartermaster"
-T[12807]="Demon Master"
-T[12920]="Trauma Surgeon"
-T[12939]="Trauma Surgeon"
-T[12941]="Trade Supplies"
-T[12942]="Leatherworking Supplies"
-T[12943]="Leatherworking Supplies"
-T[12944]="The Thorium Brotherhood"
-T[12956]="Leatherworking Supplies"
-T[12957]="Trade Supplier"
-T[12958]="Trade Supplies"
-T[12959]="General Goods Vendor"
-T[12960]="General Goods"
-T[12961]="Fisherman"
-T[12962]="Fish Merchant & Supplies"
-T[12997]="Rat Extermination Specialist"
-T[13082]="Giver of the Beatings"
-T[13084]="Weapon Master"
-T[13177]="Wind Rider Master"
-T[13216]="Stormpike Supply Officer"
-T[13217]="Stormpike Supply Officer"
-T[13218]="Frostwolf Supply Officer"
-T[13219]="Frostwolf Supply Officer"
-T[13220]="The Cenarion Circle"
-T[13283]="Rogue Trainer"
-T[13417]="Shaman Trainer"
-T[13418]="Smokywood Pastures"
-T[13420]="Smokywood Pastures"
-T[13429]="Smokywood Pastures"
-T[13430]="Smokywood Pastures"
-T[13431]="Smokywood Pastures"
-T[13432]="Smokywood Pastures"
-T[13433]="Smokywood Pastures"
-T[13434]="Smokywood Pastures"
-T[13435]="Smokywood Pastures"
-T[13436]="Smokywood Pastures"
-T[13476]="Potions, Scrolls and Reagents"
-T[13616]="Stable Master"
-T[13617]="Stable Master"
-T[13656]="Twilight's Hammer"
-T[13738]="The Fifth Kahn"
-T[13739]="The Fourth Kahn"
-T[13740]="The Third Kahn"
-T[13741]="The Second Kahn"
-T[13742]="The First Kahn"
-T[13843]="Stormpike Guard Recruitment Officer"
-T[13856]="Click me to clear res effects"
-T[13857]="Click me to clear res effects"
-T[13917]="Banker"
-T[14018]="Winterax Hero"
-T[14042]="Binder of the Moro'gai"
-T[14143]="The Moro'gai"
-T[14144]="The Moro'gai"
-T[14145]="The Moro'gai"
-T[14146]="The Moro'gai"
-T[14147]="The Moro'gai"
-T[14148]="The Moro'gai"
-T[14161]="The Moro'gai"
-T[14162]="100FR Arcane"
-T[14185]="Bounty Hunter"
-T[14186]="Bounty Hunter"
-T[14187]="Bounty Hunter"
-T[14188]="Bounty Hunter"
-T[14224]="Long Distance Recovery Unit"
-T[14242]="Wind Rider Master"
-T[14301]="Bowyer"
-T[14322]="The Drunk"
-T[14352]="Agent of Therazane"
-T[14435]="The Wind Seeker"
-T[14470]="Niby's Minion"
-T[14479]="Twilight's Hammer"
-T[14480]="Sweet Treats"
-T[14481]="Sweet Treats"
-T[14486]="Kel'Thuzad's Minion"
-T[14492]="The Surveyor"
-T[14497]="Orphanage Matron"
-T[14528]="Simone's Pet"
-T[14538]="Simone's Pet"
-T[14567]="The Thorium Brotherhood"
-T[14581]="Weapons Quartermaster"
-T[14622]="The Thorium Brotherhood"
-T[14624]="The Thorium Brotherhood"
-T[14625]="The Thorium Brotherhood"
-T[14626]="The Thorium Brotherhood"
-T[14627]="The Thorium Brotherhood"
-T[14628]="The Thorium Brotherhood"
-T[14634]="The Thorium Brotherhood"
-T[14722]="Alliance Cloth Quartermaster"
-T[14723]="Alliance Cloth Quartermaster"
-T[14724]="Alliance Cloth Quartermaster"
-T[14725]="Alliance Cloth Quartermaster"
-T[14726]="Horde Cloth Quartermaster"
-T[14727]="Horde Cloth Quartermaster"
-T[14728]="Horde Cloth Quartermaster"
-T[14729]="Horde Cloth Quartermaster"
-T[14731]="Innkeeper"
-T[14737]="Blacksmithing Supplies"
-T[14738]="Cooking Supplier"
-T[14739]="Reagent Vendor"
-T[14740]="Fishing Trainer & Supplies"
-T[14741]="Stable Master"
-T[14742]="Unbalanced Engineer"
-T[14743]="Engineer"
-T[14753]="Silverwing Supply Officer"
-T[14754]="Warsong Supply Officer"
-T[14828]="Darkmoon Faire Ticket Redemption"
-T[14832]="The Strongest Woman Alive!"
-T[14833]="He Who Never Forgets!"
-T[14842]="Darkmoon Faire Barker"
-T[14843]="Darkmoon Faire Barker"
-T[14844]="Darkmoon Faire Drink Vendor"
-T[14845]="Darkmoon Faire Food Vendor"
-T[14846]="Darkmoon Faire Exotic Goods"
-T[14847]="Darkmoon Faire Cards & Exotic Goods"
-T[14875]="Hand of Rastakhan"
-T[14885]="Designer Extraordinaire"
-T[14910]="Servitor of Rastakhan"
-T[14921]="Zandalar Supplies and Repair"
-T[14942]="Alterac Valley Battlemaster"
-T[14961]="Smokywood Pastures"
-T[14962]="Smokywood Pastures"
-T[14963]="Smokywood Pastures"
-T[14964]="Smokywood Pastures"
-T[14981]="Warsong Gulch Battlemaster"
-T[14982]="Warsong Gulch Battlemaster"
-T[15006]="Arathi Basin Battlemaster"
-T[15007]="Arathi Basin Battlemaster"
-T[15008]="Arathi Basin Battlemaster"
-T[15070]="Servitor of Zanza"
-T[15077]="Fishmaster"
-T[15078]="Fishmaster Apprentice"
-T[15080]="Hand of Rastakhan"
-T[15116]="Fishing Promoter"
-T[15119]="Fishing Promoter"
-T[15123]="Designer Extraordinaire"
-T[15124]="Smokywood Pastures"
-T[15125]="Smokywood Pastures"
-T[15126]="Defilers Supply Officer"
-T[15127]="League of Arathor Supply Officer"
-T[15131]="Stable Master"
-T[15165]="Fashion Designer"
-T[15172]="Brann Bronzebeard's Pet Monkey"
-T[15174]="Innkeeper"
-T[15175]="Reagent Vendor"
-T[15176]="Blacksmith"
-T[15177]="Hippogryph Master"
-T[15178]="Wind Rider Master"
-T[15179]="General Trade Goods Vendor"
-T[15182]="Captain of the Guard"
-T[15200]="Twilight's Hammer"
-T[15202]="Twilight's Hammer"
-T[15203]="Abyssal High Council"
-T[15204]="Abyssal High Council"
-T[15205]="Abyssal High Council"
-T[15206]="Abyssal Council"
-T[15207]="Abyssal Council"
-T[15208]="Abyssal Council"
-T[15209]="Abyssal Council"
-T[15210]="Abyssal Council"
-T[15211]="Abyssal Council"
-T[15212]="Abyssal Council"
-T[15213]="Twilight's Hammer"
-T[15215]="High Priestess of C'Thun"
-T[15220]="Abyssal Council"
-T[15223]="Abyssal Council"
-T[15286]="Hive'Regal Overlord"
-T[15288]="Hive'Ashi Overlord"
-T[15290]="Hive'Zora Overlord"
-T[15303]="Darkmoon Faire Cannoneer"
-T[15305]="Abyssal High Council"
-T[15307]="Abyssal Council"
-T[15308]="Twilight's Hammer"
-T[15315]="Weapon Merchant"
-T[15353]="Hallow's End Treats"
-T[15354]="Hallow's End Treats"
-T[15383]="Copper Bar Collector"
-T[15419]="Enchanting Supplier"
-T[15431]="Iron Bar Collector"
-T[15432]="Thorium Bar Collector"
-T[15434]="Stranglekelp Collector"
-T[15437]="Purple Lotus Collector"
-T[15440]="Ironforge Brigade Captain"
-T[15445]="Arthas' Tears Collector"
-T[15446]="Light Leather Collector"
-T[15448]="Medium Leather Collector"
-T[15450]="Thick Leather Collector"
-T[15451]="Linen Bandage Collector"
-T[15452]="Silk Bandage Collector"
-T[15453]="Runecloth Bandage Collector"
-T[15455]="Rainbow Fin Albacore Collector"
-T[15456]="Roast Raptor Collector"
-T[15457]="Spotted Yellowtail Collector"
-T[15458]="Alliance Ambassador"
-T[15459]="Copper Bar Collector"
-T[15460]="Tin Bar Collector"
-T[15469]="Mithril Bar Collector"
-T[15477]="Peacebloom Collector"
-T[15502]="Brood of Malygos"
-T[15503]="Brood of Alexstrasza"
-T[15504]="Brood of Ysera"
-T[15508]="Firebloom Collector"
-T[15512]="Purple Lotus Collector"
-T[15515]="Heavy Leather Collector"
-T[15522]="Thick Leather Collector"
-T[15525]="Rugged Leather Collector"
-T[15528]="Wool Bandage Collector"
-T[15529]="Mageweave Bandage Collector"
-T[15530]="Twilight's Hammer"
-T[15532]="Runecloth Bandage Collector"
-T[15533]="Lean Wolf Steak Collector"
-T[15534]="Spotted Yellowtail Collector"
-T[15535]="Baked Salmon Collector"
-T[15539]="Horde Ambassador"
-T[15541]="Twilight's Hammer"
-T[15542]="Twilight's Hammer"
-T[15612]="Orgrimmar Legion Captain"
-T[15633]="High Priestess of Elune"
-T[15700]="War Effort Commander"
-T[15701]="War Effort Commander"
-T[15702]="War Effort Recruiter"
-T[15703]="War Effort Recruiter"
-T[15704]="War Effort Recruiter"
-T[15707]="War Effort Recruiter"
-T[15708]="War Effort Recruiter"
-T[15709]="War Effort Recruiter"
-T[15722]="Stable Master"
-T[15732]="Smokywood Pastures"
-T[15761]="Darkspear Commendations"
-T[15762]="Darnassus Commendations"
-T[15763]="Gnomeregan Commendations"
-T[15764]="Ironforge Commendations"
-T[15765]="Orgrimmar Commendations"
-T[15766]="Stormwind Commendations"
-T[15767]="Thunder Bluff Commendations"
-T[15768]="Undercity Commendations"
-T[15796]="Blackhand Legion Armorsmith"
-T[15801]="HOLDER OF THE GONG"
-T[15864]="Coin of Ancestry Collector"
-T[15909]="Coin of Ancestry Collector"
-T[16015]="Exotic Reagent Merchant"
-T[16019]="Panda Cub Caretaker"
-T[16023]="Panda Cub Caretaker"
-T[16062]="The Ashbringer"
-T[16094]="Stable Master"
-T[16095]="Malgen Longspear's Pet"
-T[16099]="Minion of Alex"
-T[16107]="Royal Apothecary Society"
-T[16112]="Brotherhood of the Light"
-T[16113]="Brotherhood of the Light"
-T[16114]="The Scarlet Crusade"
-T[16115]="Brotherhood of the Light"
-T[16116]="Brotherhood of the Light"
-T[16131]="The Scarlet Crusade"
-T[16132]="The Scarlet Crusade"
-T[16133]="The Scarlet Crusade"
-T[16134]="The Earthen Ring"
-T[16135]="Cenarion Circle"
-T[16156]="Stable Master"
-T[16212]="The Argent Dawn"
-T[16226]="Brotherhood of the Light"
-T[16227]="Flight Master"
-T[16228]="The Argent Dawn"
-T[16229]="The Argent Dawn"
-T[16241]="The Argent Dawn"
-T[16254]="The Argent Dawn"
-T[16255]="The Argent Dawn"
-T[16256]="Innkeeper"
-T[16281]="The Argent Dawn"
-T[16283]="Brotherhood of the Light"
-T[16284]="The Argent Dawn"
-T[16285]="The Argent Dawn"
-T[16359]="The Argent Dawn"
-T[16361]="The Argent Dawn"
-T[16365]="Brotherhood of the Light"
-T[16376]="Brotherhood of the Light"
-T[16378]="The Argent Dawn"
-T[16384]="The Argent Dawn"
-T[16387]="Hand of Sargeras"
-T[16395]="The Argent Dawn"
-T[16433]="The Argent Dawn"
-T[16434]="The Argent Dawn"
-T[16435]="The Argent Dawn"
-T[16436]="The Argent Dawn"
-T[16440]="The Ashbringer"
-T[16450]="CocaCola Ambassador"
-T[16454]="CocaCola Ambassador"
-T[16455]="CocaCola Ambassador"
-T[16458]="Innkeeper"
-T[16478]="The Argent Dawn"
-T[16484]="The Argent Dawn"
-T[16490]="The Argent Dawn"
-T[16493]="The Argent Dawn"
-T[16494]="The Argent Dawn"
-T[16495]="The Argent Dawn"
-T[16775]="The Ashbringer"
-T[16786]="The Argent Dawn"
-T[16787]="The Argent Dawn"
-T[16891]="Dawn Whisperer"
-T[16979]="Festival Supplies"
-T[16985]="Festival Supplies"
-T[16986]="Festival Supplies"
-T[16999]="Public Test Realm Bot"
-T[17078]="Cool Guy"
-T[17209]="Spectral Gryphon Master"
-T[17249]="The Black Flame"
-T[17598]="Ammunition Vendor"
-BayzUI_Data._Done("Names-enUS")
-end)
+if not (BayzUI_Data and BayzUI_Data._WantLocale and BayzUI_Data._WantLocale("enUS") and BayzUI_Data._RegisterPacked) then return end
+BayzUI_Data._RegisterPacked("Names-enUS", "sv", "quest", [=[
+2	Sharptalon's Claw
+5	Jitters' Growling Gut
+6	Bounty on Garrick Padfoot
+7	Kobold Camp Cleanup
+8	A Rogue's Deal
+9	The Killing Fields
+10	The Scrimshank Redemption
+11	Riverpaw Gnoll Bounty
+12	The People's Militia
+13	The People's Militia
+14	The People's Militia
+15	Investigate Echo Ridge
+16	Give Gerard a Drink
+17	Uldaman Reagent Run
+18	Brotherhood of Thieves
+19	Tharil'zun
+20	Blackrock Menace
+21	Skirmish at Echo Ridge
+22	Goretusk Liver Pie
+23	Ursangous's Paw
+24	Shadumbra's Head
+25	Stonetalon Standstill
+26	A Lesson to Learn
+27	A Lesson to Learn
+28	Trial of the Lake
+29	Trial of the Lake
+30	Trial of the Sea Lion
+31	Aquatic Form
+32	Rise of the Silithid
+33	Wolves Across the Border
+34	An Unwelcome Guest
+35	Further Concerns
+36	Westfall Stew
+37	Find the Lost Guards
+38	Westfall Stew
+39	Deliver Thomas' Report
+40	A Fishy Peril
+45	Discover Rolf's Fate
+46	Bounty on Murlocs
+47	Gold Dust Exchange
+48	Sweet Amber
+49	Sweet Amber
+50	Sweet Amber
+51	Sweet Amber
+52	Protect the Frontier
+53	Sweet Amber
+54	Report to Goldshire
+55	Morbent Fel
+56	The Night Watch
+57	The Night Watch
+58	The Night Watch
+59	Cloth and Leather Armor
+60	Kobold Candles
+61	Shipment to Stormwind
+62	The Fargodeep Mine
+63	Call of Water
+64	The Forgotten Heirloom
+65	The Defias Brotherhood
+66	The Legend of Stalvan
+67	The Legend of Stalvan
+68	The Legend of Stalvan
+69	The Legend of Stalvan
+70	The Legend of Stalvan
+71	Report to Thomas
+72	The Legend of Stalvan
+74	The Legend of Stalvan
+75	The Legend of Stalvan
+76	The Jasperlode Mine
+77	A Sticky Situation
+78	The Legend of Stalvan
+79	The Legend of Stalvan
+80	The Legend of Stalvan
+81	Ripple Delivery
+82	Noxious Lair Investigation
+83	Red Linen Goods
+84	Back to Billy
+85	Lost Necklace
+86	Pie for Billy
+87	Goldtooth
+88	Princess Must Die!
+89	The Everstill Bridge
+90	Seasoned Wolf Kabobs
+91	Solomon's Law
+92	Redridge Goulash
+93	Dusky Crab Cakes
+94	A Watchful Eye
+95	Sven's Revenge
+96	Call of Water
+97	The Legend of Stalvan
+98	The Legend of Stalvan
+99	Arugal's Folly
+100	Call of Water
+101	The Totem of Infliction
+102	Patrolling Westfall
+103	Keeper of the Flame
+104	The Coastal Menace
+105	Alas, Andorhal
+106	Young Lovers
+107	Note to William
+109	Report to Gryan Stoutmantle
+110	Insect Part Analysis
+111	Speak with Gramma
+112	Collecting Kelp
+113	Insect Part Analysis
+114	The Escape
+115	Shadow Magic
+116	Dry Times
+117	Thunderbrew Lager
+118	The Price of Shoes
+119	Return to Verner
+120	Messenger to Stormwind
+121	Messenger to Stormwind
+122	Underbelly Scales
+123	The Collector
+124	A Baying of Gnolls
+125	The Lost Tools
+126	Howling in the Hills
+127	Selling Fish
+128	Blackrock Bounty
+129	A Free Lunch
+130	Visit the Herbalist
+131	Delivering Daffodils
+132	The Defias Brotherhood
+133	Ghoulish Effigy
+134	Ogre Thieves
+135	The Defias Brotherhood
+136	Captain Sander's Hidden Treasure
+138	Captain Sander's Hidden Treasure
+139	Captain Sander's Hidden Treasure
+140	Captain Sander's Hidden Treasure
+141	The Defias Brotherhood
+142	The Defias Brotherhood
+143	Messenger to Westfall
+144	Messenger to Westfall
+145	Messenger to Darkshire
+146	Messenger to Darkshire
+147	Manhunt
+148	Supplies from Darkshire
+149	Ghost Hair Thread
+150	Murloc Poachers
+151	Poor Old Blanchy
+152	The Coast Isn't Clear
+153	Red Leather Bandanas
+154	Return the Comb
+155	The Defias Brotherhood
+156	Gather Rot Blossoms
+157	Deliver the Thread
+158	Zombie Juice
+159	Juice Delivery
+160	Note to the Mayor
+161	A Dark Threat Looms
+162	Rise of the Silithid
+163	Raven Hill
+164	Deliveries to Sven
+165	The Hermit
+166	The Defias Brotherhood
+167	Oh Brother. . .
+168	Collecting Memories
+169	Wanted: Gath'Ilzogg
+170	A New Threat
+171	A Warden of the Alliance
+172	Children's Week
+173	Worgen in the Woods
+174	Look To The Stars
+175	Look To The Stars
+176	Wanted:  "Hogger"
+177	Look To The Stars
+178	Theocritus' Retrieval
+179	Dwarven Outfitters
+180	Wanted: Lieutenant Fangore
+181	Look To The Stars
+182	The Troll Cave
+183	The Boar Hunter
+184	Furlbrow's Deed
+185	Tiger Mastery
+186	Tiger Mastery
+187	Tiger Mastery
+188	Tiger Mastery
+189	Bloodscalp Ears
+190	Panther Mastery
+191	Panther Mastery
+192	Panther Mastery
+193	Panther Mastery
+194	Raptor Mastery
+195	Raptor Mastery
+196	Raptor Mastery
+197	Raptor Mastery
+198	Supplies to Private Thorsen
+199	A Dark Threat Looms
+200	Bookie Herod
+201	Investigate the Camp
+202	Colonel Kurzen
+203	The Second Rebellion
+204	Bad Medicine
+205	Troll Witchery
+206	Mai'Zoth
+207	Kurzen's Mystery
+208	Big Game Hunter
+209	Skullsplitter Tusks
+210	Krazek's Cookery
+211	Alas, Andorhal
+212	A Meal Served Cold
+213	Hostile Takeover
+214	Red Silk Bandanas
+215	Jungle Secrets
+216	Between a Rock and a Thistlefur
+217	In Defense of the King's Lands
+218	The Stolen Journal
+219	Missing In Action
+220	Call of Water
+221	Worgen in the Woods
+222	Worgen in the Woods
+223	Worgen in the Woods
+224	In Defense of the King's Lands
+225	The Weathered Grave
+226	Wolves at Our Heels
+227	Morgan Ladimore
+228	Mor'Ladim
+229	The Daughter Who Lived
+230	Sven's Camp
+231	A Daughter's Love
+232	Errand for Apothecary Zinge
+233	Coldridge Valley Mail Delivery
+234	Coldridge Valley Mail Delivery
+235	The Ashenvale Hunt
+237	In Defense of the King's Lands
+238	Errand for Apothecary Zinge
+239	Westbrook Garrison Needs Help!
+240	Return to Jitters
+243	Into the Field
+244	Encroaching Gnolls
+245	Eight-Legged Menaces
+246	Assessing the Threat
+247	The Hunt Completed
+248	Looking Further
+249	Morganth
+250	A Dark Threat Looms
+251	Translate Abercrombie's Note
+252	Translation to Ello
+253	Bride of the Embalmer
+254	Digging Through the Dirt
+255	Mercenaries
+256	WANTED: Chok'sul
+257	A Hunter's Boast
+258	A Hunter's Challenge
+261	Down the Scarlet Path
+262	The Shadowy Figure
+263	In Defense of the King's Lands
+264	Until Death Do Us Part
+265	The Shadowy Search Continues
+266	Inquire at the Inn
+267	The Trogg Threat
+268	Return to Sven
+269	Seeking Wisdom
+270	The Doomed Fleet
+271	Vyrin's Revenge
+272	Trial of the Sea Lion
+273	Resupplying the Excavation
+274	A Dark Threat Looms
+275	Blisters on The Land
+276	Tramping Paws
+277	Fire Taboo
+278	A Dark Threat Looms
+279	Claws from the Deep
+280	A Dark Threat Looms
+281	Reclaiming Goods
+282	Senir's Observations
+283	A Dark Threat Looms
+284	The Search Continues
+285	Search More Hovels
+286	Return the Statuette
+287	Frostmane Hold
+288	The Third Fleet
+289	The Cursed Crew
+290	Lifting the Curse
+291	The Reports
+292	The Eye of Paleth
+293	Cleansing the Eye
+294	Ormer's Revenge
+295	Ormer's Revenge
+296	Ormer's Revenge
+297	Gathering Idols
+298	Excavation Progress Report
+299	Uncovering the Past
+301	Report to Ironforge
+302	Powder to Ironband
+303	The Dark Iron War
+304	A Grim Task
+305	In Search of The Excavation Team
+306	In Search of The Excavation Team
+307	Filthy Paws
+308	Distracting Jarven
+309	Protecting the Shipment
+310	Bitter Rivals
+311	Return to Marleth
+312	Tundra MacGrann's Stolen Stash
+313	The Grizzled Den
+314	Protecting the Herd
+315	The Perfect Stout
+317	Stocking Jetsteam
+318	Evershine
+319	A Favor for Evershine
+320	Return to Bellowfiz
+321	Lightforge Iron
+322	Blessed Arm
+323	Proving Your Worth
+324	The Lost Ingots
+325	Armed and Ready
+328	The Hidden Key
+329	The Spy Revealed!
+330	Patrol Schedules
+331	Report to Doren
+332	Wine Shop Advert
+333	Harlan Needs a Resupply
+334	Package for Thurman
+335	A Noble Brew
+336	A Noble Brew
+337	An Old History Book
+338	The Green Hills of Stranglethorn
+339	Chapter I
+340	Chapter II
+341	Chapter III
+342	Chapter IV
+343	Speaking of Fortitude
+344	Brother Paxton
+345	Ink Supplies
+346	Return to Kristoff
+347	Rethban Ore
+348	Stranglethorn Fever
+349	Stranglethorn Fever
+350	Look to an Old Friend
+351	Find OOX-17/TN!
+353	Stormpike's Delivery
+354	Deaths in the Family
+355	Speak with Sevren
+356	Rear Guard Patrol
+357	The Lich's Identity
+358	Graverobbers
+359	Forsaken Duties
+360	Return to the Magistrate
+361	A Letter Undelivered
+362	The Haunted Mills
+363	Rude Awakening
+364	The Mindless Ones
+365	Fields of Grief
+366	Return the Book
+367	A New Plague
+368	A New Plague
+369	A New Plague
+370	At War With The Scarlet Crusade
+371	At War With The Scarlet Crusade
+372	At War With The Scarlet Crusade
+373	The Unsent Letter
+374	Proof of Demise
+375	The Chill of Death
+376	The Damned
+377	Crime and Punishment
+378	The Fury Runs Deep
+379	Slake That Thirst
+380	Night Web's Hollow
+381	The Scarlet Crusade
+382	The Red Messenger
+383	Vital Intelligence
+384	Beer Basted Boar Ribs
+385	Crocolisk Hunting
+386	What Comes Around...
+387	Quell The Uprising
+388	The Color of Blood
+389	Bazil Thredd
+391	The Stockade Riots
+392	The Curious Visitor
+393	Shadow of the Past
+394	The Head of the Beast
+395	Brotherhood's End
+396	An Audience with the King
+397	You Have Served Us Well
+398	Wanted: Maggot Eye
+399	Humble Beginnings
+400	Tools for Steelgrill
+401	Wait for Sirra to Finish
+403	Guarded Thunderbrew Barrel
+404	A Putrid Task
+405	The Prodigal Lich
+407	Fields of Grief
+408	The Family Crypt
+409	Proving Allegiance
+410	The Dormant Shade
+411	The Prodigal Lich Returns
+412	Operation Recombobulation
+413	Shimmer Stout
+414	Stout to Kadrell
+415	Rejold's New Brew
+416	Rat Catching
+417	A Pilot's Revenge
+418	Thelsamar Blood Sausages
+419	The Lost Pilot
+420	Senir's Observations
+421	Prove Your Worth
+422	Arugal's Folly
+423	Arugal's Folly
+424	Arugal's Folly
+425	Ivar the Foul
+426	The Mills Overrun
+427	At War With The Scarlet Crusade
+428	Lost Deathstalkers
+429	Wild Hearts
+430	Return to Quinn
+431	Candles of Beckoning
+432	Those Blasted Troggs!
+433	The Public Servant
+434	The Attack!
+435	Escorting Erland
+436	Ironband's Excavation
+437	The Dead Fields
+438	The Decrepit Ferry
+439	Rot Hide Clues
+440	The Engraved Ring
+441	Raleigh and the Undercity
+442	Assault on Fenris Isle
+443	Rot Hide Ichor
+444	Rot Hide Origins
+445	Delivery to Silverpine Forest
+446	Thule Ravenclaw
+447	A Recipe For Death
+448	Report to Hadrec
+449	The Deathstalkers' Report
+450	A Recipe For Death
+451	A Recipe For Death
+452	Pyrewood Ambush
+453	Finding the Shadowy Figure
+454	After the Ambush
+455	The Algaz Gauntlet
+456	The Balance of Nature
+457	The Balance of Nature
+458	The Woodland Protector
+459	The Woodland Protector
+460	Resting in Pieces
+461	The Hidden Niche
+463	The Greenwarden
+464	War Banners
+465	Nek'rosh's Gambit
+466	Search for Incendicite
+467	Stonegear's Search
+468	Report to Mountaineer Rockgar
+469	Daily Delivery
+470	Digging Through the Ooze
+471	Apprentice's Duties
+472	Fall of Dun Modr
+473	Report to Captain Stoutfist
+474	Defeat Nek'rosh
+475	A Troubling Breeze
+476	Gnarlpine Corruption
+477	Border Crossings
+478	Maps and Runes
+479	Ambermill Investigations
+480	The Weaver
+481	Dalar's Analysis
+482	Dalaran's Intentions
+483	The Relics of Wakening
+484	Young Crocolisk Skins
+485	Find OOX-09/HL!
+486	Ursal the Mauler
+487	The Road to Darnassus
+488	Zenn's Bidding
+489	Seek Redemption!
+490	Bounty: Gnarlpine Furbolg
+491	Wand to Bethor
+492	A New Plague
+493	Journey to Hillsbrad Foothills
+494	Time To Strike
+495	The Crown of Will
+496	Elixir of Suffering
+498	The Rescue
+499	Elixir of Suffering
+500	Crushridge Bounty
+501	Elixir of Pain
+502	Elixir of Pain
+503	Gol'dir
+504	Crushridge Warmongers
+505	Syndicate Assassins
+506	Blackmoore's Legacy
+507	Lord Aliden Perenolde
+508	Taretha's Gift
+509	Elixir of Agony
+510	Foreboding Plans
+511	Encrypted Letter
+512	Noble Deaths
+513	Elixir of Agony
+514	Letter to Stormpike
+515	Elixir of Agony
+516	Beren's Peril
+517	Elixir of Agony
+518	The Crown of Will
+519	The Crown of Will
+520	The Crown of Will
+521	The Crown of Will
+522	Assassin's Contract
+523	Baron's Demise
+524	Elixir of Agony
+525	Further Mysteries
+526	Lightforge Ingots
+527	Battle of Hillsbrad
+528	Battle of Hillsbrad
+529	Battle of Hillsbrad
+530	A Husband's Revenge
+531	Vyrin's Revenge
+532	Battle of Hillsbrad
+533	Infiltration
+535	Valik
+536	Down the Coast
+537	Dark Council
+538	Southshore
+539	Battle of Hillsbrad
+540	Preserving Knowledge
+541	Battle of Hillsbrad
+542	Return to Milton
+543	The Perenolde Tiara
+544	Prison Break In
+545	Dalaran Patrols
+546	Souvenirs of Death
+547	Humbert's Sword
+549	WANTED: Syndicate Personnel
+550	Battle of Hillsbrad
+551	The Ensorcelled Parchment
+552	Helcular's Revenge
+553	Helcular's Revenge
+554	Stormpike's Deciphering
+555	Soothing Turtle Bisque
+556	Stone Tokens
+557	Bracers of Binding
+558	Jaina's Autograph
+559	Farren's Proof
+560	Farren's Proof
+561	Farren's Proof
+562	Stormwind Ho!
+563	Reassignment
+564	Costly Menace
+565	Bartolo's Yeti Fur Cloak
+566	WANTED: Baron Vardus
+567	Dangerous!
+568	The Defense of Grom'gol
+569	The Defense of Grom'gol
+570	Mok'thardin's Enchantment
+571	Mok'thardin's Enchantment
+572	Mok'thardin's Enchantment
+573	Mok'thardin's Enchantment
+574	Special Forces
+575	Supply and Demand
+576	Keep An Eye Out
+577	Some Assembly Required
+578	The Stone of the Tides
+579	Stormwind Library
+580	Whiskey Slim's Lost Grog
+581	Hunt for Yenniku
+582	Headhunting
+583	Welcome to the Jungle
+584	Bloodscalp Clan Heads
+585	Speaking with Nezzliok
+586	Speaking with Gan'zulah
+587	Up to Snuff
+588	The Fate of Yenniku
+589	The Singing Crystals
+590	A Rogue's Deal
+591	The Mind's Eye
+592	Saving Yenniku
+593	Filling the Soul Gem
+594	Message in a Bottle
+595	The Bloodsail Buccaneers
+596	Bloody Bone Necklaces
+597	The Bloodsail Buccaneers
+598	Split Bone Necklace
+599	The Bloodsail Buccaneers
+600	Venture Company Mining
+601	Water Elementals
+602	Magical Analysis
+603	Ansirem's Key
+604	The Bloodsail Buccaneers
+605	Singing Blue Shards
+606	Scaring Shaky
+607	Return to MacKinley
+608	The Bloodsail Buccaneers
+609	Voodoo Dues
+610	"Pretty Boy" Duncan
+611	The Curse of the Tides
+613	Cracking Maury's Foot
+614	The Captain's Chest
+615	The Captain's Cutlass
+616	The Haunted Isle
+617	Akiris by the Bundle
+618	Facing Negolash
+619	Enticing Negolash
+621	Zanzil's Secret
+622	Return to Corporal Kaleb
+623	Akiris by the Bundle
+624	Cortello's Riddle
+625	Cortello's Riddle
+626	Cortello's Riddle
+627	Favor for Krazek
+628	Excelsior
+629	The Vile Reef
+630	Message in a Bottle
+631	The Thandol Span
+632	The Thandol Span
+633	The Thandol Span
+634	Plea To The Alliance
+635	Crystal in the Mountains
+637	Sully Balloo's Letter
+638	Trollbane
+639	Sigil of Strom
+640	The Broken Sigil
+641	Sigil of Thoradin
+642	The Princess Trapped
+643	Sigil of Arathor
+644	Sigil of Trollbane
+645	Trol'kalar
+646	Trol'kalar
+647	MacKreel's Moonshine
+648	Rescue OOX-17/TN!
+649	Ripple Recovery
+650	Ripple Recovery
+651	Stones of Binding
+652	Breaking the Keystone
+653	Myzrael's Allies
+654	Tanaris Field Sampling
+655	Hammerfall
+656	Summoning the Princess
+657	Hints of a New Plague?
+658	Hints of a New Plague?
+659	Hints of a New Plague?
+660	Hints of a New Plague?
+661	Hints of a New Plague?
+662	Deep Sea Salvage
+663	Land Ho!
+664	Drowned Sorrows
+665	Sunken Treasure
+666	Sunken Treasure
+667	Death From Below
+668	Sunken Treasure
+669	Sunken Treasure
+670	Sunken Treasure
+671	Foul Magics
+672	Raising Spirits
+673	Foul Magics
+674	Raising Spirits
+675	Raising Spirits
+676	The Hammer May Fall
+677	Call to Arms
+678	Call to Arms
+679	Call to Arms
+680	The Real Threat
+681	Northfold Manor
+682	Stromgarde Badges
+683	Sara Balloo's Plea
+684	Wanted!  Marez Cowl
+685	Wanted!  Otto and Falconcrest
+686	A King's Tribute
+687	Theldurin the Lost
+688	Myzrael's Allies
+689	A King's Tribute
+690	Malin's Request
+691	Worth Its Weight in Gold
+692	The Lost Fragments
+693	Wand over Fist
+694	Trelane's Defenses
+695	An Apprentice's Enchantment
+696	Attack on the Tower
+697	Malin's Request
+698	Lack of Surplus
+699	Lack of Surplus
+700	A King's Tribute
+701	Guile of the Raptor
+702	Guile of the Raptor
+703	Barbecued Buzzard Wings
+704	Agmond's Fate
+705	Pearl Diving
+706	Fiery Blaze Enchantments
+707	Ironband Wants You!
+708	The Black Box
+709	Solution to Doom
+710	Study of the Elements: Rock
+711	Study of the Elements: Rock
+712	Study of the Elements: Rock
+713	Coolant Heads Prevail
+714	Gyro... What?
+715	Liquid Stone
+716	Stone Is Better than Cloth
+717	Tremors of the Earth
+718	Mirages
+719	A Dwarf and His Tools
+720	A Sign of Hope
+721	A Sign of Hope
+722	Amulet of Secrets
+723	Prospect of Faith
+724	Prospect of Faith
+725	Passing Word of a Threat
+726	Passing Word of a Threat
+727	To Ironforge for Yagyin's Digest
+728	To the Undercity for Yagyin's Digest
+729	The Absent Minded Prospector
+730	Trouble In Darkshore?
+731	The Absent Minded Prospector
+732	Tremors of the Earth
+733	Scrounging
+734	This Is Going to Be Hard
+735	The Star, the Hand and the Heart
+736	The Star, the Hand and the Heart
+737	Forbidden Knowledge
+738	Find Agmond
+739	Murdaloc
+741	The Absent Minded Prospector
+742	The Ashenvale Hunt
+743	Dangers of the Windfury
+744	Preparation for Ceremony
+745	Sharing the Land
+746	Dwarven Digging
+747	The Hunt Begins
+748	Poison Water
+749	The Ravaged Caravan
+750	The Hunt Continues
+751	The Ravaged Caravan
+752	A Humble Task
+753	A Humble Task
+754	Winterhoof Cleansing
+755	Rites of the Earthmother
+756	Thunderhorn Totem
+757	Rite of Strength
+758	Thunderhorn Cleansing
+759	Wildmane Totem
+760	Wildmane Cleansing
+761	Swoop Hunting
+762	An Ambassador of Evil
+763	Rites of the Earthmother
+764	The Venture Co.
+765	Supervisor Fizsprocket
+766	Mazzranache
+767	Rite of Vision
+768	Gathering Leather
+769	Kodo Hide Bag
+770	The Demon Scarred Cloak
+771	Rite of Vision
+772	Rite of Vision
+773	Rite of Wisdom
+775	Journey into Thunder Bluff
+776	Rites of the Earthmother
+777	This Is Going to Be Hard
+778	This Is Going to Be Hard
+779	Seal of the Earth
+780	The Battleboars
+781	Attack on Camp Narache
+782	Broken Alliances
+783	A Threat Within
+784	Vanquish the Betrayers
+786	Thwarting Kolkar Aggression
+787	The New Horde
+788	Cutting Teeth
+789	Sting of the Scorpid
+790	Sarkoth
+791	Carry Your Weight
+792	Vile Familiars
+793	Broken Alliances
+794	Burning Blade Medallion
+795	Seal of the Earth
+804	Sarkoth
+805	Report to Sen'jin Village
+806	Dark Storms
+808	Minshina's Skull
+809	Ak'Zeloth
+812	Need for a Cure
+813	Finding the Antidote
+815	Break a Few Eggs
+816	Lost But Not Forgotten
+817	Practical Prey
+818	A Solvent Spirit
+819	Chen's Empty Keg
+821	Chen's Empty Keg
+822	Chen's Empty Keg
+823	Report to Orgnil
+824	Je'neu of the Earthen Ring
+825	From The Wreckage....
+826	Zalazane
+827	Skull Rock
+828	Margoz
+829	Neeru Fireblade
+830	The Admiral's Orders
+831	The Admiral's Orders
+832	Burning Shadows
+833	A Sacred Burial
+834	Winds in the Desert
+835	Securing the Lines
+836	Rescue OOX-09/HL!
+837	Encroachment
+838	Scholomance
+840	Conscript of the Horde
+841	Another Power Source?
+842	Crossroads Conscription
+843	Gann's Reclamation
+844	Plainstrider Menace
+845	The Zhevra
+846	Revenge of Gann
+847	Guile of the Raptor
+848	Fungal Spores
+849	Revenge of Gann
+850	Kolkar Leaders
+851	Verog the Dervish
+852	Hezrul Bloodmark
+853	Apothecary Zamah
+854	Journey to the Crossroads
+855	Centaur Bracers
+857	The Tear of the Moons
+858	Ignition
+860	Sergra Darkthorn
+861	The Hunter's Way
+862	Dig Rat Stew
+863	The Escape
+864	Return to Apothecary Zinge
+865	Raptor Horns
+866	Root Samples
+867	Harpy Raiders
+868	Egg Hunt
+869	Raptor Thieves
+870	The Forgotten Pools
+871	Disrupt the Attacks
+872	The Disruption Ends
+873	Isha Awak
+874	Mahren Skyseer
+875	Harpy Lieutenants
+876	Serena Bloodfeather
+877	The Stagnant Oasis
+878	Tribes at War
+879	Betrayal from Within
+880	Altered Beings
+881	Echeyakee
+882	Ishamuhale
+883	Lakota'mani
+884	Owatanka
+885	Washte Pawne
+886	The Barrens Oases
+887	Southsea Freebooters
+888	Stolen Booty
+889	Spirit of the Wind
+890	The Missing Shipment
+891	The Guns of Northwatch
+892	The Missing Shipment
+893	Weapons of Choice
+894	Samophlange
+895	WANTED: Baron Longshore
+896	Miner's Fortune
+897	The Harvester
+898	Free From the Hold
+899	Consumed by Hatred
+900	Samophlange
+901	Samophlange
+902	Samophlange
+903	Prowlers of the Barrens
+905	The Angry Scytheclaws
+906	Betrayal from Within
+907	Enraged Thunder Lizards
+910	Down at the Docks
+911	Gateway to the Frontier
+913	Cry of the Thunderhawk
+914	Leaders of the Fang
+915	You Scream, I Scream...
+916	Webwood Venom
+917	Webwood Egg
+918	Timberling Seeds
+919	Timberling Sprouts
+920	Tenaron's Summons
+921	Crown of the Earth
+922	Rellian Greenspyre
+923	Tumors
+924	The Demon Seed
+925	Cairne's Hoofprint
+926	Flawed Power Stone
+927	The Moss-twined Heart
+928	Crown of the Earth
+929	Crown of the Earth
+930	The Glowing Fruit
+931	The Shimmering Frond
+932	Twisted Hatred
+933	Crown of the Earth
+934	Crown of the Earth
+935	Crown of the Earth
+936	Assisting Arch Druid Runetotem
+937	The Enchanted Glade
+938	Mist
+939	Flute of Xavaric
+940	Teldrassil
+941	Planting the Heart
+942	The Absent Minded Prospector
+943	The Absent Minded Prospector
+944	The Master's Glaive
+945	Therylune's Escape
+947	Cave Mushrooms
+948	Onu
+949	The Twilight Camp
+950	Return to Onu
+951	Mathystra Relics
+952	Grove of the Ancients
+953	The Fall of Ameth'Aran
+954	Bashal'Aran
+955	Bashal'Aran
+956	Bashal'Aran
+957	Bashal'Aran
+958	Tools of the Highborne
+959	Trouble at the Docks
+960	Onu is meditating
+961	Onu is meditating
+962	Serpentbloom
+963	For Love Eternal
+964	Skeletal Fragments
+965	The Tower of Althalaxx
+966	The Tower of Althalaxx
+967	The Tower of Althalaxx
+968	The Powers Below
+969	Luck Be With You
+970	The Tower of Althalaxx
+971	Knowledge in the Deeps
+972	Water Sapta
+973	The Tower of Althalaxx
+974	Finding the Source
+975	Cache of Mau'ari
+976	Supplies to Auberdine
+977	Are We There, Yeti?
+978	Moontouched Wildkin
+979	Find Ranshalla
+980	The New Springs
+981	The Tower of Althalaxx
+982	Deep Ocean, Vast Sea
+983	Buzzbox 827
+984	How Big a Threat?
+985	How Big a Threat?
+986	A Lost Master
+990	Trek to Ashenvale
+991	Raene's Cleansing
+992	Gadgetzan Water Survey
+993	A Lost Master
+994	Escape Through Force
+995	Escape Through Stealth
+996	Corrupted Windblossom
+997	Denalan's Earth
+998	Corrupted Windblossom
+1000	The New Frontier
+1001	Buzzbox 411
+1002	Buzzbox 323
+1003	Buzzbox 525
+1004	The New Frontier
+1007	The Ancient Statuette
+1008	The Zoram Strand
+1009	Ruuzel
+1010	Bathran's Hair
+1011	Forsaken Diseases
+1012	Insane Druids
+1013	The Book of Ur
+1014	Arugal Must Die
+1015	The New Frontier
+1016	Elemental Bracers
+1017	Mage Summoner
+1018	The New Frontier
+1019	The New Frontier
+1020	Orendil's Cure
+1021	Vile Satyr! Dryads in Danger!
+1022	The Howling Vale
+1023	Raene's Cleansing
+1024	Raene's Cleansing
+1025	An Aggressive Defense
+1026	Raene's Cleansing
+1027	Raene's Cleansing
+1028	Raene's Cleansing
+1029	Raene's Cleansing
+1030	Raene's Cleansing
+1031	The Branch of Cenarius
+1032	Satyr Slaying!
+1033	Elune's Tear
+1034	The Ruins of Stardust
+1035	Fallen Sky Lake
+1036	Avast Ye, Scallywag
+1037	Velinde Starsong
+1038	Velinde's Effects
+1039	The Barrens Port
+1040	Passage to Booty Bay
+1041	The Caravan Road
+1042	The Carevin Family
+1043	The Scythe of Elune
+1044	Answered Questions
+1045	Raene's Cleansing
+1046	Raene's Cleansing
+1047	The New Frontier
+1048	Into The Scarlet Monastery
+1049	Compendium of the Fallen
+1050	Mythology of the Titans
+1051	Vorrel's Revenge
+1052	Down the Scarlet Path
+1053	In the Name of the Light
+1054	Culling the Threat
+1055	Raene's Cleansing
+1056	Journey to Stonetalon Peak
+1057	Reclaiming the Charred Vale
+1058	Jin'Zil's Forest Magic
+1059	Reclaiming the Charred Vale
+1060	Letter to Jin'Zil
+1061	The Spirits of Stonetalon
+1062	Goblin Invaders
+1063	The Elder Crone
+1064	Forsaken Aid
+1065	Journey to Tarren Mill
+1066	Blood of Innocents
+1067	Return to Thunder Bluff
+1068	Shredding Machines
+1069	Deepmoss Spider Eggs
+1070	On Guard in Stonetalon
+1071	A Gnome's Respite
+1072	An Old Colleague
+1073	Ineptitude + Chemicals = Fun
+1074	Ineptitude + Chemicals = Fun
+1075	A Scroll from Mauren
+1076	Devils in Westfall
+1077	Special Delivery for Gaxim
+1078	Retrieval for Mauren
+1079	Covert Ops - Alpha
+1080	Covert Ops - Beta
+1081	Reception from Tyrande
+1082	Update for Sentinel Thenysil
+1083	Enraged Spirits
+1084	Wounded Ancients
+1085	On Guard in Stonetalon
+1086	The Flying Machine Airport
+1087	Cenarius' Legacy
+1088	Ordanus
+1089	The Den
+1090	Gerenzo's Orders
+1091	Kaela's Update
+1092	Gerenzo's Orders
+1093	Super Reaper 6000
+1094	Further Instructions
+1095	Further Instructions
+1096	Gerenzo Wrenchwhistle
+1097	Elmore's Task
+1098	Deathstalkers in Shadowfang
+1100	Lonebrow's Journal
+1101	The Crone of the Kraul
+1102	A Vengeful Fate
+1103	Call of Water
+1104	Salt Flat Venom
+1105	Hardened Shells
+1106	Martek the Exiled
+1107	Encrusted Tail Fins
+1108	Indurium
+1109	Going, Going, Guano!
+1110	Rocket Car Parts
+1111	Wharfmaster Dizzywig
+1112	Parts for Kravel
+1113	Hearts of Zeal
+1114	Delivery to the Gnomes
+1115	The Rumormonger
+1116	Dream Dust in the Swamp
+1117	Rumors for Kravel
+1118	Back to Booty Bay
+1119	Zanzil's Mixture and a Fool's Stout
+1120	Get the Gnomes Drunk
+1121	Get the Goblins Drunk
+1122	Report Back to Fizzlebub
+1123	Rabine Saturna
+1124	Wasteland
+1125	The Spirits of Southwind
+1126	Hive in the Tower
+1127	Fool's Stout
+1130	Melor Sends Word
+1131	Steelsnap
+1132	Fiora Longears
+1133	Journey to Astranaar
+1134	Pridewings of Stonetalon
+1135	Highperch Venom
+1136	Frostmaw
+1137	News for Fizzle
+1138	Fruit of the Sea
+1139	The Lost Tablets of Will
+1140	The Tower of Althalaxx
+1141	The Family and the Fishing Pole
+1142	Mortality Wanes
+1143	The Tower of Althalaxx
+1144	Willix the Importer
+1145	The Swarm Grows
+1146	The Swarm Grows
+1147	The Swarm Grows
+1148	Parts of the Swarm
+1149	Test of Faith
+1150	Test of Endurance
+1151	Test of Strength
+1152	Test of Lore
+1153	A New Ore Sample
+1154	Test of Lore
+1159	Test of Lore
+1160	Test of Lore
+1164	To Steal From Thieves
+1166	Overlord Mok'Morokk's Concern
+1167	The Tower of Althalaxx
+1168	Army of the Black Dragon
+1169	Identifying the Brood
+1170	The Brood of Onyxia
+1171	The Brood of Onyxia
+1172	The Brood of Onyxia
+1173	Challenge Overlord Mok'Morokk
+1175	A Bump in the Road
+1176	Load Lightening
+1177	Hungry!
+1178	Goblin Sponsorship
+1179	The Brassbolts Brothers
+1180	Goblin Sponsorship
+1181	Goblin Sponsorship
+1182	Goblin Sponsorship
+1183	Goblin Sponsorship
+1184	Parts of the Swarm
+1185	Under the Chitin Was...
+1186	The Eighteenth Pilot
+1187	Razzeric's Tweaking
+1188	Safety First
+1189	Safety First
+1190	Keeping Pace
+1191	Zamek's Distraction
+1192	Indurium Ore
+1193	A Broken Trap
+1194	Rizzle's Schematics
+1195	The Sacred Flame
+1196	The Sacred Flame
+1197	The Sacred Flame
+1198	In Search of Thaelrid
+1199	Twilight Falls
+1200	Blackfathom Villainy
+1201	Theramore Spies
+1202	The Theramore Docks
+1203	Jarl Needs a Blade
+1204	Mudrock Soup and Bugs
+1205	Deadmire
+1206	Jarl Needs Eyes
+1218	Soothing Spices
+1219	The Orc Report
+1220	Captain Vimes
+1221	Blueleaf Tubers
+1222	Stinky's Escape
+1238	The Lost Report
+1239	The Severed Head
+1240	The Troll Witchdoctor
+1241	The Missing Diplomat
+1242	The Missing Diplomat
+1243	The Missing Diplomat
+1244	The Missing Diplomat
+1245	The Missing Diplomat
+1246	The Missing Diplomat
+1247	The Missing Diplomat
+1248	The Missing Diplomat
+1249	The Missing Diplomat
+1250	The Missing Diplomat
+1251	The Black Shield
+1252	Lieutenant Paval Reethe
+1253	The Black Shield
+1258	... and Bugs
+1259	Lieutenant Paval Reethe
+1260	Morgan Stern
+1261	Marg Speaks
+1262	Report to Zor
+1264	The Missing Diplomat
+1265	The Missing Diplomat
+1266	The Missing Diplomat
+1267	The Missing Diplomat
+1268	Suspicious Hoofprints
+1269	Lieutenant Paval Reethe
+1270	Stinky's Escape
+1271	Feast at the Blue Recluse
+1273	Questioning Reethe
+1274	The Missing Diplomat
+1275	Researching the Corruption
+1276	The Black Shield
+1282	They Call Him Smiling Jim
+1284	Suspicious Hoofprints
+1285	Daelin's Men
+1286	The Deserters
+1287	The Deserters
+1301	James Hyal
+1302	James Hyal
+1318	Unfinished Gordok Business
+1319	The Black Shield
+1320	The Black Shield
+1321	The Black Shield
+1322	The Black Shield
+1323	The Black Shield
+1324	The Missing Diplomat
+1338	Stormpike's Order
+1339	Mountaineer Stormpike's Task
+1358	Sample for Helbrim
+1359	Zinge's Delivery
+1360	Reclaimed Treasures
+1361	Regthar Deathgate
+1362	The Kolkar of Desolace
+1363	Mazen's Behest
+1364	Mazen's Behest
+1365	Khan Dez'hepah
+1366	Centaur Bounty
+1367	Magram Alliance
+1368	Gelkis Alliance
+1369	Broken Tears
+1370	Stealing Supplies
+1371	Gizmo for Warug
+1372	Nothing But The Truth
+1373	Ongeku
+1374	Khan Jehn
+1375	Khan Shaka
+1380	Khan Hratha
+1381	Khan Hratha
+1382	Strange Alliance
+1383	Nothing But The Truth
+1384	Raid on the Kolkar
+1385	Brutal Politics
+1386	Assault on the Kolkar
+1387	Centaur Bounty
+1388	Nothing But The Truth
+1389	Draenethyst Crystals
+1391	Nothing But The Truth
+1392	Noboru the Cudgel
+1393	Galen's Escape
+1394	Final Passage
+1395	Supplies for Nethergarde
+1396	Encroaching Wildlife
+1398	Driftwood
+1418	Neeka Bloodscar
+1419	Coyote Thieves
+1420	Report to Helgrum
+1421	The Lost Caravan
+1422	Threat From the Sea
+1423	The Lost Supplies
+1424	Pool of Tears
+1425	Deliver the Shipment
+1426	Threat From the Sea
+1427	Threat From the Sea
+1428	Continued Threat
+1429	The Atal'ai Exile
+1430	Fresh Meat
+1431	Alliance Relations
+1432	Alliance Relations
+1433	Alliance Relations
+1434	Befouled by Satyr
+1435	The Burning of Spirits
+1436	Alliance Relations
+1437	Vahlarriel's Search
+1438	Vahlarriel's Search
+1439	Search for Tyranis
+1440	Return to Vahlarriel
+1442	Seeking the Kor Gem
+1444	Return to Fel'Zerul
+1445	The Temple of Atal'Hakkar
+1446	Jammal'an the Prophet
+1447	The Missing Diplomat
+1448	In Search of The Temple
+1449	To The Hinterlands
+1450	Gryphon Master Talonaxe
+1451	Rhapsody Shindigger
+1452	Rhapsody's Kalimdor Kocktail
+1453	Reclaimers' Business in Desolace
+1454	The Karnitol Shipwreck
+1455	The Karnitol Shipwreck
+1456	The Karnitol Shipwreck
+1457	The Karnitol Shipwreck
+1458	Reagents for Reclaimers Inc.
+1459	Reagents for Reclaimers Inc.
+1462	Earth Sapta
+1463	Earth Sapta
+1464	Fire Sapta
+1465	Vahlarriel's Search
+1466	Reagents for Reclaimers Inc.
+1467	Reagents for Reclaimers Inc.
+1468	Children's Week
+1469	Rhapsody's Tale
+1470	Piercing the Veil
+1471	The Binding
+1472	Devourer of Souls
+1473	Creature of the Void
+1474	The Binding
+1475	Into The Temple of Atal'Hakkar
+1476	Hearts of the Pure
+1477	Vital Supplies
+1478	Halgar's Summons
+1479	The Bough of the Eternals
+1480	The Corrupter
+1481	The Corrupter
+1482	The Corrupter
+1483	Ziz Fizziks
+1484	The Corrupter
+1485	Vile Familiars
+1486	Deviate Hides
+1487	Deviate Eradication
+1488	The Corrupter
+1489	Hamuul Runetotem
+1490	Nara Wildmane
+1491	Smart Drinks
+1492	Wharfmaster Dizzywig
+1498	Path of Defense
+1499	Vile Familiars
+1501	Creature of the Void
+1502	Thun'grim Firegaze
+1503	Forged Steel
+1504	The Binding
+1505	Veteran Uzzek
+1506	Gan'rul's Summons
+1507	Devourer of Souls
+1508	Blind Cazul
+1509	News of Dogran
+1510	News of Dogran
+1511	Ken'zigla's Draught
+1512	Love's Gift
+1513	The Binding
+1514	Corrupted Windblossom
+1515	Dogran's Captivity
+1516	Call of Earth
+1517	Call of Earth
+1518	Call of Earth
+1519	Call of Earth
+1520	Call of Earth
+1521	Call of Earth
+1522	Call of Fire
+1523	Call of Fire
+1524	Call of Fire
+1525	Call of Fire
+1526	Call of Fire
+1527	Call of Fire
+1528	Call of Water
+1529	Call of Water
+1530	Call of Water
+1531	Call of Air
+1532	Call of Air
+1534	Call of Water
+1535	Call of Water
+1536	Call of Water
+1558	The Stonewrought Dam
+1559	Flash Bomb Recipe
+1560	Tooga's Quest
+1578	Supplying the Front
+1579	Gaffer Jacks
+1580	Electropellers
+1581	Elixirs for the Bladeleafs
+1582	Moonglow Vest
+1598	The Stolen Tome
+1599	Beginnings
+1618	Gearing Redridge
+1638	A Warrior's Training
+1639	Bartleby the Drunk
+1640	Beat Bartleby
+1641	The Tome of Divinity
+1642	The Tome of Divinity
+1643	The Tome of Divinity
+1644	The Tome of Divinity
+1645	The Tome of Divinity
+1646	The Tome of Divinity
+1647	The Tome of Divinity
+1648	The Tome of Divinity
+1649	The Tome of Valor
+1650	The Tome of Valor
+1651	The Tome of Valor
+1652	The Tome of Valor
+1653	The Test of Righteousness
+1654	The Test of Righteousness
+1655	Bailor's Ore Shipment
+1656	A Task Unfinished
+1657	Stinking Up Southshore
+1658	Crashing the Wickerman Festival (PvP)
+1661	The Tome of Nobility
+1665	Bartleby's Mug
+1666	Marshal Haggard
+1667	Dead-tooth Jack
+1678	Vejrek
+1679	Muren Stormpike
+1680	Tormus Deepforge
+1681	Ironband's Compound
+1682	Grey Iron Weapons
+1683	Vorlus Vilehoof
+1684	Elanaria
+1685	Gakin's Summons
+1686	The Shade of Elura
+1687	Spooky Lighthouse
+1688	Surena Caledon
+1689	The Binding
+1690	Wastewander Justice
+1691	More Wastewander Justice
+1692	Smith Mathiel
+1693	Weapons of Elunite
+1698	Yorus Barleybrew
+1699	The Rethban Gauntlet
+1700	Grimand Elmore
+1701	Fire Hardened Mail
+1702	The Shieldsmith
+1703	Mathiel
+1704	Klockmort Spannerspan
+1705	Burning Blood
+1706	Grimand's Armor
+1707	Water Pouch Bounty
+1708	Iron Coral
+1709	Klockmort's Creation
+1710	Sunscorched Shells
+1711	Mathiel's Armor
+1712	Cyclonian
+1713	The Summoning
+1714	Essence of the Exile
+1715	The Slaughtered Lamb
+1716	Devourer of Souls
+1717	Gakin's Summons
+1718	The Islander
+1719	The Affray
+1738	Heartswood
+1739	The Binding
+1740	The Orb of Soran'ruk
+1758	Tome of the Cabal
+1778	The Tome of Divinity
+1779	The Tome of Divinity
+1780	The Tome of Divinity
+1781	The Tome of Divinity
+1782	Furen's Armor
+1783	The Tome of Divinity
+1784	The Tome of Divinity
+1785	The Tome of Divinity
+1786	The Tome of Divinity
+1787	The Tome of Divinity
+1788	The Tome of Divinity
+1789	The Symbol of Life
+1790	The Symbol of Life
+1791	The Windwatcher
+1792	Whirlwind Weapon
+1793	The Tome of Valor
+1794	The Tome of Valor
+1795	The Binding
+1796	Components for the Enchanted Gold Bloodrobe
+1798	Seeking Strahad
+1799	Fragments of the Orb of Orahil
+1800	Lordaeron Throne Room
+1801	Tome of the Cabal
+1802	Tome of the Cabal
+1803	Tome of the Cabal
+1804	Tome of the Cabal
+1805	Tome of the Cabal
+1806	The Test of Righteousness
+1818	Speak with Dillinger
+1819	Ulag the Cleaver
+1820	Speak with Coleman
+1821	Agamand Heirlooms
+1822	Heirloom Weapon
+1823	Speak with Ruga
+1824	Trial at the Field of Giants
+1825	Speak with Thun'grim
+1838	Brutal Armor
+1839	Ula'elek and the Brutal Gauntlets
+1840	Orm Stonehoof and the Brutal Helm
+1841	Velora Nitely and the Brutal Legguards
+1842	Satyr Hooves
+1843	Brutal Gauntlets
+1844	Chimaeric Horn
+1845	Brutal Helm
+1846	Dragonmaw Shinbones
+1847	Brutal Legguards
+1848	Brutal Hauberk
+1858	The Shattered Hand
+1859	Therzok
+1860	Speak with Jennea
+1861	Mirror Lake
+1878	Water Pouch Bounty
+1879	Speak with Bink
+1880	Mage-tastic Gizmonitor
+1881	Speak with Anastasia
+1882	The Balnir Farmstead
+1883	Speak with Un'thuwa
+1884	Ju-Ju Heaps
+1885	Mennet Carkad
+1886	The Deathstalkers
+1898	The Deathstalkers
+1899	The Deathstalkers
+1918	The Befouled Element
+1919	Report to Jennea
+1920	Investigate the Blue Recluse
+1921	Gathering Materials
+1938	Ur's Treatise on Shadow Magic
+1939	High Sorcerer Andromath
+1940	Pristine Spider Silk
+1941	Manaweave Robe
+1942	Astral Knot Garment
+1943	Speak with Deino
+1944	Waters of Xavian
+1945	Laughing Sisters
+1946	Nether-lace Garment
+1947	Journey to the Marsh
+1948	Items of Power
+1949	Hidden Secrets
+1950	Get the Scoop
+1951	Rituals of Power
+1952	Mage's Wand
+1953	Return to the Marsh
+1954	The Infernal Orb
+1955	The Exorcism
+1956	Power in Uldaman
+1957	Mana Surges
+1958	Celestial Power
+1959	Report to Anastasia
+1960	Investigate the Alchemist Shop
+1961	Gathering Materials
+1962	Spellfire Robes
+1963	The Shattered Hand
+1978	The Deathstalkers
+1998	Fenwick Thatros
+1999	Tools of the Trade
+2038	Bingles' Missing Supplies
+2039	Find Bingles
+2040	Underground Assault
+2041	Speak with Shoni
+2078	Gyromast's Revenge
+2098	Gyromast's Retrieval
+2118	Plagued Lands
+2138	Cleansing of the Infected
+2139	Tharnariun's Hope
+2158	Rest and Relaxation
+2159	Dolanaar Delivery
+2160	Supplies to Tannok
+2161	A Peon's Burden
+2178	Easy Strider Living
+2198	The Shattered Necklace
+2199	Lore for a Price
+2200	Back to Uldaman
+2201	Find the Gems
+2202	Uldaman Reagent Run
+2203	Badlands Reagent Run II
+2204	Restoring the Necklace
+2205	Seek out SI: 7
+2206	Snatch and Grab
+2218	Road to Salvation
+2238	Simple Subterfugin'
+2239	Onin's Report
+2240	The Hidden Chamber
+2241	The Apple Falls
+2242	Destiny Calls
+2258	Badlands Reagent Run
+2259	Erion Shadewhisper
+2260	Erion's Behest
+2278	The Platinum Discs
+2279	The Platinum Discs
+2280	The Platinum Discs
+2281	Redridge Rendezvous
+2282	Alther's Mill
+2283	Necklace Recovery
+2284	Necklace Recovery, Take 2
+2298	Kingly Shakedown
+2299	To Hulfdan!
+2300	SI:7
+2318	Translating the Journal
+2338	Translating the Journal
+2339	Find the Gems and Power Source
+2340	Deliver the Gems
+2341	Necklace Recovery, Take 3
+2342	Reclaimed Treasures
+2358	Horns of Nez'ra
+2359	Klaven's Tower
+2360	Mathias and the Defias
+2361	Restoring the Necklace
+2378	Find the Shattered Hand
+2379	Zando'zan
+2380	To Orgrimmar!
+2381	Plundering the Plunderers
+2382	Wrenix of Ratchet
+2383	Simple Parchment
+2398	The Lost Dwarves
+2399	The Sprouted Fronds
+2418	Power Stones
+2438	The Emerald Dreamcatcher
+2439	The Platinum Discs
+2440	The Platinum Discs
+2458	Deep Cover
+2459	Ferocitas the Dream Eater
+2460	The Shattered Salute
+2478	Mission: Possible But Not Probable
+2479	Hinott's Assistance
+2480	Hinott's Assistance
+2498	Return to Denalan
+2499	Oakenscowl
+2500	Badlands Reagent Run
+2501	Badlands Reagent Run II
+2518	Tears of the Moon
+2519	The Temple of the Moon
+2520	Sathrah's Sacrifice
+2521	To Serve Kum'isha
+2522	Kum'isha's Endeavors
+2523	Corrupted Songflower
+2541	The Sleeping Druid
+2561	Druid of the Claw
+2581	Snickerfang Jowls
+2582	Rage of Ages
+2583	A Boar's Vitality
+2584	Spirit of the Boar
+2585	The Decisive Striker
+2586	Salt of the Scorpok
+2601	The Basilisk's Bite
+2602	Infallible Mind
+2603	Vulture's Vigor
+2604	Spiritual Domination
+2605	The Thirsty Goblin
+2606	In Good Taste
+2607	The Touch of Zanzil
+2608	The Touch of Zanzil
+2609	The Touch of Zanzil
+2621	The Disgraced One
+2622	The Missing Orders
+2623	The Swamp Talker
+2641	Sprinkle's Secret Ingredient
+2661	Delivery for Marin
+2662	Noggenfogger Elixir
+2681	The Stones That Bind Us
+2701	Heroes of Old
+2702	Heroes of Old
+2721	Kirith
+2741	The Super Egg-O-Matic
+2742	Rin'ji is Trapped!
+2743	The Cover of Darkness
+2744	The Demon Hunter
+2745	Infiltrating the Castle
+2746	Items of Some Consequence
+2747	An Extraordinary Egg
+2748	A Fine Egg
+2749	An Ordinary Egg
+2750	A Bad Egg
+2751	Barbaric Battlements
+2752	On Iron Pauldrons
+2753	Trampled Under Foot
+2754	Horns of Frenzy
+2755	Joys of Omosh
+2756	The Old Ways
+2757	Booty Bay or Bust!
+2758	The Origins of Smithing
+2759	In Search of Galvan
+2760	The Mithril Order
+2761	Smelt On, Smelt Off
+2762	The Great Silver Deceiver
+2763	The Art of the Imbue
+2764	Galvan's Finest Pupil
+2765	Expert Blacksmith!
+2766	Find OOX-22/FE!
+2767	Rescue OOX-22/FE!
+2768	Divino-matic Rod
+2769	The Brassbolts Brothers
+2770	Gahz'rilla
+2771	A Good Head On Your Shoulders
+2772	The World At Your Feet
+2773	The Mithril Kid
+2781	WANTED: Caliph Scorpidsting
+2782	Rin'ji's Secret
+2783	Petty Squabbles
+2784	Fall From Grace
+2801	A Tale of Sorrow
+2821	The Mark of Quality
+2822	The Mark of Quality
+2841	Rig Wars
+2842	Chief Engineer Scooty
+2843	Gnomer-gooooone!
+2844	The Giant Guardian
+2845	Wandering Shay
+2846	Tiara of the Deep
+2847	Wild Leather Armor
+2848	Wild Leather Shoulders
+2849	Wild Leather Vest
+2850	Wild Leather Helmet
+2851	Wild Leather Boots
+2852	Wild Leather Leggings
+2853	Master of the Wild Leather
+2854	Wild Leather Armor
+2855	Wild Leather Shoulders
+2856	Wild Leather Vest
+2857	Wild Leather Helmet
+2858	Wild Leather Boots
+2859	Wild Leather Leggings
+2860	Master of the Wild Leather
+2861	Tabetha's Task
+2862	War on the Woodpaw
+2863	Alpha Strike
+2864	Tran'rek
+2865	Scarab Shells
+2866	The Ruins of Solarsal 
+2867	Return to Feathermoon Stronghold
+2869	Against the Hatecrest
+2870	Against Lord Shalzaru
+2871	Delivering the Relic
+2872	Stoley's Debt
+2873	Stoley's Shipment
+2874	Deliver to MacKinley
+2875	WANTED: Andre Firebeard
+2876	Ship Schedules
+2877	Skulk Rock Clean-up
+2878	Corrupted Songflower
+2879	The Stave of Equinex
+2880	Troll Necklace Bounty
+2881	Troll Necklace Bounty
+2882	Cuergo's Gold
+2902	Woodpaw Investigation
+2903	The Battle Plans
+2904	A Fine Mess
+2922	Save Techbot's Brain!
+2923	Tinkmaster Overspark
+2924	Essential Artificials
+2925	Klockmort's Essentials
+2926	Gnogaine
+2927	The Day After
+2928	Gyrodrillmatic Excavationators
+2929	The Grand Betrayal
+2930	Data Rescue
+2931	Castpipe's Task
+2932	Grim Message
+2933	Venom Bottles
+2934	Undamaged Venom Sac
+2935	Consult Master Gadrin
+2936	The Spider God
+2937	Summoning Shadra
+2938	Venom to the Undercity
+2939	In Search of Knowledge
+2940	Feralas: A History
+2941	The Borrower
+2942	The Morrow Stone
+2943	Return to Troyas
+2944	The Super Snapper FX
+2945	Grime-Encrusted Ring
+2946	Seeing What Happens
+2947	Return of the Ring
+2948	Gnome Improvement
+2949	Return of the Ring
+2950	Nogg's Ring Redo
+2951	The Sparklematic 5200!
+2952	The Sparklematic 5200!
+2953	More Sparklematic Action
+2954	The Stone Watcher
+2962	The Only Cure is More Green Glow
+2963	Portents of Uldum
+2964	A Future Task
+2965	Portents of Uldum
+2966	Seeing What Happens
+2967	Return to Thunder Bluff
+2968	A Future Task
+2969	Freedom for All Creatures
+2970	Doling Justice
+2972	Doling Justice
+2973	A New Cloak's Sheen
+2974	A Grim Discovery
+2975	The Ogres of Feralas
+2976	A Grim Discovery
+2977	Return to Ironforge
+2978	The Gordunni Scroll
+2979	Dark Ceremony
+2980	The Ogres of Feralas
+2981	A Threat in Feralas
+2982	The High Wilderness
+2983	Call of Fire
+2984	Call of Fire
+2985	Call of Water
+2986	Call of Water
+2987	Gordunni Cobalt
+2988	Witherbark Cages
+2989	The Altar of Zul
+2990	Thadius Grimshade
+2991	Nekrum's Medallion
+2992	The Divination
+2993	Return to the Hinterlands
+2994	Saving Sharpbeak
+2995	Lines of Communication
+2996	Seeking Strahad
+2997	Tome of Divinity
+2998	Tome of Divinity
+2999	Tome of Divinity
+3000	Tome of Divinity
+3001	Seeking Strahad
+3002	The Gordunni Orb
+3022	Handle With Care
+3042	Troll Temper
+3062	Dark Heart
+3063	Vengeance on the Northspring
+3065	Simple Tablet
+3082	Etched Tablet
+3083	Encrypted Tablet
+3084	Rune-Inscribed Tablet
+3085	Hallowed Tablet
+3086	Glyphic Tablet
+3087	Etched Parchment
+3088	Encrypted Parchment
+3089	Rune-Inscribed Parchment
+3090	Tainted Parchment
+3091	Simple Note
+3092	Etched Note
+3093	Rune-Inscribed Note
+3094	Verdant Note
+3095	Simple Scroll
+3096	Encrypted Scroll
+3097	Hallowed Scroll
+3098	Glyphic Scroll
+3099	Tainted Scroll
+3100	Simple Letter
+3101	Consecrated Letter
+3102	Encrypted Letter
+3103	Hallowed Letter
+3104	Glyphic Letter
+3105	Tainted Letter
+3106	Simple Rune
+3107	Consecrated Rune
+3108	Etched Rune
+3109	Encrypted Rune
+3110	Hallowed Rune
+3112	Simple Memorandum
+3113	Encrypted Memorandum
+3114	Glyphic Memorandum
+3115	Tainted Memorandum
+3116	Simple Sigil
+3117	Etched Sigil
+3118	Encrypted Sigil
+3119	Hallowed Sigil
+3120	Verdant Sigil
+3121	A Strange Request
+3122	Return to Witch Doctor Uzer'i
+3123	Testing the Vessel
+3124	Hippogryph Muisek
+3125	Faerie Dragon Muisek
+3126	Treant Muisek
+3127	Mountain Giant Muisek
+3128	Natural Materials
+3129	Weapons of Spirit
+3130	Against the Hatecrest
+3141	Loramus
+3161	Gahz'ridian
+3181	The Horn of the Beast
+3182	Proof of Deed
+3201	At Last!
+3221	Speak with Renferrel
+3261	Jorn Skyseer
+3281	Stolen Silver
+3301	Mura Runetotem
+3321	Did You Lose This?
+3341	Bring the End
+3361	A Refugee's Quandary
+3362	Thistleshrub Valley
+3363	Corrupted Songflower
+3364	Scalding Mornbrew Delivery
+3365	Bring Back the Mug
+3367	Suntara Stones
+3368	Suntara Stones
+3369	In Nightmares
+3370	In Nightmares
+3371	Dwarven Justice
+3372	Release Them
+3373	The Essence of Eranikus
+3374	The Essence of Eranikus
+3375	Replacement Phial
+3376	Break Sharptusk!
+3377	Prayer to Elune
+3378	Prayer to Elune
+3379	Shadoweaver
+3380	The Sunken Temple
+3382	A Crew Under Fire
+3385	The Undermarket
+3402	The Undermarket
+3421	Return Trip
+3441	Divine Retribution
+3442	The Flawless Flame
+3443	Forging the Shaft
+3444	The Stone Circle
+3445	The Sunken Temple
+3446	Into the Depths
+3447	Secret of the Circle
+3448	Passing the Burden
+3449	Arcane Runes
+3450	An Easy Pickup
+3451	Signal for Pickup
+3452	The Flame's Casing
+3453	The Torch of Retribution
+3454	The Torch of Retribution
+3461	Return to Tymor
+3462	Squire Maltrake
+3463	Set Them Ablaze!
+3481	Trinkets...
+3483	Signal for Pickup
+3501	Everything Counts In Large Amounts
+3502	One Draenei's Junk...
+3503	Meeting with the Master
+3504	Betrayed
+3505	Betrayed
+3506	Betrayed
+3507	Betrayed
+3508	Breaking the Ward
+3509	The Name of the Beast
+3510	The Name of the Beast
+3511	The Name of the Beast
+3512	In Eranikus' Own Words
+3513	The Runed Scroll
+3514	Horde Presence
+3517	Stealing Knowledge
+3518	Delivery to Magatha
+3519	A Friend in Need
+3520	Screecher Spirits
+3521	Iverron's Antidote
+3522	Iverron's Antidote
+3523	Scourge of the Downs
+3524	Washed Ashore
+3525	Extinguishing the Idol
+3526	Goblin Engineering
+3527	The Prophecy of Mosh'aru
+3528	The God Hakkar
+3541	Delivery to Jes'rimon
+3542	Delivery to Andron Gant
+3561	Delivery to Archmage Xylem
+3562	Magatha's Payment to Jediga
+3563	Jes'rimon's Payment to Jediga
+3564	Andron's Payment to Jediga
+3565	Xylem's Payment to Jediga
+3566	Rise, Obsidion!
+3567	To the Top
+3568	Seeping Corruption
+3569	Seeping Corruption
+3570	Seeping Corruption
+3601	Kim'jael Indeed!
+3602	Azsharite
+3621	The Formation of Felbane
+3625	Enchanted Azsharite Fel Weaponry
+3626	Return to the Blasted Lands
+3627	Uniting the Shattered Amulet
+3628	You Are Rakh'likh, Demon
+3629	Goblin Engineering
+3630	Gnome Engineering
+3631	Summon Felsteed
+3632	Gnome Engineering
+3633	Goblin Engineering
+3634	Gnome Engineering
+3635	Gnome Engineering
+3636	Bring the Light
+3637	Gnome Engineering
+3638	The Pledge of Secrecy
+3639	Show Your Work
+3640	The Pledge of Secrecy
+3641	Show Your Work
+3642	The Pledge of Secrecy
+3643	Show Your Work
+3644	Membership Card Renewal
+3645	Membership Card Renewal
+3646	Membership Card Renewal
+3647	Membership Card Renewal
+3661	Favored of Elune?
+3681	Tome of Divinity
+3701	The Smoldering Ruins of Thaurissan
+3702	The Smoldering Ruins of Thaurissan
+3721	An OOX of Your Own
+3741	Hilary's Necklace
+3761	Un'Goro Soil
+3762	Assisting Arch Druid Runetotem
+3763	Assisting Arch Druid Staghelm
+3764	Un'Goro Soil
+3765	The Corruption Abroad
+3781	Morrowgrain Research
+3782	Morrowgrain Research
+3783	Are We There, Yeti?
+3784	Assisting Arch Druid Runetotem
+3785	Morrowgrain Research
+3786	Morrowgrain Research
+3787	Jonespyre's Request
+3788	Jonespyre's Request
+3789	Assisting Arch Druid Staghelm
+3790	Assisting Arch Druid Staghelm
+3791	The Mystery of Morrowgrain
+3792	Morrowgrain to Feathermoon Stronghold
+3801	Dark Iron Legacy
+3802	Dark Iron Legacy
+3803	Morrowgrain to Darnassus
+3804	Morrowgrain to Thunder Bluff
+3821	Dreadmaul Rock
+3822	Krom'Grul
+3823	Extinguish the Firegut
+3824	Gor'tesh the Brute Lord
+3825	Ogre Head On A Stick = Party
+3841	An Orphan Looking For a Home
+3842	A Short Incubation
+3843	The Newest Member of the Family
+3844	It's a Secret to Everybody
+3845	It's a Secret to Everybody
+3861	CLUCK!
+3881	Expedition Salvation
+3882	Roll the Bones
+3883	Alien Ecology
+3884	Williden's Journal
+3901	Rattling the Rattlecages
+3902	Scavenging Deathknell
+3903	Milly Osworth
+3904	Milly's Harvest
+3905	Grape Manifest
+3906	Disharmony of Flame
+3907	Disharmony of Fire
+3908	It's a Secret to Everybody
+3909	The Videre Elixir
+3912	Meet at the Grave
+3913	A Grave Situation
+3914	Linken's Sword
+3921	Wenikee Boltbucket
+3922	Nugget Slugs
+3923	Rilli Greasygob
+3924	Samophlange Manual
+3941	A Gnome's Assistance
+3942	Linken's Memory
+3961	Linken's Adventure
+3962	It's Dangerous to Go Alone
+3981	Commander Gor'shak
+3982	What Is Going On?
+4001	What Is Going On?
+4002	The Eastern Kingdom
+4003	The Royal Rescue
+4004	The Princess Saved?
+4005	Aquementas
+4021	Counterattack!
+4022	A Taste of Flame
+4023	A Taste of Flame
+4024	A Taste of Flame
+4041	The Videre Elixir
+4061	The Rise of the Machines
+4062	The Rise of the Machines
+4063	The Rise of the Machines
+4081	KILL ON SIGHT: Dark Iron Dwarves
+4082	KILL ON SIGHT: High Ranking Dark Iron Officials
+4083	The Spectral Chalice
+4084	Silver Heart
+4101	Cleansing Felwood
+4102	Cleansing Felwood
+4103	Salve via Hunting
+4104	Salve via Mining
+4105	Salve via Gathering
+4106	Salve via Skinning
+4107	Salve via Disenchanting
+4108	Salve via Hunting
+4109	Salve via Mining
+4110	Salve via Gathering
+4111	Salve via Skinning
+4112	Salve via Disenchanting
+4113	Corrupted Songflower
+4114	Corrupted Songflower
+4115	Corrupted Windblossom
+4116	Corrupted Songflower
+4117	Corrupted Whipper Root
+4118	Corrupted Songflower
+4119	Corrupted Night Dragon
+4120	The Strength of Corruption
+4121	Precarious Predicament
+4122	Grark Lorkrub
+4123	The Heart of the Mountain
+4124	The Missing Courier
+4125	The Missing Courier
+4126	Hurley Blackbreath
+4127	Boat Wreckage
+4128	Ragnar Thunderbrew
+4129	The Knife Revealed
+4130	Psychometric Reading
+4131	The Woodpaw Gnolls
+4132	Operation: Death to Angerforge
+4133	Vivian Lagrave
+4134	Lost Thunderbrew Recipe
+4135	The Writhing Deep
+4136	Ribbly Screwspigot
+4141	Muigin and Larion
+4142	A Visit to Gregan
+4143	Haze of Evil
+4144	Bloodpetal Sprouts
+4145	Larion and Muigin
+4146	Zapper Fuel
+4147	Marvon's Workshop
+4148	Bloodpetal Zapper
+4161	Recipe of the Kaldorei
+4181	Goblin Engineering
+4182	Dragonkin Menace
+4183	The True Masters
+4184	The True Masters
+4185	The True Masters
+4186	The True Masters
+4201	The Love Potion
+4221	Corrupted Windblossom
+4222	Corrupted Windblossom
+4223	The True Masters
+4224	The True Masters
+4241	Marshal Windsor
+4242	Abandoned Hope
+4243	Chasing A-Me 01
+4244	Chasing A-Me 01
+4245	Chasing A-Me 01
+4261	Ancient Spirit
+4262	Overmaster Pyron
+4263	Incendius!
+4264	A Crumpled Up Note
+4265	Freed from the Hive
+4266	A Hero's Welcome
+4267	Rise of the Silithid
+4281	Thalanaar Delivery
+4282	A Shred of Hope
+4283	FIFTY! YEP!
+4284	Crystals of Power
+4285	The Northern Pylon
+4286	The Good Stuff
+4287	The Eastern Pylon
+4288	The Western Pylon
+4289	The Apes of Un'Goro
+4290	The Fare of Lar'korwi
+4291	The Scent of Lar'korwi
+4292	The Bait for Lar'korwi
+4293	A Sample of Slime...
+4294	... and a Batch of Ooze
+4295	Rocknot's Ale
+4296	Tablet of the Seven
+4297	Food for Baby
+4298	Becoming a Parent
+4300	Bone-Bladed Weapons
+4301	The Mighty U'cha
+4321	Making Sense of It
+4322	Jail Break!
+4324	Yuka Screwspigot
+4341	Kharan Mighthammer
+4342	Kharan's Tale
+4343	Corrupted Windblossom
+4361	The Bearer of Bad News
+4362	The Fate of the Kingdom
+4363	The Princess's Surprise
+4381	Crystal Restore
+4382	Crystal Force
+4383	Crystal Ward
+4384	Crystal Yield
+4385	Crystal Charge
+4386	Crystal Spire
+4401	Corrupted Songflower
+4402	Galgar's Cactus Apple Surprise
+4403	Corrupted Windblossom
+4421	The Corruption of the Jadefire
+4441	Felbound Ancients
+4442	Purified!
+4443	Corrupted Whipper Root
+4444	Corrupted Whipper Root
+4445	Corrupted Whipper Root
+4446	Corrupted Whipper Root
+4447	Corrupted Night Dragon
+4448	Corrupted Night Dragon
+4449	Caught!
+4450	Ledger from Tanaris
+4451	The Key to Freedom
+4461	Corrupted Whipper Root
+4462	Corrupted Night Dragon
+4463	Libram of Rumination
+4464	Corrupted Songflower
+4465	Corrupted Songflower
+4466	Corrupted Windblossom
+4467	Corrupted Windblossom
+4481	Libram of Constitution
+4482	Libram of Tenacity
+4483	Libram of Resilience
+4484	Libram of Voracity
+4485	The Tome of Nobility
+4486	The Tome of Nobility
+4487	Summon Felsteed
+4488	Summon Felsteed
+4489	Summon Felsteed
+4490	Summon Felsteed
+4491	A Little Help From My Friends
+4492	Lost!
+4493	March of the Silithid
+4494	March of the Silithid
+4495	A Good Friend
+4496	Bungle in the Jungle
+4501	Beware of Pterrordax
+4502	Volcanic Activity
+4503	Shizzle's Flyer
+4504	Super Sticky
+4505	Well of Corruption
+4506	Corrupted Sabers
+4507	Pawn Captures Queen
+4508	Calm Before the Storm
+4509	Calm Before the Storm
+4510	Calm Before the Storm
+4511	Calm Before the Storm
+4512	A Little Slime Goes a Long Way
+4513	A Little Slime Goes a Long Way
+4521	Wild Guardians
+4542	Message to Freewind Post
+4561	Testing for Impurities - Un'Goro Crater
+4581	Kayneth Stillwind
+4601	The Sparklematic 5200!
+4602	The Sparklematic 5200!
+4603	More Sparklematic Action
+4604	More Sparklematic Action
+4605	The Sparklematic 5200!
+4606	The Sparklematic 5200!
+4621	Avast Ye, Admiral!
+4641	Your Place In The World
+4642	Melding of Influences
+4661	Testing for Corruption - Felwood
+4681	Washed Ashore
+4701	Put Her Down
+4721	Wild Guardians
+4722	Beached Sea Turtle
+4723	Beached Sea Creature
+4724	The Pack Mistress
+4725	Beached Sea Turtle
+4726	Broodling Essence
+4727	Beached Sea Turtle
+4728	Beached Sea Creature
+4729	Kibler's Exotic Pets
+4730	Beached Sea Creature
+4731	Beached Sea Turtle
+4732	Beached Sea Turtle
+4733	Beached Sea Creature
+4734	Egg Freezing
+4735	Egg Collection
+4736	In Search of Menara Voidrender
+4737	In Search of Menara Voidrender
+4738	In Search of Menara Voidrender
+4739	In Search of Menara Voidrender
+4740	WANTED: Murkdeep!
+4741	Wild Guardians
+4742	Seal of Ascension
+4743	Seal of Ascension
+4761	Thundris Windweaver
+4762	The Cliffspring River
+4763	The Blackwood Corrupted
+4764	Doomrigger's Clasp
+4765	Delivery to Ridgewell
+4766	Mayara Brightwing
+4767	Wind Rider
+4768	The Darkstone Tablet
+4769	Vivian Lagrave and the Darkstone Tablet
+4770	Homeward Bound
+4771	Dawn's Gambit
+4781	Components for the Enchanted Gold Bloodrobe
+4782	Components for the Enchanted Gold Bloodrobe
+4783	Components for the Enchanted Gold Bloodrobe
+4784	Components for the Enchanted Gold Bloodrobe
+4785	Fine Gold Thread
+4786	The Completed Robe
+4787	The Ancient Egg
+4788	The Final Tablets
+4801	Frostsaber E'ko
+4802	Winterfall E'ko
+4803	Shardtooth E'ko
+4804	Chillwind E'ko
+4805	Ice Thistle E'ko
+4806	Frostmaul E'ko
+4807	Wildkin E'ko
+4808	Felnok Steelspring
+4809	Chillwind Horns
+4810	Return to Tinkee
+4811	The Red Crystal
+4812	As Water Cascades
+4813	The Fragments Within
+4821	Alien Egg
+4822	You Scream, I Scream...
+4841	Pacify the Centaur
+4842	Strange Sources
+4861	Enraged Wildkin
+4862	En-Ay-Es-Tee-Why
+4863	Enraged Wildkin
+4864	Enraged Wildkin
+4865	Serpent Wild
+4866	Mother's Milk
+4867	Urok Doomhowl
+4881	Assassination Plot
+4882	Guarding Secrets
+4883	Guarding Secrets
+4901	Guardians of the Altar
+4902	Wildkin of Elune
+4903	Warlord's Command
+4904	Free at Last
+4906	Further Corruption
+4907	Tinkee Steamboil
+4921	Lost in Battle
+4941	Eitrigg's Wisdom
+4961	Cleansing of the Orb of Orahil
+4962	Shard of a Felhound
+4963	Shard of an Infernal
+4964	The Completed Orb of Dar'Orahil
+4965	Knowledge of the Orb of Orahil
+4966	Protect Kanati Greycloud
+4967	Knowledge of the Orb of Orahil
+4968	Knowledge of the Orb of Orahil
+4969	Knowledge of the Orb of Orahil
+4970	Frostsaber Provisions
+4971	A Matter of Time
+4972	Counting Out Time
+4973	Counting Out Time
+4974	For The Horde!
+4975	The Completed Orb of Noh'Orahil
+4976	Returning the Cleansed Orb
+4981	Operative Bijou
+4982	Bijou's Belongings
+4983	Bijou's Reconnaissance Report
+4984	The Wildlife Suffers Too
+4985	The Wildlife Suffers Too
+4986	Glyphed Oaken Branch
+4987	Glyphed Oaken Branch
+5001	Bijou's Belongings
+5002	Message to Maxwell
+5021	Better Late Than Never
+5022	Better Late Than Never
+5023	Better Late Than Never
+5041	Supplies for the Crossroads
+5042	Agamaggan's Strength
+5043	Agamaggan's Agility
+5044	Wisdom of Agamaggan
+5045	Rising Spirit
+5046	Razorhide
+5047	Finkle Einhorn, At Your Service!
+5048	Good Natured Emma
+5049	The Jeremiah Blues
+5050	Good Luck Charm
+5051	Two Halves Become One
+5052	Blood Shards of Agamaggan
+5054	Ursius of the Shardtooth
+5055	Brumeran of the Chillwind
+5056	Shy-Rotam
+5057	Past Endeavors
+5058	Mrs. Dalson's Diary
+5059	Locked Away
+5060	Locked Away
+5061	Aquatic Form
+5062	Sacred Fire
+5063	Cap of the Scarlet Savant
+5064	Grimtotem Spying
+5065	The Lost Tablets of Mosh'aru
+5066	A Call to Arms: The Plaguelands!
+5067	Leggings of Arcana
+5068	Breastplate of Bloodthirst
+5081	Maxwell's Mission
+5082	Threat of the Winterfall
+5083	Winterfall Firewater
+5084	Falling to Corruption
+5085	Mystery Goo
+5086	Toxic Horrors
+5087	Winterfall Runners
+5088	Arikara
+5089	General Drakkisath's Command
+5090	A Call to Arms: The Plaguelands!
+5091	A Call to Arms: The Plaguelands!
+5092	Clear the Way
+5093	A Call to Arms: The Plaguelands!
+5094	A Call to Arms: The Plaguelands!
+5095	A Call to Arms: The Plaguelands!
+5096	Scarlet Diversions
+5097	All Along the Watchtowers
+5098	All Along the Watchtowers
+5102	General Drakkisath's Demise
+5103	Hot Fiery Death
+5121	High Chief Winterfall
+5122	The Medallion of Faith
+5123	The Final Piece
+5124	Fiery Plate Gauntlets
+5125	Aurius' Reckoning
+5126	Lorax's Tale
+5127	The Demon Forge
+5128	Words of the High Chief
+5141	Dragonscale Leatherworking
+5142	Little Pamela
+5143	Tribal Leatherworking
+5144	Elemental Leatherworking
+5145	Dragonscale Leatherworking
+5146	Elemental Leatherworking
+5147	Wanted - Arnak Grimtotem
+5148	Tribal Leatherworking
+5149	Pamela's Doll
+5150	Dadanga is Hungry!
+5151	Hypercapacitor Gizmo
+5152	Auntie Marlene
+5153	A Strange Historian
+5154	The Annals of Darrowshire
+5155	Forces of Jaedenar
+5156	Verifying the Corruption
+5157	Collection of the Corrupt Water
+5158	Seeking Spiritual Aid
+5159	Cleansed Water Returns to Felwood
+5160	The Matron Protectorate
+5161	Wrath of the Blue Flight
+5162	Wrath of the Blue Flight
+5163	Are We There, Yeti?
+5164	Catalogue of the Wayward
+5165	Dousing the Flames of Protection
+5166	Breastplate of the Chromatic Flight
+5167	Legplates of the Chromatic Defier
+5168	Heroes of Darrowshire
+5181	Villains of Darrowshire
+5201	Winterfall Intrusion
+5202	A Strange Red Key
+5203	Rescue From Jaedenar
+5204	Retribution of the Light
+5206	Marauders of Darrowshire
+5210	Brother Carlin
+5211	Defenders of Darrowshire
+5212	The Flesh Does Not Lie
+5213	The Active Agent
+5214	The Great Fras Siabi
+5215	The Scourge Cauldrons
+5216	Target: Felstone Field
+5217	Return to Chillwind Camp
+5218	Felstone Field Cauldron
+5219	Target: Dalson's Tears
+5220	Return to Chillwind Camp
+5221	Dalson's Tears Cauldron
+5222	Target: Writhing Haunt
+5223	Return to Chillwind Camp
+5224	Writhing Haunt Cauldron
+5225	Target: Gahrron's Withering
+5226	Return to Chillwind Point
+5227	Gahrron's Withering Cauldron
+5228	The Scourge Cauldrons
+5229	Target: Felstone Field
+5230	Return to the Bulwark
+5231	Target: Dalson's Tears
+5232	Return to the Bulwark
+5233	Target: Writhing Haunt
+5234	Return to the Bulwark
+5235	Target: Gahrron's Withering
+5236	Return to the Bulwark
+5237	Mission Accomplished!
+5238	Mission Accomplished!
+5241	Uncle Carlin
+5242	A Final Blow
+5243	Houses of the Holy
+5244	The Ruins of Kel'Theril
+5245	Troubled Spirits of Kel'Theril
+5246	Fragments of the Past
+5247	Fragments of the Past
+5248	Tormented By the Past
+5249	To Winterspring!
+5250	Starfall
+5251	The Archivist
+5252	Remorseful Highborne
+5253	The Crystal of Zin-Malor
+5261	Eagan Peltskinner
+5262	The Truth Comes Crashing Down
+5263	Above and Beyond
+5264	Lord Maxwell Tyrosus
+5265	The Argent Hold
+5281	The Restless Souls
+5282	The Restless Souls
+5283	The Art of the Armorsmith
+5284	The Way of the Weaponsmith
+5301	The Art of the Armorsmith
+5302	The Way of the Weaponsmith
+5305	Sweet Serenity
+5306	Snakestone of the Shadow Huntress
+5307	Corruption
+5321	The Sleeper Has Awakened
+5341	Barov Family Fortune
+5342	The Last Barov
+5343	Barov Family Fortune
+5344	The Last Barov
+5361	Family Tree
+5381	Hand of Iruxos
+5382	Doctor Theolen Krastinov, the Butcher
+5384	Kirtonos the Herald
+5385	The Remains of Trey Lightforge
+5386	Catch of the Day
+5401	Argent Dawn Commission
+5402	Minion's Scourgestones
+5403	Invader's Scourgestones
+5404	Corruptor's Scourgestones
+5405	Argent Dawn Commission
+5406	Corruptor's Scourgestones
+5407	Invader's Scourgestones
+5408	Minion's Scourgestones
+5421	Fish in a Bucket
+5441	Lazy Peons
+5461	The Human, Ras Frostwhisper
+5462	The Dying, Ras Frostwhisper
+5463	Menethil's Gift
+5464	Menethil's Gift
+5465	Soulbound Keepsake
+5466	The Lich, Ras Frostwhisper
+5481	Gordo's Task
+5482	Doom Weed
+5501	Bone Collector
+5502	A Warden of the Horde
+5503	Argent Dawn Commission
+5504	Mantles of the Dawn
+5505	The Key to Scholomance
+5507	Mantles of the Dawn
+5508	Corruptor's Scourgestones
+5509	Invader's Scourgestones
+5510	Minion's Scourgestones
+5511	The Key to Scholomance
+5513	Mantles of the Dawn
+5514	Mold Rhymes With...
+5515	Krastinov's Bag of Horrors
+5517	Chromatic Mantle of the Dawn
+5518	The Gordok Ogre Suit
+5519	The Gordok Ogre Suit
+5521	Chromatic Mantle of the Dawn
+5522	Leonid Barthalomew
+5524	Chromatic Mantle of the Dawn
+5525	Free Knot!
+5526	Shards of the Felvine
+5527	A Reliquary of Purity
+5528	The Gordok Taste Test
+5529	Plagued Hatchlings
+5531	Betina Bigglezink
+5533	Scholomance
+5534	Kim'jael's "Missing" Equipment
+5535	Spiritual Unrest
+5536	A Land Filled with Hatred
+5537	Skeletal Fragments
+5538	Mold Rhymes With...
+5541	Ammo for Rumbleshot
+5542	Demon Dogs
+5543	Blood Tinged Skies
+5544	Carrion Grubbage
+5545	A Bundle of Trouble
+5561	Kodo Roundup
+5581	Portals of the Legion
+5582	Healthy Dragon Scale
+5601	Sister Pamela
+5621	Garments of the Moon
+5622	In Favor of Elune
+5623	In Favor of the Light
+5624	Garments of the Light
+5625	Garments of the Light
+5626	In Favor of the Light
+5627	Stars of Elune
+5628	Returning Home
+5629	Returning Home
+5630	Returning Home
+5631	Returning Home
+5632	Returning Home
+5633	Returning Home
+5634	Desperate Prayer
+5635	Desperate Prayer
+5636	Desperate Prayer
+5637	Desperate Prayer
+5638	Desperate Prayer
+5639	Desperate Prayer
+5640	Desperate Prayer
+5641	A Lack of Fear
+5642	Shadowguard
+5643	Shadowguard
+5644	Devouring Plague
+5645	A Lack of Fear
+5646	Devouring Plague
+5647	A Lack of Fear
+5648	Garments of Spirituality
+5649	In Favor of Spirituality
+5650	Garments of Darkness
+5651	In Favor of Darkness
+5652	Hex of Weakness
+5654	Hex of Weakness
+5655	Hex of Weakness
+5656	Hex of Weakness
+5657	Hex of Weakness
+5658	Touch of Weakness
+5660	Touch of Weakness
+5661	Touch of Weakness
+5662	Touch of Weakness
+5663	Touch of Weakness
+5672	Elune's Grace
+5673	Elune's Grace
+5674	Elune's Grace
+5675	Elune's Grace
+5676	Arcane Feedback
+5677	Arcane Feedback
+5678	Arcane Feedback
+5679	Devouring Plague
+5680	Shadowguard
+5692	<NYI> In the Dark It was Created
+5713	One Shot. One Kill.
+5721	The Battle of Darrowshire
+5722	Searching for the Lost Satchel
+5723	Testing an Enemy's Strength
+5724	Returning the Lost Satchel
+5725	The Power to Destroy...
+5726	Hidden Enemies
+5727	Hidden Enemies
+5728	Hidden Enemies
+5729	Hidden Enemies
+5730	Hidden Enemies
+5741	Sceptre of Light
+5742	Redemption
+5761	Slaying the Beast
+5762	Hemet Nesingwary
+5763	Hunting in Stranglethorn
+5781	Of Forgotten Memories
+5801	Fire Plume Forged
+5802	Fire Plume Forged
+5803	Araj's Scarab
+5804	Araj's Scarab
+5805	Welcome!
+5821	Bodyguard for Hire 
+5841	Welcome!
+5842	Welcome!
+5843	Welcome!
+5844	Welcome!
+5845	Of Lost Honor
+5846	Of Love and Family
+5847	Welcome!
+5848	Of Love and Family
+5861	Find Myranda
+5862	Scarlet Subterfuge
+5863	The Dunemaul Compound
+5881	Calling in the Reserves
+5882	Salve via Hunting
+5883	Salve via Mining
+5884	Salve via Gathering
+5885	Salve via Skinning
+5886	Salve via Disenchanting
+5887	Salve via Hunting
+5888	Salve via Mining
+5889	Salve via Gathering
+5890	Salve via Skinning
+5891	Salve via Disenchanting
+5892	Irondeep Supplies
+5893	Coldtooth Supplies
+5901	A Plague Upon Thee
+5902	A Plague Upon Thee
+5903	A Plague Upon Thee
+5904	A Plague Upon Thee
+5921	Moonglade
+5922	Moonglade
+5923	Heeding the Call
+5924	Heeding the Call
+5925	Heeding the Call
+5926	Heeding the Call
+5927	Heeding the Call
+5928	Heeding the Call
+5929	Great Bear Spirit
+5930	Great Bear Spirit
+5931	Back to Darnassus
+5932	Back to Thunder Bluff
+5941	Return to Chromie
+5942	Hidden Treasures
+5943	Gizelton Caravan
+5944	In Dreams
+5961	The Champion of the Banshee Queen
+5981	Rampaging Giants
+6001	Body and Heart
+6002	Body and Heart
+6004	Unfinished Business
+6021	Zaeldarr the Outcast
+6022	To Kill With Purpose
+6023	Unfinished Business
+6024	Hameya's Plea
+6025	Unfinished Business
+6026	That's Asking A Lot
+6027	Book of the Ancients
+6028	The Everlook Report
+6029	The Everlook Report
+6030	Duke Nicholas Zverenhoff
+6031	Runecloth
+6032	Sacred Cloth
+6041	When Smokey Sings, I Get Violent
+6042	Un-Life's Little Annoyances
+6061	Taming the Beast
+6062	Taming the Beast
+6063	Taming the Beast
+6064	Taming the Beast
+6065	The Hunter's Path
+6066	The Hunter's Path
+6067	The Hunter's Path
+6068	The Hunter's Path
+6069	The Hunter's Path
+6070	The Hunter's Path
+6071	The Hunter's Path
+6072	The Hunter's Path
+6073	The Hunter's Path
+6074	The Hunter's Path
+6075	The Hunter's Path
+6076	The Hunter's Path
+6081	Training the Beast
+6082	Taming the Beast
+6083	Taming the Beast
+6084	Taming the Beast
+6085	Taming the Beast
+6086	Training the Beast
+6087	Taming the Beast
+6088	Taming the Beast
+6089	Training the Beast
+6101	Taming the Beast
+6102	Taming the Beast
+6103	Training the Beast
+6121	Lessons Anew
+6122	The Principal Source
+6123	Gathering the Cure
+6124	Curing the Sick
+6125	Power over Poison
+6126	Lessons Anew
+6127	The Principal Source
+6128	Gathering the Cure
+6129	Curing the Sick
+6130	Power over Poison
+6132	Get Me Out of Here!
+6133	The Ranger Lord's Behest
+6134	Ghost-o-plasm Round Up
+6135	Duskwing, Oh How I Hate Thee...
+6136	The Corpulent One
+6141	Brother Anton
+6142	Clam Bait
+6143	Other Fish to Fry 
+6144	The Call to Command
+6145	The Crimson Courier
+6146	Nathanos' Ruse
+6147	Return to Nathanos
+6148	The Scarlet Oracle, Demetria
+6161	Claim Rackmore's Treasure!
+6162	A Husband's Last Battle
+6163	Ramstein
+6164	Augustus' Receipt Book
+6181	A Swift Message
+6182	The First and the Last
+6183	Honor the Dead
+6184	Flint Shadowmore
+6185	The Eastern Plagues
+6186	The Blightcaller Cometh
+6187	Order Must Be Restored
+6261	Dungar Longdrink
+6281	Continue to Stormwind
+6282	Harpies Threaten
+6283	Bloodfury Bloodline
+6284	Arachnophobia
+6285	Return to Lewis
+6301	Cycle of Rebirth
+6321	Supplying the Sepulcher
+6322	Michael Garrett
+6323	Ride to the Undercity
+6324	Return to Podrig
+6341	The Bounty of Teldrassil
+6342	Flight to Auberdine
+6343	Return to Nessa
+6344	Nessa Shadowsong
+6361	A Bundle of Hides
+6362	Ride to Thunder Bluff
+6363	Tal the Wind Rider Master
+6364	Return to Jahan
+6365	Meats to Orgrimmar
+6381	New Life
+6382	The Ashenvale Hunt
+6383	The Ashenvale Hunt
+6384	Ride to Orgrimmar
+6385	Doras the Wind Rider Master
+6386	Return to the Crossroads.
+6387	Honor Students
+6388	Gryth Thurden
+6389	A Plague Upon Thee
+6390	A Plague Upon Thee
+6391	Ride to Ironforge
+6392	Return to Brock
+6393	Elemental War
+6394	Thazz'ril's Pick
+6395	Marla's Last Wish
+6401	Kaya's Alive
+6402	Stormwind Rendezvous
+6403	The Great Masquerade
+6421	Boulderslide Ravine
+6441	Satyr Horns
+6442	Naga at the Zoram Strand
+6461	Blood Feeders
+6462	Troll Charm
+6481	Earthen Arise
+6482	Freedom to Ruul
+6501	The Dragon's Eye
+6502	Drakefire Amulet
+6503	Ashenvale Outrunners
+6504	The Lost Pages
+6521	An Unholy Alliance
+6522	An Unholy Alliance
+6523	Protect Kaya
+6541	Report to Kadrak
+6542	Report to Kadrak
+6543	The Warsong Reports
+6544	Torek's Assault
+6545	Warsong Runner Update
+6546	Warsong Outrider Update
+6547	Warsong Scout Update
+6548	Avenge My Village
+6561	Blackfathom Villainy
+6562	Trouble in the Deeps
+6563	The Essence of Aku'Mai
+6564	Allegiance to the Old Gods
+6565	Allegiance to the Old Gods
+6566	What the Wind Carries
+6567	The Champion of the Horde
+6568	The Testament of Rexxar
+6569	Oculus Illusions
+6570	Emberstrife
+6571	Warsong Supplies
+6581	Warsong Saw Blades
+6582	The Test of Skulls, Scryer
+6583	The Test of Skulls, Somnus
+6584	The Test of Skulls, Chronalis
+6585	The Test of Skulls, Axtroz
+6601	Ascension...
+6602	Blood of the Black Dragon Champion
+6603	Trouble in Winterspring!
+6604	Enraged Wildkin
+6605	A Strange One
+6606	A Little Luck
+6607	Nat Pagle, Angler Extreme
+6608	You Too Good.
+6609	I Got Nothin' Left!
+6610	Clamlette Surprise
+6611	To Gadgetzan You Go!
+6612	I Know A Guy...
+6621	King of the Foulweald
+6622	Triage
+6623	Horde Trauma
+6624	Triage
+6625	Alliance Trauma
+6626	A Host of Evil
+6627	Test of Lore
+6628	Test of Lore
+6629	Kill Grundig Darkcloud
+6641	Vorsha the Lasher
+6642	Favor Amongst the Brotherhood, Dark Iron Ore
+6643	Favor Amongst the Brotherhood, Fiery Core
+6644	Favor Amongst the Brotherhood, Lava Core
+6645	Favor Amongst the Brotherhood, Core Leather
+6646	Favor Amongst the Brotherhood, Blood of the Mountain
+6661	Deeprun Rat Roundup
+6662	Me Brother, Nipsy
+6681	The Manor, Ravenholdt
+6701	Syndicate Emblems
+6721	The Hunter's Path
+6722	The Hunter's Path
+6741	More Booty!
+6761	The New Frontier
+6762	Rabine Saturna
+6781	More Armor Scraps
+6801	Lokholar the Ice Lord
+6804	Poisoned Water
+6805	Stormers and Rumblers
+6821	Eye of the Emberseer
+6822	The Molten Core
+6823	Agent of Hydraxis
+6824	Hands of the Enemy
+6825	Call of Air - Guse's Fleet
+6826	Call of Air - Jeztor's Fleet
+6827	Call of Air - Mulverick's Fleet
+6844	Umber, Archivist
+6845	Uncovering Past Secrets
+6846	Begin the Attack!
+6847	Master Ryson's All Seeing Eye
+6848	Master Ryson's All Seeing Eye
+6861	Zinfizzlex's Portable Shredder Unit
+6862	Zinfizzlex's Portable Shredder Unit
+6881	Ivus the Forest Lord
+6901	Launch the Attack!
+6921	Amongst the Ruins
+6922	Baron Aquanis
+6941	Call of Air - Vipore's Fleet
+6942	Call of Air - Slidore's Fleet
+6943	Call of Air - Ichman's Fleet
+6961	Great-father Winter is Here!
+6962	Treats for Great-father Winter
+6963	Stolen Winter Veil Treats
+6964	The Reason for the Season
+6981	The Glowing Shard
+6982	Coldtooth Supplies
+6983	You're a Mean One...
+6984	A Smokywood Pastures Thank You!
+6985	Irondeep Supplies
+7001	Empty Stables
+7002	Ram Hide Harnesses
+7003	Zapped Giants
+7021	Great-father Winter is Here!
+7022	Greatfather Winter is Here!
+7023	Greatfather Winter is Here!
+7024	Great-father Winter is Here!
+7025	Treats for Greatfather Winter
+7026	Ram Riding Harnesses
+7027	Empty Stables
+7028	Twisted Evils
+7029	Vyletongue Corruption
+7041	Vyletongue Corruption
+7042	Stolen Winter Veil Treats
+7043	You're a Mean One...
+7044	Legends of Maraudon
+7045	A Smokywood Pastures Thank You!
+7046	The Scepter of Celebras
+7061	The Feast of Winter Veil
+7062	The Reason for the Season
+7063	The Feast of Winter Veil
+7064	Corruption of Earth and Seed
+7065	Corruption of Earth and Seed
+7066	Seed of Life
+7067	The Pariah's Instructions
+7068	Shadowshard Fragments
+7070	Shadowshard Fragments
+7081	Alterac Valley Graveyards
+7082	The Graveyards of Alterac
+7101	Towers and Bunkers
+7102	Towers and Bunkers
+7121	The Quartermaster
+7122	Capture a Mine
+7123	Speak with our Quartermaster
+7124	Capture a Mine
+7141	The Battle of Alterac
+7142	The Battle for Alterac
+7161	Proving Grounds
+7162	Proving Grounds
+7163	Rise and Be Recognized
+7164	Honored Amongst the Clan
+7165	Earned Reverence
+7166	Legendary Heroes
+7167	The Eye of Command
+7168	Rise and Be Recognized
+7169	Honored Amongst the Guard
+7170	Earned Reverence
+7171	Legendary Heroes
+7172	The Eye of Command
+7181	The Legend of Korrak
+7201	The Last Element
+7202	Korrak the Bloodrager
+7221	Speak with Prospector Stonehewer
+7222	Speak with Voggah Deathgrip
+7223	Armor Scraps
+7224	Enemy Booty
+7241	In Defense of Frostwolf
+7261	The Sovereign Imperative
+7281	Brotherly Love
+7282	Brotherly Love
+7301	Fallen Sky Lords
+7302	Fallen Sky Lords
+7321	Soothing Turtle Bisque
+7341	A Fair Trade
+7342	Arrows Are For Sissies
+7361	Favor Amongst the Darkspear
+7362	Ally of the Tauren
+7363	The Human Condition
+7364	Gnomeregan Bounty
+7365	Staghelm's Requiem
+7366	The Archbishop's Mercy
+7367	Defusing the Threat
+7368	Defusing the Threat
+7381	The Return of Korrak
+7382	Korrak the Everliving
+7383	Crown of the Earth
+7385	A Gallon of Blood
+7386	Crystal Cluster
+7401	Wanted: DWARVES!
+7402	Wanted: ORCS!
+7429	Free Knot!
+7441	Pusillin and the Elder Azj'Tordin
+7461	The Madness Within
+7462	The Treasure of the Shen'dralar
+7463	Arcane Refreshment
+7481	Elven Legends
+7482	Elven Legends
+7483	Libram of Rapidity
+7484	Libram of Focus
+7485	Libram of Protection
+7486	A Hero's Reward
+7488	Lethtendris's Web
+7489	Lethtendris's Web
+7490	Victory for the Horde
+7491	For All To See
+7492	Camp Mojache
+7493	The Journey Has Just Begun
+7494	Feathermoon Stronghold
+7495	Victory for the Alliance
+7496	Celebrating Good Times
+7497	The Journey Has Just Begun
+7498	Garona: A Study on Stealth and Treachery
+7499	Codex of Defense
+7500	The Arcanist's Cookbook
+7501	The Light and How To Swing It
+7502	Harnessing Shadows
+7503	The Greatest Race of Hunters
+7504	Holy Bologna: What the Light Won't Tell You
+7505	Frost Shock and You
+7506	The Emerald Dream...
+7507	Foror's Compendium
+7508	The Forging of Quel'Serrar
+7509	The Forging of Quel'Serrar
+7541	Service to the Horde
+7562	Mor'zul Bloodbringer
+7563	Rage of Blood
+7564	Wildeyes
+7581	The Prison's Bindings
+7582	The Prison's Casing
+7583	Suppression
+7601	What Niby Commands
+7602	Flawless Fel Essence
+7603	Kroshius' Infernal Core
+7604	A Binding Contract
+7621	A Warning
+7622	The Balance of Light and Shadow
+7623	Lord Banehollow
+7624	Ulathek the Traitor
+7625	Xorothian Stardust
+7626	Bell of Dethmoora
+7627	Wheel of the Black March
+7628	Doomsday Candle
+7629	Imp Delivery
+7630	Arcanite
+7631	Dreadsteed of Xoroth
+7632	The Ancient Leaf
+7633	An Introduction
+7634	Ancient Sinew Wrapped Lamina
+7635	A Proper String
+7636	Stave of the Ancients
+7637	Emphasis on Sacrifice
+7638	Lord Grayson Shadowbreaker
+7639	To Show Due Judgment
+7640	Exorcising Terrordale
+7641	The Work of Grimand Elmore
+7642	Collection of Goods
+7643	Ancient Equine Spirit
+7644	Blessed Arcanite Barding
+7645	Manna-Enriched Horse Feed
+7646	The Divination Scryer
+7647	Judgment and Redemption
+7648	Grimand's Finest Work
+7649	Enchanted Thorium Platemail: Volume I
+7650	Enchanted Thorium Platemail: Volume II
+7651	Enchanted Thorium Platemail: Volume III
+7652	A Blue Light Bargain
+7653	Imperial Plate Belt
+7654	Imperial Plate Boots
+7655	Imperial Plate Bracer
+7656	Imperial Plate Chest
+7657	Imperial Plate Helm
+7658	Imperial Plate Leggings
+7659	Imperial Plate Shoulders
+7660	Wolf Swapping - Arctic Wolf
+7661	Wolf Swapping - Red Wolf
+7662	New Kodo - Teal
+7663	New Kodo - Green
+7664	Ivory Raptor Replacement
+7665	Red Raptor Replacement
+7666	Again Into the Great Ossuary
+7667	Material Assistance
+7668	The Darkreaver Menace
+7669	Again Into the Great Ossuary
+7670	Lord Grayson Shadowbreaker
+7671	Frostsaber Replacement
+7672	Nightsaber Replacement
+7673	Frost Ram Exchange
+7674	Black Ram Exchange
+7675	Icy Blue Mechanostrider Replacement
+7676	White Mechanostrider Replacement
+7677	White Stallion Exchange
+7678	Palomino Exchange
+7701	WANTED: Overseer Maltorius
+7703	Unfinished Gordok Business
+7704	Look at the Size of It!
+7721	Fuel for the Zapping
+7722	What the Flux?
+7723	Curse These Fat Fingers
+7724	Fiery Menace!
+7725	Again With the Zapped Giants
+7726	Refuel for the Zapping
+7727	Incendosaurs? Whateverosaur is More Like It
+7728	STOLEN: Smithing Tuyere and Lookout's Spyglass
+7729	JOB OPPORTUNITY: Culling the Competition
+7730	Zukk'ash Infestation
+7731	Stinglasher
+7732	Zukk'ash Report
+7733	Improved Quality
+7734	Improved Quality
+7735	Pristine Yeti Hide
+7736	Restoring Fiery Flux Supplies via Kingsblood
+7737	Gaining Acceptance
+7738	Perfect Yeti Hide
+7761	Blackhand's Command
+7781	The Lord of Blackrock
+7782	The Lord of Blackrock
+7783	The Lord of Blackrock
+7784	The Lord of Blackrock
+7785	Examine the Vessel
+7786	Thunderaan the Windseeker
+7787	Rise, Thunderfury!
+7788	Vanquish the Invaders!
+7789	Quell the Silverwing Usurpers
+7790	River Ends
+7791	A Donation of Wool
+7792	A Donation of Wool
+7793	A Donation of Silk
+7794	A Donation of Mageweave
+7795	A Donation of Runecloth
+7796	Additional Runecloth
+7798	A Donation of Silk
+7799	A Donation of Mageweave
+7800	A Donation of Runecloth
+7801	Additional Runecloth
+7802	A Donation of Wool
+7803	A Donation of Silk
+7804	A Donation of Mageweave
+7805	A Donation of Runecloth
+7806	Additional Runecloth
+7807	A Donation of Wool
+7808	A Donation of Silk
+7809	A Donation of Mageweave
+7810	Arena Master
+7811	A Donation of Runecloth
+7812	Additional Runecloth
+7813	A Donation of Wool
+7814	A Donation of Silk
+7815	Snapjaws, Mon!
+7816	Gammerita, Mon!
+7817	A Donation of Mageweave
+7818	A Donation of Runecloth
+7819	Additional Runecloth
+7820	A Donation of Wool
+7821	A Donation of Silk
+7822	A Donation of Mageweave
+7823	A Donation of Runecloth
+7824	A Donation of Runecloth
+7825	Additional Runecloth
+7826	A Donation of Wool
+7827	A Donation of Silk
+7828	Stalking the Stalkers
+7829	Hunt the Savages
+7830	Avenging the Fallen
+7831	A Donation of Mageweave
+7832	Additional Runecloth
+7833	A Donation of Wool
+7834	A Donation of Silk
+7835	A Donation of Mageweave
+7836	A Donation of Runecloth
+7837	Additional Runecloth
+7838	Arena Grandmaster
+7839	Vilebranch Hooligans
+7840	Lard Lost His Lunch
+7841	Message to the Wildhammer
+7842	Another Message to the Wildhammer
+7843	The Final Message to the Wildhammer
+7844	Cannibalistic Cousins
+7845	Kidnapped Elder Torntusk!
+7846	Recover the Key!
+7847	Return to Primal Torntusk
+7848	Attunement to the Core
+7849	Separation Anxiety
+7850	Dark Vessels
+7861	Wanted: Vile Priestess Hexx and Her Minions
+7862	Job Opening: Guard Captain of Revantusk Village
+7863	Sentinel Basic Care Package
+7864	Sentinel Standard Care Package
+7865	Sentinel Advanced Care Package
+7866	Outrider Basic Care Package
+7867	Outrider Standard Care Package
+7868	Outrider Advanced Care Package
+7871	Vanquish the Invaders!
+7872	Vanquish the Invaders!
+7873	Vanquish the Invaders!
+7874	Quell the Silverwing Usurpers
+7875	Quell the Silverwing Usurpers
+7876	Quell the Silverwing Usurpers
+7877	The Treasure of the Shen'dralar
+7881	Carnival Boots
+7882	Carnival Jerkins
+7883	The World's Largest Gnome!
+7884	Crocolisk Boy and the Bearded Murloc
+7885	Armor Kits
+7889	Coarse Weightstone
+7890	Heavy Grinding Stone
+7891	Green Iron Bracers
+7892	Big Black Mace
+7893	Rituals of Strength
+7894	Copper Modulator
+7895	Whirring Bronze Gizmo
+7896	Green Fireworks
+7897	Mechanical Repair Kits
+7898	Thorium Widget
+7899	Small Furry Paws
+7900	Torn Bear Pelts
+7901	Soft Bushy Tails
+7902	Vibrant Plumes
+7903	Evil Bat Eyes
+7905	The Darkmoon Faire
+7907	Darkmoon Beast Deck
+7926	The Darkmoon Faire
+7927	Darkmoon Portals Deck
+7928	Darkmoon Warlords Deck
+7929	Darkmoon Elementals Deck
+7930	5 Tickets - Darkmoon Flower
+7931	5 Tickets - Minor Darkmoon Prize
+7932	12 Tickets - Lesser Darkmoon Prize
+7933	40 Tickets - Greater Darkmoon Prize
+7934	50 Tickets - Darkmoon Storage Box
+7935	10 Tickets - Last Month's Mutton
+7936	50 Tickets - Last Year's Mutton
+7937	Your Fortune Awaits You...
+7938	Your Fortune Awaits You...
+7939	More Dense Grinding Stones
+7940	1200 Tickets - Orb of the Darkmoon
+7941	More Armor Kits
+7942	More Thorium Widgets
+7943	More Bat Eyes
+7944	Your Fortune Awaits You...
+7945	Your Fortune Awaits You...
+7946	Spawn of Jubjub
+7981	1200 Tickets - Amulet of the Darkmoon
+8041	Strength of Mount Mugamba
+8042	Strength of Mount Mugamba
+8043	Strength of Mount Mugamba
+8044	The Rage of Mount Mugamba
+8045	The Heathen's Brand
+8046	The Heathen's Brand
+8047	The Heathen's Brand
+8048	The Hero's Brand
+8049	The Eye of Zuldazar
+8050	The Eye of Zuldazar
+8051	The Eye of Zuldazar
+8052	The All-Seeing Eye of Zuldazar
+8053	Paragons of Power: The Freethinker's Armguards
+8054	Paragons of Power: The Freethinker's Belt
+8055	Paragons of Power: The Freethinker's Breastplate
+8056	Paragons of Power: The Augur's Bracers
+8057	Paragons of Power: The Haruspex's Bracers
+8058	Paragons of Power: The Vindicator's Armguards
+8059	Paragons of Power: The Demoniac's Wraps
+8060	Paragons of Power: The Illusionist's Wraps
+8061	Paragons of Power: The Confessor's Wraps
+8062	Paragons of Power: The Predator's Bracers
+8063	Paragons of Power: The Madcap's Bracers
+8064	Paragons of Power: The Haruspex's Belt
+8065	Paragons of Power: The Haruspex's Tunic
+8066	Paragons of Power: The Predator's Belt
+8067	Paragons of Power: The Predator's Mantle
+8068	Paragons of Power: The Illusionist's Mantle
+8069	Paragons of Power: The Illusionist's Robes
+8070	Paragons of Power: The Confessor's Bindings
+8071	Paragons of Power: The Confessor's Mantle
+8072	Paragons of Power: The Madcap's Mantle
+8073	Paragons of Power: The Madcap's Tunic
+8074	Paragons of Power: The Augur's Belt
+8075	Paragons of Power: The Augur's Hauberk
+8076	Paragons of Power: The Demoniac's Mantle
+8077	Paragons of Power: The Demoniac's Robes
+8078	Paragons of Power: The Vindicator's Belt
+8079	Paragons of Power: The Vindicator's Breastplate
+8080	Arathi Basin Resources!
+8101	The Pebble of Kajaro
+8102	The Pebble of Kajaro
+8103	The Pebble of Kajaro
+8104	The Jewel of Kajaro
+8105	The Battle for Arathi Basin!
+8106	Kezan's Taint
+8107	Kezan's Taint
+8108	Kezan's Taint
+8109	Kezan's Unstoppable Taint
+8110	Enchanted South Seas Kelp
+8111	Enchanted South Seas Kelp
+8112	Enchanted South Seas Kelp
+8113	Pristine Enchanted South Seas Kelp
+8114	Control Four Bases
+8115	Control Five Bases
+8116	Vision of Voodress
+8117	Vision of Voodress
+8118	Vision of Voodress
+8119	The Unmarred Vision of Voodress
+8120	The Battle for Arathi Basin!
+8121	Take Four Bases
+8122	Take Five Bases
+8123	Cut Arathor Supply Lines
+8141	Zandalarian Shadow Talisman
+8142	Zandalarian Shadow Talisman
+8143	Zandalarian Shadow Talisman
+8144	Zandalarian Shadow Mastery Talisman
+8145	The Maelstrom's Tendril
+8146	The Maelstrom's Tendril
+8147	The Maelstrom's Tendril
+8148	The Maelstrom's Wrath
+8149	Honoring a Hero
+8150	Honoring a Hero
+8151	The Hunter's Charm
+8152	Rapid Escape
+8153	Courser Antlers
+8154	Arathi Basin Resources!
+8155	Arathi Basin Resources!
+8156	Arathi Basin Resources!
+8160	Cut Arathor Supply Lines
+8161	Cut Arathor Supply Lines
+8162	Cut Arathor Supply Lines
+8166	The Battle for Arathi Basin!
+8167	The Battle for Arathi Basin!
+8168	The Battle for Arathi Basin!
+8169	The Battle for Arathi Basin!
+8170	The Battle for Arathi Basin!
+8171	The Battle for Arathi Basin!
+8181	Confront Yeh'kinya
+8182	The Hand of Rastakhan
+8183	The Heart of Hakkar
+8184	Presence of Might
+8185	Syncretist's Sigil
+8186	Death's Embrace
+8187	Falcon's Call
+8188	Vodouisant's Vigilant Embrace
+8189	Presence of Sight
+8190	Hoodoo Hex
+8191	Prophetic Aura
+8192	Animist's Caress
+8193	Master Angler
+8194	Apprentice Angler
+8195	Zulian, Razzashi, and Hakkari Coins
+8196	Essence Mangoes
+8201	A Collection of Heads
+8221	Rare Fish - Keefer's Angelfish
+8222	Glowing Scorpid Blood
+8223	More Glowing Scorpid Blood
+8224	Rare Fish - Dezian Queenfish
+8225	Rare Fish - Brownell's Blue Striped Racer
+8227	Nat's Measuring Tape
+8228	Could I get a Fishing Flier?
+8229	Could I get a Fishing Flier?
+8231	Wavethrashing
+8232	The Green Drake
+8233	A Simple Request
+8234	Sealed Azure Bag
+8235	Encoded Fragments
+8236	The Azure Key
+8238	Gurubashi, Vilebranch, and Witherbark Coins
+8239	Sandfury, Skullsplitter, and Bloodscalp Coins
+8240	A Bijou for Zanza
+8241	Restoring Fiery Flux Supplies via Iron
+8242	Restoring Fiery Flux Supplies via Heavy Leather
+8243	Zanza's Potent Potables
+8246	Signets of the Zandalar
+8249	Junkboxes Needed
+8250	Magecraft
+8251	Magic Dust
+8252	The Siren's Coral
+8253	Destroy Morphaz
+8254	Cenarion Aid
+8255	Of Coursers We Know
+8256	The Ichor of Undeath
+8257	Blood of Morphaz
+8258	The Darkreaver Menace
+8260	Arathor Basic Care Package
+8261	Arathor Standard Care Package
+8262	Arathor Advanced Care Package
+8263	Defiler's Basic Care Package
+8264	Defiler's Standard Care Package
+8265	Defiler's Advanced Care Package
+8266	Ribbons of Sacrifice
+8268	Ribbons of Sacrifice
+8271	Hero of the Stormpike
+8272	Hero of the Frostwolf
+8273	Oran's Gratitude
+8275	Taking Back Silithus
+8276	Taking Back Silithus
+8277	Deadly Desert Venom
+8278	Noggle's Last Hope
+8279	The Twilight Lexicon
+8280	Securing the Supply Lines
+8281	Stepping Up Security
+8282	Noggle's Lost Satchel
+8283	Wanted - Deathclasp, Terror of the Sands
+8284	The Twilight Mystery
+8285	The Deserter
+8286	What Tomorrow Brings
+8287	A Terrible Purpose
+8288	Only One May Rise
+8290	Vanquish the Invaders
+8291	Vanquish the Invaders!
+8294	Quell the Silverwing Usurpers
+8295	Quell the Silverwing Usurpers
+8297	Arathi Basin Resources!
+8299	Cut Arathor Supply Lines
+8301	The Path of the Righteous
+8302	The Hand of the Righteous
+8303	Anachronos
+8304	Dearest Natalia
+8305	Long Forgotten Memories
+8306	Into The Maw of Madness
+8307	Desert Recipe
+8308	Brann Bronzebeard's Lost Letter
+8309	Glyph Chasing
+8310	Breaking the Code
+8311	Hallow's End Treats for Jesper!
+8312	Hallow's End Treats for Spoops!
+8313	Sharing the Knowledge
+8314	Unraveling the Mystery
+8315	The Calling
+8316	Armaments of War
+8317	Kitchen Assistance
+8318	Secret Communication
+8319	Encrypted Twilight Texts
+8320	Twilight Geolords
+8321	Vyral the Vile
+8322	Rotten Eggs
+8323	True Believers
+8324	Still Believing
+8331	Aurel Goldleaf
+8332	Dukes of the Council
+8333	Medallion of Station
+8341	Lords of the Council
+8342	Twilight Ring of Lordship
+8343	Goldleaf's Discovery
+8348	Signet of the Dukes
+8349	Bor Wildmane
+8351	Bor Wishes to Speak
+8352	Scepter of the Council
+8353	Chicken Clucking for a Mint
+8354	Chicken Clucking for a Mint
+8355	Incoming Gumdrop
+8356	Flexing for Nougat
+8357	Dancing for Marzipan
+8358	Incoming Gumdrop
+8359	Flexing for Nougat
+8360	Dancing for Marzipan
+8361	Abyssal Contacts
+8362	Abyssal Crests
+8363	Abyssal Signets
+8364	Abyssal Scepters
+8365	Pirate Hats Ahoy!
+8366	Southsea Shakedown
+8367	For Great Honor
+8368	Battle of Warsong Gulch
+8369	Invaders of Alterac Valley
+8370	Conquering Arathi Basin
+8371	Concerted Efforts
+8372	Fight for Warsong Gulch
+8373	The Power of Pine
+8374	Claiming Arathi Basin
+8375	Remember Alterac Valley!
+8376	Armaments of War
+8377	Armaments of War
+8378	Armaments of War
+8379	Armaments of War
+8380	Armaments of War
+8381	Armaments of War
+8382	Armaments of War
+8383	Remember Alterac Valley!
+8384	Claiming Arathi Basin
+8385	Concerted Efforts
+8386	Fight for Warsong Gulch
+8387	Invaders of Alterac Valley
+8388	For Great Honor
+8389	Battle of Warsong Gulch
+8390	Conquering Arathi Basin
+8391	Claiming Arathi Basin
+8392	Claiming Arathi Basin
+8393	Claiming Arathi Basin
+8394	Claiming Arathi Basin
+8395	Claiming Arathi Basin
+8396	Claiming Arathi Basin
+8397	Claiming Arathi Basin
+8398	Claiming Arathi Basin
+8399	Fight for Warsong Gulch
+8400	Fight for Warsong Gulch
+8401	Fight for Warsong Gulch
+8402	Fight for Warsong Gulch
+8403	Fight for Warsong Gulch
+8404	Fight for Warsong Gulch
+8405	Fight for Warsong Gulch
+8406	Fight for Warsong Gulch
+8407	Fight for Warsong Gulch
+8408	Fight for Warsong Gulch
+8409	Ruined Kegs
+8410	Elemental Mastery
+8411	Mastering the Elements
+8412	Spirit Totem
+8413	Da Voodoo
+8414	Dispelling Evil
+8415	Chillwind Point
+8416	Inert Scourgestones
+8417	A Troubled Spirit
+8418	Forging the Mightstone
+8419	An Imp's Request
+8420	Hot and Itchy
+8421	The Wrong Stuff
+8422	Trolls of a Feather
+8423	Warrior Kinship
+8424	War on the Shadowsworn
+8425	Voodoo Feathers
+8426	Battle of Warsong Gulch
+8427	Battle of Warsong Gulch
+8428	Battle of Warsong Gulch
+8429	Battle of Warsong Gulch
+8430	Battle of Warsong Gulch
+8431	Battle of Warsong Gulch
+8432	Battle of Warsong Gulch
+8433	Battle of Warsong Gulch
+8434	Battle of Warsong Gulch
+8435	Battle of Warsong Gulch
+8436	Conquering Arathi Basin
+8437	Conquering Arathi Basin
+8438	Conquering Arathi Basin
+8439	Conquering Arathi Basin
+8440	Conquering Arathi Basin
+8441	Conquering Arathi Basin
+8442	Conquering Arathi Basin
+8443	Conquering Arathi Basin
+8446	Shrouded in Nightmare
+8447	Waking Legends
+8460	Timbermaw Ally
+8461	Deadwood of the North
+8462	Speak to Nafien
+8464	Winterfall Activity
+8465	Speak to Salfa
+8466	Feathers for Grazle
+8467	Feathers for Nafien
+8469	Beads for Salfa
+8470	Deadwood Ritual Totem
+8471	Winterfall Ritual Totem
+8481	The Root of All Evil
+8484	The Brokering of Peace
+8485	The Brokering of Peace
+8492	The Alliance Needs Copper Bars!
+8493	The Alliance Needs More Copper Bars!
+8494	The Alliance Needs Iron Bars!
+8495	The Alliance Needs More Iron Bars!
+8496	Bandages for the Field
+8497	Desert Survival Kits
+8498	Twilight Battle Orders
+8499	The Alliance Needs Thorium Bars!
+8500	The Alliance Needs More Thorium Bars!
+8501	Target: Hive'Ashi Stingers
+8502	Target: Hive'Ashi Workers
+8503	The Alliance Needs Stranglekelp!
+8504	The Alliance Needs More Stranglekelp!
+8505	The Alliance Needs Purple Lotus!
+8506	The Alliance Needs More Purple Lotus!
+8507	Field Duty
+8508	Field Duty Papers
+8509	The Alliance Needs Arthas' Tears!
+8510	The Alliance Needs More Arthas' Tears!
+8511	The Alliance Needs Light Leather!
+8512	The Alliance Needs Light Leather!
+8513	The Alliance Needs Medium Leather!
+8514	The Alliance Needs More Medium Leather!
+8515	The Alliance Needs Thick Leather!
+8516	The Alliance Needs More Thick Leather!
+8517	The Alliance Needs Linen Bandages!
+8518	The Alliance Needs More Linen Bandages!
+8519	A Pawn on the Eternal Board
+8520	The Alliance Needs Silk Bandages!
+8521	The Alliance Needs More Silk Bandages!
+8522	The Alliance Needs Runecloth Bandages!
+8523	The Alliance Needs More Runecloth Bandages!
+8524	The Alliance Needs Rainbow Fin Albacore!
+8525	The Alliance Needs More Rainbow Fin Albacore!
+8526	The Alliance Needs Roast Raptor!
+8527	The Alliance Needs More Roast Raptor!
+8528	The Alliance Needs Spotted Yellowtail!
+8529	The Alliance Needs More Spotted Yellowtail!
+8532	The Horde Needs Copper Bars!
+8533	The Horde Needs More Copper Bars!
+8534	Hive'Zora Scout Report
+8535	Hoary Templar
+8536	Earthen Templar
+8537	Crimson Templar
+8538	The Four Dukes
+8539	Target: Hive'Zora Hive Sisters
+8540	Boots for the Guard
+8541	Grinding Stones for the Guard
+8542	The Horde Needs Tin Bars!
+8543	The Horde Needs More Tin Bars!
+8544	Conqueror's Spaulders
+8545	The Horde Needs Mithril Bars!
+8546	The Horde Needs More Mithril Bars!
+8548	Volunteer's Battlegear
+8549	The Horde Needs Peacebloom!
+8550	The Horde Needs Peacebloom!
+8551	The Captain's Chest
+8552	The Monogrammed Sash
+8553	The Captain's Cutlass
+8554	Facing Negolash
+8555	The Charge of the Dragonflights
+8556	Signet of Unyielding Strength
+8557	Drape of Unyielding Strength
+8558	Sickle of Unyielding Strength
+8559	Conqueror's Greaves
+8560	Conqueror's Legguards
+8561	Conqueror's Crown
+8562	Conqueror's Breastplate
+8565	Past Victories in Arathi
+8566	Past Victories in Arathi
+8567	Past Victories in Warsong Gulch
+8568	Past Victories in Warsong Gulch
+8569	Past Efforts in Warsong Gulch
+8570	Past Efforts in Warsong Gulch
+8572	Veteran's Battlegear
+8573	Champion's Battlegear
+8574	Stalwart's Battlegear
+8575	Azuregos's Magical Ledger
+8576	Translating the Ledger
+8577	Stewvul, Ex-B.F.F.
+8578	Scrying Goggles? No Problem!
+8579	Mortal Champions
+8580	The Horde Needs Firebloom!
+8581	The Horde Needs More Firebloom!
+8582	The Horde Needs Purple Lotus!
+8583	The Horde Needs More Purple Lotus!
+8584	Never Ask Me About My Business
+8585	The Isle of Dread!
+8586	Dirge's Kickin' Chimaerok Chops
+8587	Return to Narain
+8588	The Horde Needs Heavy Leather!
+8589	The Horde Needs More Heavy Leather!
+8590	The Horde Needs Thick Leather!
+8591	The Horde Needs More Thick Leather!
+8592	Tiara of the Oracle
+8593	Trousers of the Oracle
+8594	Mantle of the Oracle
+8595	Mortal Champions
+8596	Footwraps of the Oracle
+8597	Draconic for Dummies
+8598	rAnS0m
+8599	Love Song for Narain
+8600	The Horde Needs Rugged Leather!
+8601	The Horde Needs More Rugged Leather!
+8602	Stormcaller's Pauldrons
+8603	Vestments of the Oracle
+8604	The Horde Needs Wool Bandages!
+8605	The Horde Needs More Wool Bandages!
+8606	Decoy!
+8607	The Horde Needs Mageweave Bandages!
+8608	The Horde Needs More Mageweave Bandages!
+8609	The Horde Needs Runecloth Bandages!
+8610	The Horde Needs More Runecloth Bandages!
+8611	The Horde Needs Lean Wolf Steaks!
+8612	The Horde Needs More Lean Wolf Steaks!
+8613	The Horde Needs Spotted Yellowtail!
+8614	The Horde Needs More Spotted Yellowtail!
+8615	The Horde Needs Baked Salmon!
+8616	The Horde Needs More Baked Salmon!
+8619	Morndeep the Elder
+8620	The Only Prescription
+8621	Stormcaller's Footguards
+8622	Stormcaller's Hauberk
+8623	Stormcaller's Diadem
+8624	Stormcaller's Leggings
+8625	Enigma Shoulderpads
+8626	Striker's Footguards
+8627	Avenger's Breastplate
+8628	Avenger's Crown
+8629	Avenger's Legguards
+8630	Avenger's Pauldrons
+8631	Enigma Leggings
+8632	Enigma Circlet
+8633	Enigma Robes
+8634	Enigma Boots
+8635	Splitrock the Elder
+8636	Rumblerock the Elder
+8637	Deathdealer's Boots
+8638	Deathdealer's Vest
+8639	Deathdealer's Helm
+8640	Deathdealer's Leggings
+8641	Deathdealer's Spaulders
+8642	Silvervein the Elder
+8643	Highpeak the Elder
+8644	Stonefort the Elder
+8645	Obsidian the Elder
+8646	Hammershout the Elder
+8647	Bellowrage the Elder
+8648	Darkcore the Elder
+8649	Stormbrow the Elder
+8650	Snowcrown the Elder
+8651	Ironband the Elder
+8652	Graveborn the Elder
+8653	Goldwell the Elder
+8654	Primestone the Elder
+8655	Avenger's Greaves
+8656	Striker's Hauberk
+8657	Striker's Diadem
+8658	Striker's Leggings
+8659	Striker's Pauldrons
+8660	Doomcaller's Footwraps
+8661	Doomcaller's Robes
+8662	Doomcaller's Circlet
+8663	Doomcaller's Trousers
+8664	Doomcaller's Mantle
+8665	Genesis Boots
+8666	Genesis Vest
+8667	Genesis Helm
+8668	Genesis Trousers
+8669	Genesis Shoulderpads
+8670	Runetotem the Elder
+8671	Ragetotem the Elder
+8672	Stonespire the Elder
+8673	Bloodhoof the Elder
+8674	Winterhoof the Elder
+8675	Skychaser the Elder
+8676	Wildmane the Elder
+8677	Darkhorn the Elder
+8678	Proudhorn the Elder
+8679	Grimtotem the Elder
+8680	Windtotem the Elder
+8681	Thunderhorn the Elder
+8682	Skyseer the Elder
+8683	Dawnstrider the Elder
+8684	Dreamseer the Elder
+8685	Mistwalker the Elder
+8686	High Mountain the Elder
+8687	Target: Hive'Zora Tunnelers
+8688	Windrun the Elder
+8689	Shroud of Infinite Wisdom
+8690	Cloak of the Gathering Storm
+8691	Drape of Vaulted Secrets
+8692	Cloak of Unending Life
+8693	Cloak of Veiled Shadows
+8694	Shroud of Unspoken Names
+8695	Cape of Eternal Justice
+8696	Cloak of the Unseen Path
+8697	Ring of Infinite Wisdom
+8698	Ring of the Gathering Storm
+8699	Band of Vaulted Secrets
+8700	Band of Unending Life
+8701	Band of Veiled Shadows
+8702	Ring of Unspoken Names
+8703	Ring of Eternal Justice
+8704	Signet of the Unseen Path
+8705	Gavel of Infinite Wisdom
+8706	Hammer of the Gathering Storm
+8707	Blade of Vaulted Secrets
+8708	Mace of Unending Life
+8709	Dagger of Veiled Shadows
+8710	Kris of Unspoken Names
+8711	Blade of Eternal Justice
+8712	Scythe of the Unseen Path
+8713	Starsong the Elder
+8714	Moonstrike the Elder
+8715	Bladeleaf the Elder
+8716	Starglade the Elder
+8717	Moonwarden the Elder
+8718	Bladeswift the Elder
+8719	Bladesing the Elder
+8720	Skygleam the Elder
+8721	Starweave the Elder
+8722	Meadowrun the Elder
+8723	Nightwind the Elder
+8724	Morningdew the Elder
+8725	Riversong the Elder
+8726	Brightspear the Elder
+8727	Farwhisper the Elder
+8728	The Good News and The Bad News
+8729	The Wrath of Neptulon
+8730	Nefarius's Corruption
+8731	Field Duty
+8732	Field Duty Papers
+8733	Eranikus, Tyrant of the Dream
+8734	Tyrande and Remulos
+8735	The Nightmare's Corruption
+8736	The Nightmare Manifests
+8737	Azure Templar
+8738	Hive'Regal Scout Report
+8739	Hive'Ashi Scout Report
+8740	Twilight Marauders
+8741	The Champion Returns
+8742	The Might of Kalimdor
+8743	Bang a Gong!
+8744	A Carefully Wrapped Present
+8745	Treasure of the Timeless One
+8746	Metzen the Reindeer
+8747	The Path of the Protector
+8748	The Path of the Protector
+8749	The Path of the Protector
+8750	The Path of the Protector
+8751	The Protector of Kalimdor
+8752	The Path of the Conqueror
+8753	The Path of the Conqueror
+8754	The Path of the Conqueror
+8755	The Path of the Conqueror
+8756	The Qiraji Conqueror
+8757	The Path of the Invoker
+8758	The Path of the Invoker
+8759	The Path of the Invoker
+8760	The Path of the Invoker
+8761	The Grand Invoker
+8762	Metzen the Reindeer
+8763	The Hero of the Day
+8764	The Changing of Paths - Protector No More
+8765	The Changing of Paths - Invoker No More
+8766	The Changing of Paths - Conqueror No More
+8767	A Gently Shaken Gift
+8768	A Gaily Wrapped Present
+8769	A Ticking Present
+8770	Target: Hive'Ashi Defenders
+8771	Target: Hive'Ashi Sandstalkers
+8772	Target: Hive'Zora Waywatchers
+8773	Target: Hive'Zora Reavers
+8774	Target: Hive'Regal Ambushers
+8775	Target: Hive'Regal Spitfires
+8776	Target: Hive'Regal Slavemakers
+8777	Target: Hive'Regal Burrowers
+8778	The Ironforge Brigade Needs Explosives!
+8779	Scrying Materials
+8780	Armor Kits for the Field
+8781	Arms for the Field
+8782	Uniform Supplies
+8783	Extraordinary Materials
+8784	Secrets of the Qiraji
+8785	The Orgrimmar Legion Needs Mojo!
+8786	Arms for the Field
+8787	Armor Kits for the Field
+8788	A Gently Shaken Gift
+8789	Imperial Qiraji Armaments
+8790	Imperial Qiraji Regalia
+8791	The Fall of Ossirian
+8792	The Horde Needs Your Help!
+8793	The Horde Needs Your Help!
+8794	The Horde Needs Your Help!
+8795	The Alliance Needs Your Help!
+8796	The Alliance Needs Your Help!
+8797	The Alliance Needs Your Help!
+8798	A Yeti of Your Own
+8799	The Hero of the Day
+8800	Cenarion Battlegear
+8801	C'Thun's Legacy
+8802	The Savior of Kalimdor
+8803	A Festive Gift
+8804	Desert Survival Kits
+8805	Boots for the Guard
+8806	Grinding Stones for the Guard
+8807	Scrying Materials
+8808	Uniform Supplies
+8809	Extraordinary Materials
+8810	Bandages for the Field
+8811	One Commendation Signet
+8812	One Commendation Signet
+8813	One Commendation Signet
+8814	One Commendation Signet
+8815	One Commendation Signet
+8816	One Commendation Signet
+8817	One Commendation Signet
+8818	One Commendation Signet
+8819	Ten Commendation Signets
+8820	Ten Commendation Signets
+8821	Ten Commendation Signets
+8822	Ten Commendation Signets
+8823	Ten Commendation Signets
+8824	Ten Commendation Signets
+8825	Ten Commendation Signets
+8826	Ten Commendation Signets
+8827	Winter's Presents
+8828	Winter's Presents
+8829	The Ultimate Deception
+8830	One Commendation Signet
+8831	Ten Commendation Signets
+8832	One Commendation Signet
+8833	Ten Commendation Signets
+8834	One Commendation Signet
+8835	Ten Commendation Signets
+8836	One Commendation Signet
+8837	Ten Commendation Signets
+8838	One Commendation Signet
+8839	Ten Commendation Signets
+8840	One Commendation Signet
+8841	Ten Commendation Signets
+8842	One Commendation Signet
+8843	Ten Commendation Signets
+8844	One Commendation Signet
+8845	Ten Commendation Signets
+8846	Five Signets for War Supplies
+8847	Ten Signets for War Supplies
+8848	Fifteen Signets for War Supplies
+8849	Twenty Signets for War Supplies
+8850	Thirty Signets for War Supplies
+8851	Five Signets for War Supplies
+8852	Ten Signets for War Supplies
+8853	Fifteen Signets for War Supplies
+8854	Twenty Signets for War Supplies
+8855	Thirty Signets for War Supplies
+8856	Desert Survival Kits
+8857	Secrets of the Colossus - Ashi
+8858	Secrets of the Colossus - Regal
+8859	Secrets of the Colossus - Zora
+8860	New Year Celebrations!
+8861	New Year Celebrations!
+8862	Elune's Candle
+8863	Festival Dumplings
+8864	Festive Lunar Dresses
+8865	Festive Lunar Pant Suits
+8866	Bronzebeard the Elder
+8867	Lunar Fireworks
+8868	Elune's Blessing
+8869	Sweet Serenity
+8870	The Lunar Festival
+8871	The Lunar Festival
+8872	The Lunar Festival
+8873	The Lunar Festival
+8874	The Lunar Festival
+8875	The Lunar Festival
+8876	Small Rockets
+8877	Firework Launcher
+8878	Festive Recipes
+8879	Large Rockets
+8880	Cluster Rockets
+8881	Large Cluster Rockets
+8882	Cluster Launcher
+8883	Valadar Starsong
+8893	The Super Egg-O-Matic
+8897	Dearest Colara,
+8898	Dearest Colara,
+8899	Dearest Colara,
+8900	Dearest Elenia,
+8901	Dearest Elenia,
+8902	Dearest Elenia,
+8903	Dangerous Love
+8904	Dangerous Love
+8905	An Earnest Proposition
+8906	An Earnest Proposition
+8907	An Earnest Proposition
+8908	An Earnest Proposition
+8909	An Earnest Proposition
+8910	An Earnest Proposition
+8911	An Earnest Proposition
+8912	An Earnest Proposition
+8913	An Earnest Proposition
+8914	An Earnest Proposition
+8915	An Earnest Proposition
+8916	An Earnest Proposition
+8917	An Earnest Proposition
+8918	An Earnest Proposition
+8919	An Earnest Proposition
+8920	An Earnest Proposition
+8921	The Ectoplasmic Distiller
+8922	A Supernatural Device
+8923	A Supernatural Device
+8924	Hunting for Ectoplasm
+8925	A Portable Power Source
+8926	Just Compensation
+8927	Just Compensation
+8928	A Shifty Merchant
+8929	In Search of Anthion
+8930	In Search of Anthion
+8931	Just Compensation
+8932	Just Compensation
+8933	Just Compensation
+8934	Just Compensation
+8935	Just Compensation
+8936	Just Compensation
+8937	Just Compensation
+8938	Just Compensation
+8939	Just Compensation
+8940	Just Compensation
+8941	Just Compensation
+8942	Just Compensation
+8943	Just Compensation
+8944	Just Compensation
+8945	Dead Man's Plea
+8946	Proof of Life
+8947	Anthion's Strange Request
+8948	Anthion's Old Friend
+8949	Falrin's Vendetta
+8950	The Instigator's Enchantment
+8951	Anthion's Parting Words
+8952	Anthion's Parting Words
+8953	Anthion's Parting Words
+8954	Anthion's Parting Words
+8955	Anthion's Parting Words
+8956	Anthion's Parting Words
+8957	Anthion's Parting Words
+8958	Anthion's Parting Words
+8959	Anthion's Parting Words
+8960	Bodley's Unfortunate Fate
+8961	Three Kings of Flame
+8962	Components of Importance
+8963	Components of Importance
+8964	Components of Importance
+8965	Components of Importance
+8966	The Left Piece of Lord Valthalak's Amulet
+8967	The Left Piece of Lord Valthalak's Amulet
+8968	The Left Piece of Lord Valthalak's Amulet
+8969	The Left Piece of Lord Valthalak's Amulet
+8970	I See Alcaz Island In Your Future...
+8977	Return to Deliana
+8978	Return to Mokvar
+8979	Fenstad's Hunch
+8980	Zinge's Assessment
+8981	Gift Giving
+8982	Tracing the Source
+8983	Tracing the Source
+8984	The Source Revealed
+8985	More Components of Importance
+8986	More Components of Importance
+8987	More Components of Importance
+8988	More Components of Importance
+8989	The Right Piece of Lord Valthalak's Amulet
+8990	The Right Piece of Lord Valthalak's Amulet
+8991	The Right Piece of Lord Valthalak's Amulet
+8992	The Right Piece of Lord Valthalak's Amulet
+8993	Gift Giving
+8994	Final Preparations
+8995	Mea Culpa, Lord Valthalak
+8996	Return to Bodley
+8997	Back to the Beginning
+8998	Back to the Beginning
+8999	Saving the Best for Last
+9000	Saving the Best for Last
+9001	Saving the Best for Last
+9002	Saving the Best for Last
+9003	Saving the Best for Last
+9004	Saving the Best for Last
+9005	Saving the Best for Last
+9006	Saving the Best for Last
+9007	Saving the Best for Last
+9008	Saving the Best for Last
+9009	Saving the Best for Last
+9010	Saving the Best for Last
+9011	Saving the Best for Last
+9012	Saving the Best for Last
+9013	Saving the Best for Last
+9014	Saving the Best for Last
+9015	The Challenge
+9016	Anthion's Parting Words
+9017	Anthion's Parting Words
+9018	Anthion's Parting Words
+9019	Anthion's Parting Words
+9020	Anthion's Parting Words
+9021	Anthion's Parting Words
+9022	Anthion's Parting Words
+9023	The Perfect Poison
+9024	Aristan's Hunch
+9025	Morgan's Discovery
+9026	Tracing the Source
+9027	Tracing the Source
+9028	The Source Revealed
+9029	A Bubbling Cauldron
+9032	Bodley's Unfortunate Fate
+9033	Echoes of War
+9034	Dreadnaught Breastplate
+9036	Dreadnaught Legplates
+9037	Dreadnaught Helmet
+9038	Dreadnaught Pauldrons
+9039	Dreadnaught Sabatons
+9040	Dreadnaught Gauntlets
+9041	Dreadnaught Waistguard
+9042	Dreadnaught Bracers
+9043	Redemption Tunic
+9044	Redemption Legguards
+9045	Redemption Headpiece
+9046	Redemption Spaulders
+9047	Redemption Boots
+9048	Redemption Handguards
+9049	Redemption Girdle
+9050	Redemption Wristguards
+9051	Toxic Test
+9052	Bloodpetal Poison
+9053	A Better Ingredient
+9054	Cryptstalker Tunic
+9055	Cryptstalker Legguards
+9056	Cryptstalker Headpiece
+9057	Cryptstalker Spaulders
+9058	Cryptstalker Boots
+9059	Cryptstalker Handguards
+9060	Cryptstalker Girdle
+9061	Cryptstalker Wristguards
+9063	Torwa Pathfinder
+9068	Earthshatter Tunic
+9069	Earthshatter Legguards
+9070	Earthshatter Headpiece
+9071	Earthshatter Spaulders
+9072	Earthshatter Boots
+9073	Earthshatter Handguards
+9074	Earthshatter Girdle
+9075	Earthshatter Wristguards
+9077	Bonescythe Breastplate
+9078	Bonescythe Legplates
+9079	Bonescythe Helmet
+9080	Bonescythe Pauldrons
+9081	Bonescythe Sabatons
+9082	Bonescythe Gauntlets
+9083	Bonescythe Waistguard
+9084	Bonescythe Bracers
+9085	Shadows of Doom
+9086	Dreamwalker Tunic
+9087	Dreamwalker Legguards
+9088	Dreamwalker Headpiece
+9089	Dreamwalker Spaulders
+9090	Dreamwalker Boots
+9091	Dreamwalker Handguards
+9092	Dreamwalker Girdle
+9093	Dreamwalker Wristguards
+9094	Argent Dawn Gloves
+9095	Frostfire Robe
+9096	Frostfire Leggings
+9097	Frostfire Circlet
+9098	Frostfire Shoulderpads
+9099	Frostfire Sandals
+9100	Frostfire Gloves
+9101	Frostfire Belt
+9102	Frostfire Bindings
+9103	Plagueheart Robe
+9104	Plagueheart Leggings
+9105	Plagueheart Circlet
+9106	Plagueheart Shoulderpads
+9107	Plagueheart Sandals
+9108	Plagueheart Gloves
+9109	Plagueheart Belt
+9110	Plagueheart Bindings
+9111	Robe of Faith
+9112	Leggings of Faith
+9113	Circlet of Faith
+9114	Shoulderpads of Faith
+9115	Sandals of Faith
+9116	Gloves of Faith
+9117	Belt of Faith
+9118	Bindings of Faith
+9120	The Fall of Kel'Thuzad
+9121	The Dread Citadel - Naxxramas
+9122	The Dread Citadel - Naxxramas
+9123	The Dread Citadel - Naxxramas
+9124	Cryptstalker Armor Doesn't Make Itself...
+9125	Crypt Fiend Parts
+9126	Bonescythe Digs
+9127	Bone Fragments
+9128	The Elemental Equation
+9129	Core of Elements
+9131	Binding the Dreadnaught
+9132	Dark Iron Scraps
+9136	Savage Flora
+9137	Savage Fronds
+9141	They Call Me "The Rooster"
+9142	Craftsman's Writ
+9153	Under the Shadow
+9154	Light's Hope Chapel
+9165	Writ of Safe Passage
+9178	Craftsman's Writ - Dense Weightstone
+9179	Craftsman's Writ - Imperial Plate Chest
+9181	Craftsman's Writ - Volcanic Hammer
+9182	Craftsman's Writ - Huge Thorium Battleaxe
+9183	Craftsman's Writ - Radiant Circlet
+9184	Craftsman's Writ - Wicked Leather Headband
+9185	Craftsman's Writ - Rugged Armor Kit
+9186	Craftsman's Writ - Wicked Leather Belt
+9187	Craftsman's Writ - Runic Leather Pants
+9188	Craftsman's Writ - Brightcloth Pants
+9190	Craftsman's Writ - Runecloth Boots
+9191	Craftsman's Writ - Runecloth Bag
+9194	Craftsman's Writ - Runecloth Robe
+9195	Craftsman's Writ - Goblin Sapper Charge
+9196	Craftsman's Writ - Thorium Grenade
+9197	Craftsman's Writ - Gnomish Battle Chicken
+9198	Craftsman's Writ - Thorium Tube
+9200	Craftsman's Writ - Major Mana Potion
+9201	Craftsman's Writ - Greater Arcane Protection Potion
+9202	Craftsman's Writ - Major Healing Potion
+9203	Craftsman's Writ - Flask of Petrification
+9204	Craftsman's Writ - Stonescale Eel
+9205	Craftsman's Writ - Plated Armorfish
+9206	Craftsman's Writ - Lightning Eel
+9208	The Savage Guard - Arcanum of Protection
+9209	The Savage Guard - Arcanum of Rapidity
+9210	The Savage Guard - Arcanum of Focus
+9211	The Ice Guard
+9213	The Shadow Guard
+9221	Superior Armaments of Battle - Friend of the Dawn
+9222	Epic Armaments of Battle - Friend of the Dawn
+9223	Superior Armaments of Battle - Honored Amongst the Dawn
+9224	Epic Armaments of Battle - Honored Amongst the Dawn
+9225	Epic Armaments of Battle - Revered Amongst the Dawn
+9226	Superior Armaments of Battle - Revered Amongst the Dawn
+9227	Superior Armaments of Battle - Exalted Amongst the Dawn
+9228	Epic Armaments of Battle - Exalted Amongst the Dawn
+9229	The Fate of Ramaladni
+9230	Ramaladni's Icy Grasp
+9232	The Only Song I Know...
+9233	Omarion's Handbook
+9234	Icebane Gauntlets
+9235	Icebane Bracers
+9236	Icebane Breastplate
+9237	Glacial Cloak
+9238	Glacial Wrists
+9239	Glacial Gloves
+9240	Glacial Vest
+9241	Polar Bracers
+9242	Polar Gloves
+9243	Polar Tunic
+9244	Icy Scale Bracers
+9245	Icy Scale Gauntlets
+9246	Icy Scale Breastplate
+9247	The Keeper's Call
+9248	A Humble Offering
+9250	Frame of Atiesh
+9251	Atiesh, the Befouled Greatstaff
+9257	Atiesh, Greatstaff of the Guardian
+9259	Traitor to the Bloodsail
+9260	Investigate the Scourge of Stormwind
+9261	Investigate the Scourge of Ironforge
+9262	Investigate the Scourge of Darnassus
+9263	Investigate the Scourge of Orgrimmar
+9264	Investigate the Scourge of Thunder Bluff
+9265	Investigate the Scourge of the Undercity
+9266	Making Amends
+9267	Mending Old Wounds
+9268	War at Sea
+9269	Atiesh, Greatstaff of the Guardian
+9270	Atiesh, Greatstaff of the Guardian
+9271	Atiesh, Greatstaff of the Guardian
+9272	Dressing the Part
+9292	Cracked Necrotic Crystal
+9295	Letter from the Front
+9299	Note from the Front
+9300	Page from the Front
+9301	Envelope from the Front
+9302	Missive from the Front
+9304	Document from the Front
+9310	Faint Necrotic Crystal
+9317	Consecrated Sharpening Stones
+9318	Blessed Wizard Oil
+9319	A Light in Dark Places
+9320	Major Mana Potion
+9321	Major Healing Potion
+9322	Wild Fires in Kalimdor
+9323	Wild Fires in the Eastern Kingdoms
+9324	Stealing Orgrimmar's Flame
+9325	Stealing Thunder Bluff's Flame
+9326	Stealing the Undercity's Flame
+9330	Stealing Stormwind's Flame
+9331	Stealing Ironforge's Flame
+9332	Stealing Darnassus's Flame
+9333	Argent Dawn Gloves
+9334	Blessed Wizard Oil
+9335	Consecrated Sharpening Stones
+9336	Major Healing Potion
+9337	Major Mana Potion
+9338	Allegiance to Cenarion Circle
+9339	A Thief's Reward
+9341	Tabard of the Argent Dawn
+9343	Tabard of the Argent Dawn
+9362	Warlord Krellian
+9364	Fragmented Magic
+9365	A Thief's Reward
+9367	The Festival of Fire
+9368	The Festival of Fire
+9386	A Light in Dark Places
+9388	Flickering Flames in Kalimdor
+9389	Flickering Flames in the Eastern Kingdoms
+9415	Report to Marshal Bluewall
+9416	Report to General Kirika
+9419	Scouring the Desert
+9422	Scouring the Desert
+9664	Establishing New Outposts
+9665	Bolstering Our Defenses
+60860	Your Reward has Arrived!
+60870	A Special Gift
+65593	Hearts of the Lovers
+65597	The Binding
+65601	Love Hurts
+65602	What Is Love?
+65603	The Binding (Incubus) [Stormwind City]
+65604	The Binding
+65610	Wish You Were Here
+76156	Stalk With The Earthmother
+76160	Stalk With The Earthmother
+76240	Stalk With The Earthmother
+78088	A Strange Artifact
+78089	Advice From Stormwind
+78090	A Second Opinion
+78091	Earning Your Salt
+78092	It Must Be Destroyed
+78093	Return to Delgren
+78124	Nar'thalas Almanac
+78127	The Dalaran Digest
+78132	Dragonslayer's Helm
+78133	Dragonslayer's Shield
+78134	Dragonslayer's Lance
+78142	Bewitchments and Glamours
+78143	Secrets of the Dreamers
+78145	Arcanic Systems Manual
+78146	Goaz Scrolls
+78147	Crimes Against Anatomy
+78148	Runes of the Sorcerer-Kings
+78149	Fury of the Land
+78150	Friend of the Library
+78261	The Horn of Xelthos
+78270	Goblin Lockpicks
+78307	The Horn of Xelthos
+78676	The Eye of Bhossca
+78699	The Eye of Bhossca
+78823	Terror of the Desert Skies
+78830	Terror of the Desert Skies
+78916	The Heart of the Void
+78917	The Heart of the Void
+79007	... and that note you found (H)
+79008	... and that note you found (A)
+79090	Repelling Invaders
+79091	Archmage Antonidas: The Unabridged Autobiography
+79092	Archmage Theocritus' Research Journal
+79093	Rumi of Gnomeregan: The Collected Works
+79094	The Lessons of Ta'zo
+79095	The Apothecary's Metaphysical Primer
+79096	Ataeric: On Arcane Curiosities
+79097	Baxtan: On Destructive Magics
+79098	Clear the Forest!
+79192	Stepping Stones
+79229	Highway Robbery
+79235	On the Lam
+79236	Cherry for Your Thoughts?
+79242	No Honor Among Thieves
+79358	Storm, Earth, and Fire
+79360	Elemental Aid
+79361	Storm, Earth, and Fire
+79362	Grant's Shield
+79363	Silvia's Sword
+79364	Eyes on the Sky
+79365	With Wind Beneath Your Wings
+79366	Heed My Call
+79442	The Tempest's Weapons
+79482	Stolen Winter Veil Treats
+79483	Stolen Winter Veil Treats
+79492	Metzen the Reindeer
+79495	Metzen the Reindeer
+79535	Basilisks: Should Petrification be Feared?
+79536	Greater Friend of the Library
+79624	Anyone Can Cook
+79637	A Ticking Present
+79677	A Quick Grocery Run
+79678	Taste Testing
+79731	The Troll Scroll
+79939	The Broken Hammer
+79940	A Lost Brother
+79945	Orders from the Grand Crusader
+79946	A Brother In Need
+79947	Geomancy: The Stone-Cold Truth
+79948	Defensive Magics 101
+79949	A Web of Lies: Debunking Myths and Legends
+79950	Demons and You
+79951	Mummies: A Guide to the Unsavory Undead
+79952	RwlRwlRwlRwl!
+79963	By The Light's Grace
+79970	Aeonas the Vindicated
+79974	Wet Job
+79975	Eagle's Fist
+79976	This Must Be The Place
+79980	Scramble
+80001	Rekindle
+80325	The Mad King
+80411	The Talisman of Kazdor
+80453	Best Laid Plans
+80454	One Last Drop
+80455	Biding Our Time
+80526	Fool Me Twice
+81570	Jarl Needs a Blade
+81730	Duskwood Mission I: Defeat Worgen
+81731	Duskwood Mission II: Defeat Ogres
+81732	Duskwood Mission III: Defeat Dragonkin
+81733	Duskwood Mission IV: Ogre Intelligence
+81734	Duskwood Mission V: Worgen Intelligence
+81735	Duskwood Mission VI: Dragon Intelligence
+81736	Duskwood Mission VII: Recover Shadowscythe
+81737	Duskwood Mission VIII: Recover Ogre Magi text
+81738	Duskwood Mission IX: Recover Dragon Egg
+81739	Duskwood Mission X: Nightmare Moss
+81740	Duskwood Mission XI: Cold Iron Ore
+81741	Duskwood Mission XII: Dream-Touched Dragonscale
+81742	Duskwood Mission XIII: Defeat Ylanthrius
+81743	Duskwood Mission XIV: Defeat Vvarc'zul
+81744	Duskwood Mission XV: Defeat Amokarok
+81745	Duskwood Mission XVI: Rescue Kroll Mountainshade
+81746	Duskwood Mission XVII: Rescue Alara Grovemender
+81747	Duskwood Mission XVIII: Rescue Elenora Marshwalker
+81762	Some Good News
+81764	The Mysterious Merchant
+81765	Elrick, Paladin of the Silver Hand
+81766	The Bloody Missive
+81790	Materials of Significance
+81885	The Ritual
+81900	The Burning Beast
+81917	Chains That Bind
+81919	Brought to Heel
+81924	Wisdom of the Guardians
+81944	A Newly Discovered Purpose...
+81947	Sanguine Sorcery
+81949	Legends of the Tidesages
+81952	Everyday Etiquette
+81953	Stonewrought Design
+81954	Venomous Journeys
+81955	A Mind of Metal
+81956	Conjurer's Codex
+82062	Ever After
+82084	A Lesson in Literacy
+82135	The Price of Hope
+82208	Greater Friend of the Library
+83934	Show Me the Money!
+84135	Beach Bot
+84137	Mechanical Romance
+84138	Frosty Favors
+84146	Red Bag Blues
+84147	An Earnest Proposition
+84148	An Earnest Proposition
+84149	An Earnest Proposition
+84150	An Earnest Proposition
+84151	An Earnest Proposition
+84152	An Earnest Proposition
+84153	An Earnest Proposition
+84154	An Earnest Proposition
+84155	An Earnest Proposition
+84156	An Earnest Proposition
+84157	An Earnest Proposition
+84158	An Earnest Proposition
+84159	An Earnest Proposition
+84160	An Earnest Proposition
+84161	An Earnest Proposition
+84162	An Earnest Proposition
+84163	Just Compensation
+84164	Just Compensation
+84165	Just Compensation
+84166	Just Compensation
+84167	Just Compensation
+84168	Just Compensation
+84169	Just Compensation
+84170	Just Compensation
+84171	Just Compensation
+84172	Just Compensation
+84173	Just Compensation
+84174	Just Compensation
+84175	Just Compensation
+84176	Just Compensation
+84177	Just Compensation
+84178	Just Compensation
+84179	Anthion's Parting Words
+84180	Anthion's Parting Words
+84181	Anthion's Parting Words
+84182	Anthion's Parting Words
+84183	Anthion's Parting Words
+84184	Anthion's Parting Words
+84185	Anthion's Parting Words
+84186	Anthion's Parting Words
+84187	Anthion's Parting Words
+84188	Anthion's Parting Words
+84189	Anthion's Parting Words
+84190	Anthion's Parting Words
+84191	Anthion's Parting Words
+84192	Anthion's Parting Words
+84193	Anthion's Parting Words
+84194	Anthion's Parting Words
+84195	Saving the Best for Last
+84196	Saving the Best for Last
+84197	Saving the Best for Last
+84198	Saving the Best for Last
+84199	Saving the Best for Last
+84200	Saving the Best for Last
+84201	Saving the Best for Last
+84202	Saving the Best for Last
+84203	Saving the Best for Last
+84204	Saving the Best for Last
+84205	Saving the Best for Last
+84206	Saving the Best for Last
+84207	Saving the Best for Last
+84208	Saving the Best for Last
+84209	Saving the Best for Last
+84210	Saving the Best for Last
+84211	Poacher's Den
+84212	Bookin' it Back
+84318	Oi!
+84319	Oh No Ye Don't!
+84330	A Wee Bit O' Necromancy
+84332	A Thane's Gratitude
+84377	End of the Dark Horde
+84394	Greater Friend of the Library
+84395	Undead Potatoes
+84396	Magma or Lava?
+84397	Northern Kalimdor - A Comprehensive Guide
+84398	A Study of the Light
+84399	Ka-Boom!
+84400	The Knight and the Lady
+84401	Scourge: Undead Menace or Misunderstood?
+84402	Necromancy 101
+84414	Send Me On Me Way
+86574	Stonetalon Supply Run
+86576	Bloodfury Trinkets
+86577	A Sampling of Putrescence
+86585	Banner of the Fallen
+86611	Stag Lord's Bauble
+86612	Stag Lord's Bauble
+86613	Excavation Tools
+86614	Silver of the Waves
+86615	Treaty Obligations
+86616	Repurposed Totems
+86620	Fledgling Rescue
+86667	Snowbound
+86746	The Legashi Threat
+86747	Legashi Horns
+86752	Report to Rageroar
+86757	Slowing the Orc Advance
+86758	Twisting the Knife
+86776	Ingredients for the Forge
+86777	Master Feardred
+86784	Sticks and Bones
+86791	Missing Blackmaw Scouts
+86792	Thinning Their Forces
+86796	Later, Satyr
+86797	Return to Rageroar
+86798	Timbermaw Reinforcements
+86799	Encroaching Corruption
+86804	An Unlikely Source
+86812	Transmuted Tincture
+86813	Potential Panacea
+86814	Blackmaw Counter-Offensive
+86925	Toil and Trouble
+86926	Felfire Burn, Cauldron Bubble
+86927	Running Firewater
+87288	Soft Saber Pelts
+87295	Deflective Surface
+87318	Hearts of the Lost
+87346	Chieftain Bloodmaw
+87451	Memories of Rockard
+87491	Spark of Freedom
+87492	Uncanny Crystal
+87494	Microcrystal Contamination
+87760	Holy Diver
+88756	Bring Back a Bang
+88757	Accessories of the Lost
+88758	Sentiments of the Lost
+88807	Slay the Spitelash
+88809	Preserving Eldarath
+88812	Reclaiming Ravencrest
+88813	The Head of the Serpent
+88821	Making Contact
+88857	Saving a Sentinel
+88884	Highborne Tablets
+88917	Slithering Looters
+89001	Home on the Range
+89013	Gettin' Buzzed
+89015	Deadliest Catch
+89037	Murloc Thieves
+89038	A Monumental Task
+89053	Your Final Reward
+89228	Winter Frontier Fishery
+89470	Ill Tidings
+90487	Ancient Allies
+90647	The Staff of the Mountain
+90702	Disturbed Grave
+90750	More Work?
+90813	Pay Dirt!
+90854	Leather for Inclement Weather
+90865	Eyes of the Watchers
+90902	Rediscovering the Light
+91208	Coming to Terms
+91209	Continue Your Training
+91282	A Second Home
+91285	Murlocs at the Gates
+91294	Touring the Grounds
+91316	Making Repairs
+91317	The Tarnished
+91488	Home on the Range
+91497	Seals of the Sin'dorei
+91500	An Explosive Gambit
+91531	Revenge Exacted
+91538	Sin'dorei Tome of Summoning
+91547	Sin'dorei Tome of Summoning
+91548	Vek'zol
+91564	Itching for a Fixing
+91568	Long Walks on the Beach
+91569	Blue Gold
+91607	Pay Dirt!
+91608	Gettin' Buzzed
+91610	Winter Frontier Fishery
+91611	Deadliest Catch
+91685	Ley of the Land
+91688	To the Summit of Eternity
+91696	Open Season
+91697	Meet the Elders
+91698	Barkskin Breakout
+91723	Delicate Instruments
+91724	Delicate Instruments
+91725	Stolen Enchanting Supplies
+91732	Good Steel
+91733	Downstream
+91734	Remote Contact
+91735	Remote Contact
+91736	Applejack Still
+91737	Remote Contact
+91738	An Apple Treat
+91740	Croaky's Head
+91741	Nibbled-On Book
+91743	Rascally Rodents
+91745	Mining Consultant
+91746	Elmpaw's Head
+91751	Rough Wolf Pelts
+91752	The Big Picture
+91753	An Enchanting Lesson
+91754	Rub Some Dirt In It
+91755	Leaves to Ligatures
+91758	Follow That Kobold!
+91770	Bark Bite
+91772	Shhh! We're Hunting Kobolds
+91775	Book Return
+91777	Rare Books
+91794	Flags of Our Forebears
+91858	Diplomatic Incident
+91859	A Curious Pair
+91860	A Grim Fate
+91861	Into Fenris Keep
+91862	Lumina Windsinger
+91877	Demon Hunter's Hunter
+91881	The Western Post
+91882	The Grand Alliance
+91883	Spear of the Skylord
+91899	A Sealed Crate
+91900	A Sealed Crate
+91901	A Sealed Crate
+91902	A Sealed Crate
+91904	A Sealed Crate
+91905	A Sealed Crate
+91906	A Sealed Crate
+91907	A Sealed Crate
+91920	Wild Eyes
+91921	Return to Quinn (Again)
+91923	Celastrus the Bitter
+91952	The Source of the Corruption
+92008	Premiere Parts
+92009	Crate Expectations
+92011	Rubble Rummage
+92014	Fox Hole
+92015	Area Denial Skunks
+92016	Rootwork
+92017	Cleansing Winds
+92020	Hol'anyee's Big Book of Big Lizards
+92064	Tree Free
+92065	Blackmaw Reclamation
+92066	The Twin Bears
+92067	Feeding Time!
+92069	Claws That Rend, Tusks that Gore
+92070	A Lost Memento
+92100	Anywhere But Here
+92101	Lifted by Legacy
+92102	Praise
+92109	My First Alchemy Set
+92110	My First Real Potion
+92111	Of Friend and Fur
+92124	Book Inventory
+92147	Highfeather Helper
+92169	Paying Back the Pact
+92171	Taking to New Heights
+92317	Stolen Life
+92328	Siegecraft
+92329	Drum Up Trouble
+92335	Ashes of the Legion Ascent
+92343	Get to the Roots of It
+92344	Get to the Roots of It
+92345	Beneath Nordrassil
+92346	Beneath Nordrassil
+92401	A Frightened Request
+92415	Remember That I Love You
+92421	Light's Justice
+92422	The Wrath of Rath'mael
+92432	An Alarming Request
+92433	Now We're Cooking
+92434	Blood in the Streets
+92446	Head Scratcher
+92449	Blight No More
+92456	A Green Sample
+92457	Starving Arcane
+92458	Heart of Disruption
+92459	Friend of the Kirin Tor
+92460	Coming of Age
+92461	Harmony in Balance
+92462	Infestation Investigation
+92463	The Cirrusfly Queen
+92464	Elemental Unrest
+92465	Agitators
+92466	Call of Earth
+92467	Call of Earth
+92468	Call of Earth
+92469	Return to Rorian
+92470	Foul Matriarch
+92471	Aetheen of the Gales
+92472	The Next Step
+92473	Aggressive Encroachment
+92474	Falling With Style
+92479	A Scribbled Letter
+92481	A Student of the Arcane
+92482	The Way of the Hunter
+92483	At Home in the Shadows
+92484	Embracing the Elements
+92485	A Student of Nature
+92489	Power Overwhelming
+92500	A Bit of the Sky
+92514	Welcome to Shen'dar Village
+92515	The Problem With Prideclaws
+92516	Hippogryph Harassment
+92517	The Criminal Element
+92519	Ward Restocking
+92528	Among the Faithful
+92529	Falaath Village
+92532	The Warrior's Path
+92533	Twisted Tools
+92544	Al'Aketh Thugs
+92550	Havoc in the Highlands
+92551	Stolen Supplies
+92553	Restocking the Larders
+92579	To Valanaar
+92591	Final Death
+92592	Final Death
+92593	Avalanche of Corruption
+92594	Kindling, Kinda
+92595	The Windshapers
+92596	The High Order
+92597	Reading the Leylines
+92598	The Gift of Skysight
+92609	Feathers in Flight
+92612	Aid from Moonglade
+92640	Desperate Times
+92642	Disrupting Logistics
+92643	The Turncoat
+92644	Unfortunate News
+92645	Breaking the Breaker
+92646	Confront Lorthuna
+92679	Blood Tithe
+92682	Make Yourself Useful
+92683	Flutterfly Dust
+92684	Ornery Ornery Galestriders
+92685	The Hills Have Eyes
+92693	Standing Our Ground
+92698	What Is My Purpose?
+92699	The Supreme Magister
+92700	The Grand Skyseer
+92701	To Valanaar
+92702	Branch Out
+92703	Deliver the News
+92706	WANTED: Bruuz
+92707	The Giant in the Den
+92708	A Grand Adventure
+92709	A Grand Adventure
+92727	The Missing Scholar
+92741	Unwelcome Visitors
+92742	Testing the Wells
+92743	A Conqueror's Crown
+92744	Murloc Gills
+92745	The State of the Mines
+92747	Moonbrook Espionage
+92748	Explosive Consultation
+92749	A Dynamite Plan
+92750	Detonation at a Distance
+92751	Detonation at a Distance
+92752	Explosive Consultation
+92753	Destruction in Deadmines
+92754	A New Need for Shadow Protection
+92755	Mysterious Mysticism
+92811	Economic Warfare
+92812	Economic Warfare
+92814	I Need a Tailor
+92817	Leather Technique
+92818	Big, No, MASSIVE Iron Axes
+92819	Destruction in Deadmines
+92833	Ve'han's Fall
+92834	Avenged Tenfold
+92840	Catching Wind
+92841	Valley of Bones
+92842	A Cousin Abroad
+92844	Mountain of Bones
+92846	Outcast Necromancers
+92847	Corrupting Tears
+92849	The Missing Scholar
+92850	The Missing Scholar
+92858	WANTED: Ohk'zi
+92859	Shroud of the Winter Wilds
+92860	In Service of Zephras
+92867	Ground to Keep
+92871	In Service of Zephras
+92872	Dutiful Steps
+92873	Proof of Concept
+92878	Lost for Words
+92880	Return to Valanaar
+92881	The High Elder's Request
+92893	No Mercy for the Weak
+92894	Bone Raising
+92909	Harvesting the Harvesters
+92910	Harvesting the Harvesters
+92911	Harvesting the Harvesters (Engineering 2/2)
+92914	Strange Pylons
+92947	Making Our Move
+92959	The Dying Ancients
+92960	Siphoned Ephemeral Essence
+93016	A Brief History Lesson
+93030	The Knight of Mourning
+93034	Valley of Bones
+93035	Ravaging Ravagers
+93036	Infiltrating the Cult
+93037	Outing Outcasts
+93041	Facing the Truth
+93044	A Cleansing Cry
+93045	Test Your Theory
+93058	Saving Our Own
+93062	Bone Burying
+93065	Prepare for Battle
+93066	Bristleback Retreat
+93072	Long-Term Solutions
+93089	What Comes Next
+93090	What Comes Next
+93122	Checking Things Out
+93125	Going Home
+93127	Summit Sentries
+93128	Khan Jehn
+93129	Threat of Starvation
+93159	The Strange Hermit
+93160	The Forest's Bounty
+93161	The Ancient Hilt
+93162	Head of the Obliterator
+93165	Mercy Falls on Deaf Ears
+93172	Free the Hollows
+93176	My Little Friends
+93188	Return to Orgrul
+93196	Khan Jehn
+93197	Mending Communications
+93224	Carved Centaur Totems
+93225	Carved Centaur Totems
+93226	Buying Friendship: Magram
+93227	Buying Friendship: Gelkis
+93269	Top of the Post
+93317	Crab Season
+93318	WANTED: Vulgara the Insatiable
+93319	Pilfered Windstones
+93320	Tower Defense
+93341	Forlorn Gardens
+93362	What They've Done to My Peonies
+93383	Contents Under Pressure
+93394	Meeting the Magister
+93404	Rot and Regret
+93406	Unfrozen Deliveries
+93407	A Thorn in the Paw
+93422	Blackthorne Blackout
+93429	Blood of My Blood
+93430	Taking the Bait Back
+93443	Lost Shipping Crate
+93444	Bait the Beast
+93450	Phantasmal Problems
+93459	More Al'Aketh Ears
+93461	Welcome to Shen'dar Village
+93464	The Visiting Mage
+93465	Notes on Draenethyst
+93510	Wake Memories
+93521	Challenger of the Gods
+93546	Spectral Iron Ore
+93547	A Thorny Solution
+93551	Praise
+93552	Harvesting Windstones
+93567	Ends Meet
+93568	Partially Digested Collar
+93572	To Serve The Draenei
+93574	Corpsefeeder's Carapace
+93584	Cult Closure
+93585	This Light of Mine
+93594	Word of the Woods
+93601	Passing the Blame
+93604	Agamaggan's Blood
+93606	Not on Squealing Terms
+93609	Forlorn Necklace
+93615	Kits and Cats
+93617	Prey and Predator
+93644	Tattered Journal
+93663	Lost in Transit
+93678	Abridged Notes on Draenethyst
+93679	Visions of Another
+93680	Key to the City
+93684	The Found One
+93685	To Serve Kum'isha
+93686	Kum'isha's Endeavors
+93735	The Broken Construct
+93736	Unwelcome Spirits
+93737	The Broken Construct
+93738	The Broken Construct
+93739	Exploring the Horde
+93740	Blood for Blood
+93746	A Firm Response
+93747	Violence Into Verdure
+93759	The Bounty of Nature
+93773	The Pact
+93786	A Message in Blood
+93787	Food for the Taking
+93788	Borrowed Blades
+93791	Speak with Belann
+93797	Boughs in the Wind
+93825	Barkbound Blessings
+93826	Deal Dread to Deadwood
+93827	Windswept Wards
+93828	Herbs of the Hollow
+93830	Water of Hyjal
+93831	Sweetpaw Jam
+93833	Wicked Wisdom
+93834	Burrow Beetles
+93835	Confront Lorthuna
+93836	The Fate of Zephras
+93848	Work Well Done
+93862	Crate Return
+93925	Beads for Brerufa
+93926	The Western Watch
+93927	A Last Request
+93928	Of Mice and Milk
+93948	Deliver the Signet
+93949	Bugged
+93951	A Little Beauty
+93952	Balance Through Strength
+93958	The Inner Sanctum
+93963	Exploring the Alliance
+93971	Farholde Scouting Report
+93976	The Goblin Trader
+94003	The Skybreaker Bulwark
+94004	Craftsman's Writ: Elixir of Ogre's Strength
+94006	The Great Ursera Spirit
+94007	Taming the Beast
+94013	Taming the Beast
+94050	Training the Beast
+94212	Craftsman's Writ: Elixir of Wisdom
+94213	Craftsman's Writ: Lesser Mana Potion
+94214	Craftsman's Writ: Shadow Protection Potion
+94215	Craftsman's Writ: Free Action Potion
+94216	Craftsman's Writ: Elixir of Lesser Agility
+94217	Craftsman's Writ: Lesser Troll's Blood Elixir
+94218	Craftsman's Writ: Elixir of Defense
+94219	Craftsman's Writ: Draught of Water Breathing
+94220	Craftsman's Writ: Pearl-Handled Dagger
+94221	Craftsman's Writ: Golden Rod
+94222	Craftsman's Writ: Iridescent Hammer
+94223	Craftsman's Writ: Silver Skeleton Key
+94224	Craftsman's Writ: Heavy Bronze Mace
+94225	Craftsman's Writ: Rough Bronze Leggings
+94226	Craftsman's Writ: Green Iron Gauntlets
+94227	Craftsman's Writ: Big Bronze Knife
+94228	Craftsman's Writ: Green Iron Boots
+94229	Craftsman's Writ: Ornate Spyglass
+94230	Craftsman's Writ: Explosive Sheep
+94231	Craftsman's Writ: Moonsight Rifle
+94232	Craftsman's Writ: Minor Recombobulator
+94233	Craftsman's Writ: Practice Lock
+94234	Craftsman's Writ: Shadow Goggles
+94235	Craftsman's Writ: Gnomish Universal Remote
+94236	Craftsman's Writ: Big Bronze Bomb
+94237	Craftsman's Writ: Crafted Solid Shot
+94238	Craftsman's Writ: Heavy Leather Ball
+94239	Craftsman's Writ: Fine Leather Pants
+94240	Craftsman's Writ: Herbalist's Gloves
+94241	Craftsman's Writ: Dark Leather Tunic
+94242	Craftsman's Writ: Pilferer's Gloves
+94243	Craftsman's Writ: Heavy Quiver
+94244	Craftsman's Writ: Dark Leather Shoulders
+94245	Craftsman's Writ: Barbaric Gloves
+94246	Craftsman's Writ: Red Whelp Gloves
+94247	Craftsman's Writ: Lesser Wizard's Robe
+94248	Craftsman's Writ: Blue Overalls
+94249	Craftsman's Writ: Azure Silk Hood
+94250	Craftsman's Writ: Small Silk Pack
+94251	Craftsman's Writ: Phoenix Pants
+94252	Craftsman's Writ: Red Woolen Boots
+94253	Craftsman's Writ: Colorful Kilt
+94254	Craftsman's Writ: Greater Adept's Robe
+94255	Craftsman's Writ: Spider Silk Slippers
+94256	Craftsman's Writ: Frost Protection Potion
+94257	Craftsman's Writ: Lesser Invisibility Potion
+94258	Craftsman's Writ: Lesser Stoneshield Potion
+94259	Craftsman's Writ: Nature Protection Potion
+94260	Craftsman's Writ: Catseye Draught
+94261	Craftsman's Writ: Great Rage Potion
+94262	Craftsman's Writ: Mana Potion
+94263	Craftsman's Writ: Fire Protection Potion
+94264	Craftsman's Writ: Shadow Oil
+94265	Craftsman's Writ: Goblin Rocket Fuel
+94266	Craftsman's Writ: Elixir of Agility
+94267	Craftsman's Writ: Wildvine Potion
+94268	Craftsman's Writ: Steel Plate Helm
+94269	Craftsman's Writ: Inlaid Mithril Cylinder
+94270	Craftsman's Writ: Steel Weapon Chain
+94271	Craftsman's Writ: Ornate Mithril Shoulders
+94272	Craftsman's Writ: Blue Glittering Axe
+94273	Craftsman's Writ: Moonsteel Broadsword
+94274	Craftsman's Writ: Golden Scale Coif
+94275	Craftsman's Writ: Solid Sharpening Stone
+94276	Craftsman's Writ: Wicked Mithril Blade
+94277	Craftsman's Writ: Truesilver Rod
+94278	Craftsman's Writ: Golden Scale Gauntlets
+94279	Craftsman's Writ: Heavy Mithril Axe
+94280	Craftsman's Writ: Mechanical Dragonling
+94281	Craftsman's Writ: Advanced Target Dummy
+94282	Craftsman's Writ: Craftsman's Monocle
+94283	Craftsman's Writ: Goblin Land Mine
+94284	Craftsman's Writ: Catseye Ultra Goggles
+94285	Craftsman's Writ: Unstable Trigger
+94286	Craftsman's Writ: Flash Bomb
+94287	Craftsman's Writ: Fire Goggles
+94288	Craftsman's Writ: Mithril Frag Bomb
+94289	Craftsman's Writ: Gyromatic Micro-Adjuster
+94290	Craftsman's Writ: Mechanical Repair Kit
+94291	Craftsman's Writ: Dark Iron Bomb
+94292	Craftsman's Writ: Comfortable Leather Hat
+94293	Craftsman's Writ: Guardian Cloak
+94294	Craftsman's Writ: Dusky Bracers
+94295	Craftsman's Writ: Wild Leather Helmet
+94296	Craftsman's Writ: Wild Leather Shoulders
+94297	Craftsman's Writ: Quickdraw Quiver
+94298	Craftsman's Writ: Swift Boots
+94299	Craftsman's Writ: Nightscape Shoulders
+94300	Craftsman's Writ: Big Voodoo Mask
+94301	Craftsman's Writ: Big Voodoo Robe
+94302	Craftsman's Writ: Turtle Scale Breastplate
+94303	Craftsman's Writ: Thick Leather Ammo Pouch
+94304	Craftsman's Writ: Mageweave Bag
+94305	Craftsman's Writ: Shadoweave Gloves
+94306	Craftsman's Writ: Crimson Silk Robe
+94307	Craftsman's Writ: Shadoweave Robe
+94308	Craftsman's Writ: Enchanted Mageweave Pouch
+94309	Craftsman's Writ: Star Belt
+94310	Craftsman's Writ: Black Mageweave Vest
+94311	Craftsman's Writ: Red Mageweave Pants
+94312	Craftsman's Writ: Orange Martial Shirt
+94313	Craftsman's Writ: White Bandit Mask
+94314	Craftsman's Writ: Cindercloth Robe
+94315	Craftsman's Writ: Earthen Silk Belt
+94316	Craftsman's Writ: Potion of Demonslaying
+94317	Craftsman's Writ: Dreamless Sleep Potion
+94318	Craftsman's Writ: Greater Fire Protection Potion
+94319	Craftsman's Writ: Draught of Detect Demon
+94320	Craftsman's Writ: Gift of Arthas
+94321	Craftsman's Writ: Flask of Chromatic Resistance
+94322	Craftsman's Writ: Limited Invulnerability Potion
+94323	Craftsman's Writ: Major Rejuvenation Potion
+94324	Craftsman's Writ: Distilled Firewater
+94325	Craftsman's Writ: Radiant Circlet
+94326	Craftsman's Writ: Radiant Belt
+94327	Craftsman's Writ: Orcish War Leggings
+94328	Craftsman's Writ: Mithril Spurs
+94329	Craftsman's Writ: Imperial Plate Chest
+94330	Craftsman's Writ: Darkrune Gauntlets
+94331	Craftsman's Writ: Huge Thorium Battleaxe
+94332	Craftsman's Writ: Arcanite Skeleton Key
+94333	Craftsman's Writ: Ebon Shiv
+94334	Craftsman's Writ: Masterwork Target Dummy
+94335	Craftsman's Writ: Green Lens
+94336	Craftsman's Writ: Lifelike Mechanical Toad
+94337	Craftsman's Writ: Gnomish Alarm-O-Bot
+94338	Craftsman's Writ: Goblin Jumper Cables XL
+94339	Craftsman's Writ: Field Repair Bot 74A
+94340	Craftsman's Writ: Truesilver Transformer
+94341	Craftsman's Writ: Sniper Scope
+94342	Craftsman's Writ: Tranquil Mechanical Yeti
+94343	Craftsman's Writ: Wicked Leather Pants
+94344	Craftsman's Writ: Gordok Ogre Suit
+94345	Craftsman's Writ: Volcanic Breastplate
+94346	Craftsman's Writ: Runic Leather Headband
+94347	Craftsman's Writ: Wicked Leather Bracers
+94348	Craftsman's Writ: Chimeric Vest
+94349	Craftsman's Writ: Heavy Scorpid Helm
+94350	Craftsman's Writ: Runic Leather Bracers
+94351	Craftsman's Writ: Frostsaber Boots
+94352	Craftsman's Writ: Wizardweave Turban
+94353	Craftsman's Writ: Runecloth Bag
+94354	Craftsman's Writ: Runecloth Boots
+94355	Craftsman's Writ: Tuxedo Jacket
+94356	Craftsman's Writ: Felcloth Boots
+94357	Craftsman's Writ: Cenarion Herb Bag
+94358	Craftsman's Writ: Shadoweave Mask
+94359	Craftsman's Writ: Ghostweave Vest
+94360	Craftsman's Writ: Soul Pouch
+94369	The Fate of Zephras
+94373	Call of Earth
+94374	Call of Earth
+94375	Call of Earth
+94399	Ravasaur Provisions
+94411	Meddlesome Mages
+94413	A Magical Affront
+94414	The Anchors of Zephras
+94427	A Lesson in Divinity
+94434	A Lesson in Divinity
+94435	A Lesson in Divinity
+94436	A Lesson in Divinity
+94438	A Lesson in Divinity
+94440	A Lesson in Divinity
+94441	A Lesson in Divinity
+94449	Call of Fire
+94465	Call of Fire
+94466	Call of Fire
+94467	Call of Fire
+94468	Call of Fire
+94472	Earth Sapta
+94473	Fire Sapta
+94479	One Person's Trash
+94480	A Gift From Our Enemies
+94481	A Serving of Strength
+94483	Show Them How It's Done
+94484	Unnerving Silence
+94485	Tears of the Lady
+94486	Feathers for Binding
+94487	Unwanted and Unworthy
+94488	The Ties That Bind
+94489	The Wounds of Betrayal
+94490	Ripped Missive
+94491	The Fate of the Den
+94493	A Sacrifice in Vain
+94494	Call of Water
+94495	Call of Water
+94497	Call of Water
+94499	Call of Water
+94500	Call of Water
+94501	Call of Water
+94502	Call of Water
+94503	Call of Water
+94504	Barkskin Beginnings
+94505	Call of Water
+94532	Gnoll Infestation
+94533	Snargl's Snout
+94535	Bristle Hills Bandits
+94556	Jom-jom's Escape
+94568	The Cult's True Plans
+94613	My Kingdom for a Horse
+94614	Freshwater Fiends
+94615	Foal Play
+94616	Water Sapta
+94617	Coyote Huntin'
+94618	Wheeler's Fleeing Steeds
+94638	Strength and Mercy
+94668	Bloodmaster's Ring
+94669	Pay to Play
+94670	Bloodmaster's Ring
+94672	Encroaching Twilight
+94678	Gnoll Infestation
+94679	Snargl's Snout
+94680	Twilight Missives
+94727	Digging for Answers
+94733	Our Ogre Friend
+94734	A Boar's Delight
+94737	A Treat for a Friend
+94739	Bloodmaster's Ring
+94744	The Wayward Warrior
+94745	Carving a Path
+94748	Break Their Chains
+94768	Bring Me His Head
+94773	Divine Grace
+94774	Divine Grace
+94775	Divine Grace
+94776	Divine Grace
+94777	Divine Grace
+94778	Divine Grace
+94779	Divine Grace
+94782	The Western Post
+94789	Call of Air
+94792	Taming the Beast
+94793	Training the Beast
+94817	Confounding Flash
+94818	Contingency Plan
+94819	Contingency Plan
+94820	Contingency Plan
+94821	Confounding Flash
+94822	Confounding Flash
+94823	Confounding Flash
+94824	Confounding Flash
+94825	Confounding Flash
+94826	Confounding Flash
+94829	What We Lost
+94832	Belle's Ring
+94841	Lost Shipping Crate
+94842	Unsavory Plant Food
+94843	From Seed to Sprout
+94857	If a Tree Falls, and No One Hears...
+94858	All That's Left
+94861	Helping Hands
+94863	Taming the Beast
+94864	Taming the Beast
+94872	Buying Friendship: Magram
+94873	Buying Friendship: Gelkis
+94877	Saving Sunnyglade
+94879	Scraps of Knowledge
+94881	Curious Trinkets
+94884	An Unsettling Discovery
+94885	Field Marshal's Log
+94886	The Western Front
+94887	Saving Marshal Ryan
+94888	No Soldier Left Behind
+94889	Carving a Path
+94890	Bring Me His Head
+94891	News to Farholde
+94892	Dying Wish
+94893	Delivering Closure
+94894	The Twilight Threat
+94895	Lost Shipping Crate
+94896	Aid For The Refugees
+94897	The Fate of a Loved One
+94907	A Small Favor
+94911	Child of Nature
+94912	Child of Nature
+94913	Moonglade
+94914	Moonglade
+94923	Hats Off
+94924	Hunting the Hunters
+94925	A Fur Trade
+94926	Drop the Hammer
+94927	Dunston Checks Out
+94928	A Few Furs for Friz
+94929	Deliver the Second Shipment
+94930	Lost Shipping Crate
+94931	Stolen Saws
+94946	The Magical City of Dalaran
+94947	Welcome to Azeroth
+94961	Biting the Hand
+94962	Bloodmaster's Ring
+94963	Biting the Hand
+94964	Bloodmaster's Ring
+94965	Bloodmaster's Ring
+94968	Eye of Mugg
+94969	Krol'dok No More!
+94971	A Paladin's Steed
+94972	Tome of Twilight
+94973	Krol'dok Moulding
+94974	Key Ingredients
+94975	A Token of Vengeance
+94978	Taming the Beast
+94979	Taming the Beast
+94980	Krol'dok Moulding
+94981	Key Ingredients
+94982	Eye of Mugg
+94983	Twilight Mementos
+94984	Tome of Twilight
+94992	Rescue Roundup
+94997	Lingering Essence
+94998	Curios of Curiosity
+94999	Eyes for the Watchman
+95006	Stolen Power
+95026	Blight No More
+95027	Feathers in Flight
+95033	On the Other Side
+95034	The Debt
+95036	A Moon-Kissed Blade
+95041	Data Hoarders
+95042	Seeking the Kor Gem
+95059	Frazzlespark's Crate
+95062	Frazzlespark's Crate
+95063	Bloodmaster's Ring
+95064	Preventative Measures
+95065	Fishin' Time
+95066	The Rog'mar Situation
+95111	An Underrated Talent
+95118	Saltwater Savages
+95119	Unfriendly Competition
+95120	WANTED: Old Rot-Chum
+95121	A Taste of the Sea
+95122	Unchecked Expansion
+95123	A Blast Ye Scurvy Dogs!
+95124	Admiral Lamora
+95125	Ott's Masterwork
+95126	The Moonsilver Blade
+95140	Old Fire-Eye
+95141	Report to Rog'mar
+95143	Finding Tan'jani
+95144	Overseas Delivery
+95147	The Lost Scout
+95148	Southern Watch Gnoll Report
+95156	Stuff 'Em and Stick 'Em
+95161	Remember That I Love You
+95162	Paletusk Harvesting
+95163	Drive Them Back
+95165	See Ya, Scallywags!
+95181	Twilight Scouting Report
+95183	Step One: Rock
+95184	The Sharpest of Blades
+95189	Crest of Lordaeron
+95194	Our Man in Theramore
+95195	Bloodied Insignia
+95196	Watch Yer Back
+95198	The Return of the King?
+95204	Crest of Lordaeron
+95212	Never Saddle on Quality
+95213	Stolen Blasting Powder
+95214	Stolen Blasting Powder
+95216	The New Plague
+95217	The Quarry's Smith
+95218	More of the Same
+95219	From Port to Port
+95248	To the Summit of Eternity
+95250	Abominable Creatures
+95254	WANTED: Trapclaw
+95260	Terrors From the Deep
+95261	It Takes Guts
+95262	The Secret Prison
+95263	Somber News
+95264	Shaw Needs To Know
+95267	The Monster Surfaces
+95278	It Is Time, Brother...
+95283	The Missing Kor'kron
+95284	The Elite of the Elite
+95285	Right Place, Wrong Time
+95288	Smuggler's Paradise
+95293	Smuggler's Special
+95294	Smuggler's Bargain
+95295	I Know a Guy
+95296	Shipping and Handling
+95309	No Orc Left Behind
+95312	Coming to Collect
+95314	That Shadowvale Green Elixir
+95315	The Riverglades Report
+95316	The Experimental Method
+95317	Notation, Notation, Notation
+95318	Taste of Ash
+95319	Crystalline Collection
+95320	A Curious Question
+95321	Tazzik's Dues
+95322	Get the Goods
+95325	We've Been Robbed!
+95326	The Big Payback
+95327	All's Well That Ends Well
+95328	Whispering Horror Residue
+95329	Out in the Field
+95330	Love Thy Neighbor
+95349	The Earthen Ring
+95350	Welcome to Azeroth
+95378	The Hydra's Head
+95379	A Revenge So Sweet
+95380	A Prolific Source
+95383	Shipping and Handling
+95384	Partial Mystical Notes
+95385	Torn Mystical Scroll
+95417	The Purple Ones
+95418	Spread the Word
+95420	Land of Giants
+95424	Might Makes Right
+95425	Unworthy Champion
+95426	Rog'mar Supplies
+95427	Twilight No More!
+95428	Clugfist's Decree
+95431	Rumblings of Discontent
+95432	Rise Up!
+95433	Death to the Executioner
+95454	The Honor of the Kor'kron
+95472	Consolation Prize
+95483	Thrall Needs to Know
+95494	Bruised Pride and Lion Hides
+95495	The Hermit Tanner
+95507	Vrang's Game
+95508	Unwelcome Guests
+95511	Your First Feline Friend
+95534	Strahnbrad Mystery
+95561	Apple of My Eye
+95562	Cut Off the Heads
+95568	Seeds for a New Season
+95569	Hope for Hatchlings
+95599	The Old Key
+95601	The Purple Ones
+95602	Sickening Lights
+95603	Bats in the Belfry
+95611	Rites of Respect
+95613	Keeping the Light On
+95615	In Memoriam
+95621	Trouble in the Valley
+95642	Abominable Magics
+95643	Indiscriminate Purge
+95646	Horrors in the Highland
+95647	Heartwoven
+95663	Dragonmaw Rumors
+95664	Earthen Echo
+95682	Open the Maw
+95697	Changing Tastes
+95737	Seeking Caitlin
+95748	The Gurubashi Legends of Old
+95753	Challenge of the Desert Wolf
+95766	Fine Feathered Friend
+95769	Threading a Solution
+95770	Locating the Lost City
+95772	Songblade Search
+95773	Enemies in the Water
+95774	Her Name Is Olgra
+95775	The Drowned City
+95776	The Only Good Brinescale...
+95786	An Acquaintance in Southshore
+95787	Take Two With Water
+95788	Magics of the Drowned City
+95789	Shady Saltseers
+95790	Digestible Research
+95791	The Saltseer Captain
+95792	Clear 'em Out
+95793	Stemming the Demon Tide
+95795	Fallen in the Fen
+95798	The Web of Magic
+95799	Findings for the Explorer's League
+95803	A Token of Good Faith
+95805	Grace of An'she and Mu'sha
+95809	Heartwoven
+95810	Prehistoric Prism
+95816	Sign Me Up!
+95819	Sign Me Up!
+95882	WANTED: Scoutmaster Vargas
+95883	The Tortured Soul
+95884	The Offering Stone
+95885	The Offering of Blood
+95912	WANTED: Blademaster Kaijo
+95913	Fit for a Princess
+95924	Panic at the Digsite
+95925	Mapping the Way Forward
+95926	The Dark Crystal
+95928	Crystalline Elements
+95934	Proof of Profit
+95935	Hail the Dragonslayer
+95936	Hail the Dragonslayer
+95943	Foreman's Plight
+95951	Fetch 'n' Fletch
+95955	Stick 'Em
+95957	Drink Up!
+95961	Stepped Out
+95975	Her World
+95981	Watching the Roads
+95982	Not My Circus
+95983	A Feast for Buzzards
+95984	Song of the Strider
+95986	King of the Wild Plains
+95988	Goes Down Smooth
+95991	WANTED: Ghostmaw
+95992	WANTED: Ghostmaw
+95998	The Great Outdoors
+95999	Wanted: Insinerator Gar'im
+96003	Drawing Down the Malevolent
+96009	High Stakes
+96010	Fragments of the Pylons
+96015	A Miner Problem
+96016	The Tempest's Weapons
+96018	Powering the Pylons
+96025	As the Crow Flies
+96026	Step Two: More Rock
+96031	Camping 101: Leatherworking
+96044	Camping 101: Blacksmithing
+96045	Camping 101: Alchemy
+96046	Camping 101: Mining
+96047	Camping 101: First Aid
+96050	Camping 101: Fishing
+96055	Camping 101: Herbalism
+96056	Camping 101: Skinning
+96057	Camping 101: Tailoring
+96058	Camping 101: Engineering
+96059	Camping 101: Enchanting
+96060	Tempered Expectations
+96063	Gaseous Gold
+96067	Rock 'em and Sock 'em
+96076	In Demand - Ancient Elven Curiosities
+96077	Belle's Ring
+96078	A Tale Spun Around the Fire
+96081	Wound Dressings
+96082	Doctor's Orderly
+96083	Clerical Quarantine
+96084	Something's in the Water
+96085	Upstream Contamination
+96101	The Great Outdoors
+96102	Camping 101: Tailoring
+96103	A Feast for Buzzards
+96104	Song of the Strider
+96105	King of the Wild Plains
+96107	Feathers for Fletching
+96108	Poison Tips
+96109	A Hunter's Quiver
+96125	In Need of Relief
+96126	An Ogre's Captive
+96130	Chakuyak
+96131	An Oldstone But An Old Friend
+96135	Heed My Call
+96136	Call of Air
+96137	Ira's Dagger
+96138	Merrick's Bow
+96139	The Valor Family
+96145	Past Wing and Claw
+96204	The Windshaper's Wrath
+96209	The Ancient, Orokai
+96222	Khan Hratha
+96241	Talkin' bout Toxins, Mon
+96243	Call of Earth
+96246	Blackmaw Pouches
+96252	Tarnished Treasures
+96255	Amalgamated Marrow
+96259	Defending the Dead
+96260	Stronger than Steel
+96261	The Broodmother
+96262	Prickly Pinecones
+96264	Elemental Aid
+96294	A Darker Truth
+96296	Fetid Corruption
+96301	Power Wash
+96302	Arch Absolution
+96303	Memory Mist
+96321	The Dying God
+96322	A Revenge Now Bitter
+96332	A Little Payback
+96334	Blood Red Bandanas
+96335	The Man in the Iron Chains
+96337	More Valuable Than Gold
+96339	Legacy Reward: Replica Ironforge Air Rifle
+96369	Bad News for Folkar
+96376	State Secrets
+96377	State Secrets
+96379	State Secrets
+96381	A Bit of Wet Work
+96390	Nip 'Em in the Bud
+96391	Underground Map
+96392	Farsen's Watch
+96393	Old Ironforge Incursion
+96394	The Restless Dead
+96395	An Ancient Grudge
+96403	Important Heirlooms
+96408	A Visitor to Dun Morogh
+96435	A Fitting End
+96438	Battle at the Mannoroc Coven
+96449	Aeonas's Secret Refuge
+96476	In Search of Aeonas
+96494	Gathering Storm
+96529	A Shaw Deal
+96550	Battle Recall
+96558	Soldier's Solace
+96559	Supply Drop
+96561	Last Wishes
+96602	More Unstable Magic
+96603	Unstable Magic
+96604	The Great Outdoors
+96605	The Great Outdoors
+96606	The Great Outdoors
+96607	The Great Outdoors
+96608	The Great Outdoors
+96609	A Taste of Home
+96616	Herbs for the Bruised and Weary
+96622	A Rest Without Pain
+96626	Camping 101: Cooking
+96627	The Adventurer
+96628	The Adventurer
+96629	Camping 101: Cooking
+96630	The Adventurer
+96634	Camping 101: Cooking
+96638	The Adventurer
+96646	Camping 101: Cooking
+96652	The Adventurer
+96655	Camping 101: Cooking
+96656	The Adventurer
+96658	Camping 101: Cooking
+96659	The Adventurer
+96661	Camping 101: Cooking
+96666	Burrow Bonding
+96674	Ewe Wandered Off
+96676	Unsealing Blackthorne Pact
+96770	The Witch Doctor's Head
+96771	Vengeance of the Highborne
+96772	The Dragon's Journal
+96773	The Coldbringer's Eye
+96774	Ancient Gurubashi Idol
+96775	Zum'rah's Head
+96776	An'she's Radiance
+96779	Syndicate Sabotage
+96781	What's the Big Idea?
+96782	Covert Extraction
+96783	A Way In
+96784	Master of Disguise
+96785	Ain't No Telling
+96786	The Syndicate Sting
+96796	Woods Workshop
+96797	The Orphan
+96798	Into the Darkness
+96799	A Heavy Responsibility
+96800	Past Due
+96811	Escaping the Shadows
+96812	Thicker Than Water
+96821	Legging It
+96822	For Honor
+96825	This Fruit Could Bite Back
+96830	Farsight Guided
+96833	Venom Maws
+96873	A Pain in the Neck
+96874	This Is Spinal Axe
+96875	Beasts of Thunder Ridge
+96876	Ukor's Lost Pack
+96877	Halikor's Hoof
+96895	The Argent Emissary
+96896	A Righteous Cause
+96897	The Cult of the Damned
+96898	Remnants of War
+96899	Bandarion Keep
+96912	Field of Honor: Week 1
+96913	Field of Honor: Week 2
+96930	The Capricious Corvid
+96931	Heading Up the Mountain
+96939	The Balance of Life and Death
+96957	Bone Sweet Bone
+96959	Blademaster's Bonfires
+96964	A Clever Creature
+96971	To Outfox a Demon
+96978	Violent Venison
+96979	Sacred Refreshment
+96982	Your First Riding Kodo
+96983	Yashiro's Windwalk
+96984	Heart of Disruption
+96986	The Grave Knight
+96987	Opportunistic Education
+96988	Source of Power
+96989	Your First Riding Raptor
+96991	Trail Assist
+96992	Resupply
+96994	Your First Riding Wolf
+96996	Your First Riding Galestrider
+96997	A Steed in Death as They Were in Life
+96998	Tribal Colors
+96999	Wrap Return
+97000	Grain of Memory
+97001	Sawyer's Legacy
+97003	Chol'aruk the Ravener
+97005	Chol'aruk the Ravener
+97006	Notarized Claim
+97007	Wood Remains
+97009	Maerion's Misery
+97010	Blind Vengeance
+97017	Your First Riding Ram
+97018	Learning to Ride
+97022	Report to Danitha
+97029	Eluvi'ana
+97045	Your First Horse
+97046	Your First Mechanostrider
+97047	The Cook in the Cage
+97048	Returning to Port
+97049	Essence of Seeping Slimes
+97065	Tip the Scales - Keefer's Angelfish
+97066	Tip the Scales - Brownell's Blue Striped Racer
+97067	Tip the Scales - Dezian Queenfish
+97074	Learning to Ride
+97119	Now We're Cooking
+97130	Ancient Gurubashi Secrets
+97168	Material Assistance
+97170	Learning to Ride
+97171	Your First Horse
+97173	Blackmaw Magic
+97174	A Worthy Endeavor
+97175	Due Sacrifice
+97176	Exorcising Terrordale
+97177	Acts of Mercy
+97178	Ott of Tarren Mill
+97179	Collection of Goods
+97188	Learning to Ride
+97194	Learning to Ride
+97196	The Coldbringer's Eye
+97197	Fragment of the Firelands
+97198	Blackmaw Magic
+97200	Learning to Ride
+97203	Learning to Ride
+97204	Learning to Ride
+97205	Learning to Ride
+97220	Philmor's Favor
+97222	Gatehouse Goods
+97223	Bloodtalon Matriarch
+97225	Forgotten Loa Idols
+97234	Reading Room
+97236	Fang of Githyiss
+97237	Shelf Picked
+97242	Yelmak's Medley
+97243	Call of Fire
+97244	Call of Fire
+97245	Call of Fire
+97246	Meal Appeal
+97249	Favorite Food
+97250	Wrongly Blamed, Justly Corrected
+97253	Parts and Pieces
+97257	Call of Fire
+97263	Your Package Has Arrived
+97264	Shardtooth Pulling
+97265	Hate the Hatefury
+97271	Maul or Nothing!
+97275	Whuut's the Rush
+97277	Grund and Gozwin
+97279	Wayward Weapons
+97281	A Simmering Storm
+97282	Stormy Potential
+97284	Vahlarriel's Vengeance
+97286	Research Access
+97287	Shrewd Negotiations
+97288	Unending Torment
+97289	Unending Torment
+97290	Unending Torment
+97291	Unending Torment
+97292	Unending Torment
+97319	A Cousin Abroad
+97326	Rocks to Rests
+97327	Blackmaw Pouches
+97328	Anything of Value
+97329	Where's the Key?
+97331	Zimmix's Great Escape
+97332	Twice Misplaced Trust
+97378	Mirrorscale
+97386	The Offense of Grom'gol
+97403	Two-Headed Ravagers
+97404	Too Bad to Bear
+97405	Noise Complaints
+97411	An Earnest Proposition
+97412	Just Compensation
+97413	Anthion's Parting Words
+97414	Saving the Best for Last
+97420	Reduce, Reuse, Reconcile
+97446	Your First Riding Kodo
+97447	An Earnest Proposition
+97448	Just Compensation
+97449	Anthion's Parting Words
+97450	Saving the Best for Last
+97453	Weed Whacked
+97485	Traditions of the Bluff
+97490	Halt the Hail
+97530	Dunemaul Dues
+97534	Gritty Business
+97536	Gnomish Garbage
+97538	Pigments for Paints
+97539	Silky Sutures
+97540	Oasis
+97558	Hides for the Forsaken
+97583	WRIGGLE.
+97617	Safety Checks
+97663	Supplies and Studies
+97821	Mirage Mirror
+97883	End of the Dark Horde
+97884	Armory of Sunnyglade
+97891	Prompt Potion Runner
+97894	Business in Auberdine
+97899	Camping 101: Alchemy
+97900	Camping 101: Blacksmithing
+97901	Camping 101: Enchanting
+97902	Camping 101: Engineering
+97903	Camping 101: First Aid
+97904	Camping 101: Fishing
+97905	Camping 101: Herbalism
+97906	Camping 101: Leatherworking
+97907	Camping 101: Mining
+97908	Camping 101: Skinning
+97914	Expanding Horizons
+97915	Camping 101: Alchemy
+97916	Camping 101: Blacksmithing
+97917	Camping 101: Enchanting
+97918	Camping 101: Engineering
+97919	Camping 101: First Aid
+97920	Camping 101: Fishing
+97921	Camping 101: Herbalism
+97922	Camping 101: Leatherworking
+97923	Camping 101: Mining
+97924	Camping 101: Skinning
+97925	Camping 101: Tailoring
+97926	Making Do
+97927	Camping 101: Alchemy
+97928	Camping 101: Blacksmithing
+97929	Camping 101: Enchanting
+97930	Camping 101: Engineering
+97931	Camping 101: First Aid
+97932	Camping 101: Fishing
+97933	Camping 101: Herbalism
+97934	Camping 101: Leatherworking
+97935	Camping 101: Mining
+97936	Camping 101: Skinning
+97937	Camping 101: Tailoring
+97938	Camping 101: Alchemy
+97939	Camping 101: Blacksmithing
+97940	Camping 101: Enchanting
+97941	Camping 101: Engineering
+97942	Camping 101: First Aid
+97943	Camping 101: Fishing
+97944	Camping 101: Herbalism
+97946	Camping 101: Leatherworking
+97948	Camping 101: Mining
+97949	Camping 101: Skinning
+97950	Camping 101: Tailoring
+97951	Camping 101: Alchemy
+97952	Camping 101: Blacksmithing
+97953	Camping 101: Enchanting
+97954	Camping 101: Engineering
+97955	Camping 101: First Aid
+97956	Camping 101: Fishing
+97957	Camping 101: Herbalism
+97958	Camping 101: Leatherworking
+97959	Camping 101: Mining
+97960	Camping 101: Skinning
+97961	Camping 101: Tailoring
+97963	Camping 101: Alchemy
+97964	Camping 101: Blacksmithing
+97965	Camping 101: First Aid
+97967	Camping 101: Fishing
+97968	Camping 101: Herbalism
+97969	Camping 101: Leatherworking
+97970	Camping 101: Mining
+97971	Camping 101: Skinning
+97972	Camping 101: Tailoring
+97973	Camping 101: Tailoring
+97977	Nature's Call
+97979	The Goddess Provides
+97985	Thundering Hearts
+97986	Argent Arbiter
+97987	Stormwind's High Order
+97988	Orgrimmar's Windshapers
+98013	Swelling Forces
+98021	Journey to Sentinel Hill
+98024	Journey to the Crossroads
+98025	WANTED: Jai'vhanel
+98027	Gleaming Crescent Necklace
+98028	Baron Marinous
+98042	It's All Fun and Games Until...
+98046	Crown of the Earth
+98059	Hillsbrad's Hoard
+98065	Crown of the Earth
+98067	Eyes of the Sentinels
+98069	Stolen Freewind Supplies
+98070	Stop the Screeching
+98071	Brewer's Trade
+98072	Crocs of the Sky
+98093	Field to Clear
+98094	Scout Support
+98095	Valuable Vantages
+98096	Sisters In Duty
+98109	Bleeding Edge
+98155	Pristine Pesterhide Pelts
+98156	Packaged Pristine Pelts
+98166	Your First Horse
+98189	Return the Statuette
+98190	A Friend of the Family
+98191	A Friend of the Family
+98192	Skin Careful, Skin Sharp
+98197	Spoils of War
+98203	Witch Doctor Ti'ik
+98205	Whelps are the Worst!
+98208	Bloom of the Heavens
+98209	Bloom of the Heavens
+98215	Dragon Scales, Post Burnt Tails
+98216	Understanding Our Present
+98219	The Shamed Lieutenant
+98221	From the Ashes
+98223	Old Habits
+98230	This Land Was Their Land
+98231	Active Ingredient
+98233	Sword in the Slime
+98240	Crimson Crate Delivery
+98245	Razormaw Needling
+98246	Trying Times
+98247	Shipping Label
+98248	Shipping Label
+98251	Never Coming Back
+98252	A Void Path
+98282	Alchemical Hazards
+98283	Carnage
+98284	Camping 101: Enchanting
+98285	Camping 101: Engineering
+98286	Camping 101: Enchanting
+98287	Camping 101: Engineering
+98291	Death to the Dragonmaw
+98293	Forced Disarmament
+98297	Stopping the Cycle
+98298	Arugal's Folly
+98299	Stop the Spread
+98300	Word to Ironforge
+98310	Gleaning Our Future
+98313	For Further Study
+98319	Secure the Mountain
+98321	Flintfire's Shipment
+98322	Secure the Mountain
+98323	Secure the Mountain
+98325	Blood and Thunder
+98326	Frosthowl
+98338	REUSE ME
+98340	The Great Cat Spirit
+98341	The Great Windborne Cat Spirit
+98342	The Great Cat Spirit
+98362	To Thunder Bluff
+98372	An Unfortunate End
+98386	Alther's Mill
+98387	Blackrock Blockade
+98389	A Light in the Darkness
+98391	The Sisterhood of Elune
+98392	Darkness in the Glade
+98393	The Great Cat Spirit
+98394	The Great Cat Spirit
+98396	The Great Cat Spirit
+98397	To Darnassus
+98398	The Oracle Tree
+98403	Twisted Hatred
+98404	The Great Windborne Cat Spirit
+98405	The Great Cat Spirit
+98407	Show of Force
+98417	Vengeful Trail
+98418	Shared Fury
+98423	The Treaty of Understanding
+98424	Fizsprocket's Notes
+98427	Ceasing Operations
+98430	The Longwalkers
+98435	Thunderhorn's Report
+98459	A Lack of Virtue
+98461	Unrequited Love
+98462	Shroud of the Winter Wilds
+98463	Talk of the Town
+98471	Message from the Supreme Magister
+98476	More Unstable Magic
+98477	Unstable Magic
+98512	Al'Aketh Assassins
+98517	Call of Fire
+98545	Leonid's Letter
+98574	Hallowed Memorandum
+98575	Tainted Tablet
+98576	Glyphic Parchment
+98581	Archaic Rune
+98601	A Difficult Path
+98731	Blessings of the Great Cat Spirit
+98738	Blessings of the Great Windborne Cat Spirit
+98739	Blessings of the Great Cat Spirit
+98815	Highland Hides
+98823	Earthen Echo
+98824	Prehistoric Prism
+98887	Conflict at Darkspear Islands
+98888	Conflict at Darkspear Islands
+98889	Conflict at Darkspear Islands
+98891	Conflict at Darkspear Islands
+98893	Conflict at Darkspear Islands
+98895	Darkspear Islands Clash
+98896	Darkspear Islands Clash
+98897	Darkspear Islands Clash
+98899	Darkspear Islands Clash
+98901	Darkspear Islands Clash
+98903	The Battle for Darkspear Islands!
+98904	The Battle for Darkspear Islands!
+98905	The Battle for Darkspear Islands!
+98906	The Battle for Darkspear Islands!
+98907	The Battle for Darkspear Islands!
+98908	The Battle for Darkspear Islands!
+98910	Darkspear's Basic Care Package
+98913	Theramore Basic Care Package
+98977	Mossheart the Elder
+98983	Frostleaf the Elder
+99046	The Lost Runner
+99047	Not Dead Yet
+99048	A Missing Hand
+99049	Threat from Below
+99050	The Great Tree Provides
+99051	Threat from Below
+99052	Threat from Below
+99053	Escaping Ban'ethil
+99073	Easing Suffering
+99079	Longwalker Malah
+99080	Drive Them Out
+99081	Grim Tidings
+99082	The High Chieftain
+99101	Our Ancient Enemy
+99108	Sparring Match
+99123	Lost in the Shadows
+99127	A Net Disaster
+99128	Slimy Menace
+99129	A Man About a Murloc
+99130	An Enticing Offer
+99131	Baited for Success
+99134	Discipline
+99141	Patience
+99142	Tomb Weed
+99143	Bottles and Baubles
+99144	Seeking Refuge
+99152	As Above, So Below
+99153	The One That Got Away
+99156	Rear Guard Patrol
+99158	Dawn in the Mountains
+99159	Finding Warmth
+99160	Rime's Wrath
+99161	Rime's Wrath
+99162	Treacherous Cold
+99187	The Reliquary of Tyr
+99191	A Donation of Wool
+99192	A Donation of Silk
+99193	A Donation of Mageweave
+99194	A Donation of Runecloth
+99195	Additional Runecloth
+99196	A Donation of Wool
+99197	A Donation of Silk
+99198	A Donation of Mageweave
+99199	A Donation of Runecloth
+99200	Additional Runecloth
+99203	Swift as the Wind
+99204	Swift as the Wind
+99205	Swift as the Wind
+99207	Swift as the Wind
+99208	Swift as the Wind
+99209	Swift as the Wind
+99233	Brawl at the Maul
+99257	A Heart of Crystal
+99258	Mana Mania
+99260	Fillion's Mission
+99267	An Unfortunate End
+99326	Your First Horse
+99411	Kyle's Gone Missing!
+99435	The Great Masquerade
+99670	Return to Jereman
+]=])
+BayzUI_Data._RegisterPacked("Names-enUS", "sv", "subname", [=[
+1	Visual
+19	NPC
+54	Weaponsmith
+66	Trade Supplies
+67	Grocer
+73	Questgiver
+74	Cloth & Leather Armor Merchant
+78	Weaponsmith
+128	Testing
+150	Bowyer
+151	General Supplies
+152	General Supplies
+153	iCoke Redemption Vendor
+167	Metalsmith
+190	Cloth & Leather Armor Merchant
+198	Mage Trainer
+219	Cloth & Leather Armor Merchant
+220	Weaponsmith
+221	Merchant
+222	Macecrafter
+223	Journeyman Leatherworker
+224	Weapon Peddler
+225	Weaponsmith
+226	Armorer
+227	General Goods Vendor
+228	Bowyer
+230	Woodcrafter
+234	The People's Militia
+258	Vintner
+263	Mayor of Darkshire
+264	Leader of The Night Watch
+268	Historian of Darkshire
+269	Deputy Mayor of Darkshire
+270	Council of Darkshire
+271	Council of Darkshire
+274	Bartender
+277	Merlot Connoisseur
+280	Area Trigger
+289	The Hermit
+290	Area Trigger
+291	Placeholder!
+295	Innkeeper
+298	<Needs Texture>
+303	Use Your Imagination
+313	Mage of Tower Azora
+314	Bride of the Embalmer
+328	Mage Trainer
+331	Master Mage
+332	Leader of SI:7
+334	Warlord of the Blackrock Clan
+338	Academy of Arcane Arts and Sciences
+340	Master of Cooking Recipes
+347	Alterac Valley Battlemaster
+352	Gryphon Master
+353	iCoke Redemption Vendor
+354	Shaman Trainer
+372	Mining Supplies
+373	Shaman Trainer
+375	Priest Trainer
+376	Priest Trainer
+377	Priest Trainer
+379	Waitress
+383	Fishmonger
+384	Horse Breeder
+386	Wolf Merchant
+387	Master Paladin
+388	Master Paladin
+389	Master Paladin
+412	Gift from the Embalmer
+459	Warlock Trainer
+460	Warlock Trainer
+461	Warlock Trainer
+465	Bartender
+466	High Commander of Stormwind Defense
+482	Master of Cheese
+483	Mistress of Cheese
+487	The People's Militia
+488	The People's Militia
+489	The People's Militia
+490	The People's Militia
+491	Quartermaster
+494	The Night Watch
+495	The Night Watch
+499	The Night Watch
+514	Journeyman Blacksmith
+523	Gryphon Master
+542	Druid Trainer
+543	Pet Trainer
+576	The Night Watch
+639	Defias Kingpin
+642	Lumbermaster
+643	Lumbermaster
+644	The Foreman
+645	The Ship's Cook
+646	The Ship's First Mate
+659	The Black Chicken of Death
+693	Trainer
+734	Camp Trader
+777	Tradeswoman
+789	Fletcher
+790	Mining and Smithing Supplies
+791	General Supplies
+793	Shield Crafter
+809	Weapon Merchant
+812	Herbalism Trainer
+820	The People's Militia
+821	The People's Militia
+826	The Night Watch
+827	The Night Watch
+828	The Night Watch
+829	General Supplies
+836	Cloth & Leather Armor Merchant
+837	Priest Trainer
+840	The Night Watch
+841	Woodcrafting Supplier
+843	Trade Supplies
+844	Traveling Salesman
+857	Arathi Basin Battlemaster
+869	The People's Militia
+870	The People's Militia
+874	The People's Militia
+876	The People's Militia
+878	The People's Militia
+885	The Night Watch
+886	The Night Watch
+887	The Night Watch
+888	The Night Watch
+894	Fruit Seller
+895	Hunter Trainer
+896	Leather Armor Merchant
+897	Hunter Trainer
+904	Gunsmith
+906	Warlock Trainer
+907	Arathi Basin Battlemaster
+908	Superior Herbalist
+911	Warrior Trainer
+912	Warrior Trainer
+913	Warrior Trainer
+914	Warrior Trainer
+915	Rogue Trainer
+916	Rogue Trainer
+917	Rogue Trainer
+918	Rogue Trainer
+919	Shaman Trainer *Temp*
+925	Paladin Trainer
+926	Paladin Trainer
+927	Paladin Trainer
+928	Paladin Trainer
+929	Overfiend
+931	Gryphon Master
+944	Mage Trainer
+945	Weaponsmith
+951	Librarian
+953	TEST MOB
+954	Leather Armor Merchant
+955	Morale Officer
+956	Armorer
+957	Journeyman Blacksmith
+958	Arcane Goods
+959	Clothier
+960	Tradesman
+980	Mail & Plate Merchant
+981	Weapon Merchant
+982	Food & Drink Vendor
+983	Arcane Goods Vendor
+984	Cloth & Leather Armor Merchant
+985	Warrior Trainer
+986	Shaman Trainer
+987	Hunter Trainer
+988	Warlock Trainer
+989	Trade Goods
+996	Cheesy Test Tailor
+999	The Night Watch
+1000	The Night Watch
+1001	The Night Watch
+1059	Skullsplitter Chief
+1060	Skullsplitter Clan Witchdoctor
+1061	Bloodscalp Chief
+1062	Bloodscalp Clan Witchdoctor
+1066	UNUSED
+1076	Explorers' League
+1077	Explorers' League
+1098	The Night Watch
+1099	The Night Watch
+1100	The Night Watch
+1101	The Night Watch
+1103	Journeyman Tailor
+1104	Armorer
+1105	Explorers' League
+1141	Head Chef
+1146	Superior Weaponsmith
+1147	Cloth & Leather Armor Merchant
+1148	Trade Goods
+1149	General Supplies
+1153	Explorers' League
+1182	Scarlet Crusade Emissary
+1198	Bowyer
+1203	The Night Watch
+1204	The Night Watch
+1213	Armorer & Shieldcrafter
+1214	Clothier
+1215	Journeyman Alchemist
+1218	Herbalism Trainer
+1226	Priest Trainer
+1227	iCoke Redemption Vendor
+1228	Mage Trainer
+1229	Warrior Trainer
+1230	Warlock Trainer *Temp*
+1231	Hunter Trainer
+1232	Paladin Trainer
+1233	Hippogryph Master
+1234	Rogue Trainer
+1235	Food Merchant
+1237	Food & Drink Merchant
+1238	Cloth & Leather Armor Merchant
+1240	Armorer
+1241	Journeyman Blacksmith
+1243	Gunsmith
+1246	Journeyman Alchemist
+1247	Innkeeper
+1249	Armorer & Shieldcrafter
+1250	General & Trade Supplies
+1253	The Argent Dawn
+1254	Miners' League
+1255	Explorers' League
+1256	Miners' League
+1257	Arcane Goods Vendor
+1261	Ram Breeder
+1273	Weaponsmith
+1275	Reagent Vendor
+1285	General Goods Vendor
+1286	Trade Supplier
+1287	Weapons Merchant
+1288	Mace & Staff Merchant
+1289	Weapons Merchant
+1290	Cloth Armor Merchant
+1291	Cloth Armor Merchant
+1292	Skinning Trainer
+1293	Mail Armor Merchant
+1294	Mail Armor Merchant
+1295	Leather Armor Merchant
+1296	Weaponsmith
+1297	Bow & Gun Merchant
+1298	Bow & Arrow Merchant
+1299	Clothier
+1300	Journeyman Tailor
+1301	Wine Vendor
+1302	Florist
+1303	Herbalism Supplier
+1304	Fireworks Vendor
+1305	Bartender
+1306	Reagent Vendor
+1307	Arcane Trinkets Vendor
+1308	Reagent Vendor
+1309	Robe Merchant
+1310	Hatter
+1311	Bartender
+1312	Wand Merchant
+1313	Alchemy Supplies
+1314	Light Armor Merchant
+1315	Staves Merchant
+1316	Librarian
+1317	Expert Enchanter
+1318	Enchanting Supplies
+1319	Shield Merchant
+1320	Leather Armor Merchant
+1321	Bag Vendor
+1322	Mail Armor Merchant
+1323	Heavy Armor Merchant
+1324	Blade Merchant
+1325	Shady Dealer
+1326	Poison Supplier
+1327	Tavernkeeper
+1328	Barmaid
+1333	Two Handed Weapon Merchant
+1339	Cobbler
+1341	Mail Armor Merchant
+1346	Artisan Tailor
+1347	Tailoring Supplies
+1348	Staff & Mace Merchant
+1349	Mail Armor Merchant
+1350	Robe Vendor
+1351	Reagent Vendor
+1355	Cooking Trainer
+1362	Armorer
+1381	Superior Armorer
+1382	Superior Cook
+1383	Expert Blacksmith
+1384	Superior Miner
+1385	Expert Leatherworker
+1386	Master Alchemist
+1387	Wind Rider Master
+1398	Stonesplinter Chieftain
+1399	Stonesplinter Tribal Shaman
+1403	Warrior Trainer
+1404	Hunter Trainer
+1406	Shaman Trainer
+1407	Light Armor & Weapons Merchant
+1408	Warlock Trainer
+1409	Druid Trainer
+1410	Priest Trainer
+1411	Rogue Trainer
+1421	Rebel Soldier
+1430	Cook
+1436	The Night Watch
+1439	House of Nobles
+1440	Librarian
+1441	Weaponsmith
+1448	Engineering & General Goods Supplier
+1450	Armorer
+1451	Wandering Minstrel
+1452	General Supplies
+1453	Alchemy Supplies
+1454	Tailoring Supplies & Specialty Goods
+1455	Fletching Supplier
+1456	Tradesman
+1457	Shady Dealer
+1458	Herbalism Trainer
+1459	Bowyer
+1460	Horse Breeder
+1461	Gunsmith
+1462	Fletcher
+1463	Reagent Vendor
+1464	Innkeeper
+1465	Tradesman
+1466	Journeyman Leatherworker
+1467	Weaponsmith <Temp>
+1468	Armorer
+1469	Gunsmith
+1470	Journeyman Alchemist
+1471	Superior Macecrafter
+1473	Herbalist
+1474	Tailoring Supplies
+1481	Captain of the Maiden's Virtue
+1485	Florist
+1518	Royal Apothecary Society
+1546	Herbalism Trainer
+1567	Miner <Temp>
+1571	Gryphon Master
+1572	Gryphon Master
+1573	Gryphon Master
+1632	Journeyman Leatherworker
+1645	Master Weaponsmith
+1646	City Architect
+1649	Reuse Me
+1650	Lumberjack
+1651	Fisherman
+1659	NEEDS MODEL
+1668	Bowyer
+1669	Free Wheeling Merchant
+1670	Bread Merchant
+1671	Fruit Seller
+1672	Tailoring Supplies
+1673	Reagent Vendor
+1676	Expert Engineer
+1677	Cook
+1678	Bait and Tackle Supplier
+1680	Fishing Trainer
+1681	Mining Trainer
+1682	General Supplies
+1683	Fisherman
+1684	Fishing Supplies
+1685	General Supplies
+1686	Gunsmith
+1687	Bowyer
+1690	Blacksmithing Supplies
+1691	General Supplies
+1692	Tradesman
+1694	Engineering Supplies
+1695	Leather Armor Merchant
+1697	Ale and Wine
+1698	Apprentice Weaponsmith
+1699	Cooking Trainer
+1700	Fisherman
+1701	Mining Trainer
+1702	Journeyman Engineer
+1703	Journeyman Tailor
+1723	Placeholder
+1724	Placeholder
+1733	Zardeth's Minion
+1747	King of Stormwind
+1763	The Smelter
+1842	Highlord of the Scarlet Crusade
+1857	Pissed Vendor
+1858	Pissed Vendor
+1859	Bowyer *Temp*
+1901	Warrior Trainer
+1925	Immune to Fire
+1926	Immune to Frost
+1927	Immune to Holy
+1928	Immune to Shadow
+1929	Immune to Nature
+1930	Immune to Physical
+1937	Royal Apothecary Society
+1950	Deathstalker
+1951	Deathstalker
+2046	Armorer & Shieldcrafter
+2050	Ex-Chef
+2051	Model and Texture
+2055	Royal Apothecary Society
+2060	Pyrewood Council
+2061	Pyrewood Council
+2062	Pyrewood Council
+2063	Pyrewood Council
+2064	Pyrewood Council
+2065	Pyrewood Council
+2066	Pyrewood Council
+2067	Pyrewood Council
+2068	Pyrewood Council Leader
+2084	General Goods
+2090	Dragonmaw Warlord
+2092	Ironforge Siege Brigade
+2095	Don't trust me! I'm named Billy!
+2113	Cloth & Leather Armor Merchant
+2114	Apprentice Herbalist
+2115	General Supplies
+2116	Apprentice Armorer
+2117	Apprentice Weaponsmith
+2118	Trade Supplies
+2119	Warrior Trainer
+2122	Rogue Trainer
+2123	Priest Trainer
+2124	Mage Trainer
+2126	Warlock Trainer
+2127	Warlock Trainer
+2128	Mage Trainer
+2129	Priest Trainer
+2130	Rogue Trainer
+2131	Warrior Trainer
+2132	Journeyman Alchemist
+2133	Apprentice Herbalist
+2134	General Supplies
+2135	Apprentice Armorer
+2136	Apprentice Weaponsmith
+2137	Leather Armor Merchant
+2140	General Supplies
+2142	The Night Watch
+2154	Model and Texture
+2216	Royal Apothecary Society
+2217	Druid Trainer
+2218	Hunter Trainer
+2219	Shaman Trainer
+2220	Blacksmith Trainer
+2221	Tailor Trainer
+2222	Mining Trainer
+2223	Cooking Trainer
+2225	Trade Goods
+2226	Bat Handler
+2281	Spirit Healer
+2282	Spirit Healer
+2285	House of Nobles
+2289	Spirit Healer
+2290	Spirit Healer
+2291	Spirit Healer
+2292	Spirit Healer
+2293	Spirit Healer
+2294	Spirit Healer
+2295	Spirit Healer
+2296	Spirit Healer
+2297	Spirit Healer
+2298	Spirit Healer
+2299	Gryphon Master
+2300	Spirit Healer
+2301	Spirit Healer
+2302	Warsong Gulch Battlemaster
+2303	Food & Drink
+2312	<Needs Model>
+2325	First Aid Trainer
+2326	Physician
+2327	First Aid Trainer
+2329	Physician
+2352	Innkeeper
+2357	Horse Breeder
+2364	Waitress
+2365	Butcher
+2366	Bartender
+2367	Fisherman
+2378	Town Historian
+2380	Alchemy Supplies
+2381	Trade Goods
+2382	Stablehand
+2383	Tackle and Bait
+2388	Innkeeper
+2389	Bat Handler
+2390	Herbalist
+2391	Expert Alchemist
+2393	Tradesman
+2394	Tailoring Supplies
+2397	Cook
+2399	Master Tailor
+2401	General Goods
+2409	Gryphon Master
+2432	Gryphon Master
+2439	Stormwind City Guard
+2455	Banker
+2456	Banker
+2457	Banker
+2458	Banker
+2459	Banker
+2460	Banker
+2461	Banker
+2470	The Night Watch
+2477	Horde Runner
+2478	Horde Runner
+2480	Alchemy Supplies
+2481	Alchemy Supplies
+2482	Superior Weaponsmith
+2483	Superior Axecrafter
+2485	Portal Trainer
+2486	Blackwater Raiders
+2487	Blackwater Raiders
+2488	Blackwater Raiders
+2489	Portal Trainer
+2490	Blackwater Raiders
+2491	Blackwater Raiders
+2492	Portal Trainer
+2493	Blackwater Raiders
+2504	Librarian
+2530	Darkspear Hostage
+2542	Blackwater Raiders
+2543	Kirin Tor
+2597	Syndicate Leader
+2598	Shadow Council Warlock
+2599	Bodyguard
+2605	Warband Leader
+2606	Warband Leader
+2610	Blackwater Raiders
+2622	Shady Goods
+2625	Banker
+2626	Fisherman
+2627	Expert Tailor
+2662	Boat Vendor
+2663	Pirate Supplies
+2664	Cook
+2668	Tailoring Supplies
+2669	Tailoring Supplies
+2670	Tailoring Supplies
+2672	Tailoring Supplies
+2679	Special Goods Dealer
+2682	Engineering Supplies
+2683	Engineering Supplies
+2684	Engineering Supplies
+2685	Engineering Supplies
+2687	Engineering Supplies
+2688	Engineering Supplies
+2697	Leatherworking Supplies
+2698	Leatherworking Supplies
+2699	Leatherworking Supplies
+2702	UNUSED
+2704	Weapon Master
+2707	The Venom Queen
+2709	UNUSED
+2710	UNUSED
+2748	Ancient Stone Watcher
+2756	Reuse Me
+2766	Blackwater Raiders
+2767	Blackwater Raiders
+2768	Blackwater Raiders
+2769	Blackwater Raiders
+2774	Blackwater Raiders
+2778	Blackwater Raiders
+2784	Lord of Ironforge
+2790	Royal Stonecutters Union
+2797	iCoke Redemption Vendor
+2798	First Aid Trainer
+2801	iCoke Redemption Vendor
+2803	General Goods
+2804	Warsong Gulch Battlemaster
+2805	Scrolls & Potions
+2806	General Goods
+2808	General Goods
+2810	Superior Tradesman
+2812	Alchemy Supplies
+2813	Spirit Healer
+2814	Butcher
+2815	Spirit Healer
+2816	Leatherworking Supplies
+2818	Superior Butcher
+2819	Leatherworking Supplies
+2820	General Goods
+2821	Trade Goods
+2832	Food and Drink
+2833	Gryphon Master
+2834	Superior Fisherman
+2835	Gryphon Master
+2836	Master Blacksmith
+2837	Expert Alchemist
+2838	Fireworks Merchant
+2839	Superior Bowyer
+2840	Macecrafter
+2842	Superior Fisherman
+2843	Blade Trader
+2844	Blacksmithing Supplies
+2845	Superior Armorer
+2846	Leatherworking Supplies
+2847	Blacksmithing Supplies
+2848	Alchemy Supplies
+2849	Cloth Armor and Accessories
+2851	Wind Rider Master
+2855	Journeyman Tailor
+2856	Superior Herbalist
+2857	Journeyman Engineer
+2858	Wind Rider Master
+2859	Gryphon Master
+2861	Wind Rider Master
+2870	Wolf Trainer
+2872	Spider Trainer
+2878	Pet Trainer
+2879	Pet Trainer
+2880	Boar Trainer
+2881	Bear Trainer
+2883	Monster Slayer Trainer
+2885	Magic Skills Trainer
+2886	Ranged Skills Trainer
+2896	Magic Skill Trainer *Temp*
+2899	Toughness/Resist Trainer *Temp*
+2908	General Goods
+2910	Explorers' League
+2911	Explorers' League
+2912	Explorers' League
+2913	Explorers' League
+2917	Explorers' League
+2935	Demon Trainer
+2938	Bear Trainer
+2939	Boar Trainer
+2940	Bird Trainer
+2941	Gryphon Master
+2942	Wolf Trainer
+2995	Wind Rider Master
+2996	Banker
+2997	Weapons Merchant
+2998	Expert Blacksmith
+2999	Blacksmithing Supplies
+3000	Weapon Merchant
+3001	Mining Trainer
+3002	Mining Supplier
+3003	Bread Vendor
+3004	Expert Tailor
+3005	Leatherworking & Tailoring Supplies
+3007	Artisan Leatherworker
+3008	Journeyman Leatherworker
+3009	Expert Alchemist
+3010	Alchemy Supplies
+3011	Expert Enchanter
+3012	Enchanting Supplies
+3013	Herbalism Trainer
+3014	Herbalism Supplier
+3015	Bowyer & Fletching Goods
+3016	Basket Weaver
+3017	Fruit Vendor
+3018	Guns Merchant
+3019	Axe Merchant
+3020	Mace & Staff Merchant
+3021	Sword and Dagger Merchant
+3022	Staff Merchant
+3023	War Harness Vendor
+3025	Meat Vendor
+3026	Cooking Trainer
+3027	Cooking Supplier
+3028	Fishing Trainer
+3029	Fishing Supplier
+3030	Shaman Trainer
+3031	Shaman Trainer
+3032	Shaman Trainer
+3033	Druid Trainer
+3034	Druid Trainer
+3036	Druid Trainer
+3038	Hunter Trainer
+3039	Hunter Trainer
+3040	Hunter Trainer
+3041	Warrior Trainer
+3042	Warrior Trainer
+3043	Warrior Trainer
+3044	Priest Trainer
+3045	Priest Trainer
+3046	Priest Trainer
+3047	Mage Trainer
+3048	Mage Trainer
+3049	Mage Trainer
+3053	Gun Merchant
+3057	High Chieftain
+3059	Warrior Trainer
+3060	Druid Trainer
+3061	Hunter Trainer
+3062	Shaman Trainer
+3063	Warrior Trainer
+3064	Druid Trainer
+3065	Hunter Trainer
+3066	Shaman Trainer
+3067	Cook
+3069	Journeyman Leatherworker
+3070	Alchemist <Needs Model>
+3071	Herbalist <Needs Model>
+3072	General Goods
+3073	Weaponsmith
+3074	Leather Armor Merchant
+3075	Armorer and Shieldcrafter
+3076	General Goods
+3077	Weaponsmith
+3078	Gunsmith
+3079	Leather Armor Merchant
+3080	Armorer and Shieldcrafter
+3081	Trade Goods
+3085	Cooking Supplies
+3086	Waitress
+3087	Cooking Trainer
+3088	Gunsmith
+3089	Butcher
+3090	Poison Supplier
+3091	Tailoring Supplies
+3092	Cloth Armor Merchant
+3093	Leather Armor Merchant
+3095	Heavy Armor Merchant
+3096	Specialist Tailoring Supplies
+3097	Leather Armor Merchant
+3133	Engineering and Mining Supplies
+3134	Rare Goods
+3135	Poison Supplier
+3136	Expert Blacksmith
+3137	Mining Trainer
+3138	Mushroom Seller
+3146	Spirit Healer
+3148	Zeppelin Operator
+3149	Zeppelin Master
+3150	Zeppelin Master
+3151	Boat Operator
+3152	Boat Operator
+3153	Warrior Trainer
+3154	Hunter Trainer
+3155	Rogue Trainer
+3156	Warlock Trainer
+3157	Shaman Trainer
+3158	General Goods
+3159	Weaponsmith
+3160	Cloth & Leather Armor Merchant
+3161	Armorer & Shieldcrafter
+3162	Leather Armor Merchant
+3163	Weaponsmith
+3164	General Goods
+3165	Bowyer
+3166	Cloth & Leather Armor Merchant
+3167	Armorer & Shieldcrafter
+3168	Trade Supplies
+3169	Warrior Trainer
+3170	Rogue Trainer
+3171	Hunter Trainer
+3172	Warlock Trainer
+3173	Shaman Trainer
+3174	Journeyman Blacksmith
+3175	Miner
+3176	Miner
+3177	Dwarven Weaponsmith
+3178	Fisherman
+3179	Fishing Trainer
+3180	Speciality Goods
+3181	First Aid Trainer
+3184	Journeyman Alchemist
+3185	Herbalist
+3186	General Goods
+3187	Trade Supplies
+3202	NPCTEST
+3230	Advisor to Thrall
+3290	Journeyman Engineer
+3291	Traveling Merchant
+3293	Tinkers' Union
+3298	Food & Drink
+3299	Trade Supplier
+3302	Spirit Healer
+3303	Spirit Healer
+3305	Wind Rider Master
+3306	Pet Trainer
+3307	Spirit Healer
+3309	Banker
+3310	Wind Rider Master
+3312	Meat Vendor
+3313	General Goods Merchant
+3314	Weapon Merchant
+3315	Cloth & Leather Armor Merchant
+3316	Cloth & Leather Armor Merchant
+3317	Light Armor Merchant
+3318	Banker
+3319	Mail Armor Merchant
+3320	Banker
+3321	Leather Armor Merchant
+3322	Guns and Ammo Merchant
+3323	Reagents Vendor
+3324	Warlock Trainer
+3325	Warlock Trainer
+3326	Warlock Trainer
+3327	Rogue Trainer
+3328	Rogue Trainer
+3329	Mushroom Vendor
+3330	Staff Merchant
+3331	Blade Merchant
+3332	Fishing Trainer
+3333	Fishing Supplies
+3334	Poison Vendor
+3335	Reagents Vendor
+3342	Fruit Vendor
+3343	Blacksmithing Supplies
+3344	Shaman Trainer
+3345	Expert Enchanter
+3346	Enchanting Supplies
+3347	Expert Alchemist
+3348	Alchemy Supplies
+3349	Staff Merchant
+3350	General Goods Vendor
+3351	Reagents Vendor
+3352	Hunter Trainer
+3353	Warrior Trainer
+3354	Warrior Trainer
+3355	Artisan Blacksmith
+3356	Blacksmithing Supplier
+3357	Mining Trainer
+3358	Mining Supplier
+3359	War Harness Maker
+3360	Mace & Staves Vendor
+3361	Weapon Vendor
+3362	Kennel Master
+3363	Expert Tailor
+3364	Tailoring Supplies
+3365	Expert Leatherworker
+3366	Leatherworking Supplies
+3367	General Trade Goods Merchant
+3368	Meat Vendor
+3369	Bag Vendor
+3370	Guild Master
+3373	First Aid Trainer
+3392	Explorers' League
+3399	Cooking Trainer
+3400	Cooking Supplier
+3401	Rogue Trainer
+3403	Shaman Trainer
+3404	Herbalism Trainer
+3405	Herbalism Supplier
+3406	Hunter Trainer
+3407	Hunter Trainer
+3408	Warrior Trainer
+3409	Weapon Vendor
+3410	Bow Merchant
+3411	Butcher
+3412	Expert Engineer
+3413	Engineering Supplies
+3419	Royal Apothecary Society
+3442	Tinkers' Union
+3467	Southsea Freebooters
+3477	Blacksmithing Supplier
+3478	Expert Blacksmith
+3479	Weaponsmith
+3480	Baker
+3481	General Supplies
+3482	Trade Supplies
+3483	Leather & Mail Armor Merchant
+3484	Journeyman Tailor
+3485	Tailoring Supplies
+3486	Clothier
+3487	Bags & Sacks
+3488	Bowyer & Gunsmith
+3489	Butcher
+3490	Reagents and Herbs
+3491	Weaponsmith
+3492	Cloth & Leather Armor Merchant
+3493	Armorer & Shieldcrafter
+3494	Journeyman Engineer
+3495	Engineering Goods
+3496	Banker
+3497	Fisherman
+3498	General Supplies
+3499	Trade Supplies
+3500	Reagent Vendor
+3513	School Mistress
+3518	Baker
+3522	Apprentice Clothier
+3523	Journeyman Tailor
+3525	Turtle Trainer
+3534	Weaponsmith
+3536	Freewheeling Tradeswoman
+3537	Merchant Supreme
+3538	Protector
+3539	Weaponsmith
+3540	Fish Merchant
+3541	General Goods
+3542	Poisons & Reagents
+3543	Superior Armorsmith
+3544	Mushroom Seller
+3545	Pet Trainer
+3546	Food & Drink
+3547	Mushroom Farmer
+3548	Alchemy & Herbalism Supplies
+3549	Journeyman Leatherworker
+3550	Fishing Supplies
+3551	Poison Supplies
+3552	Leather Armor Merchant
+3553	Armorer
+3554	Clothier
+3555	Miner
+3556	Trade Goods
+3557	Journeyman Blacksmith
+3558	Poison Vendor
+3559	Poison Vendor
+3561	Poison Vendor
+3562	Reagent Vendor
+3564	Reagent Vendor
+3565	Reagent Vendor
+3572	Fisherman
+3575	Bat Handler
+3587	General Supplies
+3588	Weaponsmith
+3589	Bowyer
+3590	Clothier
+3591	Leather Armor Merchant
+3592	Armorer & Shieldcrafter
+3593	Warrior Trainer
+3594	Rogue Trainer
+3595	Priest Trainer
+3596	Hunter Trainer
+3597	Druid Trainer
+3598	Warrior Trainer
+3599	Rogue Trainer
+3600	Priest Trainer
+3601	Hunter Trainer
+3602	Druid Trainer
+3603	Journeyman Alchemist
+3604	Herbalist
+3605	Journeyman Leatherworker
+3606	Journeyman Enchanter
+3607	Fisherman
+3608	General Supplies
+3609	Weaponsmith
+3610	Bowyer
+3611	Clothier
+3612	Leather Armor Merchant
+3613	Armorer & Shieldcrafter
+3614	Trade Supplies
+3615	Wind Rider Master
+3616	Ancient of Lore
+3620	Pet Trainer
+3621	Food & Drink
+3622	Pet Trainer
+3623	Crawler Trainer
+3624	Pet Trainer
+3625	General Goods
+3658	Weapon Dealer
+3659	Lizzarik's Bodyguard
+3660	Cult of the Dark Strand
+3669	Fanglord
+3670	Fanglord
+3671	Fanglord
+3672	Druid of the Fang
+3673	Fanglord
+3682	Weaponsmith & Armorcrafter
+3683	Stylish Clothier
+3684	Leather Armor Merchant
+3685	Kodo Mounts
+3688	Pet Trainer
+3689	Food & Drink
+3690	Kodo Riding Instructor
+3697	Boar Trainer
+3698	Pet Trainer
+3699	Cat Trainer
+3700	Reagent Vendor
+3703	Expert Leatherworker
+3704	Expert Tailor
+3705	Butcher
+3706	Priest Trainer
+3707	Priest Trainer
+3708	Food & Drink
+3777	Spirit Healer
+3778	Spirit Healer
+3779	Trade Goods Supplies
+3831	NEED MODEL
+3838	Hippogryph Master
+3841	Hippogryph Master
+3842	The Keymaster
+3881	Butcher
+3882	Butcher
+3883	Baker
+3884	Baker
+3890	Warsong Gulch Battlemaster
+3895	Boat Operator
+3896	Boat Operator
+3914	The Cell Keeper
+3915	Raene's Pet
+3933	Butcher
+3934	Innkeeper
+3935	Butcher
+3936	General of the Sentinel Army
+3937	Traveling Baker
+3938	Kira's Guard
+3948	Baker
+3951	Bowyer
+3952	Clothier
+3953	Leather Armor Merchant
+3954	Trade Goods
+3955	Trade Goods
+3956	Alchemy Supplies
+3957	Cooking Supplies
+3958	Leatherworking Supplies
+3959	Baker
+3960	Butcher
+3961	Food & Drink Vendor
+3962	General Goods
+3963	Hunter Trainer
+3964	Expert Alchemist
+3965	Herbalist
+3966	Cook
+3967	Expert Leatherworker
+3969	Tools & Supplies
+3970	Reagent Supplies
+3975	The Scarlet Champion
+3979	Explorers' League
+4039	Spirit Healer
+4043	Two-Handed Weapons Merchant
+4045	No Clothes NPC
+4046	Elder Crone
+4047	Elder Far Seer
+4082	General Goods
+4083	Apprentice Witch Doctor
+4084	General Supplies
+4085	Venture Armor Salesman
+4086	Venture Co. Merchant
+4087	Warrior Trainer
+4089	Warrior Trainer
+4090	Priest Trainer
+4091	Priest Trainer
+4092	Priest Trainer
+4115	<Needs Scale>
+4138	Hunter Trainer
+4146	Hunter Trainer
+4149	Foraging Trainer
+4153	Cat Trainer
+4155	Banker
+4156	Fishing Trainer
+4157	Cartography Trainer
+4159	Expert Tailor
+4160	Artisan Alchemist
+4161	Guild Master
+4163	Rogue Trainer
+4164	Night Elf Armorer
+4165	Portal Trainer
+4167	Food & Drink Vendor
+4168	Tailoring Supplies
+4169	Meat Vendor
+4170	General Goods Vendor
+4171	Blade Merchant
+4172	Robe Vendor
+4173	Bow Merchant
+4174	Arrow Merchant
+4175	Cloth Armor Merchant
+4176	Cloth Armor Merchant
+4177	Mail Armor Merchant
+4178	Mail Armor Merchant
+4179	Shield Merchant
+4180	Two Handed Weapon Merchant
+4181	Food & Drink Vendor
+4182	General Goods
+4183	Weaponsmith
+4184	Speciality Dress Maker
+4185	Clothier
+4186	Leather Armor & Leatherworking Supplies
+4187	Armorer & Shieldsmith
+4188	Cloth Armor Merchant
+4189	Tailoring Supplies
+4190	Baker
+4191	Food & Drink Vendor
+4192	Drink Vendor
+4193	Journeyman Tailor
+4194	Trade Supplies
+4195	Food & Drink Vendor
+4200	Fish Vendor
+4203	Weapon Merchant
+4204	Herbalism Trainer
+4205	Hunter Trainer
+4206	Bear Trainer
+4207	Wolf Trainer
+4208	Banker
+4209	Banker
+4210	Cooking Trainer
+4211	First Aid Trainer
+4212	Artisan Leatherworker
+4213	Expert Enchanter
+4214	Rogue Trainer
+4215	Rogue Trainer
+4216	Herbalism Supplier
+4217	Druid Trainer
+4218	Druid Trainer
+4219	Druid Trainer
+4220	Reagent Vendor
+4221	Fish Vendor
+4222	Fishing Supplier
+4223	Cooking Supplier
+4224	Cartography Supplier
+4225	Leatherworking Supplies
+4226	Alchemy Supplies
+4228	Enchanting Supplies
+4229	General Trade Supplier
+4230	Bag Merchant
+4231	Weapon Merchant
+4232	Axe Merchant
+4233	Mace & Staff Merchant
+4234	Staff Merchant
+4235	Thrown Weapons Merchant
+4236	Leather Armor Merchant
+4237	Leather Armor Merchant
+4239	Leather Armor Merchant
+4240	Shield Merchant
+4241	General Goods Vendor
+4243	Jeen'ra's Pet
+4244	Dorion's Pet
+4245	Valyen's Pet
+4246	Kysandia's Pet
+4247	Talar's Pet
+4254	Mining Trainer
+4255	Food and Drink
+4256	Mining Supplier
+4257	Blacksmithing Supplies
+4258	Artisan Blacksmith
+4259	Blacksmithing Supplies
+4265	Cooking Supplies
+4266	Food & Drink Vendor
+4267	Hippogryph Master
+4276	Venture Co.
+4305	Fisherman
+4307	Fisherman
+4312	Wind Rider Master
+4314	Wind Rider Master
+4317	Wind Rider Master
+4318	Spirit Healer
+4319	Hippogryph Master
+4320	Pet Trainer
+4321	Gryphon Master
+4322	Spirit Healer
+4340	Spirit Healer
+4407	Hippogryph Master
+4421	The Crone
+4424	Death's Head Prophet
+4428	Death's Head Captain
+4443	Totem Merchent
+4445	Race Vendor
+4446	Race Vendor
+4449	Gnome Ticket Redeemer
+4450	Goblin Ticket Redeemer
+4497	Boat Operator
+4507	Race Starter Girl
+4549	Banker
+4550	Banker
+4551	Bat Handler
+4552	Cooking Trainer
+4553	Cooking Supplier
+4554	Mushroom Vendor
+4555	General Goods Vendor
+4556	Weapons Merchant
+4557	Weapons Merchant
+4558	Light Armor Merchant
+4559	Heavy Armor Merchant
+4560	Heavy Armor Merchant
+4561	General Trade Supplier
+4562	Reagent Vendor
+4563	Warlock Trainer
+4564	Warlock Trainer
+4565	Warlock Trainer
+4566	Mage Trainer
+4567	Mage Trainer
+4568	Mage Trainer
+4569	Blade Merchant
+4570	Staff Merchant
+4571	Fungus Vendor
+4573	Fishing Trainer
+4574	Fishing Supplier
+4575	Reagent Supplier
+4576	Artisan Tailor
+4577	Tailoring Supplies
+4578	Master Shadoweave Tailor
+4579	Cartography Trainer
+4580	Robe Vendor
+4581	Book Dealer
+4582	Rogue Trainer
+4583	Rogue Trainer
+4584	Rogue Trainer
+4585	Poison Vendor
+4586	Journeyman Engineer
+4587	Engineering Supplier
+4588	Expert Leatherworker
+4589	Leatherworking Supplies
+4590	Bag Vendor
+4591	First Aid Trainer
+4592	Thrown Weapons Merchant
+4593	Warrior Trainer
+4594	Warrior Trainer
+4595	Warrior Trainer
+4596	Expert Blacksmith
+4597	Blacksmithing Supplier
+4598	Mining Trainer
+4599	Mining Supplier
+4600	Weapon Merchant
+4601	Weapon Merchant
+4602	Weapon Merchant
+4603	Gun Merchant
+4604	Bow Merchant
+4605	Journeyman Blacksmith
+4606	Priest Trainer
+4607	Priest Trainer
+4608	Priest Trainer
+4609	Expert Alchemist
+4610	Alchemy Supplies
+4611	Artisan Alchemist
+4613	Guild Master
+4614	Herbalism Trainer
+4615	Herbalism Supplier
+4616	Expert Enchanter
+4617	Enchanting Supplies
+4620	Race Announcer
+4621	Raptor Trainer
+4707	Race Announcer
+4730	Saber Handler
+4731	Undead Horse Merchant
+4732	Horse Riding Instructor
+4752	Wolf Riding Instructor
+4753	Nightsaber Riding Instructor
+4772	Ram Riding Instructor
+4773	Undead Horse Riding Instructor
+4775	General Trade Goods Vendor
+4782	Bartender
+4783	The Argent Dawn
+4784	The Argent Dawn
+4786	The Argent Dawn
+4787	The Argent Dawn
+4854	Stonevault Chieftain
+4875	Butcher
+4876	General Goods
+4877	Trade Supplies
+4878	Lorekeeper
+4879	Butcher
+4881	Turtle Trainer
+4882	Spider Trainer
+4883	Armorer
+4884	Weaponsmith
+4885	Horse Breeder
+4886	Armorer & Shieldsmith
+4888	Weaponsmith
+4889	Gunsmith
+4890	Weaponsmith & Armorer
+4891	Chef
+4892	Bowyer
+4893	Bartender
+4894	Cook
+4896	General Goods
+4897	Trade Supplies
+4898	Herbalist
+4899	Herbalism & Alchemy Supplies
+4900	Expert Alchemist
+4942	Test
+4949	Warchief
+4954	Butcher
+4963	Bartender
+4968	Ruler of Theramore
+4974	Guild Master
+4976	Guild Tabard Designer
+4981	Apprentice of Cheese
+4982	Altar Boy
+4985	Druid Trainer
+4986	Hunter Trainer
+4987	Mage Trainer
+4988	Paladin Trainer
+4989	Priest Trainer
+4990	Rogue Trainer
+4991	Shaman Trainer
+4992	Warrior Trainer
+4993	Warlock Trainer
+4994	Wolf Pet Trainer
+4997	Fishing Trainer
+4998	Herbalism Trainer
+4999	Mining Trainer
+5000	Hunter Beast Trainer
+5001	Bird Pet Trainer
+5002	Boar Pet Trainer
+5003	Cat Pet Trainer
+5004	Crawler Pet Trainer
+5005	Crocodile Pet Trainer
+5006	Demon Trainer
+5007	UNUSED
+5008	Gorilla Pet Trainer
+5009	Horse Pet Trainer
+5010	UNUSED
+5011	Raptor Pet Trainer
+5012	Scorpid Pet Trainer
+5013	Spider Pet Trainer
+5014	UNUSED
+5015	Tallstrider Pet Trainer
+5016	UNUSED
+5017	Turtle Pet Trainer
+5018	Portal: Darnassus Trainer
+5019	Portal: Ironforge Trainer
+5020	Portal: Orgrimmar Trainer
+5021	Portal: Stormwind Trainer
+5022	Portal: Thunder Bluff Trainer
+5023	Portal: Undercity Trainer
+5024	First Aid Trainer
+5026	Horse Riding Trainer
+5027	Lockpicking Trainer
+5028	Ram Riding Trainer
+5029	Survival Trainer
+5030	Tiger Riding Trainer
+5031	Wolf Riding Trainer
+5032	Alchemy Trainer
+5033	Blacksmith Trainer
+5034	Brewing Trainer
+5035	Cartography Trainer
+5036	Cooking Trainer
+5037	Engineering Trainer
+5038	Enchanting Trainer
+5039	Tracking Trainer
+5040	Leatherworking Trainer
+5041	Tailoring Trainer
+5047	Tabard Designer
+5049	Guild Tabard Vendor
+5050	Guild Tabard Designer
+5051	Guild Tabard Designer
+5052	Guild Tabard Designer
+5054	Guild Master
+5060	Banker
+5061	Guild Tabard Vendor
+5062	Reagents/Totems Vendor
+5064	Trade Supplies
+5081	Apprentice Chef
+5095	Red Team Captain
+5096	Blue Team Captain
+5098	Spirit Healer
+5099	Banker
+5100	Trade Supplier
+5101	General Goods Vendor
+5102	Weapon Merchant
+5103	Weapon Merchant
+5104	Gun Trainer
+5105	Light Armor Merchant
+5106	Heavy Armor Merchant
+5107	Heavy Armor Merchant
+5108	Light Armor Merchant
+5109	Bread Vendor
+5110	Reagent Vendor
+5111	Innkeeper
+5112	Barmaid
+5113	Warrior Trainer
+5114	Warrior Trainer
+5115	Hunter Trainer
+5116	Hunter Trainer
+5117	Hunter Trainer
+5118	Alterac Valley Battlemaster
+5119	Axe Merchant
+5120	Blade Merchant
+5121	Maces & Staves
+5122	Bow Merchant
+5123	Gun Merchant
+5124	Meat Vendor
+5125	Mail Armor Merchant
+5126	Heavy Armor Merchant
+5127	Expert Leatherworker
+5128	Leatherworking Supplies
+5129	Light Armor Merchant
+5130	Guild Master
+5131	Bread Vendor
+5132	Bag Vendor
+5133	Wands Merchant
+5134	General Goods
+5135	Trade Goods
+5137	Herbalism Trainer
+5138	Herbalism Supplier
+5139	Reagents & Poisons
+5140	Barmaid
+5141	Priest Trainer
+5142	Priest Trainer
+5143	Priest Trainer
+5144	Mage Trainer
+5145	Mage Trainer
+5146	Mage Trainer
+5147	Paladin Trainer
+5148	Paladin Trainer
+5149	Paladin Trainer
+5150	First Aid Trainer
+5151	Reagent Vendor
+5152	Weapon Merchant
+5153	Expert Tailor
+5154	Tailoring Supplies
+5155	Cloth Armor Merchant
+5156	Robe Merchant
+5157	Expert Enchanter
+5158	Enchanting Supplies
+5159	Cooking Trainer
+5160	Cooking Supplier
+5161	Fishing Trainer
+5162	Fishing Supplier
+5163	Trade Supplier
+5164	Armor Crafter
+5165	Rogue Trainer
+5166	Rogue Trainer
+5167	Rogue Trainer
+5169	Shady Dealer
+5170	Blade Merchant
+5171	Warlock Trainer
+5172	Warlock Trainer
+5173	Warlock Trainer
+5174	Artisan Engineer
+5175	Engineering Supplies
+5177	Expert Alchemist
+5178	Alchemy Supplies
+5188	Tabard Vendor
+5189	Tabard Vendor
+5190	Tabard Vendor
+5191	Tabard Vendor
+5192	Tabard Vendor
+5193	Tabard Vendor
+5204	Royal Apothecary Society
+5384	Explorers' League
+5387	Explorers' League
+5388	Explorers' League
+5389	Explorers' League
+5392	Mining Trainer
+5411	Blacksmithing Supplies
+5414	Royal Apothecary Society
+5479	Warrior Trainer
+5480	Warrior Trainer
+5482	Cooking Trainer
+5483	Cooking Supplier
+5484	Priest Trainer
+5489	Priest Trainer
+5491	Paladin Trainer
+5492	Paladin Trainer
+5493	Fishing Trainer
+5494	Fishing Supplier
+5495	Warlock Trainer
+5496	Warlock Trainer
+5497	Mage Trainer
+5498	Mage Trainer
+5499	Expert Alchemist
+5500	Journeyman Alchemist
+5501	Hunter Trainer
+5502	Herbalism Trainer
+5503	Herbalism Supplier
+5504	Druid Trainer
+5505	Druid Trainer
+5506	Druid Trainer
+5507	Tallstrider Trainer
+5508	Armor Crafter
+5509	Axe Merchant
+5510	Guns Vendor
+5511	Expert Blacksmith
+5512	Blacksmithing Supplies
+5513	Mining Trainer
+5514	Mining Supplier
+5515	Hunter Trainer
+5516	Hunter Trainer
+5517	Hunter Trainer
+5518	Expert Engineer
+5519	Engineering Supplier
+5520	Demon Trainer
+5521	Celmoridan's Pet
+5522	Strumner's Pet
+5564	Expert Leatherworker
+5565	Leatherworking Supplies
+5566	Herbalism Trainer
+5567	Expert Tailor
+5569	Fireworks Vendor
+5570	Bartender
+5594	Alchemy Supplies
+5612	Warlock Trainer
+5620	Food and Drinks
+5635	High Thane
+5637	Reclaimers Inc.
+5638	Reclaimers Inc.
+5662	Sergeant
+5688	Innkeeper
+5690	Fisherman
+5695	Journeyman Enchanter
+5697	Gerard's Mindslave
+5731	Royal Apothecary Society
+5732	Royal Apothecary Society
+5733	Royal Apothecary Society
+5734	Royal Apothecary Society
+5748	Fisherman
+5749	Demon Trainer
+5750	Demon Trainer
+5753	Demon Trainer
+5754	Wand Vendor
+5757	Enchanting Supplies
+5758	Enchanting Supplies
+5759	First Aid Trainer
+5767	Disciple of Naralex
+5768	Disciple of Naralex
+5783	Specialist Leatherworking Supplies
+5784	Journeyman Leatherworker
+5788	Ironforge Surveyor
+5789	Ironforge Surveyor
+5790	Ironforge Surveyor
+5791	Druid of the Fang
+5793	Alliance Peacekeeper
+5794	Alliance Peacekeeper
+5795	Alliance Peacekeeper
+5796	Grash Thunderbrew's Pet
+5797	Alliance Outrunner
+5798	Alliance Outrunner
+5799	Alliance Outrunner
+5800	Alliance Outrunner
+5811	Journeyman Leatherworker
+5812	Heavy Armor Merchant
+5813	Light Armor Merchant
+5814	Innkeeper
+5815	Demon Trainer
+5816	Wand Merchant
+5817	General Trade Goods Merchant
+5818	Spirit Healer
+5819	Heavy Armor Merchant
+5820	Leather Armor Merchant
+5821	Cloth Armor Merchant
+5824	Captain of the Battleguard
+5847	Bael'dun Chief Engineer
+5848	Bael'dun Morale Officer
+5849	Excavation Specialist
+5851	Bael'dun Captain of the Guard
+5859	Razormane Champion
+5870	Butcher
+5871	Beverage Merchant
+5876	Far Watch Sparrer
+5877	Far Watch Sparrer
+5880	Mage Trainer
+5882	Mage Trainer
+5883	Mage Trainer
+5884	Mage Trainer
+5885	Mage Trainer
+5886	Mushroom Merchant
+5903	iCoke Redemption Vendor
+5938	Fisherman
+5939	First Aid Trainer
+5940	Fishing Supplies
+5941	Fisherman
+5942	Fishing Supplies
+5943	First Aid Trainer
+5944	Tailoring & Leatherworking Supplies
+5957	Portal Trainer
+5958	Portal Trainer
+5959	Warrior Trainer
+5960	Rogue Trainer
+5961	Mage Trainer
+5962	Warlock Trainer
+5963	Druid Trainer
+5964	Priest Trainer
+5965	Shaman Trainer
+5966	Warrior Trainer
+5967	Warrior Trainer
+5968	Rogue Trainer
+5969	Mage Trainer
+5970	Warlock Trainer
+5971	Shaman Trainer
+5972	Druid Trainer
+5973	Priest Trainer
+5994	High Priest
+6014	Priest Trainer
+6018	Priest Trainer
+6026	Wind Rider Master
+6027	Demon Trainer
+6028	Heavy Armor Merchant
+6032	Spirit Healer
+6090	Drunk
+6091	Food & Drink Vendor
+6094	First Aid Trainer
+6124	Dark Iron Captain
+6236	The Islander
+6242	Skinning Trainer
+6248	The Announcer
+6272	Innkeeper
+6286	Cook
+6287	Skinner
+6288	Skinner
+6289	Skinner
+6290	Skinner
+6291	Skinning Trainer
+6292	Skinning Trainer
+6295	Skinning Trainer
+6297	Mining Trainer
+6298	Mining Supplier
+6299	Journeyman Blacksmith
+6300	Blacksmithing Supplies
+6301	General Trade Supplier
+6306	Skinner
+6326	Wargryphon Master
+6327	Wargryphon Master
+6328	Demon Trainer
+6367	Crazy Cat Lady
+6373	Demon Trainer
+6374	Demon Trainer
+6376	Demon Trainer
+6382	Demon Trainer
+6387	Skinner
+6395	Sergeant
+6495	Drink Vendor
+6496	Ice Cream Vendor
+6567	Tailoring Supplies
+6568	Tailoring Supplies
+6574	Tailoring Supplies
+6576	Tailoring Supplies
+6669	The First Mate
+6706	Hippogryph Master
+6707	Grand Master Rogue
+6726	Wind Rider Master
+6727	Innkeeper
+6730	Engineering Supplies
+6731	Leatherworking Supplies
+6734	Innkeeper
+6735	Innkeeper
+6736	Innkeeper
+6737	Innkeeper
+6738	Innkeeper
+6739	Innkeeper
+6740	Innkeeper
+6741	Innkeeper
+6746	Innkeeper
+6747	Innkeeper
+6749	Stable Master
+6766	Assassin's League
+6767	Grand Master of the Assassin's League
+6768	Lord of the Assassin's League
+6769	Assassin's League
+6770	Assassin's League
+6771	Assassin's League
+6777	Speciality Engineer
+6778	Assistant Innkeeper
+6779	Poison Vendor
+6790	Innkeeper
+6791	Innkeeper
+6806	Innkeeper Assistant
+6807	Innkeeper
+6928	Innkeeper
+6929	Innkeeper
+6930	Innkeeper
+6931	Free Bug 001
+6946	SI:7 Operative
+6986	Droffers and Son Salvage
+6987	Droffers and Son Salvage
+7009	The Hand of Chaos
+7087	Skinning Trainer
+7088	Skinning Trainer
+7089	Skinning Trainer
+7170	Horde Runner
+7173	Weaponsmith Trainer
+7174	Armorsmithing Trainer
+7230	Armor Crafter
+7231	Weapon Crafter
+7232	Weapon Crafter
+7236	I am a test, don't bug me
+7292	Vault Administrator
+7311	Mage Trainer
+7312	Mage Trainer
+7314	Battle Master
+7315	Warrior Trainer
+7316	Novice Priestess
+7323	The Wolf
+7324	Landscape Architect
+7406	Master Gnome Engineer
+7407	Gadgetzan Water Co.
+7408	Gadgetzan Water Co.
+7410	Alterac Valley Battlemaster
+7427	Alterac Valley Battlemaster
+7485	Food & Drink
+7488	Mage Trainer
+7525	Dragonscale Leatherworking Trainer
+7526	Elemental Leatherworking Trainer
+7528	Tribal Leatherworking Trainer
+7683	Blue Moon Odds and Ends
+7714	Innkeeper
+7724	Gadgetzan Water Co.
+7731	Innkeeper
+7733	Innkeeper
+7734	Keeper of Souls
+7735	Champion of Razelikh
+7736	Innkeeper
+7737	Innkeeper
+7743	Undead Horse Riding Trainer
+7744	Innkeeper
+7745	Raptor Riding Trainer
+7746	Mechastrider Riding Trainer
+7747	Mount Vendor
+7748	Horse Vendor
+7780	Witherbark Troll
+7793	The Mithril Order
+7794	The Mithril Order
+7798	The Mithril Order
+7799	Banker
+7802	Artisan Blacksmith of the Mithril Order
+7804	The Mithril Order
+7823	Gryphon Master
+7824	Wind Rider Master
+7852	Leatherworking Supplies
+7853	Chief Engineer
+7854	Leatherworking Supplies
+7866	Master Dragonscale Leatherworker
+7867	Master Dragonscale Leatherworker
+7868	Master Elemental Leatherworker
+7869	Master Elemental Leatherworker
+7870	Tribal Leatherworking Trainer
+7871	Master Tribal Leatherworker
+7882	Water Co. Security
+7903	Troyas' Pet
+7904	Angelas' Pet
+7907	Cenarion Lore Keeper
+7937	King of Gnomes
+7940	Tailoring Supplies
+7941	Food & Drink
+7942	General Supplies
+7943	Fish Vendor
+7944	Master Gnome Engineer
+7945	Fishing Supplies
+7946	Fisherman
+7947	Trade Supplies
+7948	Master Alchemist
+7949	Expert Enchanter
+7952	Raptor Handler
+7953	Raptor Riding Trainer
+7954	Mechanostrider Pilot
+7955	Mechanostrider Merchant
+7976	Weapon Merchant
+7978	Fruit Vendor
+7999	High Priestess of Elune
+8018	Gryphon Master
+8019	Hippogryph Master
+8020	Wind Rider Master
+8096	The People's Militia
+8116	Holiday Fireworks Vendor
+8117	Holiday Fireworks Vendor
+8118	Holiday Fireworks Vendor
+8119	Banker
+8121	Holiday Fireworks Vendor
+8122	Holiday Fireworks Vendor
+8123	Banker
+8124	Banker
+8125	Butcher
+8126	Master Goblin Engineer
+8127	Overseer of Sul
+8128	Miner
+8129	Superior Armor Crafter
+8131	Gunsmith
+8137	Fisherman
+8139	General Goods
+8140	Paladin Trainer
+8141	Warrior Trainer
+8142	Druid Trainer
+8143	Food & Drink
+8144	Skinning Trainer
+8145	Trade Supplies
+8146	Herbalism Trainer
+8148	Food & Drink
+8150	Food & Drink
+8152	Food & Drink
+8153	Expert Leathercrafter
+8157	Alchemy Supplies
+8158	Alchemy Supplies
+8159	Light Armor Merchant
+8160	Leatherworking Supplies
+8161	Blacksmithing Supplies
+8176	Blacksmithing Supplies
+8177	Alchemy Supplies
+8178	Alchemy Supplies
+8305	Potions & Herbs
+8306	Cook
+8307	Baker
+8308	Hunter Trainer
+8309	Assassin
+8310	The Night Watch
+8320	Away Team
+8356	Banker
+8357	Banker
+8358	Cloth Armor Merchant
+8359	Leather Armor Merchant
+8360	Mail Armor Merchant
+8361	Reagent Vendor
+8362	General Goods Vendor
+8363	Trade Goods Supplier
+8364	Bag Vendor
+8398	Two Handed Weapon Merchant
+8399	Xylem's Apprentice
+8401	Prairie Dog Vendor
+8403	Cockroach Vendor
+8404	Snake Vendor
+8441	Nilith's Guardian
+8442	The Undermarket
+8444	The Undermarket
+8447	The Undermarket
+8496	Workshop Assistant
+8508	Fisherman Supplies
+8546	Cult of the Damned
+8547	Cult of the Damned
+8548	Cult of the Damned
+8549	Cult of the Damned
+8550	Cult of the Damned
+8551	Cult of the Damned
+8552	Cult of the Damned
+8553	Cult of the Damned
+8580	Guardian of the Idol
+8609	Gryphon Master
+8610	Wind Rider Master
+8665	Owl Trainer
+8666	Boy with kittens
+8676	Gnome Engineering Trainer
+8677	Goblin Engineering Trainer
+8678	Engineering Supplier
+8679	Engineering Supplies
+8681	Speciality Tailoring Supplies
+8736	Master Engineer
+8738	Master Goblin Engineer
+8756	Loramus's Guardian
+8757	Loramus's Guardian
+8758	Loramus's Guardian
+8777	Skinning Trainer
+8878	Superior Macecrafter
+8929	Princess of Ironforge
+8931	Innkeeper
+8934	General Trade Goods Vendor
+9018	Twilight's Hammer Interrogator
+9020	Kargath Expeditionary Force
+9043	Scarshield Legion
+9044	Scarshield Legion
+9045	Scarshield Legion
+9046	Scarshield Legion
+9047	Ditch Digger
+9056	Chief Architect
+9077	Kargath Expeditionary Force
+9078	Kargath Expeditionary Force
+9079	Kargath Expeditionary Force
+9080	Kargath Expeditionary Force
+9081	Kargath Expeditionary Force
+9082	Kargath Expeditionary Force
+9083	Kargath Expeditionary Force
+9084	Kargath Expeditionary Force
+9085	Kargath Expeditionary Force
+9086	Kargath Expeditionary Force
+9097	Scarshield Legion
+9098	Scarshield Legion
+9099	Pie Vendor
+9116	Emerald Circle
+9179	Blacksmithing Supplies
+9257	Scarshield Legion
+9258	Scarshield Legion
+9259	Firebrand Legion
+9260	Firebrand Legion
+9261	Firebrand Legion
+9262	Firebrand Legion
+9263	Firebrand Legion
+9264	Firebrand Legion
+9356	Innkeeper
+9416	Scarshield Legion
+9461	Cyrus's Minion
+9465	Druid Trainer
+9501	Innkeeper
+9528	Emerald Circle
+9529	Emerald Circle
+9538	Kargath Expeditionary Force
+9539	Kargath Expeditionary Force
+9548	Gunsmith & Bowyer
+9549	Bowyer
+9551	Gunsmith & Bowyer
+9552	Bowyer
+9553	Bowyer
+9555	Bowyer
+9558	Shipmaster
+9559	Shipmaster
+9564	Zeppelin Master
+9566	Zeppelin Master
+9576	Talent Master
+9578	Talent Master
+9579	Talent Master
+9580	Talent Master
+9581	Talent Master
+9582	Talent Master
+9583	Bloodaxe Legion
+9584	Master Shadoweave Tailor
+9596	Firebrand Legion Champion
+9636	Trade Goods
+9676	Engineering Supplies
+9692	Bloodaxe Legion
+9693	Bloodaxe Legion
+9696	Scarshield Legion
+9716	Bloodaxe Legion
+9717	Bloodaxe Legion
+9718	Bloodaxe Champion
+9736	Bloodaxe Legion
+9817	Blackhand Legion
+9818	Blackhand Legion
+9819	Blackhand Legion
+9896	Stable Master
+9976	Stable Master
+9977	Stable Master
+9978	Stable Master
+9979	Stable Master
+9980	Stable Master
+9981	Stable Master
+9982	Stable Master
+9983	Stable Master
+9984	Stable Master
+9985	Stable Master
+9986	Stable Master
+9987	Stable Master
+9988	Stable Master
+9989	Stable Master
+10038	The Night Watch
+10045	Stable Master
+10046	Stable Master
+10047	Stable Master
+10048	Stable Master
+10049	Stable Master
+10050	Stable Master
+10051	Stable Master
+10052	Stable Master
+10053	Stable Master
+10054	Stable Master
+10055	Stable Master
+10056	Stable Master
+10057	Stable Master
+10058	Stable Master
+10059	Stable Master
+10060	Stable Master
+10061	Stable Master
+10062	Stable Master
+10063	Stable Master
+10085	Stable Master
+10086	Pet Trainer
+10088	Pet Trainer
+10089	Pet Trainer
+10090	Pet Trainer
+10118	Fishing Supplies
+10156	TEST, Don't BUG
+10162	Lord of Blackrock
+10181	Banshee Queen
+10182	Champion of the Horde
+10256	Weapon Master
+10266	Journeyman Blacksmith
+10276	Expert Blacksmith
+10277	Journeyman Blacksmith
+10278	Journeyman Blacksmith
+10291	Warrior Trainer
+10292	Dagger Trainer
+10293	Cloth Armor Merchant
+10294	Fist Weapons Trainer
+10295	Staves Trainer
+10297	Bow Trainer
+10298	Thrown Weapons Trainer
+10299	Scarshield Legion
+10301	Explorers' League
+10316	Blackhand Legion
+10317	Blackhand Legion
+10318	Blackhand Legion
+10319	Blackhand Legion
+10339	Rend Blackhand's Mount
+10360	Warsong Gulch Battlemaster
+10361	Weaponsmith
+10362	Thrown Weapon Trainer
+10364	Reagents & Poisons
+10365	Weapon Master
+10367	Food and Drink
+10368	Staves Trainer
+10369	Weapon Merchant
+10377	Wind Rider Apprentice
+10378	Wind Rider Master
+10379	Weapon Merchant
+10380	Leather Armor Merchant
+10431	The Argent Dawn
+10443	Sword Trainer
+10444	Polearm Trainer
+10445	Darkmoon Faire Information
+10446	Crossbow Trainer
+10448	Sword Trainer
+10449	Polearm Trainer
+10450	Crossbow Trainer
+10451	Staves Trainer
+10452	Mace Trainer
+10453	Axe Trainer
+10454	Crossbow Trainer
+10466	Exotic Item Vendor
+10509	Blackhand Legion
+10578	Witch Doctor in Training
+10582	Sire
+10583	Flight Master
+10610	Dwarven Mortar Team
+10611	Dwarven Mortar Team
+10618	Wintersaber Trainers
+10619	Rivern's Guardian
+10637	The Thorium Brotherhood
+10665	Royal Apothecary Society
+10680	Blackhand Legion
+10681	Blackhand Legion
+10742	Blackhand Legion
+10781	Undercity Census
+10782	Stormwind Census
+10799	The Cursed
+10827	Cult of the Damned
+10839	The Argent Dawn
+10840	The Argent Dawn
+10856	The Argent Dawn
+10857	The Argent Dawn
+10882	Vengeance
+10897	Hippogryph Master
+10898	Blackhand Legion
+10899	Blackhand Legion Armorsmith
+10920	Emerald Circle
+10921	Emerald Circle
+10922	Emerald Circle
+10923	Emerald Circle
+10924	Emerald Circle
+10930	Hunter Trainer
+10993	Journeyman Engineer
+11017	Artisan Engineer
+11022	House of Barov
+11023	House of Barov
+11024	Jessir's Pet
+11025	Journeyman Engineer
+11026	Journeyman Engineer
+11028	Journeyman Engineer
+11029	Expert Engineer
+11031	Expert Engineer
+11034	The Argent Dawn
+11035	The Argent Dawn
+11036	The Argent Dawn
+11037	Journeyman Engineer
+11038	The Argent Dawn
+11039	The Argent Dawn
+11040	The Night Watch
+11041	Journeyman Alchemist
+11042	Expert Alchemist
+11044	Journeyman Alchemist Trainer
+11046	Journeyman Alchemist
+11047	Journeyman Alchemist
+11048	Journeyman Tailor
+11049	Expert Tailor
+11050	Journeyman Tailor
+11051	Journeyman Tailor
+11052	Master Tailor
+11063	The Argent Dawn
+11065	Journeyman Enchanter
+11066	Journeyman Enchanter
+11067	Journeyman Enchanter
+11068	Journeyman Enchanter
+11069	Stable Master
+11070	Journeyman Enchanter
+11071	Journeyman Enchanter
+11072	Artisan Enchanter
+11073	Master Enchanter
+11074	Artisan Enchanter
+11081	Expert Leatherworker
+11083	Journeyman Leatherworker
+11084	Expert Leatherworker
+11096	Journeyman Leatherworker
+11097	Master Leatherworking Trainer
+11098	Master Leatherworker
+11099	The Argent Dawn
+11102	The Argent Dawn
+11103	Innkeeper
+11104	Stable Master
+11105	Stable Master
+11106	Innkeeper
+11116	Innkeeper
+11117	Stable Master
+11118	Innkeeper
+11119	Stable Master
+11137	Weaponsmith
+11138	Hippogryph Master
+11139	Wind Rider Master
+11146	Special Weapon Crafter
+11177	Armorsmith
+11178	Weaponsmith
+11181	Kaerbrus' Pet
+11182	Heavy Armor Merchant
+11183	Light Armor Merchant
+11184	Weaponsmith & Gunsmith
+11185	Engineering Supplies
+11186	Mining Supplies
+11187	Food & Drink
+11188	Alchemy Supplies
+11189	Trade Goods Supplies
+11194	The Argent Dawn
+11218	Druid of the Claw
+11261	The Butcher
+11316	Waste Management
+11326	Lord of Terror
+11387	Sandfury Troll Ambassador
+11388	Witherbark Troll Ambassador
+11389	Bloodscalp Troll Ambassador
+11390	Skullsplitter Troll Ambassador
+11391	Vilebranch Troll Ambassador
+11397	Priest Trainer
+11401	Priest Trainer
+11406	Priest Trainer
+11517	Ragefire Chieftain
+11536	The Argent Dawn
+11696	Wintersaber Trainers
+11699	King of Stormwind
+11701	Ravasaur Trainers
+11702	Ravasaur Trainers
+11703	Mail Armor Merchant
+11798	Thunder Bluff Flight Master
+11800	Darnassus Flight Master
+11803	Twilight's Hammer
+11804	Twilight's Hammer
+11805	The Cenarion Circle
+11833	Magatha's Servant
+11863	The Argent Dawn
+11865	Weapon Master
+11866	Weapon Master
+11867	Weapon Master
+11868	Weapon Master
+11869	Weapon Master
+11870	Weapon Master
+11874	Superior Leatherworker
+11878	Champion of the Banshee Queen
+11880	Twilight's Hammer
+11881	Twilight's Hammer
+11882	Twilight's Hammer
+11883	Twilight's Hammer
+11899	Wind Rider Master
+11900	Wind Rider Master
+11901	Wind Rider Master
+11946	Frostwolf General
+11947	Frostwolf Captain
+11948	Stormpike General
+11949	Stormpike Captain
+11958	Argent Dawn
+11980	Dragonmaw Chieftain
+12019	Food & Drink Merchant
+12020	Artisan Alchemist
+12021	General Goods
+12022	Trade Supplies
+12023	Light Armor Merchant
+12024	Weaponsmith
+12025	Herbalist
+12026	Food & Drink Merchant
+12027	General Goods Vendor
+12028	Trade Supplies
+12029	Bowyer
+12030	Skinning Trainer
+12031	Fishing Supplies
+12032	Fisherman
+12033	Cooking Supplies
+12035	Miner
+12036	General Goods
+12038	Cooking Supplies
+12039	Butcher
+12040	Armorsmith
+12042	Druid Trainer
+12043	Trade Supplies
+12044	Blacksmithing & Mining Supplies
+12045	Axecrafter
+12126	Order of the Silver Hand
+12136	Zeppelin Master
+12137	Zeppelin Master
+12196	Innkeeper
+12197	Alterac Valley Battlemaster
+12198	Arathi Basin Battlemaster
+12239	The Second Kahn
+12240	The First Kahn
+12241	The Third Kahn
+12242	The Fourth Kahn
+12243	The Fifth Kahn
+12336	Scarlet Crusade Emissary
+12339	The Scarlet Oracle
+12383	Prairie Dog
+12425	SI:7
+12480	Captain of the Guard
+12481	Stormwind Recruiter
+12577	Hippogryph Master
+12578	Hippogryph Master
+12596	Gryphon Master
+12616	Wind Rider Master
+12617	Gryphon Master
+12636	Bat Handler
+12736	The Earthen Ring
+12740	Wind Rider Master
+12776	Demon Trainer
+12777	Armor Quartermaster
+12781	Officer Accessories Quartermaster
+12782	Weapons Quartermaster
+12783	Mount Vendor
+12784	Reagent Vendor
+12785	Food and Drink
+12792	Armor Quartermaster
+12793	Officer Accessories Quartermaster
+12794	Food and Drink
+12795	Reagent Vendor
+12796	Mount Quartermaster
+12799	Accessories Quartermaster
+12805	Accessories Quartermaster
+12807	Demon Master
+12920	Trauma Surgeon
+12939	Trauma Surgeon
+12941	Trade Supplies
+12942	Leatherworking Supplies
+12943	Leatherworking Supplies
+12944	The Thorium Brotherhood
+12956	Leatherworking Supplies
+12957	Trade Supplier
+12958	Trade Supplies
+12959	General Goods Vendor
+12960	General Goods
+12961	Fisherman
+12962	Fish Merchant & Supplies
+12997	Rat Extermination Specialist
+13082	Giver of the Beatings
+13084	Weapon Master
+13177	Wind Rider Master
+13216	Stormpike Supply Officer
+13217	Stormpike Supply Officer
+13218	Frostwolf Supply Officer
+13219	Frostwolf Supply Officer
+13220	The Cenarion Circle
+13283	Rogue Trainer
+13417	Shaman Trainer
+13418	Smokywood Pastures
+13420	Smokywood Pastures
+13429	Smokywood Pastures
+13430	Smokywood Pastures
+13431	Smokywood Pastures
+13432	Smokywood Pastures
+13433	Smokywood Pastures
+13434	Smokywood Pastures
+13435	Smokywood Pastures
+13436	Smokywood Pastures
+13476	Potions, Scrolls and Reagents
+13616	Stable Master
+13617	Stable Master
+13656	Twilight's Hammer
+13738	The Fifth Kahn
+13739	The Fourth Kahn
+13740	The Third Kahn
+13741	The Second Kahn
+13742	The First Kahn
+13843	Stormpike Guard Recruitment Officer
+13856	Click me to clear res effects
+13857	Click me to clear res effects
+13917	Banker
+14018	Winterax Hero
+14042	Binder of the Moro'gai
+14143	The Moro'gai
+14144	The Moro'gai
+14145	The Moro'gai
+14146	The Moro'gai
+14147	The Moro'gai
+14148	The Moro'gai
+14161	The Moro'gai
+14162	100FR Arcane
+14185	Bounty Hunter
+14186	Bounty Hunter
+14187	Bounty Hunter
+14188	Bounty Hunter
+14224	Long Distance Recovery Unit
+14242	Wind Rider Master
+14301	Bowyer
+14322	The Drunk
+14352	Agent of Therazane
+14435	The Wind Seeker
+14470	Niby's Minion
+14479	Twilight's Hammer
+14480	Sweet Treats
+14481	Sweet Treats
+14486	Kel'Thuzad's Minion
+14492	The Surveyor
+14497	Orphanage Matron
+14528	Simone's Pet
+14538	Simone's Pet
+14567	The Thorium Brotherhood
+14581	Weapons Quartermaster
+14622	The Thorium Brotherhood
+14624	The Thorium Brotherhood
+14625	The Thorium Brotherhood
+14626	The Thorium Brotherhood
+14627	The Thorium Brotherhood
+14628	The Thorium Brotherhood
+14634	The Thorium Brotherhood
+14722	Alliance Cloth Quartermaster
+14723	Alliance Cloth Quartermaster
+14724	Alliance Cloth Quartermaster
+14725	Alliance Cloth Quartermaster
+14726	Horde Cloth Quartermaster
+14727	Horde Cloth Quartermaster
+14728	Horde Cloth Quartermaster
+14729	Horde Cloth Quartermaster
+14731	Innkeeper
+14737	Blacksmithing Supplies
+14738	Cooking Supplier
+14739	Reagent Vendor
+14740	Fishing Trainer & Supplies
+14741	Stable Master
+14742	Unbalanced Engineer
+14743	Engineer
+14753	Silverwing Supply Officer
+14754	Warsong Supply Officer
+14828	Darkmoon Faire Ticket Redemption
+14832	The Strongest Woman Alive!
+14833	He Who Never Forgets!
+14842	Darkmoon Faire Barker
+14843	Darkmoon Faire Barker
+14844	Darkmoon Faire Drink Vendor
+14845	Darkmoon Faire Food Vendor
+14846	Darkmoon Faire Exotic Goods
+14847	Darkmoon Faire Cards & Exotic Goods
+14875	Hand of Rastakhan
+14885	Designer Extraordinaire
+14910	Servitor of Rastakhan
+14921	Zandalar Supplies and Repair
+14942	Alterac Valley Battlemaster
+14961	Smokywood Pastures
+14962	Smokywood Pastures
+14963	Smokywood Pastures
+14964	Smokywood Pastures
+14981	Warsong Gulch Battlemaster
+14982	Warsong Gulch Battlemaster
+15006	Arathi Basin Battlemaster
+15007	Arathi Basin Battlemaster
+15008	Arathi Basin Battlemaster
+15070	Servitor of Zanza
+15077	Fishmaster
+15078	Fishmaster Apprentice
+15080	Hand of Rastakhan
+15116	Fishing Promoter
+15119	Fishing Promoter
+15123	Designer Extraordinaire
+15124	Smokywood Pastures
+15125	Smokywood Pastures
+15126	Defilers Supply Officer
+15127	League of Arathor Supply Officer
+15131	Stable Master
+15165	Fashion Designer
+15172	Brann Bronzebeard's Pet Monkey
+15174	Innkeeper
+15175	Reagent Vendor
+15176	Blacksmith
+15177	Hippogryph Master
+15178	Wind Rider Master
+15179	General Trade Goods Vendor
+15182	Captain of the Guard
+15200	Twilight's Hammer
+15202	Twilight's Hammer
+15203	Abyssal High Council
+15204	Abyssal High Council
+15205	Abyssal High Council
+15206	Abyssal Council
+15207	Abyssal Council
+15208	Abyssal Council
+15209	Abyssal Council
+15210	Abyssal Council
+15211	Abyssal Council
+15212	Abyssal Council
+15213	Twilight's Hammer
+15215	High Priestess of C'Thun
+15220	Abyssal Council
+15223	Abyssal Council
+15286	Hive'Regal Overlord
+15288	Hive'Ashi Overlord
+15290	Hive'Zora Overlord
+15303	Darkmoon Faire Cannoneer
+15305	Abyssal High Council
+15307	Abyssal Council
+15308	Twilight's Hammer
+15315	Weapon Merchant
+15353	Hallow's End Treats
+15354	Hallow's End Treats
+15383	Copper Bar Collector
+15419	Enchanting Supplier
+15431	Iron Bar Collector
+15432	Thorium Bar Collector
+15434	Stranglekelp Collector
+15437	Purple Lotus Collector
+15440	Ironforge Brigade Captain
+15445	Arthas' Tears Collector
+15446	Light Leather Collector
+15448	Medium Leather Collector
+15450	Thick Leather Collector
+15451	Linen Bandage Collector
+15452	Silk Bandage Collector
+15453	Runecloth Bandage Collector
+15455	Rainbow Fin Albacore Collector
+15456	Roast Raptor Collector
+15457	Spotted Yellowtail Collector
+15458	Alliance Ambassador
+15459	Copper Bar Collector
+15460	Tin Bar Collector
+15469	Mithril Bar Collector
+15477	Peacebloom Collector
+15502	Brood of Malygos
+15503	Brood of Alexstrasza
+15504	Brood of Ysera
+15508	Firebloom Collector
+15512	Purple Lotus Collector
+15515	Heavy Leather Collector
+15522	Thick Leather Collector
+15525	Rugged Leather Collector
+15528	Wool Bandage Collector
+15529	Mageweave Bandage Collector
+15530	Twilight's Hammer
+15532	Runecloth Bandage Collector
+15533	Lean Wolf Steak Collector
+15534	Spotted Yellowtail Collector
+15535	Baked Salmon Collector
+15539	Horde Ambassador
+15541	Twilight's Hammer
+15542	Twilight's Hammer
+15612	Orgrimmar Legion Captain
+15633	High Priestess of Elune
+15700	War Effort Commander
+15701	War Effort Commander
+15702	War Effort Recruiter
+15703	War Effort Recruiter
+15704	War Effort Recruiter
+15707	War Effort Recruiter
+15708	War Effort Recruiter
+15709	War Effort Recruiter
+15722	Stable Master
+15732	Smokywood Pastures
+15761	Darkspear Commendations
+15762	Darnassus Commendations
+15763	Gnomeregan Commendations
+15764	Ironforge Commendations
+15765	Orgrimmar Commendations
+15766	Stormwind Commendations
+15767	Thunder Bluff Commendations
+15768	Undercity Commendations
+15796	Blackhand Legion Armorsmith
+15801	HOLDER OF THE GONG
+15864	Coin of Ancestry Collector
+15909	Coin of Ancestry Collector
+16015	Exotic Reagent Merchant
+16019	Panda Cub Caretaker
+16023	Panda Cub Caretaker
+16062	The Ashbringer
+16094	Stable Master
+16095	Malgen Longspear's Pet
+16099	Minion of Alex
+16107	Royal Apothecary Society
+16112	Brotherhood of the Light
+16113	Brotherhood of the Light
+16114	The Scarlet Crusade
+16115	Brotherhood of the Light
+16116	Brotherhood of the Light
+16131	The Scarlet Crusade
+16132	The Scarlet Crusade
+16133	The Scarlet Crusade
+16134	The Earthen Ring
+16135	Cenarion Circle
+16156	Stable Master
+16212	The Argent Dawn
+16226	Brotherhood of the Light
+16227	Flight Master
+16228	The Argent Dawn
+16229	The Argent Dawn
+16241	The Argent Dawn
+16254	The Argent Dawn
+16255	The Argent Dawn
+16256	Innkeeper
+16281	The Argent Dawn
+16283	Brotherhood of the Light
+16284	The Argent Dawn
+16285	The Argent Dawn
+16359	The Argent Dawn
+16361	The Argent Dawn
+16365	Brotherhood of the Light
+16376	Brotherhood of the Light
+16378	The Argent Dawn
+16384	The Argent Dawn
+16387	Hand of Sargeras
+16395	The Argent Dawn
+16433	The Argent Dawn
+16434	The Argent Dawn
+16435	The Argent Dawn
+16436	The Argent Dawn
+16440	The Ashbringer
+16450	CocaCola Ambassador
+16454	CocaCola Ambassador
+16455	CocaCola Ambassador
+16458	Innkeeper
+16478	The Argent Dawn
+16484	The Argent Dawn
+16490	The Argent Dawn
+16493	The Argent Dawn
+16494	The Argent Dawn
+16495	The Argent Dawn
+16775	The Ashbringer
+16786	The Argent Dawn
+16787	The Argent Dawn
+16891	Dawn Whisperer
+16979	Festival Supplies
+16985	Festival Supplies
+16986	Festival Supplies
+16999	Public Test Realm Bot
+17078	Cool Guy
+17209	Spectral Gryphon Master
+17249	The Black Flame
+17598	Ammunition Vendor
+]=], nil, nil, true)

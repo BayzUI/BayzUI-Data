@@ -1,5 +1,5 @@
-if not (BayzUI_Data and BayzUI_Data._RegisterChunk) then return end
-BayzUI_Data._RegisterChunk("QuestLevels", function()
+if not (BayzUI_Data and BayzUI_Data._RegisterSource) then return end
+BayzUI_Data._RegisterSource("QuestLevels", [=[
 BayzUI_Data._Begin("QuestLevels", 2, 2)
 local T
 T = BayzUI_Data._Table("QuestLevels", "levels")
@@ -10132,4 +10132,4 @@ T[9422]={178,0,0,0}
 T[9664]={77,0,0,0}
 T[9665]={178,0,0,0}
 BayzUI_Data._Done("QuestLevels")
-end)
+]=])

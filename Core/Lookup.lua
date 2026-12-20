@@ -7,8 +7,12 @@ end
 
 function D.Get(module, tableName, key)
     local t = D.Peek(module, tableName)
-    if type(t) ~= "table" then return nil end
-    return t[key]
+    if type(t) == "table" then return t[key] end
+    if key ~= nil and D._PeekPacked then
+        local val, has = D._PeekPacked(module, tableName, key)
+        if has then return val end
+    end
+    return nil
 end
 
 local function indexed(cache, source, build)
@@ -29,10 +33,8 @@ end
 
 local LOCALE_ALIAS = { enGB = "enUS", esMX = "esES" }
 local function nameIn(kind, id, locale)
-    local t
-    if kind == "spell" then t = D.Peek("NameExtras", "spell_" .. locale)
-    else t = D.Peek("Names-" .. locale, kind) end
-    return t and t[id] or nil
+    if kind == "spell" then return D.Get("NameExtras", "spell_" .. locale, id) end
+    return D.Get("Names-" .. locale, kind, id)
 end
 function D.GetName(kind, id, locale, englishFallback)
     locale = locale and (LOCALE_ALIAS[locale] or locale) or D.ClientLocale()
@@ -43,8 +45,7 @@ end
 
 function D.GetKoreanFromEnglish(text)
     if type(text) ~= "string" then return nil end
-    local t = D.Peek("NameExtras", "fromEn")
-    return t and t[text:lower()] or nil
+    return D.Get("NameExtras", "fromEn", text:lower())
 end
 
 function D.GetItemSources(itemID)

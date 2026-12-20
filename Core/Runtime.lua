@@ -69,7 +69,7 @@ function R.frame()
     local begin=clock()
     s.renderMs=begin-start
     local battle=(UnitAffectingCombat and UnitAffectingCombat("player")) or (InCombatLockdown and InCombatLockdown())
-    local budget=battle and 1 or 3
+    local budget=battle and 1 or 6
     deadline=begin+budget
     local t=begin
     while work.first and work.first.no<=top and t<deadline do

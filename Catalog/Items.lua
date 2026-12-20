@@ -93,7 +93,7 @@ local function mount(domain,decoder,capacity)
     return core.install({domain=domain,build=currentBuild,product="Forever",schema=1,version=pack.version,
         rows=rows,source="Forever "..pack.baseline.." (review "..pack.target..")"})
 end
-K.ready=mount("items",item,768) and mount("recipes",recipe,128) and mount("gear",gear,192)
+K.ready=mount("items",item,2048) and mount("recipes",recipe,128) and mount("gear",gear,2048)
     and core.install({domain="catalog",build=currentBuild,product="Forever",schema=1,version=pack.version,rows=pack.skills})
 ns.catalogPages=nil
 
