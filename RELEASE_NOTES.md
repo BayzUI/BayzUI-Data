@@ -1,9 +1,7 @@
-# v1.0.1
+# v1.0.2
 
 ### 한국어
-- 공유 데이터 메모리 사용량과 조회·색인 속도를 최적화하고 중복 테이블을 정리했습니다.
-- 아이템·장비·제작·던전·퀘스트·획득처 공용 데이터를 최신 내용으로 갱신했습니다.
+- 공용 설정 UI 키트를 최신 버전으로 동기화해 최근 사용 창 최상단 전환 및 창 화면 밖 이동을 지원합니다.
 
 ### English
-- Optimized shared data memory footprint and lookup/indexing speed by deduplicating tables.
-- Updated shared item, gear, crafting, dungeon, quest, and source datasets to the latest records.
+- Synced the shared settings UI kit to support automatic active-window focus ordering and off-screen window dragging.
