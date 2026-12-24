@@ -3,7 +3,7 @@
 ## Notes: Shared game data for the BayzUI addons (items, drops, dungeons, recipes, quests, NPC spots).
 ## Notes-koKR: BayzUI 애드온들이 함께 쓰는 게임 자료 (아이템, 드롭, 던전, 제조법, 퀘스트, NPC 위치)
 ## Author: BayzUI
-## Version: 1.0.2
+## Version: 1.0.3
 ## Category: BayzUI
 ## X-Donate: https://buymeacoffee.com/qqhrqqhr2
 ## IconTexture: Interface\AddOns\BayzUI-Data\Media\Icon
