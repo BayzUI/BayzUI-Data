@@ -339,9 +339,72 @@ end
 
 local nodeNames = {}
 
+local HYJAL_NODES = {
+    [566786] = { 182, 300 },
+    [657410] = { 182, 300 },
+    [566788] = { 182, 300 },
+    [657411] = { 182, 300 },
+}
+
+local FALLBACK_NODES = {
+    demonsage = { 182, 300, true },
+    ["악마현자"] = { 182, 300, true },
+    marefoil = { 182, 300, true },
+    ["악몽풀"] = { 182, 300, true },
+}
+
+local LOTUS_BONUS_HERBS = {
+    gromsblood = true, ["그롬의 피"] = true,
+    ["golden sansam"] = true, ["황금 산삼"] = true,
+    dreamfoil = true, ["꿈풀"] = true,
+    ["mountain silversage"] = true, ["은초롱이"] = true,
+    plaguebloom = true, ["역병초"] = true, ["슬픔이끼"] = true,
+    icecap = true, ["얼음송이"] = true,
+    ["black lotus"] = true, ["검은 연꽃"] = true,
+    demonsage = true, ["악마현자"] = true,
+    marefoil = true, ["악몽풀"] = true,
+}
+
 local function cleanName(raw)
     local name = raw:gsub("|T.-|t", ""):gsub("|A.-|a", ""):gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "")
     return (name:match("^[ \t\r\n]*(.-)[ \t\r\n]*$"))
+end
+
+local function lookupNodeKey(key)
+    if not key or key == "" then return nil, nil end
+    local objectID = nodeNames.byName[key] or nodeNames.byLower[key:lower()]
+    if objectID then return objectID, key:lower() end
+    local stripped = key:match("^%S+%s+(.+)$")
+    if stripped then
+        objectID = nodeNames.byName[stripped] or nodeNames.byLower[stripped:lower()]
+        if objectID then return objectID, stripped:lower() end
+    end
+    local lower = key:lower()
+    if FALLBACK_NODES[lower] then return nil, lower end
+    if stripped and FALLBACK_NODES[stripped:lower()] then return nil, stripped:lower() end
+    return nil, lower
+end
+
+local function resolveGatherLine(clean)
+    local objectID, matchLower = lookupNodeKey(clean)
+    local line, skill, lotusBonus
+    if objectID then
+        line, skill = D.NodeSkill(objectID)
+        if not line and HYJAL_NODES[objectID] then
+            line, skill = HYJAL_NODES[objectID][1], HYJAL_NODES[objectID][2]
+        end
+        lotusBonus = matchLower and LOTUS_BONUS_HERBS[matchLower]
+    elseif matchLower and FALLBACK_NODES[matchLower] then
+        local fb = FALLBACK_NODES[matchLower]
+        line, skill, lotusBonus = fb[1], fb[2], fb[3]
+    end
+    local prof = line and professionName(line)
+    if not prof then return nil end
+    local text = prof .. " " .. skill
+    if lotusBonus then
+        text = text .. " · " .. T("검은 연꽃 보너스 (1~3%)", "Black Lotus bonus (1–3%)")
+    end
+    return text
 end
 
 local function gather(variant)
@@ -349,18 +412,35 @@ local function gather(variant)
     local objects = D.Peek("Names", "object")
     if not objects then return nil, true end
     if nodeNames.source ~= objects then
-        nodeNames.source, nodeNames.byName = objects, {}
+        nodeNames.source, nodeNames.byName, nodeNames.byLower = objects, {}, {}
         for objectID in pairs(D._Nodes() or {}) do
             local name = objects[objectID]
-            if name then nodeNames.byName[name] = objectID end
+            if name then
+                nodeNames.byName[name] = objectID
+                nodeNames.byLower[name:lower()] = objectID
+            end
+        end
+        for objectID in pairs(HYJAL_NODES) do
+            local name = objects[objectID]
+            if name then
+                if not nodeNames.byName[name] then nodeNames.byName[name] = objectID end
+                if not nodeNames.byLower[name:lower()] then nodeNames.byLower[name:lower()] = objectID end
+            end
         end
     end
-    local objectID = nodeNames.byName[cleanName(variant)]
-    if not objectID then return nil end
-    local line, skill = D.NodeSkill(objectID)
-    local name = line and professionName(line)
-    if not name then return nil end
-    return answer(T("채집", "Gathering"), name .. " " .. skill)
+    local parts, seen = {}, {}
+    for rawLine in variant:gmatch("[^\r\n]+") do
+        local clean = cleanName(rawLine)
+        if clean ~= "" then
+            local entry = resolveGatherLine(clean)
+            if entry and not seen[entry] then
+                seen[entry] = true
+                parts[#parts + 1] = entry
+            end
+        end
+    end
+    if #parts == 0 then return nil end
+    return answer(T("채집", "Gathering"), concat(parts, " / "))
 end
 
 local function tooltip()

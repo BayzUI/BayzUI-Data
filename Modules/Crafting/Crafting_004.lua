@@ -111,7 +111,7 @@ BayzUI_Data._RegisterPacked("Crafting", "sv", "spells", [=[
 1266922	1266922|202|240|폭발물|Explosives|10561:1,10560:1,10505:1,260808:1||
 1266923	1266923|202|250|장치|Gadgets|10518:1,260804:1|@A:프리츠 피즐 (붉은마루 산맥 10.4, 74.2) 판매 · 상인의 호의 270, 우호적~@H:피즐퓨즈 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 270, 우호적|@A:Fritz Fizzle (Redridge Mountains 10.4, 74.2) · Merchant's Favor 270, Honored~@H:Fizzlefuse (The Barrens 49.8, 29.6) · Merchant's Favor 270, Honored
 1266924	1266924|202|250|기계 장치|Devices|10561:1,10558:1,15994:2|@A:프리츠 피즐 (붉은마루 산맥 10.4, 74.2) 판매 · 상인의 호의 270, 우호적~@H:피즐퓨즈 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 270, 우호적|@A:Fritz Fizzle (Redridge Mountains 10.4, 74.2) · Merchant's Favor 270, Honored~@H:Fizzlefuse (The Barrens 49.8, 29.6) · Merchant's Favor 270, Honored
-1266925	1266925|202|275|기계 장치|Devices|12359:5,16203:5|@A:프리츠 피즐 (붉은마루 산맥 10.4, 74.2) 판매 · 상인의 호의 270, 우호적~@H:피즐퓨즈 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 270, 우호적|@A:Fritz Fizzle (Redridge Mountains 10.4, 74.2) · Merchant's Favor 270, Honored~@H:Fizzlefuse (The Barrens 49.8, 29.6) · Merchant's Favor 270, Honored
+1266925	1266925|202|275|기계 장치|Devices|12359:5,16203:5||
 1266926	1266926|202|275|부품|Parts|12359:1,249726:1||
 1266927	1266927|202|275|폭발물|Explosives|15992:2,14047:3,260813:1||
 1266928	1266928|202|285|부품|Parts|12359:2,249429:1||

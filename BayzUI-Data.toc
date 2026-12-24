@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 16001, 16002
 ## Title: BayzUI - Data
 ## Notes: Shared game data for the BayzUI addons (items, drops, dungeons, recipes, quests, NPC spots).
 ## Notes-koKR: BayzUI 애드온들이 함께 쓰는 게임 자료 (아이템, 드롭, 던전, 제조법, 퀘스트, NPC 위치)

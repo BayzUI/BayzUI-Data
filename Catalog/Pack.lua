@@ -23,15 +23,15 @@ local rangesitems={
     {200,256,"BayzUI-Data-LocalItems-AE","8417afeb26268eb6"},
     {257,302,"BayzUI-Data-LocalItems-AF","474f11d61fe85d7a"},
     {303,346,"BayzUI-Data-LocalItems-AG","f64ab16c47a947af"},
-    {347,407,"BayzUI-Data-LocalItems-AH","79ad2b6bec5f9fff"},
+    {347,407,"BayzUI-Data-LocalItems-AH","9dbd093e6d1892d3"},
     {408,456,"BayzUI-Data-LocalItems-AI","5e766d3734ffd93b"},
     {457,4413,"BayzUI-Data-LocalItems-AJ","cb10e4a2e2748715"},
-    {4415,4756,"BayzUI-Data-LocalItems-AK","30780996d021daaa"},
+    {4415,4756,"BayzUI-Data-LocalItems-AK","be1f15ca45ffcef7"},
     {4759,5261,"BayzUI-Data-LocalItems-AL","16f7380c8b82c988"},
-    {5262,5616,"BayzUI-Data-LocalItems-AM","1ef134c85bf85afc"},
-    {5618,5706,"BayzUI-Data-LocalItems-AN","67160234fc836e0c"},
-    {5707,5818,"BayzUI-Data-LocalItems-AO","d3df9a342898abad"},
-    {5819,6080,"BayzUI-Data-LocalItems-AP","57ca99a50e759b2c"},
+    {5262,5616,"BayzUI-Data-LocalItems-AM","4888c85ee8453f96"},
+    {5618,5706,"BayzUI-Data-LocalItems-AN","818b68e5f295ecd5"},
+    {5707,5818,"BayzUI-Data-LocalItems-AO","3cb85f6f770ecc25"},
+    {5819,6080,"BayzUI-Data-LocalItems-AP","f434a17e925b5949"},
 }
 
 local rangesrecipes={
@@ -41,10 +41,10 @@ local rangesrecipes={
 
 local rangesgear={
     {0,221,"BayzUI-Data-LocalGear-AA","621c23daaa3d1cce"},
-    {222,357,"BayzUI-Data-LocalGear-AB","87ea26a978fe3ce1"},
-    {358,4279,"BayzUI-Data-LocalGear-AC","5d2226bfc7d6ba1d"},
-    {4299,5711,"BayzUI-Data-LocalGear-AD","ba50d7fcf812acc0"},
-    {5712,6080,"BayzUI-Data-LocalGear-AE","c271cf91ce8e982d"},
+    {222,357,"BayzUI-Data-LocalGear-AB","86e6b428539da34a"},
+    {358,4279,"BayzUI-Data-LocalGear-AC","c5a0d8244b9d3c8b"},
+    {4299,5711,"BayzUI-Data-LocalGear-AD","c65f78bbaf05d2f8"},
+    {5712,6080,"BayzUI-Data-LocalGear-AE","6a50009744b7fb11"},
 }
 
 local runtime=_G.BayzUIRuntimeV1
