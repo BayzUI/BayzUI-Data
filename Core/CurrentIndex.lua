@@ -1,8 +1,8 @@
 BayzUI_Data._Index({
-build="1.60.1.71542",
-made="2026-12-25",
-top={item=294110,quest=100363},
-counts={answeredItem=25285,answeredQuest=5757,festivalItem=129,gatedItem=1462,item=25294,nodes=57,quest=7161,reviewItem=677,reviewQuest=357,seenQuest=4381,tableItem=19403,tableQuest=6627,waitItem=39},
+build="1.60.1.71619",
+made="2026-12-27",
+top={item=294110,quest=100489},
+counts={answeredItem=25285,answeredQuest=5757,festivalItem=129,gatedItem=1462,item=25294,nodes=57,quest=7202,reviewItem=677,reviewQuest=357,seenQuest=4381,tableItem=19470,tableQuest=6715,waitItem=39},
 gates={
 {key="mc",ko="화산 심장부",en="Molten Core",state="closed",maps={409},journals={741},names={"화산심장부","moltencore"},quests={}},
 {key="zg",ko="줄구룹",en="Zul'Gurub",state="closed",maps={309},journals={742},names={"줄구룹","zulgurub"},quests={{8041,8113},{8116,8119},{8141,8148},{8181,8181},{8183,8183},{8201,8201}}},
@@ -411,8 +411,8 @@ quest={
 [244]="AAAAAA7HMAIAgAAngAAAA49HwHEQAAAAABBAAAeAAAbQIgQAAAA2gAAAAAgB",
 [245]="AAAAAAAAAAAAAAAAAAAAAA////////////////////////fAiDAAACOaAgAXDI",
 [246]="eM4+vr/AAAAsAAAkAEAAAAAAgfAAEBAAAAXwBAAAAAAggpwEAAQ4PByAAAg/nEgD",
-[247]="A4eAnK//nh4H8/AAcAgP7zfAhDEIA4wHGAwyHIAgAAAm4/HAwmhsvAAq3wFEw9",
-[248]="AAwRwngQ4EeAg0/5/YB4wP+TfOAAAAgHfOAAABAABgAw+/ZAAAEABgzBHAAFA+Aq",
+[247]="A4eAnK//nj4/+/AA8AgP7z/PhDE4f4wHGA43HIAgAAAu5/HAwvhsvAAq3wFFw9",
+[248]="AA0R3ngQ4EeAg3/7/YB40P+TfeEAAAgHfPAAABAABgAw+/ZAAAEABgzBHAAFA+Aq",
 [249]="gAAAMDAgBAABAIAAAAEBPApAA5fA8vMKG8DAAAAAAAAA8AAAAMAcBH4/oIAg+X5w",
 [250]="IYYFeCA8E+9C47bAgvDAgx/DCAAAAAg///hAABAAK/5/HAAAAFOAAYQ06HIAAPwq",
 [251]="P/P+5z/AoBgEAAAMAAEAAAAUOAAQALAAAAAA+PQQ8REQw3CBUAAAAAAAAAI",
@@ -424,6 +424,6 @@ quest={
 [257]="AAAAIABCMYDAAAAAAAAAACYQAAAAAAAAAqu6f/PAAAAAAAgRqCAAQUAECJJ7/H4H",
 [258]="CeAAgABAI+E4DM9BAAAi////HAgBAAgFIAAAAAAAAAEAAEAAADAAAAAAIAAAI",
 [259]="AAEAAAAAAAAAAAAAAAAAABAAFAAAAAAAAAAQ",
-[261]="AAAQAAAAAQAAAAAAAAAAAAwD",
+[261]="AAAQAAAAAQAAAAAAAAAAAAwDAAAAAAAAAAAAAAAAAAAwD",
 },
 })
