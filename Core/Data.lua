@@ -271,6 +271,25 @@ function D._HasTable(module, tableName)
     return (byTbl and byTbl[tableName] ~= nil) and true or false
 end
 
+-- 이 언어의 이름표를 "번호<탭>이름<줄바꿈>" 글 그대로 준다(표로 풀지 않음). 이름으로 번호를 찾는 쪽이 훑는다.
+local nameText = {}
+function D.NameText(kind)
+    local key = resolve("Names")
+    local descs = packedByTable[key] and packedByTable[key][kind]
+    local out = {}
+    if descs then
+        for i = 1, #descs do out[i] = descs[i][3] end
+        return out
+    end
+    local names = D.Peek(key, kind)
+    if type(names) ~= "table" then return nil end
+    if nameText.source ~= names then
+        for id, name in pairs(names) do out[#out + 1] = id .. "\t" .. name .. "\n" end
+        nameText.source, nameText.list = names, { table.concat(out) }
+    end
+    return nameText.list
+end
+
 function D._PeekPacked(module, tableName, key)
     local modKey = resolve(module)
     local m = D.modules[modKey]

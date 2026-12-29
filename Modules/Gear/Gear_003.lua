@@ -2,6 +2,120 @@ if not (BayzUI_Data and BayzUI_Data._RegisterSource) then return end
 BayzUI_Data._RegisterSource("Gear", [=[
 local T
 T = BayzUI_Data._Table("Gear", "craftInfo")
+T[252516]={reag={{2319,12},{4233,4},{249427,8},{2321,3},{1210,8}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252517]={reag={{2319,12},{4233,4},{249427,8},{2321,3},{6470,8}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252518]={reag={{2319,12},{4233,4},{249427,8},{2321,3},{249409,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252519]={reag={{2319,12},{4233,4},{249427,8},{2321,3},{5498,8}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[252520]={reag={{4234,8},{4233,2},{3182,1}},src="도안 · 할머니 파인스핀들 (아이언포지 39.5, 33.4) 판매",srcEn="Pattern · sold by Granny Finespindle (Ironforge 39.5, 33.4)"}
+T[252521]={reag={{4234,8},{4233,2},{7069,1}},src="도안 · 할머니 파인스핀들 (아이언포지 39.5, 33.4) 판매",srcEn="Pattern · sold by Granny Finespindle (Ironforge 39.5, 33.4)"}
+T[252522]={reag={{4234,8},{4233,2},{7070,1}},src="도안 · 할머니 파인스핀들 (아이언포지 39.5, 33.4) 판매",srcEn="Pattern · sold by Granny Finespindle (Ironforge 39.5, 33.4)"}
+T[252523]={reag={{4234,8},{4233,2},{5500,1}},src="도안 · 할머니 파인스핀들 (아이언포지 39.5, 33.4) 판매",srcEn="Pattern · sold by Granny Finespindle (Ironforge 39.5, 33.4)"}
+T[252524]={reag={{4234,16},{4236,2},{249428,2},{4291,2},{1529,2},{249427,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252525]={reag={{4234,16},{4236,2},{249428,2},{4291,2},{3182,2},{249427,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252526]={reag={{4234,16},{4236,2},{249428,2},{4291,2},{7069,1},{249427,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252527]={reag={{4234,16},{4236,2},{249428,2},{4291,2},{7067,1},{249427,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252528]={reag={{4234,16},{4236,2},{249428,2},{4291,2},{3864,2},{249427,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252529]={reag={{4234,16},{4236,2},{249428,2},{4291,2},{7070,1},{249427,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252530]={reag={{4234,16},{4236,2},{249428,2},{4291,2},{5500,2},{249427,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252531]={reag={{4234,8},{4233,2},{3182,2}},src="도안 · 붉은십자군 수도원 · 울다만 · 줄파락 … 드랍",srcEn="Pattern · drops in Scarlet Monastery · Uldaman · Zul'Farrak …"}
+T[252532]={reag={{4234,8},{4233,2},{7070,2}},src="도안 · 붉은십자군 수도원 · 울다만 · 줄파락 … 드랍",srcEn="Pattern · drops in Scarlet Monastery · Uldaman · Zul'Farrak …"}
+T[252533]={reag={{4234,8},{4233,2},{5500,2}},src="도안 · 붉은십자군 수도원 · 울다만 · 줄파락 … 드랍",srcEn="Pattern · drops in Scarlet Monastery · Uldaman · Zul'Farrak …"}
+T[252534]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{1529,3},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252535]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{3182,3},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252536]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{7067,1},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252537]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{7070,1},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252538]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{5500,3},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252539]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{1529,4},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252540]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{3182,4},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252541]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{7067,2},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252542]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{7070,2},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252543]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{5500,4},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252544]={reag={{8170,8},{14341,1},{6261,1}},src="도안 · 아즈샤라 드랍",srcEn="Pattern · drops in Azshara"}
+T[252545]={reag={{8170,8},{14341,1},{6261,1}},src="도안 · 악령의 숲 드랍",srcEn="Pattern · drops in Felwood"}
+T[252546]={reag={{8170,8},{14341,1},{6260,1}},src="도안 · 악령의 숲 드랍",srcEn="Pattern · drops in Felwood"}
+T[252547]={reag={{4304,16},{8172,2},{1529,4}},src="도안 · 울다만 · 아탈학카르 신전 · 줄파락 … 드랍",srcEn="Pattern · drops in Uldaman · The Temple of Atal'Hakkar · Zul'Farrak …"}
+T[252548]={reag={{4304,16},{8172,2},{3182,4}},src="도안 · 울다만 · 아탈학카르 신전 · 줄파락 … 드랍",srcEn="Pattern · drops in Uldaman · The Temple of Atal'Hakkar · Zul'Farrak …"}
+T[252549]={reag={{4304,16},{8172,2},{7067,2}},src="도안 · 울다만 · 아탈학카르 신전 · 줄파락 … 드랍",srcEn="Pattern · drops in Uldaman · The Temple of Atal'Hakkar · Zul'Farrak …"}
+T[252550]={reag={{4304,16},{8172,2},{7070,2}},src="도안 · 울다만 · 아탈학카르 신전 · 줄파락 … 드랍",srcEn="Pattern · drops in Uldaman · The Temple of Atal'Hakkar · Zul'Farrak …"}
+T[252551]={reag={{4304,16},{8172,2},{5500,4}},src="도안 · 울다만 · 아탈학카르 신전 · 줄파락 … 드랍",srcEn="Pattern · drops in Uldaman · The Temple of Atal'Hakkar · Zul'Farrak …"}
+T[252552]={reag={{8170,16},{14341,1},{6261,3},{15407,2},{13423,6}},src="도안 · 펙스미트 (하이잘 산 59.2, 45.5) 판매",srcEn="Pattern · sold by Pexmit (Mount Hyjal 59.2, 45.5)"}
+T[252553]={reag={{8170,10},{14341,1},{6261,1}},src="도안 · 서부 역병지대 드랍",srcEn="Pattern · drops in Western Plaguelands"}
+T[252554]={reag={{8170,10},{14341,1},{6260,2}},src="도안 · 서부 역병지대 드랍",srcEn="Pattern · drops in Western Plaguelands"}
+T[252555]={reag={{8170,14},{14341,1},{6261,1}},src="도안 · 운고로 분화구 드랍",srcEn="Pattern · drops in Un'Goro Crater"}
+T[252556]={reag={{8170,12},{14341,1},{2325,1},{15407,1}},src="도안 · 동부 역병지대 드랍",srcEn="Pattern · drops in Eastern Plaguelands"}
+T[252557]={reag={{8170,10},{14341,1},{6261,1}},src="도안 · 동부 역병지대 드랍",srcEn="Pattern · drops in Eastern Plaguelands"}
+T[252558]={reag={{8170,12},{14341,1},{6261,1},{15407,1}},src="도안 · 불타는 평원 드랍",srcEn="Pattern · drops in Burning Steppes"}
+T[252559]={reag={{8170,10},{14341,1},{6260,1}},src="도안 · 불타는 평원 드랍",srcEn="Pattern · drops in Burning Steppes"}
+T[252560]={reag={{8170,18},{14341,1},{6261,1},{15407,1}},src="도안 · 죽음의 고개 드랍",srcEn="Pattern · drops in Deadwind Pass"}
+T[252561]={reag={{8170,20},{12803,20},{7080,20},{249429,10},{15407,4},{14341,10},{248825,20}},src="도안 · 혈투의 전장 드랍",srcEn="Pattern · drops in Dire Maul"}
+T[252562]={reag={{4234,8},{4233,2},{7069,2}},src="도안 · 붉은십자군 수도원 · 울다만 · 줄파락 … 드랍",srcEn="Pattern · drops in Scarlet Monastery · Uldaman · Zul'Farrak …"}
+T[252563]=T[252532]
+T[252564]={reag={{4234,8},{4233,2},{3864,2}},src="도안 · 붉은십자군 수도원 · 울다만 · 줄파락 … 드랍",srcEn="Pattern · drops in Scarlet Monastery · Uldaman · Zul'Farrak …"}
+T[252565]=T[252533]
+T[252566]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{7069,1},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252567]=T[252537]
+T[252568]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{3864,3},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
+T[252569]=T[252538]
+T[252570]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{7069,1},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252571]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{7070,1},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252572]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{3864,4},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252573]=T[252543]
+T[252574]={reag={{8170,12},{15408,4},{14341,1}},src="도안 · 타나리스 드랍",srcEn="Pattern · drops in Tanaris"}
+T[252575]={reag={{8170,6},{15408,6},{14341,1}},src="도안 · 페랄라스 드랍",srcEn="Pattern · drops in Feralas"}
+T[252576]={reag={{4304,16},{8172,2},{249428,8},{8343,2},{7069,2},{249427,4}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252577]=T[252471]
+T[252578]={reag={{4304,16},{8172,2},{249428,8},{8343,2},{3864,6},{249427,4}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252579]=T[252472]
+T[252580]={reag={{8170,9},{15408,4},{14341,1}},src="도안 · 운고로 분화구 드랍",srcEn="Pattern · drops in Un'Goro Crater"}
+T[252581]={reag={{8170,4},{15408,6},{14341,1},{7069,2}},src="도안 · 이글거리는 협곡 드랍",srcEn="Pattern · drops in Searing Gorge"}
+T[252582]={reag={{8170,7},{15408,2},{14341,1}},src="도안 · 페랄라스 드랍",srcEn="Pattern · drops in Feralas"}
+T[252583]={reag={{8170,4},{15408,8},{14341,1},{7069,2}},src="도안 · 슬픔의 늪 드랍",srcEn="Pattern · drops in Swamp of Sorrows"}
+T[252584]={reag={{4304,16},{8172,2},{7069,2}},src="도안 · 울다만 · 아탈학카르 신전 · 줄파락 … 드랍",srcEn="Pattern · drops in Uldaman · The Temple of Atal'Hakkar · Zul'Farrak …"}
+T[252585]=T[252550]
+T[252586]={reag={{4304,16},{8172,2},{3864,4}},src="도안 · 울다만 · 아탈학카르 신전 · 줄파락 … 드랍",srcEn="Pattern · drops in Uldaman · The Temple of Atal'Hakkar · Zul'Farrak …"}
+T[252587]=T[252551]
+T[252588]={reag={{8170,12},{8172,4},{249428,10},{8343,2},{7069,3},{249427,5}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252589]=T[252476]
+T[252590]={reag={{8170,12},{8172,4},{249428,10},{8343,2},{3864,8},{249427,5}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
+T[252591]=T[252477]
+T[252592]={reag={{8170,9},{15408,6},{14341,1}},src="도안 · 악령의 숲 드랍",srcEn="Pattern · drops in Felwood"}
+T[252593]={reag={{8170,2},{15408,4},{14341,1},{7069,2}},src="도안 · 운고로 분화구 드랍",srcEn="Pattern · drops in Un'Goro Crater"}
+T[252594]={reag={{8170,6},{15408,8},{14341,1}},src="도안 · 저주받은 땅 드랍",srcEn="Pattern · drops in Blasted Lands"}
+T[252595]={reag={{8170,9},{15408,6},{14341,1}},src="도안 · 아즈샤라 드랍",srcEn="Pattern · drops in Azshara"}
+T[252596]={reag={{8170,4},{15408,8},{14341,1},{7069,2}},src="도안 · 서부 역병지대 드랍",srcEn="Pattern · drops in Western Plaguelands"}
+T[252597]={reag={{8170,11},{15408,10},{14341,1}},src="도안 · 저주받은 땅 드랍",srcEn="Pattern · drops in Blasted Lands"}
+T[252598]={reag={{8170,6},{15408,12},{14341,1},{7069,2}},src="도안 · 아즈샤라 드랍",srcEn="Pattern · drops in Azshara"}
+T[252599]={reag={{8170,20},{15408,10},{14341,1}},src="도안 · 펙스미트 (하이잘 산 59.2, 45.5) 판매",srcEn="Pattern · sold by Pexmit (Mount Hyjal 59.2, 45.5)"}
+T[252600]={reag={{8170,12},{15408,14},{14341,1},{7069,2}},src="도안 · 동부 역병지대 드랍",srcEn="Pattern · drops in Eastern Plaguelands"}
+T[252601]={reag={{8170,20},{15408,10},{14341,1}},src="도안 · 동부 역병지대 드랍",srcEn="Pattern · drops in Eastern Plaguelands"}
+T[252602]={reag={{8170,12},{15408,14},{14341,1},{7069,2}},src="도안 · 죽음의 고개 드랍",srcEn="Pattern · drops in Deadwind Pass"}
+T[252603]={reag={{8170,20},{15414,40},{12810,12},{15407,4},{249429,10},{14341,2},{248825,20}},src="도안 · 스트라솔름 드랍",srcEn="Pattern · drops in Stratholme"}
+T[252604]={reag={{8170,20},{15415,40},{12810,12},{15407,6},{249429,10},{14341,2},{248825,20}},src="도안 · 몹 드랍",srcEn="Pattern · mob drop"}
+T[252605]={reag={{8170,20},{15416,40},{12810,12},{15407,4},{249429,10},{14341,2},{248825,20}},src="도안 · 검은바위 첨탑 드랍",srcEn="Pattern · drops in Blackrock Spire"}
+T[252606]={reag={{8170,20},{15408,40},{12810,12},{15407,4},{249429,10},{14341,2},{248825,20}},src="도안 · 스칼로맨스 드랍",srcEn="Pattern · drops in Scholomance"}
+T[252683]={reag={{252948,1},{5471,1},{12207,1}},src="",srcEn=""}
+T[253664]={reag={{2996,6},{2320,6}},src="도안 · 알렉산드라 볼레로 (스톰윈드 53.1, 81.8) / 제나빙크 파워심 (저습지 8.1, 55.8) 판매\n도안 · 말렌 스웨인 (힐스브래드 구릉지 61.9, 21) / 시즈크 굿스티치 (가시덤불 골짜기 28.7, 76.9) 판매",srcEn="Pattern · sold by Alexandra Bolero (Stormwind City 53.1, 81.8) / Jennabink Powerseam (Wetlands 8.1, 55.8)\nPattern · sold by Mallen Swain (Hillsbrad Foothills 61.9, 21) / Xizk Goodstitch (Stranglethorn Vale 28.7, 76.9)"}
+T[253667]={reag={{2997,3},{2321,1},{249409,1}},src="도안 · 알렉산드라 볼레로 (스톰윈드 53.1, 81.8) / 제나빙크 파워심 (저습지 8.1, 55.8) 판매\n도안 · 말렌 스웨인 (힐스브래드 구릉지 61.9, 21) / 시즈크 굿스티치 (가시덤불 골짜기 28.7, 76.9) 판매",srcEn="Pattern · sold by Alexandra Bolero (Stormwind City 53.1, 81.8) / Jennabink Powerseam (Wetlands 8.1, 55.8)\nPattern · sold by Mallen Swain (Hillsbrad Foothills 61.9, 21) / Xizk Goodstitch (Stranglethorn Vale 28.7, 76.9)"}
+T[253885]={reag={{2996,8},{2321,2},{2455,2}},src="",srcEn=""}
+T[253887]={reag={{2996,8},{2321,2},{118,2}},src="",srcEn=""}
+T[253889]={reag={{2997,8},{2321,2},{249409,2},{249427,1}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[253891]={reag={{2997,8},{2321,2},{249409,2},{3182,1}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[253893]={reag={{2997,8},{2321,2},{249409,2},{6371,1}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[253895]={reag={{2997,8},{2321,2},{249409,2},{1210,1}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[253897]={reag={{2997,8},{2321,2},{249409,2},{5498,1}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[253899]={reag={{2997,8},{2321,2},{249409,2},{249391,1}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[253901]={reag={{2997,8},{2321,4},{249409,1},{249427,2}},src="도안 · 죽음의 폐광 · 그림자송곳니 성채 드랍",srcEn="Pattern · drops in The Deadmines · Shadowfang Keep"}
+T[253903]={reag={{2997,8},{2321,4},{249409,1},{3182,2}},src="도안 · 죽음의 폐광 · 그림자송곳니 성채 드랍",srcEn="Pattern · drops in The Deadmines · Shadowfang Keep"}
+T[253905]={reag={{2997,8},{2321,4},{249409,1},{6371,2}},src="도안 · 죽음의 폐광 · 그림자송곳니 성채 · 성난불길 협곡 드랍",srcEn="Pattern · drops in The Deadmines · Shadowfang Keep · Ragefire Chasm"}
+T[253907]={reag={{2997,8},{2321,4},{249409,1},{1210,2}},src="도안 · 그림자송곳니 성채 · 성난불길 협곡 · 죽음의 폐광 드랍",srcEn="Pattern · drops in Shadowfang Keep · Ragefire Chasm · The Deadmines"}
+T[253909]={reag={{2997,8},{2321,4},{249409,1},{5498,2}},src="도안 · 그림자송곳니 성채 · 죽음의 폐광 · 성난불길 협곡 드랍",srcEn="Pattern · drops in Shadowfang Keep · The Deadmines · Ragefire Chasm"}
+T[253911]={reag={{2997,8},{2321,4},{249409,1},{249391,2}},src="도안 · 죽음의 폐광 · 그림자송곳니 성채 · 성난불길 협곡 드랍",srcEn="Pattern · drops in The Deadmines · Shadowfang Keep · Ragefire Chasm"}
+T[253913]={reag={{2997,6},{2321,4},{249409,2},{249427,2}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[253915]={reag={{2997,6},{2321,4},{249409,2},{3182,2}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[253917]={reag={{2997,6},{2321,4},{249409,2},{6371,2}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[253919]={reag={{2997,6},{2321,4},{249409,2},{1210,2}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[253921]={reag={{2997,6},{2321,4},{249409,2},{5498,2}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
+T[253923]={reag={{2997,6},{2321,4},{249409,2},{249391,2}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
 T[253925]={reag={{4305,4},{2321,4},{249409,2},{249427,3}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
 T[253927]={reag={{4305,4},{2321,4},{249409,2},{3182,3}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
 T[253929]={reag={{4305,4},{2321,4},{249409,2},{6371,3}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
@@ -1298,6 +1412,8 @@ T[18202]={{boss="Bandalar, Summit Guardian",inst="하이잘 정상",npc=249790}}
 T[18203]={{boss="Sylvestris Dusksong",inst="하이잘 정상",npc=257638}}
 T[18204]={{boss="Chillhowl",inst="지하 심굴",npc=259867}}
 T[18205]=T[17064]
+T[18320]={{boss="Pusillin",inst="혈투의 전장",npc=14354}}
+T[18354]={{boss="Lethtendris",inst="혈투의 전장",npc=14327}}
 T[18610]={{boss="Threggil",inst="Teldrassil",npc=14432}}
 T[18611]={{boss="Uruson",inst="Teldrassil",npc=14428}}
 T[18612]={{boss="Fury Shelda",inst="Teldrassil",npc=14431}}
@@ -1325,6 +1441,9 @@ T[263017]=T[263015]
 T[263935]={{boss="Den'dralass",inst="World Drop",npc=250936}}
 T[263936]=T[263935]
 T[263937]=T[263935]
+T[266151]={{boss="Nythus the Dreambound",inst="하이잘 정상",npc=250078}}
+T[266152]=T[266151]
+T[266436]={{boss="Anara Chillwind",inst="하이잘 정상",npc=249787}}
 T[269027]={{boss="Sonya Darkhallow",inst="지하 심굴",npc=259912}}
 T[272403]={{boss="Ancient of Decay",inst="하이잘 정상",npc=250076}}
 T[272996]={{boss="Oggleflint",inst="성난불길 협곡",npc=11517}}
@@ -1372,6 +1491,7 @@ T[274161]={{boss="Overlord Ramtusk",inst="가시덩굴 우리",npc=4420}}
 T[274517]={{boss="Forgotten Soldier",inst="World Drop",npc=249247}}
 T[274659]={{boss="Sandarr Dunereaver",inst="Zul'Farrak",npc=10080}}
 T[274660]=T[274659]
+T[275864]={{boss="Lord Vyletongue",inst="Maraudon",npc=12236}}
 T[276069]={{boss="Marduk Blackpool",inst="Scholomance",npc=10433}}
 T[276071]=T[276069]
 T[276072]={{boss="Vectus",inst="Scholomance",npc=10432}}
@@ -1380,10 +1500,13 @@ T[276394]={{boss="Ezra Grimm",inst="Stratholme",npc=11058}}
 T[276395]=T[276394]
 T[276396]=T[276394]
 T[276403]={{boss="Trash",inst="Stratholme"}}
+T[276404]={{boss="Crimson Hammersmith",inst="Stratholme",npc=11120}}
 T[276419]=T[276403]
 T[276434]=T[276403]
 T[276455]=T[276403]
 T[276456]=T[276403]
+T[276786]=T[269027]
+T[276877]={{boss="Plugger Spazzring",inst="Blackrock Depths",npc=9499}}
 T[276879]={{boss="Phalanx",inst="Blackrock Depths",npc=9502}}
 T[276884]={{boss="Verek",inst="Blackrock Depths",npc=9042}}
 T[277117]={{boss="Grizzle",inst="Blackrock Depths",npc=9028}}
@@ -1406,7 +1529,7 @@ T[278217]=T[272403]
 T[278218]={{boss="Vaelorian",inst="하이잘 정상",npc=250081}}
 T[278219]=T[18203]
 T[278220]=T[18203]
-T[278221]={{boss="Anara Chillwind",inst="하이잘 정상",npc=249787}}
+T[278221]=T[266436]
 T[278222]={{boss="Elder Minderel",inst="하이잘 정상",npc=253861}}
 T[278223]=T[278222]
 T[278224]={{boss="Tracker Stillwind",inst="하이잘 정상",npc=250074}}
@@ -1451,19 +1574,19 @@ T[278295]=T[18203]
 T[278296]=T[18203]
 T[278297]=T[18203]
 T[278298]=T[18203]
-T[278299]=T[278221]
-T[278300]=T[278221]
-T[278301]=T[278221]
-T[278302]=T[278221]
-T[278303]=T[278221]
-T[278304]=T[278221]
-T[278305]=T[278221]
-T[278306]=T[278221]
-T[278307]=T[278221]
-T[278308]=T[278221]
-T[278309]=T[278221]
-T[278310]=T[278221]
-T[278311]=T[278221]
+T[278299]=T[266436]
+T[278300]=T[266436]
+T[278301]=T[266436]
+T[278302]=T[266436]
+T[278303]=T[266436]
+T[278304]=T[266436]
+T[278305]=T[266436]
+T[278306]=T[266436]
+T[278307]=T[266436]
+T[278308]=T[266436]
+T[278309]=T[266436]
+T[278310]=T[266436]
+T[278311]=T[266436]
 T[278312]=T[278222]
 T[278313]=T[278222]
 T[278314]=T[278222]
@@ -1480,9 +1603,9 @@ T[278389]=T[278224]
 T[278390]=T[278224]
 T[278392]={{boss="Mave Whisperwind",inst="하이잘 정상",npc=250085}}
 T[278393]=T[278224]
-T[278394]={{boss="Nythus the Dreambound",inst="하이잘 정상",npc=250078}}
-T[278395]=T[278394]
-T[278405]=T[278394]
+T[278394]=T[266151]
+T[278395]=T[266151]
+T[278405]=T[266151]
 T[278407]=T[278392]
 T[278408]={{boss="Lady Starsong",inst="하이잘 정상",npc=250083}}
 T[278409]=T[278392]
@@ -1503,7 +1626,7 @@ T[278425]=T[278226]
 T[278426]=T[278226]
 T[278427]={{boss="The Wild King",inst="하이잘 정상",npc=256466}}
 T[278428]=T[278228]
-T[278429]=T[278394]
+T[278429]=T[266151]
 T[278430]=T[278228]
 T[278431]=T[278228]
 T[278432]=T[278228]
@@ -1514,17 +1637,18 @@ T[278436]=T[278228]
 T[278438]=T[278228]
 T[278439]=T[278228]
 T[278440]=T[278228]
-T[278441]=T[278394]
+T[278441]=T[266151]
 T[278442]=T[278228]
 T[278443]={{boss="Elder Sendariel",inst="하이잘 정상",npc=250082}}
-T[278444]=T[278394]
+T[278444]=T[266151]
 T[278445]=T[278229]
 T[278446]=T[278392]
 T[278447]=T[278392]
-T[278448]=T[278394]
+T[278448]=T[266151]
 T[278449]=T[278229]
 T[278450]=T[278229]
 T[278451]=T[278224]
+T[278452]=T[266151]
 T[278453]=T[278229]
 T[278454]=T[278408]
 T[278455]=T[278408]
@@ -1533,13 +1657,13 @@ T[278457]=T[278408]
 T[278458]=T[278408]
 T[278459]=T[278408]
 T[278460]=T[278408]
-T[278461]=T[278394]
+T[278461]=T[266151]
 T[278463]=T[278229]
-T[278464]=T[278394]
-T[278473]=T[278394]
+T[278464]=T[266151]
+T[278473]=T[266151]
 T[278474]=T[278229]
-T[278475]=T[278394]
-T[278476]=T[278394]
+T[278475]=T[266151]
+T[278476]=T[266151]
 T[278477]=T[278427]
 T[278478]=T[278427]
 T[278480]=T[278222]
@@ -1552,14 +1676,14 @@ T[278496]=T[18202]
 T[278497]=T[272403]
 T[278498]=T[278218]
 T[278499]=T[18203]
-T[278500]=T[278221]
+T[278500]=T[266436]
 T[278501]=T[278222]
 T[278502]=T[278224]
 T[278503]=T[278226]
 T[278504]=T[278228]
 T[278505]=T[278229]
 T[278506]=T[278408]
-T[278507]=T[278394]
+T[278507]=T[266151]
 T[278508]=T[278226]
 T[278509]=T[18202]
 T[278510]=T[278226]
@@ -1569,12 +1693,12 @@ T[278514]=T[278226]
 T[278519]=T[18202]
 T[278520]=T[278218]
 T[278522]=T[278392]
-T[278524]=T[278221]
+T[278524]=T[266436]
 T[278526]=T[278218]
 T[278537]=T[18203]
-T[278538]=T[278221]
+T[278538]=T[266436]
 T[278539]=T[278218]
-T[278540]=T[278221]
+T[278540]=T[266436]
 T[278541]=T[278222]
 T[278542]=T[278222]
 T[278544]=T[278222]
@@ -1588,11 +1712,15 @@ T[278551]=T[17064]
 T[278552]=T[17064]
 T[278553]=T[17064]
 T[278555]=T[18204]
+T[278556]={{boss="Ravus and Darlissa",inst="지하 심굴",npc=259905}}
 T[278607]=T[18204]
+T[278608]={{boss="Umbrinoth",inst="지하 심굴",npc=259913}}
 T[278611]=T[18204]
+T[278613]=T[278608]
 T[278614]={{boss="Amethrax",inst="지하 심굴",npc=259907}}
 T[278615]=T[18204]
 T[278616]=T[18204]
+T[278655]=T[278608]
 T[278656]=T[18204]
 T[278657]=T[18204]
 T[278658]=T[278614]
@@ -1609,14 +1737,22 @@ T[278668]={{boss="Elder Tangleclaw",inst="지하 심굴",npc=259904}}
 T[278669]=T[278668]
 T[278670]={{boss="Darlissa",inst="지하 심굴",npc=259906}}
 T[278671]=T[278665]
-T[278913]={{boss="Umbrinoth",inst="지하 심굴",npc=259913}}
+T[278678]=T[278608]
+T[278685]=T[278608]
+T[278913]=T[278608]
 T[278914]=T[278614]
+T[278915]=T[278608]
 T[278916]=T[278670]
+T[278917]=T[278608]
 T[278918]=T[278614]
 T[278919]=T[278614]
 T[278920]=T[278614]
 T[278921]=T[278614]
-T[278924]=T[278913]
+T[278922]=T[278608]
+T[278923]=T[278608]
+T[278924]=T[278608]
+T[278925]=T[278608]
+T[278926]=T[278608]
 T[278927]=T[278661]
 T[278928]=T[278661]
 T[278929]=T[278661]
@@ -1634,10 +1770,12 @@ T[278940]=T[278665]
 T[278941]=T[278665]
 T[278942]=T[278659]
 T[278943]=T[278665]
+T[278944]=T[269027]
 T[278945]=T[278665]
-T[278946]=T[278913]
+T[278946]=T[278608]
 T[278947]=T[278668]
-T[278951]=T[278913]
+T[278951]=T[278608]
+T[278956]=T[278608]
 T[278957]=T[269027]
 T[278958]=T[278668]
 T[278959]=T[278668]
@@ -1651,19 +1789,32 @@ T[278966]=T[278670]
 T[278967]=T[278670]
 T[278968]=T[278670]
 T[278969]=T[278670]
+T[278970]=T[278608]
+T[278971]=T[278665]
+T[278973]=T[278608]
 T[278975]=T[278665]
+T[278976]=T[269027]
 T[278977]=T[269027]
+T[278978]=T[269027]
+T[278979]=T[269027]
+T[278980]=T[269027]
 T[278981]=T[269027]
-T[278985]=T[278913]
-T[278988]=T[278913]
+T[278985]=T[278608]
+T[278986]=T[278608]
+T[278988]=T[278608]
+T[278989]=T[278608]
+T[278990]=T[278608]
 T[278991]={{boss="Trash",inst="지하 심굴"}}
 T[278992]=T[278991]
+T[279037]=T[269027]
+T[279038]=T[269027]
+T[279039]=T[269027]
 T[279047]=T[17064]
 T[279482]=T[278427]
 T[279484]=T[272403]
 T[279485]=T[272403]
 T[279486]=T[272403]
-T[279487]=T[278221]
+T[279487]=T[266436]
 T[279488]=T[278408]
 T[279489]=T[278218]
 T[279490]=T[278392]
@@ -1675,6 +1826,8 @@ T[279495]=T[278661]
 T[279496]=T[278659]
 T[279497]=T[278668]
 T[279498]=T[278670]
+T[279499]=T[278665]
+T[279503]=T[269027]
 T[279511]=T[278991]
 T[279512]=T[278991]
 T[279513]={{boss="Trash",inst="하이잘 정상"}}
@@ -1683,6 +1836,7 @@ T[279515]=T[279513]
 T[279516]=T[279513]
 T[279517]=T[279513]
 T[279518]=T[279513]
+T[279519]=T[279513]
 T[279857]={{boss="Kroog",inst="Krol'dok Stronghold"}}
 T[279863]=T[279857]
 T[280081]={{boss="Mopes",inst="Blackmaw Hold"}}
@@ -1696,6 +1850,7 @@ T[280208]=T[278427]
 T[280209]=T[278427]
 T[280210]=T[278427]
 T[280211]=T[278427]
+T[280212]={{boss="The Wild King",inst="하이잘 정상",npc=256409}}
 T[280213]=T[278427]
 T[280450]=T[278427]
 T[280451]=T[278670]
@@ -1703,6 +1858,7 @@ T[280452]=T[278224]
 T[280453]=T[269027]
 T[280454]=T[278229]
 T[280455]=T[17064]
+T[280573]=T[278608]
 T[280872]=T[269027]
 T[280875]=T[278670]
 T[280876]=T[278229]
@@ -3905,6 +4061,94 @@ T[22752]=T[19506]
 T[22753]=T[19506]
 T[30497]=T[19506]
 T[30498]=T[19505]
+T[226772]={{boss="Mokvar",npc=230317,zone="Orgrimmar"}}
+T[226773]=T[226772]
+T[226774]=T[226772]
+T[226776]=T[226772]
+T[226777]=T[226772]
+T[226778]=T[226772]
+T[226779]=T[226772]
+T[226780]=T[226772]
+T[226781]=T[226772]
+T[226783]=T[226772]
+T[226784]=T[226772]
+T[226785]=T[226772]
+T[226786]=T[226772]
+T[226787]=T[226772]
+T[226789]=T[226772]
+T[226790]=T[226772]
+T[226791]=T[226772]
+T[226792]=T[226772]
+T[226793]=T[226772]
+T[226794]=T[226772]
+T[226795]=T[226772]
+T[226797]=T[226772]
+T[226798]=T[226772]
+T[226799]=T[226772]
+T[226801]=T[226772]
+T[226802]=T[226772]
+T[226803]=T[226772]
+T[226804]=T[226772]
+T[226857]=T[226772]
+T[226858]=T[226772]
+T[226859]=T[226772]
+T[226860]=T[226772]
+T[226861]=T[226772]
+T[226862]=T[226772]
+T[226864]=T[226772]
+T[226866]=T[226772]
+T[226867]=T[226772]
+T[226868]=T[226772]
+T[226869]=T[226772]
+T[226870]=T[226772]
+T[226871]=T[226772]
+T[226872]=T[226772]
+T[226948]=T[226772]
+T[226950]=T[226772]
+T[226954]=T[226772]
+T[226958]=T[226772]
+T[226969]=T[226772]
+T[226971]=T[226772]
+T[226972]=T[226772]
+T[226973]=T[226772]
+T[226974]=T[226772]
+T[226975]=T[226772]
+T[226976]=T[226772]
+T[226978]=T[226772]
+T[226979]=T[226772]
+T[226980]=T[226772]
+T[226981]=T[226772]
+T[226982]=T[226772]
+T[226983]=T[226772]
+T[226984]=T[226772]
+T[226986]=T[226772]
+T[226987]=T[226772]
+T[226988]=T[226772]
+T[226989]=T[226772]
+T[226990]=T[226772]
+T[226991]=T[226772]
+T[226992]=T[226772]
+T[227002]=T[226772]
+T[227003]=T[226772]
+T[227004]=T[226772]
+T[227005]=T[226772]
+T[227006]=T[226772]
+T[227007]=T[226772]
+T[227008]=T[226772]
+T[227010]=T[226772]
+T[227011]=T[226772]
+T[227012]=T[226772]
+T[227013]=T[226772]
+T[227014]=T[226772]
+T[227015]=T[226772]
+T[227016]=T[226772]
+T[227018]=T[226772]
+T[227019]=T[226772]
+T[227020]=T[226772]
+T[227021]=T[226772]
+T[227022]=T[226772]
+T[227023]=T[226772]
+T[227024]=T[226772]
 T[248819]=T[12363]
 T[248820]=T[12363]
 T[248822]=T[12363]
@@ -4596,87 +4840,87 @@ T[253974]=T[249486]
 T[254432]=T[249486]
 T[254682]=T[249486]
 T[255663]={{boss="Shrine of Akir",zone="Zephras Isle"}}
-T[263439]={{boss="Reputation items",zone="Mount Hyjal"}}
+T[263439]={{boss="Mount Hyjal",zone="Mount Hyjal"}}
 T[269025]=T[263439]
 T[269901]=T[249486]
 T[269903]=T[249486]
 T[271871]=T[12363]
-T[273952]={{boss="Mount Hyjal",zone="Mount Hyjal"}}
-T[273953]=T[273952]
-T[273954]=T[273952]
-T[273955]=T[273952]
-T[273956]=T[273952]
-T[273957]=T[273952]
-T[273958]=T[273952]
-T[273959]=T[273952]
-T[273960]=T[273952]
-T[273961]=T[273952]
-T[273962]=T[273952]
-T[273963]=T[273952]
-T[273964]=T[273952]
-T[273965]=T[273952]
-T[273966]=T[273952]
-T[273967]=T[273952]
-T[273968]=T[273952]
-T[273969]=T[273952]
-T[273970]=T[273952]
-T[273971]=T[273952]
-T[273972]=T[273952]
-T[273973]=T[273952]
-T[273974]=T[273952]
-T[273975]=T[273952]
-T[273976]=T[273952]
-T[273977]=T[273952]
-T[273978]=T[273952]
-T[273979]=T[273952]
-T[273980]=T[273952]
-T[273981]=T[273952]
-T[273982]=T[273952]
-T[273983]=T[273952]
-T[273984]=T[273952]
-T[273985]=T[273952]
-T[273986]=T[273952]
-T[273987]=T[273952]
-T[273988]=T[273952]
-T[273989]=T[273952]
-T[273990]=T[273952]
-T[273991]=T[273952]
-T[273992]=T[273952]
-T[273993]=T[273952]
-T[273994]=T[273952]
-T[273995]=T[273952]
-T[273996]=T[273952]
-T[273997]=T[273952]
-T[273998]=T[273952]
-T[273999]=T[273952]
-T[274000]=T[273952]
-T[274001]=T[273952]
-T[274002]=T[273952]
-T[274003]=T[273952]
-T[274004]=T[273952]
-T[274005]=T[273952]
-T[274006]=T[273952]
-T[274007]=T[273952]
-T[274008]=T[273952]
-T[274009]=T[273952]
-T[274010]=T[273952]
-T[274011]=T[273952]
-T[274012]=T[273952]
-T[274013]=T[273952]
-T[274014]=T[273952]
-T[274015]=T[273952]
-T[274016]=T[273952]
-T[274017]=T[273952]
-T[274018]=T[273952]
-T[274019]=T[273952]
-T[274025]=T[273952]
-T[274030]=T[273952]
-T[274379]=T[273952]
+T[273952]=T[263439]
+T[273953]=T[263439]
+T[273954]=T[263439]
+T[273955]=T[263439]
+T[273956]=T[263439]
+T[273957]=T[263439]
+T[273958]=T[263439]
+T[273959]=T[263439]
+T[273960]=T[263439]
+T[273961]=T[263439]
+T[273962]=T[263439]
+T[273963]=T[263439]
+T[273964]=T[263439]
+T[273965]=T[263439]
+T[273966]=T[263439]
+T[273967]=T[263439]
+T[273968]=T[263439]
+T[273969]=T[263439]
+T[273970]=T[263439]
+T[273971]=T[263439]
+T[273972]=T[263439]
+T[273973]=T[263439]
+T[273974]=T[263439]
+T[273975]=T[263439]
+T[273976]=T[263439]
+T[273977]=T[263439]
+T[273978]=T[263439]
+T[273979]=T[263439]
+T[273980]=T[263439]
+T[273981]=T[263439]
+T[273982]=T[263439]
+T[273983]=T[263439]
+T[273984]=T[263439]
+T[273985]=T[263439]
+T[273986]=T[263439]
+T[273987]=T[263439]
+T[273988]=T[263439]
+T[273989]=T[263439]
+T[273990]=T[263439]
+T[273991]=T[263439]
+T[273992]=T[263439]
+T[273993]=T[263439]
+T[273994]=T[263439]
+T[273995]=T[263439]
+T[273996]=T[263439]
+T[273997]=T[263439]
+T[273998]=T[263439]
+T[273999]=T[263439]
+T[274000]=T[263439]
+T[274001]=T[263439]
+T[274002]=T[263439]
+T[274003]=T[263439]
+T[274004]=T[263439]
+T[274005]=T[263439]
+T[274006]=T[263439]
+T[274007]=T[263439]
+T[274008]=T[263439]
+T[274009]=T[263439]
+T[274010]=T[263439]
+T[274011]=T[263439]
+T[274012]=T[263439]
+T[274013]=T[263439]
+T[274014]=T[263439]
+T[274015]=T[263439]
+T[274016]=T[263439]
+T[274017]=T[263439]
+T[274018]=T[263439]
+T[274019]=T[263439]
+T[274025]=T[263439]
+T[274030]=T[263439]
+T[274379]=T[263439]
 T[274491]=T[249486]
-T[276542]=T[273952]
-T[276543]=T[273952]
-T[276544]=T[273952]
-T[276545]=T[273952]
+T[276542]=T[263439]
+T[276543]=T[263439]
+T[276544]=T[263439]
+T[276545]=T[263439]
 T[277056]=T[255663]
 T[277057]=T[255663]
 T[277058]=T[255663]
@@ -4723,9 +4967,4 @@ T[264908]=T[247840]
 T[273875]=T[247840]
 T[275290]=T[247840]
 T[282416]=T[247840]
-T = BayzUI_Data._Table("Gear", "guide")
-T.drops={[720]={{boss="",inst="World drop"}},[776]={{boss="Trash",inst="가시덩굴 우리"}},[872]={{boss="Rhahk'Zor",inst="죽음의 폐광",npc=644}},[888]={{boss="Lady Sarevess",inst="검은심연의 나락",npc=4831}},[1076]={{boss="Trash",inst="스톰윈드 지하감옥"}},[1121]={{boss="",inst="World drop"}},[1155]={{boss="Twilight Lord Kelris",inst="검은심연의 나락",npc=4832}},[1156]={{boss="Gilnid",inst="죽음의 폐광",npc=1763}},[1292]={{boss="Razorclaw the Butcher",inst="그림자송곳니 성채",npc=3886}},[1488]={{boss="Trash",inst="가시덩굴 우리"}},[1937]={{boss="Sneed's Shredder",inst="죽음의 폐광",npc=642}},[1974]={{boss="Trash",inst="그림자송곳니 성채"}},[1976]={{boss="Trash",inst="가시덩굴 우리"}},[1978]={{boss="Trash",inst="가시덩굴 우리"}},[2039]={{boss="Trash",inst="가시덩굴 우리"}},[2059]={{boss="",inst="World drop"}},[2169]={{boss="Sneed's Shredder",inst="죽음의 폐광",npc=642}},[2264]={{boss="Trash",inst="가시덩굴 우리"}},[2278]={{boss="",inst="World drop"}},[2280]={{boss="Kam Deepfury",inst="스톰윈드 지하감옥",npc=1666}},[2292]={{boss="Trash",inst="그림자송곳니 성채"}},[2549]={{boss="Trash",inst="가시덩굴 우리"}},[2721]={{boss="",inst="World drop"}},[2816]={{boss="Death Speaker Jargba",inst="가시덩굴 우리",npc=4428}},[2879]={{boss="",inst="World drop"}},[2912]={{boss="",inst="World drop"}},[2941]={{boss="Bruegal Ironknuckle",inst="스톰윈드 지하감옥",npc=1720}},[3203]={{boss="",inst="World drop"}},[3228]={{boss="Bruegal Ironknuckle",inst="스톰윈드 지하감옥",npc=1720}},[3230]={{boss="Fenrus the Devourer",inst="그림자송곳니 성채",npc=4274}},[3322]={{boss="Lost Soul",inst="티리스팔 숲"}},[3323]={{boss="Tormented Spirit",inst="티리스팔 숲"}},[3334]={{boss="Farmer Solliden",inst="티리스팔 숲"}},[3748]={{boss="Wolf Master Nandos",inst="그림자송곳니 성채",npc=3927}},[4051]={{boss="",inst="World drop"}},[4055]={{boss="",inst="World drop"}},[4075]={{boss="",inst="World drop"}},[4438]={{boss="Trash",inst="가시덩굴 우리"}},[5003]={{boss="",inst="World drop"}},[5187]={{boss="Rhahk'Zor",inst="죽음의 폐광",npc=644}},[5191]={{boss="Edwin VanCleef",inst="죽음의 폐광",npc=639}},[5192]={{boss="Mr. Smite",inst="죽음의 폐광",npc=646}},[5193]={{boss="Edwin VanCleef",inst="죽음의 폐광",npc=639}},[5194]={{boss="Sneed",inst="죽음의 폐광",npc=643}},[5195]={{boss="Sneed",inst="죽음의 폐광",npc=643}},[5198]={{boss="Cookie",inst="죽음의 폐광",npc=645}},[5200]={{boss="Captain Greenskin",inst="죽음의 폐광",npc=647}},[5201]={{boss="Captain Greenskin",inst="죽음의 폐광",npc=647}},[5202]={{boss="Edwin VanCleef",inst="죽음의 폐광",npc=639}},[5404]={{boss="Lady Anacondra",inst="통곡의 동굴",npc=3671}},[5819]={{boss="Trash",inst="붉은십자군 수도원"}},[5970]={{boss="Lord Serpentis",inst="통곡의 동굴",npc=3673}},[6220]={{boss="Archmage Arugal",inst="그림자송곳니 성채",npc=4275}},[6226]={{boss="Razorclaw the Butcher",inst="그림자송곳니 성채",npc=3886}},[6314]={{boss="Wolf Master Nandos",inst="그림자송곳니 성채",npc=3927}},[6318]={{boss="Odo the Blindwatcher",inst="그림자송곳니 성채",npc=4279}},[6319]={{boss="Odo the Blindwatcher",inst="그림자송곳니 성채",npc=4279}},[6321]={{boss="Baron Silverlaine",inst="그림자송곳니 성채",npc=3887}},[6324]={{boss="Archmage Arugal",inst="그림자송곳니 성채",npc=4275}},[6340]={{boss="Fenrus the Devourer",inst="그림자송곳니 성채",npc=4274}},[6341]={{boss="Fel Steed / Shadow Charger",inst="그림자송곳니 성채"}},[6392]={{boss="Archmage Arugal",inst="그림자송곳니 성채",npc=4275}},[6403]={{boss="",inst="World drop"}},[6408]={{boss="",inst="World drop"}},[6410]={{boss="",inst="World drop"}},[6447]={{boss="Kresh",inst="통곡의 동굴",npc=3653}},[6448]={{boss="Skum",inst="통곡의 동굴",npc=3674}},[6449]={{boss="Skum",inst="통곡의 동굴",npc=3674}},[6461]={{boss="Mutanus the Devourer",inst="통곡의 동굴",npc=3654}},[6465]={{boss="Lord Cobrahn",inst="통곡의 동굴",npc=3669}},[6469]={{boss="Lord Serpentis",inst="통곡의 동굴",npc=3673}},[6473]={{boss="Lord Pythas",inst="통곡의 동굴",npc=3670}},[6627]={{boss="Mutanus the Devourer",inst="통곡의 동굴",npc=3654}},[6629]={{boss="Verdan the Everliving",inst="통곡의 동굴",npc=5775}},[6630]={{boss="Verdan the Everliving",inst="통곡의 동굴",npc=5775}},[6641]={{boss="Deathsworn Captain",inst="그림자송곳니 성채"}},[6679]={{boss="Razorfen Spearhide",inst="가시덩굴 우리"}},[6681]={{boss="Aggem Thorncurse",inst="가시덩굴 우리",npc=4424}},[6682]={{boss="Death Speaker Jargba",inst="가시덩굴 우리",npc=4428}},[6685]={{boss="Death Speaker Jargba",inst="가시덩굴 우리",npc=4428}},[6686]={{boss="Overlord Ramtusk",inst="가시덩굴 우리",npc=4420}},[6687]={{boss="Overlord Ramtusk",inst="가시덩굴 우리",npc=4420}},[6689]={{boss="Earthcaller Halmgar",inst="가시덩굴 우리",npc=4842}},[6690]={{boss="Agathelos the Raging",inst="가시덩굴 우리",npc=4422}},[6691]={{boss="Agathelos the Raging",inst="가시덩굴 우리",npc=4422}},[6692]={{boss="Charlga Razorflank",inst="가시덩굴 우리",npc=4421}},[6694]={{boss="Charlga Razorflank",inst="가시덩굴 우리",npc=4421}},[6695]={{boss="Blind Hunter",inst="가시덩굴 우리",npc=4425}},[6697]={{boss="Blind Hunter",inst="가시덩굴 우리",npc=4425}},[6901]={{boss="Old Serra'kis",inst="검은심연의 나락",npc=4830}},[6902]={{boss="Old Serra'kis",inst="검은심연의 나락",npc=4830}},[6903]={{boss="Twilight Lord Kelris",inst="검은심연의 나락",npc=4832}},[6904]={{boss="Old Serra'kis",inst="검은심연의 나락",npc=4830}},[6905]={{boss="Gelihast",inst="검은심연의 나락",npc=6243}},[6906]={{boss="Gelihast",inst="검은심연의 나락",npc=6243}},[6908]={{boss="Ghamoo-ra",inst="검은심연의 나락",npc=4887}},[6910]={{boss="Aku'mai",inst="검은심연의 나락",npc=4829}},[6911]={{boss="Aku'mai",inst="검은심연의 나락",npc=4829}},[7230]={{boss="Mr. Smite",inst="죽음의 폐광",npc=646}},[7682]={{boss="Interrogator Vishas",inst="붉은십자군 수도원",npc=3983}},[7683]={{boss="Interrogator Vishas",inst="붉은십자군 수도원",npc=3983}},[7684]={{boss="Bloodmage Thalnos",inst="붉은십자군 수도원",npc=4543}},[7686]={{boss="Ironspine",inst="붉은십자군 수도원",npc=6489}},[7687]={{boss="Ironspine",inst="붉은십자군 수도원",npc=6489}},[7688]={{boss="Ironspine",inst="붉은십자군 수도원",npc=6489}},[7690]={{boss="Fallen Champion",inst="붉은십자군 수도원",npc=6488}},[7691]={{boss="Fallen Champion",inst="붉은십자군 수도원",npc=6488}},[7708]={{boss="Azshir the Sleepless",inst="붉은십자군 수도원",npc=6490}},[7709]={{boss="Azshir the Sleepless",inst="붉은십자군 수도원",npc=6490}},[7727]={{boss="Trash",inst="붉은십자군 수도원"}},[7728]={{boss="Trash",inst="붉은십자군 수도원"}},[7729]={{boss="Trash",inst="붉은십자군 수도원"}},[7731]={{boss="Azshir the Sleepless",inst="붉은십자군 수도원",npc=6490}},[7752]={{boss="Trash",inst="붉은십자군 수도원"}},[7754]={{boss="Trash",inst="붉은십자군 수도원"}},[8226]={{boss="Trash",inst="붉은십자군 수도원"}},[9405]={{boss="",inst="World drop"}},[9446]={{boss="Electrocutioner 6000",inst="놈리건",npc=6235}},[9447]={{boss="Electrocutioner 6000",inst="놈리건",npc=6235}},[9448]={{boss="Electrocutioner 6000",inst="놈리건",npc=6235}},[9449]={{boss="Crowd Pummeler 9-60",inst="놈리건",npc=6229}},[9450]={{boss="Crowd Pummeler 9-60",inst="놈리건",npc=6229}},[9452]={{boss="Viscous Fallout",inst="놈리건",npc=7079}},[9453]={{boss="Viscous Fallout",inst="놈리건",npc=7079}},[9454]={{boss="Viscous Fallout",inst="놈리건",npc=7079}},[9456]={{boss="Dark Iron Ambassador",inst="놈리건",npc=6228}},[9457]={{boss="Dark Iron Ambassador",inst="놈리건",npc=6228}},[9510]={{boss="Trash",inst="놈리건"}},[10332]={{boss="Trash",inst="붉은십자군 수도원"}},[10399]={{boss="Edwin VanCleef",inst="죽음의 폐광",npc=639}},[10402]={{boss="Trash",inst="죽음의 폐광"}},[10403]={{boss="Captain Greenskin",inst="죽음의 폐광",npc=647}},[10410]={{boss="Lord Cobrahn",inst="통곡의 동굴",npc=3669}},[10411]={{boss="Lord Serpentis",inst="통곡의 동굴",npc=3673}},[10412]={{boss="Lady Anacondra",inst="통곡의 동굴",npc=3671}},[13012]={{boss="",inst="World drop"}},[13019]={{boss="",inst="World drop"}},[13031]={{boss="",inst="World drop"}},[13033]={{boss="",inst="World drop"}},[13037]={{boss="",inst="World drop"}},[13048]={{boss="",inst="World drop"}},[13062]={{boss="",inst="World drop"}},[13063]={{boss="",inst="World drop"}},[13087]={{boss="",inst="World drop"}},[13097]={{boss="",inst="World drop"}},[13106]={{boss="",inst="World drop"}},[13108]={{boss="",inst="World drop"}},[13127]={{boss="",inst="World drop"}},[13131]={{boss="",inst="World drop"}},[13137]={{boss="",inst="World drop"}},[14149]={{boss="Taragaman the Hungerer",inst="성난불길 협곡",npc=11520}},[14150]={{boss="Jergosh the Invoker",inst="성난불길 협곡",npc=11518}},[14151]={{boss="Jergosh the Invoker",inst="성난불길 협곡",npc=11518}},[14409]={{boss="",inst="World drop"}},[14573]={{boss="",inst="World drop"}},[14752]={{boss="",inst="World drop"}},[14753]={{boss="",inst="World drop"}},[14759]={{boss="",inst="World drop"}},[14763]={{boss="",inst="World drop"}},[15962]={{boss="",inst="World drop"}},[270227]={{boss="Faldrim Anvilmar",inst="영주의 전당",npc=261306}},[270228]={{boss="Plunder",inst="영주의 전당",npc=261311}},[270229]={{boss="Plunder",inst="영주의 전당",npc=261311}},[270261]={{boss="Durgen Dirgehammer",inst="영주의 전당",npc=261319}},[271095]={{boss="Magmatus",inst="영주의 전당",npc=261316}},[271096]={{boss="Faldrim Anvilmar",inst="영주의 전당",npc=261306}},[271097]={{boss="Faldrim Anvilmar",inst="영주의 전당",npc=261306}},[271201]={{boss="Witherfang",inst="로데론의 폐허",npc=250483}},[271202]={{boss="Witherfang",inst="로데론의 폐허",npc=250483}},[271203]={{boss="Witherfang",inst="로데론의 폐허",npc=250483}},[271204]={{boss="The Butcher(The Baron)",inst="로데론의 폐허"}},[271205]={{boss="The Butcher(The Baron)",inst="로데론의 폐허"}},[271208]={{boss="The Abandoned",inst="로데론의 폐허",npc=250631}},[271209]={{boss="Bjork",inst="로데론의 폐허",npc=256097}},[271210]={{boss="Bjork",inst="로데론의 폐허",npc=256097}},[271211]={{boss="Viktor the Vile",inst="로데론의 폐허",npc=256035}},[271214]={{boss="Rath'mael",inst="로데론의 폐허",npc=250657}},[271215]={{boss="Rath'mael",inst="로데론의 폐허",npc=250657}},[271216]={{boss="The Abandoned",inst="로데론의 폐허",npc=250631}},[271217]={{boss="Bjork",inst="로데론의 폐허",npc=256097}},[272996]={{boss="Oggleflint",inst="성난불길 협곡",npc=11517}},[272999]={{boss="Oggleflint",inst="성난불길 협곡",npc=11517}},[273003]={{boss="Bazzalan",inst="성난불길 협곡",npc=11519}},[273005]={{boss="Bazzalan",inst="성난불길 협곡",npc=11519}},[273022]={{boss="Saltspine",inst="발굴 현장: 저습지",npc=260322}},[273023]={{boss="Saltspine",inst="발굴 현장: 저습지",npc=260322}},[273024]={{boss="Saltspine",inst="발굴 현장: 저습지",npc=260322}},[273025]={{boss="Shadetooth",inst="발굴 현장: 저습지",npc=260325}},[273026]={{boss="Shadetooth",inst="발굴 현장: 저습지",npc=260325}},[273027]={{boss="Shadetooth",inst="발굴 현장: 저습지",npc=260325}},[273028]={{boss="Relic Guardian",inst="발굴 현장: 저습지",npc=260326}},[273029]={{boss="Relic Guardian",inst="발굴 현장: 저습지",npc=260326}},[273030]={{boss="Relic Guardian",inst="발굴 현장: 저습지",npc=260326}},[273031]={{boss="Arcane Anomaly",inst="달라란",npc=245999}},[273032]={{boss="Atrexis the Grave Knight",inst="달라란",npc=247126}},[273033]={{boss="Atrexis the Grave Knight",inst="달라란",npc=247126}},[273034]={{boss="Arcane Anomaly",inst="달라란",npc=245999}},[273035]={{boss="Arcane Anomaly",inst="달라란",npc=245999}},[273036]={{boss="Atrexis the Grave Knight",inst="달라란",npc=247126}},[273037]={{boss="Fel Ancient",inst="달라란",npc=246003}},[273038]={{boss="Fel Ancient",inst="달라란",npc=246003}},[273039]={{boss="Fel Ancient",inst="달라란",npc=246003}},[273040]={{boss="Mana Devourer",inst="달라란",npc=246008}},[273041]={{boss="Mana Devourer",inst="달라란",npc=246008}},[273042]={{boss="Mana Devourer",inst="달라란",npc=246008}},[273043]={{boss="Arcanic Enigma",inst="달라란",npc=246016}},[273044]={{boss="Arcanic Enigma",inst="달라란",npc=246016}},[273045]={{boss="Arcanic Enigma",inst="달라란",npc=246016}},[273047]={{boss="Unstable Sentinel",inst="달라란",npc=246017}},[273048]={{boss="Unstable Sentinel",inst="달라란",npc=246017}},[273049]={{boss="Shade of the Archmage",inst="달라란",npc=246020}},[273052]={{boss="Shade of the Archmage",inst="달라란",npc=246020}},[273053]={{boss="Lyn the Ignored",inst="달라란",npc=247032}},[273054]={{boss="Lyn the Ignored",inst="달라란",npc=247032}},[273088]={{boss="Lady Anacondra",inst="통곡의 동굴",npc=3671}},[273137]={{boss="Skum",inst="통곡의 동굴",npc=3674}},[273289]={{boss="Rhahk'Zor",inst="죽음의 폐광",npc=644}},[273293]={{boss="Sneed",inst="죽음의 폐광",npc=643}},[273297]={{boss="Gilnid",inst="죽음의 폐광",npc=1763}},[273298]={{boss="Cookie",inst="죽음의 폐광",npc=645}},[273457]={{boss="Rethilgore",inst="그림자송곳니 성채",npc=3914}},[273637]={{boss="Baron Silverlaine",inst="그림자송곳니 성채",npc=3887}},[273643]={{boss="Commander Springvale",inst="그림자송곳니 성채",npc=4278}},[273646]={{boss="Fenrus the Devourer",inst="그림자송곳니 성채",npc=4274}},[273647]={{boss="Wolf Master Nandos",inst="그림자송곳니 성채",npc=3927}},[273804]={{boss="Targorr the Dread",inst="스톰윈드 지하감옥",npc=1696}},[273805]={{boss="Targorr the Dread",inst="스톰윈드 지하감옥",npc=1696}},[273806]={{boss="Targorr the Dread",inst="스톰윈드 지하감옥",npc=1696}},[273807]={{boss="Kam Deepfury",inst="스톰윈드 지하감옥",npc=1666}},[273808]={{boss="Kam Deepfury",inst="스톰윈드 지하감옥",npc=1666}},[273810]={{boss="Hamhock",inst="스톰윈드 지하감옥",npc=1717}},[273811]={{boss="Hamhock",inst="스톰윈드 지하감옥",npc=1717}},[273817]={{boss="Dextren Ward",inst="스톰윈드 지하감옥",npc=1663}},[273824]={{boss="Bazil Thredd",inst="스톰윈드 지하감옥",npc=1716}},[273825]={{boss="Bazil Thredd",inst="스톰윈드 지하감옥",npc=1716}},[273827]={{boss="Bazil Thredd",inst="스톰윈드 지하감옥",npc=1716}},[273829]={{boss="Bazil Thredd",inst="스톰윈드 지하감옥",npc=1716}},[273840]={{boss="Gelihast",inst="검은심연의 나락",npc=6243}},[273842]={{boss="Lorgus Jett",inst="검은심연의 나락",npc=12902}},[273843]={{boss="Lorgus Jett",inst="검은심연의 나락",npc=12902}},[273846]={{boss="Twilight Lord Kelris",inst="검은심연의 나락",npc=4832}},[274042]={{boss="Grubbis",inst="놈리건",npc=7361}},[274043]={{boss="Grubbis",inst="놈리건",npc=7361}},[274068]={{boss="Crowd Pummeler 9-60",inst="놈리건",npc=6229}},[274149]={{boss="Roogug",inst="가시덩굴 우리",npc=6168}},[274152]={{boss="Roogug",inst="가시덩굴 우리",npc=6168}},[274155]={{boss="Roogug",inst="가시덩굴 우리",npc=6168}},[274158]={{boss="Aggem Thorncurse",inst="가시덩굴 우리",npc=4424}},[274159]={{boss="Aggem Thorncurse",inst="가시덩굴 우리",npc=4424}},[274161]={{boss="Overlord Ramtusk",inst="가시덩굴 우리",npc=4420}},[274290]={{boss="Interrogator Vishas",inst="붉은십자군 수도원",npc=3983}},[277204]={{boss="10 different books",inst="Library Books"}},[277213]={{boss="Dro'zem the Blasphemous",inst="Rare"}},[281634]={{boss="20 different books",inst="Library Books"}},[281635]={{boss="20 different books",inst="Library Books"}},[282283]={{boss="Nightveiled Rotheap",inst="Rare"}},[284715]={{boss="Mr. Smite",inst="죽음의 폐광",npc=646}},[285190]={{boss="Heartrazor",inst="Rare"}},[285292]={{boss="Sneed's Shredder",inst="죽음의 폐광",npc=642}},[285331]={{boss="Humar the Pridelord",inst="Rare"}}}
-T.items={763,2546,3008,3322,3323,3334,6147,6201,6202,18611,270060,273654,279388,279888,279889,282653,282710,282716,284459,284667,284717,286746,286749,286977,286981,287059,287060,287061,287062,287064,287066,287067,287069,287071}
-T.names={["10 different books"]="서로 다른 책 10권",["20 different books"]="서로 다른 책 20권",["Agathelos the Raging"]="흉포한 아가테로스",["Aggem Thorncurse"]="저주의가시 아겜",["Aku'mai"]="아쿠마이",["Antonio Perelli"]="안토니오 페렐리",["Arcane Anomaly"]="비전 변형물",["Archmage Arugal"]="대마법사 아루갈",["Atrexis the Grave Knight"]="무덤 기사 아트렉시스",["Azshir the Sleepless"]="잠들지 않는 아즈쉬르",["Baron Silverlaine"]="남작 실버레인",["Bazil Thredd"]="바질 스레드",Bazzalan="바잘란",Bjork="비요크",["Blind Hunter"]="눈먼사냥꾼",["Bloodmage Thalnos"]="혈법사 탈노스",["Booty Bay Friendly"]="무법항 약간 우호적",["Booty Bay Honored"]="무법항 우호적",["Bruegal Ironknuckle"]="브루갈 아이언너클",["Captain Greenskin"]="선장 그린스킨",["Charlga Razorflank"]="서슬깃 차를가",["Commander Springvale"]="사령관 스프링베일",Cookie="쿠키",["Crowd Pummeler 9-60"]="고철 압축기 9-60",["Dark Iron Ambassador"]="검은무쇠 사절",["Death Speaker Jargba"]="죽음의예언자 잘그바",["Deathsworn Captain"]="죽음의 경비대장",["Defias Profiteer"]="데피아즈단 악덕업자",["Dextren Ward"]="덱스트렌 워드",["Durgen Dirgehammer"]="드루겐 더지해머",["Earthcaller Halmgar"]="대지의주술사 함가르",["Edwin VanCleef"]="에드윈 밴클리프",["Electrocutioner 6000"]="기계화 문지기 6000",["Faldrim Anvilmar"]="팔드림 앤빌마",["Fallen Champion"]="타락한 용사",["Fel Ancient"]="지옥의 고대정령",["Fel Steed / Shadow Charger"]="지옥마 / 암흑마",["Fenrus the Devourer"]="파멸의 펜루스",["Frederick Stover"]="프레드릭 스토버",Gelihast="겔리하스트",["Ghamoo-ra"]="가무라",Gilnid="길니드",Grazlix="그라즐릭스",Grubbis="그루비스",Hamhock="햄혹",Heartrazor="칼날심장",["Humar the Pridelord"]="사자왕 후마르",["Interrogator Vishas"]="심문관 비샤스",Ironspine="무쇠해골",["Jergosh the Invoker"]="기원사 제로쉬",["Jin'sora"]="진소라",Jutak="주타크",["Kam Deepfury"]="캄 딥퓨리",["Kat Sampson"]="카트 샘프슨",Kresh="크레쉬",["Lady Anacondra"]="여군주 아나콘드라",["Lady Sarevess"]="여왕 사레베스",["Library Books"]="도서관 책",["Lord Cobrahn"]="군주 코브란",["Lord Pythas"]="군주 피타스",["Lord Serpentis"]="군주 서펜티스",["Lorgus Jett"]="로구스 제트",["Lyn the Ignored"]="외면받는 린",Magmatus="마그마투스",["Mana Devourer"]="마나 포식자",["Mana Elemental"]="마나 정령",["Morhan Coppertongue"]="모한 카퍼텅",["Mr. Smite"]="미스터 스마이트",["Mutanus the Devourer"]="걸신들린 무타누스",["Nargal Deatheye"]="나르갈 데스아이",["Odo the Blindwatcher"]="눈먼감시자 오도",Oggleflint="오글플린트",["Old Serra'kis"]="늙은 세라키스",Ott="오트",["Overlord Ramtusk"]="대군주 램터스크",Plunder="약탈골렘",["Rath'mael"]="라스마엘",["Razorclaw the Butcher"]="도살자 칼날발톱",["Razorfen Spearhide"]="가시덩굴일족 가시근위병",["Relic Guardian"]="유물 수호자",Rethilgore="레실고어",["Rhahk'Zor"]="라크조르",Roogug="루구그",Saltspine="소금가시",["Shade of the Archmage"]="대마법사의 망령",Shadetooth="그늘이빨",Skum="스컴",Sneed="스니드",["Sneed's Shredder"]="스니드의 벌목기",["Taragaman the Hungerer"]="욕망의 타라가만",["Targorr the Dread"]="흉악범 타고르",["The Abandoned"]="버려진 자",["The Butcher(The Baron)"]="도살자(남작)",Trash="일반 몹",["Twilight Lord Kelris"]="황혼의 군주 켈리스",["Unstable Sentinel"]="불안정한 파수꾼",Uthrok="우스로크",["Verdan the Everliving"]="영생의 베르단",Vexspindle="벡스스핀들",Vharr="바르",["Viktor the Vile"]="비열한 빅토르",["Viscous Fallout"]="방사성 폐기물",Witherfang="쇠퇴송곳니",["Wolf Master Nandos"]="늑대왕 난도스"}
-T.questInfo={[98]={level=35,minLevel=22},[188]={level=37,minLevel=28},[197]={level=43,minLevel=28},[208]={level=43,minLevel=28},[504]={level=40,minLevel=30},[565]={level=34,minLevel=29},[598]={level=42,minLevel=30},[613]={level=44,minLevel=30,title="마우리의 의족 열기",titleEn="Cracking Maury's Foot"},[679]={level=40,minLevel=30,title="전장으로",titleEn="Call to Arms"},[680]={level=40,minLevel=30},[684]={level=39,minLevel=30},[685]={level=40,minLevel=30},[704]={level=38,minLevel=30},[739]={level=42,minLevel=30},[1014]={level=27,minLevel=18},[1049]={level=38,minLevel=28},[1051]={level=33,minLevel=25},[1137]={level=38,minLevel=28},[1142]={level=30,minLevel=25},[1144]={level=30,minLevel=23},[1160]={level=36,minLevel=25},[1189]={level=41,minLevel=29},[1203]={level=35,minLevel=30},[1436]={level=33,minLevel=30},[1740]={level=25,minLevel=20},[1792]={level=40,minLevel=30},[1951]={level=40,minLevel=30},[2418]={level=36,minLevel=30,title="마법석",titleEn="Power Stones"},[2841]={level=35,minLevel=25},[2929]={level=35,minLevel=25},[5561]={level=34,minLevel=30},[6504]={level=30,minLevel=23},[6521]={level=36,minLevel=28,title="사악한 동맹",titleEn="An Unholy Alliance"},[6561]={level=27,minLevel=18},[6571]={level=27,minLevel=22},[78093]={level=30,minLevel=22},[78699]={level=35,minLevel=25},[79442]={level=40,minLevel=30,title="폭풍우의 병기",titleEn="The Tempest's Weapons"},[79980]={level=24,minLevel=14,title="허겁지겁",titleEn="Scramble"},[88758]={level=33,minLevel=28,title="실종자의 마음",titleEn="Sentiments of the Lost"},[92458]={level=33,minLevel=24},[92873]={minLevel=35},[93045]={minLevel=35},[93128]={minLevel=35},[93196]={minLevel=35},[95140]={level=26,minLevel=20,title="늙은 불꽃눈",titleEn="Old Fire-Eye"},[95534]={level=36,minLevel=25},[96016]={level=40,minLevel=30,title="폭풍우의 병기",titleEn="The Tempest's Weapons"},[96261]={level=31,minLevel=23},[96800]={level=38,minLevel=30},[96984]={level=33,minLevel=24},[96986]={level=33,minLevel=24},[97250]={level=23,minLevel=18,title="억울한 누명, 정당한 응징",titleEn="Wrongly Blamed, Justly Corrected"},[98297]={level=34,minLevel=24},[98310]={level=32,minLevel=24}}
 ]=])

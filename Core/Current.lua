@@ -9,7 +9,8 @@ do
 end
 
 local index
-local gateByKey, gateOfMap, gateOfJournal, gateOfPlace = {}, {}, {}, {}
+local gateByKey, gateOfMap, gateOfJournal, gateOfPlace, gateOfNpc, gateOfFaction = {}, {}, {}, {}, {}, {}
+local spokenNames = {}
 local itemGates, itemQuests, festivalItem = {}, {}, {}
 
 local function secret(v)
@@ -31,7 +32,15 @@ function D._Index(t)
         for _, id in ipairs(g.maps or {}) do gateOfMap[id] = g.key end
         for _, id in ipairs(g.journals or {}) do gateOfJournal[id] = g.key end
         for _, name in ipairs(g.names or {}) do gateOfPlace[name] = g.key end
+        for _, id in ipairs(g.npcs or {}) do gateOfNpc[id] = g.key end
+        for _, id in ipairs(g.factions or {}) do gateOfFaction[id] = g.key end
+        for _, name in ipairs(g.spoken or {}) do spokenNames[#spokenNames + 1] = { name, g.key } end
     end
+    -- 긴 이름부터 본다: "안퀴라즈 폐허"를 "안퀴라즈"가 먼저 자르지 않게
+    table.sort(spokenNames, function(a, b)
+        if #a[1] ~= #b[1] then return #a[1] > #b[1] end
+        return a[1] < b[1]
+    end)
     for combo, ids in pairs(t.gated and t.gated.item or {}) do
         local keys = {}
         for key in combo:gmatch("[^+]+") do keys[#keys + 1] = key end
@@ -89,6 +98,8 @@ end
 function D.GateOf(kind, id)
     if kind == "map" then return gateOfMap[id] end
     if kind == "instance" then return gateOfJournal[id] end
+    if kind == "npc" then return gateOfNpc[id] end
+    if kind == "faction" then return gateOfFaction[id] end
     if kind == "quest" then return type(id) == "number" and gateOfQuest(id) or nil end
     if kind == "place" and type(id) == "string" then
 
@@ -101,6 +112,55 @@ function D.GateOf(kind, id)
         return found
     end
     return nil
+end
+
+local DOT = " \194\183 "
+
+local function cut(text, piece)
+    local from = 1
+    while true do
+        local a, b = text:find(piece, from, true)
+        if not a then return text end
+        text = text:sub(1, a - 1) .. text:sub(b + 1)
+        from = a
+    end
+end
+
+-- 여러 장소를 적은 글에서 아직 없는 곳만 뺀다. 없는 곳만 적혀 있으면 nil과 그 문의 이름을 준다
+local function openNote(text)
+    local shut
+    for i = 1, #spokenNames do
+        local name, key = spokenNames[i][1], spokenNames[i][2]
+        if text:find(name, 1, true) and not D.IsGateOpen(key) then
+            shut = shut or {}
+            shut[#shut + 1] = spokenNames[i]
+            text = cut(cut(text, DOT .. name), name .. DOT)
+        end
+    end
+    for i = 1, shut and #shut or 0 do
+        if text:find(shut[i][1], 1, true) then return nil, shut[i][2] end
+    end
+    return text, shut and shut[1][2] or nil
+end
+D.OpenPlace = openNote
+
+local SCROLL_WORDS = {
+    ["제조법"] = true, ["조제법"] = true, ["조리법"] = true, ["도면"] = true, ["설계도"] = true, ["도안"] = true,
+    ["주문식"] = true, ["책"] = true, ["교본"] = true,
+}
+
+-- 제조법 획득처처럼 "종류 · 장소 · 장소 드랍" 꼴의 줄. 장소가 하나도 안 남는 줄은 뺀다
+function D.OpenText(text)
+    if type(text) ~= "string" or text == "" then return text end
+    local out
+    for line in (text .. "\n"):gmatch("(.-)\n") do
+        local kept, key = openNote(line)
+        local word = kept and key and kept:match("^(%S+)[ \226\128\166]* 드랍$")
+        if kept and not (word and SCROLL_WORDS[word]) then
+            out = out and (out .. "\n" .. kept) or kept
+        end
+    end
+    return out or ""
 end
 
 local function unseen(kind, id)
@@ -167,7 +227,7 @@ local function spellVerdict(id)
 end
 
 function D.Verdict(kind, id)
-    if kind == "map" or kind == "instance" or kind == "place" then
+    if kind == "map" or kind == "instance" or kind == "place" or kind == "npc" then
         local gate = D.GateOf(kind, id)
         if gate then
             local verdict, why, key = closedBy(gate)
@@ -221,17 +281,27 @@ local function route(record)
         if type(r.sub) == "number" then gate = gateOfJournal[r.sub < 0 and -r.sub or r.sub] end
     elseif kind == "D" or kind == "DN" then
         if type(r.loc) == "number" then gate = gateOfJournal[r.loc < 0 and -r.loc or r.loc]
-        else gate = D.GateOf("place", r.loc) end
+        else
+            gate = D.GateOf("place", r.loc)
+            if not gate and type(r.loc) == "string" then r.loc = openNote(r.loc) or r.loc end
+        end
+        if not gate and kind == "DN" then gate = gateOfNpc[r.extra] end
     elseif kind == "M" or kind == "V" or kind == "O" or kind == "Q" or kind == "QI" then
         if type(r.loc) == "number" and r.loc < 0 then gate = gateOfJournal[-r.loc] end
+        if not gate and kind == "M" then gate = gateOfNpc[r.sub] end
         if not gate and kind ~= "M" and kind ~= "V" and kind ~= "O" and type(r.sub) == "number" then
             local verdict, why, key = D.Verdict("quest", r.sub)
             if verdict ~= "current" then r.closed, r.gate = why, key end
         end
+    elseif kind == "G" and text ~= "" then
+        local kept, key = openNote(text)
+        if kept then r.text = kept else gate = key end
     elseif kind == "H" then
         r.condition = "festival"
     elseif kind == "F" then
         r.condition = "reputation"
+        r.unseen = text == "?"
+        gate = gateOfFaction[r.loc]
     end
     if gate then
         local open, why = D.IsGateOpen(gate)

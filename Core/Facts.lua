@@ -144,6 +144,7 @@ local function describe(r)
     elseif kind == "F" then
         local standing = type(r.sub) == "number" and _G["FACTION_STANDING_LABEL" .. r.sub] or nil
         detail = join(factionName(r.loc), type(standing) == "string" and standing or nil, " ")
+        if r.unseen then detail = join(detail, T("(미확인)", "(not confirmed)"), " ") end
     elseif kind == "TK" then
         npc = idOrNil(r.extra)
         local token = idOrNil(r.loc)
@@ -231,7 +232,7 @@ local function recipe(record)
     local spell, line, skill, _, _, list, sourceKo, sourceEn = record:match("^(%d*)|(%d*)|(%d*)|([^|]*)|([^|]*)|([^|]*)|([^|]*)|(.*)$")
     if not spell then return nil end
     return { spell = tonumber(spell), line = tonumber(line), skill = tonumber(skill), reagents = list,
-             source = T(sourceKo, sourceEn) }
+             source = D.OpenText(T(sourceKo, sourceEn)) }
 end
 
 local function craftHead(r)

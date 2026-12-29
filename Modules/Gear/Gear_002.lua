@@ -2,6 +2,415 @@ if not (BayzUI_Data and BayzUI_Data._RegisterSource) then return end
 BayzUI_Data._RegisterSource("Gear", [=[
 local T
 T = BayzUI_Data._Table("Gear", "gearCrafting")
+T[6239]={{boss="도안 필요",inst="재봉술",skill=55,spell=7629}}
+T[6240]={{boss="도안 필요",inst="재봉술",skill=55,spell=7630}}
+T[6241]={{boss="",inst="재봉술",skill=30,spell=7624}}
+T[6242]={{boss="도안 필요",inst="재봉술",skill=70,spell=7633}}
+T[6243]={{boss="도안 필요",inst="재봉술",skill=90,spell=7636}}
+T[6263]={{boss="도안 필요",inst="재봉술",skill=100,spell=7639}}
+T[6264]={{boss="도안 필요",inst="재봉술",skill=115,spell=7643}}
+T[6466]={{boss="도안 필요",inst="가죽세공",skill=90,spell=7953}}
+T[6467]={{boss="도안 필요",inst="가죽세공",skill=105,spell=7954}}
+T[6468]={{boss="도안 필요",inst="가죽세공",skill=115,spell=7955}}
+T[6709]={{boss="도안 필요",inst="가죽세공",skill=90,spell=8322}}
+T[6730]={{boss="도안 필요",inst="대장기술",skill=70,spell=8366}}
+T[6731]={{boss="도안 필요",inst="대장기술",skill=100,spell=8367}}
+T[6733]={{boss="도안 필요",inst="대장기술",skill=140,spell=8368}}
+T[7027]={{boss="도안 필요",inst="재봉술",skill=140,spell=8778}}
+T[7046]={{boss="",inst="재봉술",skill=140,spell=8758}}
+T[7047]={{boss="도안 필요",inst="재봉술",skill=145,spell=8780}}
+T[7049]={{boss="도안 필요",inst="재봉술",skill=150,spell=8782}}
+T[7051]={{boss="",inst="재봉술",skill=170,spell=8764}}
+T[7052]={{boss="",inst="재봉술",skill=175,spell=8766}}
+T[7053]={{boss="도안 필요",inst="재봉술",skill=175,spell=8786}}
+T[7054]={{boss="",inst="재봉술",skill=190,spell=8770}}
+T[7055]={{boss="",inst="재봉술",skill=175,spell=8772}}
+T[7056]={{boss="도안 필요",inst="재봉술",skill=180,spell=8789}}
+T[7057]={{boss="",inst="재봉술",skill=180,spell=8774}}
+T[7059]={{boss="도안 필요",inst="재봉술",skill=190,spell=8793}}
+T[7060]={{boss="도안 필요",inst="재봉술",skill=190,spell=8795}}
+T[7061]={{boss="도안 필요",inst="재봉술",skill=195,spell=8797}}
+T[7063]={{boss="도안 필요",inst="재봉술",skill=205,spell=8802}}
+T[7064]={{boss="",inst="재봉술",skill=210,spell=8804}}
+T[7065]={{boss="도안 필요",inst="재봉술",skill=165,spell=8784}}
+T[7189]={{boss="",inst="기계공학",skill=225,spell=8895}}
+T[7280]={{boss="도안 필요",inst="가죽세공",skill=35,spell=9064}}
+T[7282]={{boss="",inst="가죽세공",skill=95,spell=9068}}
+T[7283]={{boss="도안 필요",inst="가죽세공",skill=100,spell=9070}}
+T[7284]={{boss="도안 필요",inst="가죽세공",skill=120,spell=9072}}
+T[7285]={{boss="",inst="가죽세공",skill=120,spell=9074}}
+T[7348]={{boss="",inst="가죽세공",skill=125,spell=9145}}
+T[7349]={{boss="도안 필요",inst="가죽세공",skill=135,spell=9146}}
+T[7352]={{boss="도안 필요",inst="가죽세공",skill=135,spell=9147}}
+T[7358]={{boss="도안 필요",inst="가죽세공",skill=140,spell=9148}}
+T[7359]={{boss="도안 필요",inst="가죽세공",skill=145,spell=9149}}
+T[7373]={{boss="도안 필요",inst="가죽세공",skill=165,spell=9195}}
+T[7374]={{boss="",inst="가죽세공",skill=175,spell=9196}}
+T[7375]={{boss="도안 필요",inst="가죽세공",skill=175,spell=9197}}
+T[7377]={{boss="",inst="가죽세공",skill=180,spell=9198}}
+T[7378]={{boss="",inst="가죽세공",skill=180,spell=9201}}
+T[7386]={{boss="도안 필요",inst="가죽세공",skill=190,spell=9202}}
+T[7387]={{boss="",inst="가죽세공",skill=195,spell=9206}}
+T[7390]={{boss="도안 필요",inst="가죽세공",skill=200,spell=9207}}
+T[7391]={{boss="도안 필요",inst="가죽세공",skill=200,spell=9208}}
+T[7506]={{boss="도안 필요",inst="기계공학",skill=125,spell=9269}}
+T[7913]={{boss="도안 필요",inst="대장기술",skill=160,spell=9811}}
+T[7914]={{boss="도안 필요",inst="대장기술",skill=160,spell=9813}}
+T[7915]={{boss="도안 필요",inst="대장기술",skill=175,spell=9814}}
+T[7916]={{boss="도안 필요",inst="대장기술",skill=180,spell=9818}}
+T[7917]={{boss="도안 필요",inst="대장기술",skill=185,spell=9820}}
+T[7918]={{boss="",inst="대장기술",skill=205,spell=9926}}
+T[7919]={{boss="",inst="대장기술",skill=205,spell=9928}}
+T[7920]={{boss="",inst="대장기술",skill=205,spell=9931}}
+T[7921]={{boss="도안 필요",inst="대장기술",skill=210,spell=9933}}
+T[7924]={{boss="도안 필요",inst="대장기술",skill=215,spell=9937}}
+T[7925]={{boss="도안 필요",inst="대장기술",skill=220,spell=9942}}
+T[7926]={{boss="도안 필요",inst="대장기술",skill=220,spell=9945}}
+T[7927]={{boss="도안 필요",inst="대장기술",skill=220,spell=9950}}
+T[7928]={{boss="도안 필요",inst="대장기술",skill=225,spell=9952}}
+T[7929]={{boss="도안 필요",inst="대장기술",skill=230,spell=9957}}
+T[7930]={{boss="",inst="대장기술",skill=230,spell=9959}}
+T[7931]={{boss="",inst="대장기술",skill=230,spell=9961}}
+T[7932]={{boss="도안 필요",inst="대장기술",skill=235,spell=9966}}
+T[7933]={{boss="",inst="대장기술",skill=235,spell=9968}}
+T[7934]={{boss="도안 필요",inst="대장기술",skill=245,spell=9970}}
+T[7935]={{boss="도안 필요",inst="대장기술",skill=240,spell=9972}}
+T[7936]={{boss="도안 필요",inst="대장기술",skill=245,spell=9979}}
+T[7937]={{boss="도안 필요",inst="대장기술",skill=245,spell=9980}}
+T[7938]={{boss="",inst="대장기술",skill=225,spell=9954}}
+T[7939]={{boss="",inst="대장기술",skill=245,spell=9974}}
+T[7941]={{boss="",inst="대장기술",skill=210,spell=9993}}
+T[7942]={{boss="도안 필요",inst="대장기술",skill=220,spell=9995}}
+T[7943]={{boss="도안 필요",inst="대장기술",skill=225,spell=9997}}
+T[7944]={{boss="도안 필요",inst="대장기술",skill=240,spell=10005}}
+T[7945]={{boss="",inst="대장기술",skill=230,spell=10001}}
+T[7946]={{boss="도안 필요",inst="대장기술",skill=245,spell=10009}}
+T[7947]={{boss="도안 필요",inst="대장기술",skill=255,spell=10013}}
+T[7954]={{boss="",inst="대장기술",skill=235,spell=10003}}
+T[7959]={{boss="",inst="대장기술",skill=250,spell=10011}}
+T[7960]={{boss="",inst="대장기술",skill=260,spell=10015}}
+T[7961]={{boss="",inst="대장기술",skill=245,spell=10007}}
+T[7963]={{boss="",inst="대장기술",skill=200,spell=9916}}
+T[8174]={{boss="도안 필요",inst="가죽세공",skill=200,spell=10490}}
+T[8175]={{boss="",inst="가죽세공",skill=205,spell=10499}}
+T[8176]={{boss="",inst="가죽세공",skill=205,spell=10507}}
+T[8185]={{boss="",inst="가죽세공",skill=235,spell=10556}}
+T[8187]={{boss="도안 필요",inst="가죽세공",skill=205,spell=10509}}
+T[8189]={{boss="",inst="가죽세공",skill=210,spell=10511}}
+T[8191]={{boss="",inst="가죽세공",skill=230,spell=10552}}
+T[8192]={{boss="도안 필요",inst="가죽세공",skill=210,spell=10516}}
+T[8193]={{boss="",inst="가죽세공",skill=235,spell=10548}}
+T[8195]={{boss="도안 필요",inst="가죽세공",skill=230,spell=10550}}
+T[8197]={{boss="",inst="가죽세공",skill=235,spell=10558}}
+T[8198]={{boss="",inst="가죽세공",skill=210,spell=10518}}
+T[8200]={{boss="도안 필요",inst="가죽세공",skill=215,spell=10520}}
+T[8201]={{boss="도안 필요",inst="가죽세공",skill=220,spell=10531}}
+T[8202]={{boss="도안 필요",inst="가죽세공",skill=240,spell=10560}}
+T[8203]={{boss="도안 필요",inst="가죽세공",skill=220,spell=10525}}
+T[8204]={{boss="도안 필요",inst="가죽세공",skill=225,spell=10542}}
+T[8205]={{boss="도안 필요",inst="가죽세공",skill=220,spell=10533}}
+T[8206]={{boss="도안 필요",inst="가죽세공",skill=245,spell=10568}}
+T[8207]={{boss="도안 필요",inst="가죽세공",skill=240,spell=10564}}
+T[8208]={{boss="도안 필요",inst="가죽세공",skill=250,spell=10570}}
+T[8209]={{boss="도안 필요",inst="가죽세공",skill=235,spell=10554}}
+T[8210]={{boss="도안 필요",inst="가죽세공",skill=220,spell=10529}}
+T[8211]={{boss="도안 필요",inst="가죽세공",skill=225,spell=10544}}
+T[8212]={{boss="도안 필요",inst="가죽세공",skill=250,spell=10572}}
+T[8213]={{boss="도안 필요",inst="가죽세공",skill=245,spell=10566}}
+T[8214]={{boss="도안 필요",inst="가죽세공",skill=225,spell=10546}}
+T[8215]={{boss="도안 필요",inst="가죽세공",skill=250,spell=10574}}
+T[8216]={{boss="도안 필요",inst="가죽세공",skill=240,spell=10562}}
+T[8345]={{boss="",inst="가죽세공",skill=225,spell=10621}}
+T[8346]={{boss="",inst="가죽세공",skill=230,spell=10630}}
+T[8347]={{boss="",inst="가죽세공",skill=225,spell=10619}}
+T[8348]={{boss="",inst="가죽세공",skill=250,spell=10632}}
+T[8349]={{boss="",inst="가죽세공",skill=250,spell=10647}}
+T[8367]={{boss="",inst="가죽세공",skill=255,spell=10650}}
+T[9366]={{boss="도안 필요",inst="대장기술",skill=205,spell=11643}}
+T[9998]={{boss="",inst="재봉술",skill=205,spell=12048}}
+T[9999]={{boss="",inst="재봉술",skill=205,spell=12049}}
+T[10001]={{boss="",inst="재봉술",skill=210,spell=12050}}
+T[10002]={{boss="",inst="재봉술",skill=210,spell=12052}}
+T[10003]={{boss="",inst="재봉술",skill=215,spell=12053}}
+T[10004]={{boss="",inst="재봉술",skill=215,spell=12055}}
+T[10007]={{boss="도안 필요",inst="재봉술",skill=215,spell=12056}}
+T[10008]={{boss="도안 필요",inst="재봉술",skill=215,spell=12059}}
+T[10009]={{boss="도안 필요",inst="재봉술",skill=215,spell=12060}}
+T[10010]={{boss="도안 필요",inst="재봉술",skill=220,spell=12062}}
+T[10011]={{boss="도안 필요",inst="재봉술",skill=220,spell=12063}}
+T[10018]={{boss="도안 필요",inst="재봉술",skill=225,spell=12066}}
+T[10019]={{boss="",inst="재봉술",skill=225,spell=12067}}
+T[10020]={{boss="도안 필요",inst="재봉술",skill=225,spell=12068}}
+T[10021]={{boss="",inst="재봉술",skill=225,spell=12070}}
+T[10023]={{boss="",inst="재봉술",skill=225,spell=12071}}
+T[10024]={{boss="",inst="재봉술",skill=230,spell=12072}}
+T[10025]={{boss="도안 필요",inst="재봉술",skill=245,spell=12086}}
+T[10026]={{boss="",inst="재봉술",skill=230,spell=12073}}
+T[10027]={{boss="",inst="재봉술",skill=230,spell=12074}}
+T[10028]={{boss="",inst="재봉술",skill=235,spell=12076}}
+T[10029]={{boss="도안 필요",inst="재봉술",skill=235,spell=12078}}
+T[10030]={{boss="도안 필요",inst="재봉술",skill=240,spell=12081}}
+T[10031]={{boss="",inst="재봉술",skill=240,spell=12082}}
+T[10032]={{boss="도안 필요",inst="재봉술",skill=240,spell=12083}}
+T[10033]={{boss="도안 필요",inst="재봉술",skill=240,spell=12084}}
+T[10038]={{boss="도안 필요",inst="재봉술",skill=245,spell=12087}}
+T[10039]={{boss="도안 필요",inst="재봉술",skill=250,spell=12090}}
+T[10041]={{boss="",inst="재봉술",skill=250,spell=12092}}
+T[10042]={{boss="",inst="재봉술",skill=225,spell=12069}}
+T[10044]={{boss="",inst="재봉술",skill=245,spell=12088}}
+T[10048]={{boss="도안 필요",inst="재봉술",skill=120,spell=12047}}
+T[10423]={{boss="도안 필요",inst="대장기술",skill=155,spell=12259}}
+T[10499]={{boss="도안 필요",inst="기계공학",skill=175,spell=12587}}
+T[10500]={{boss="",inst="기계공학",skill=205,spell=12594}}
+T[10501]={{boss="도안 필요",inst="기계공학",skill=220,spell=12607}}
+T[10502]={{boss="도안 필요",inst="기계공학",skill=225,spell=12615}}
+T[10503]={{boss="",inst="기계공학",skill=230,spell=12618}}
+T[10504]={{boss="",inst="기계공학",skill=245,spell=12622}}
+T[10506]={{boss="도안 필요",inst="기계공학",skill=230,spell=12617}}
+T[10508]={{boss="",inst="기계공학",skill=205,spell=12595}}
+T[10510]={{boss="도안 필요",inst="기계공학",skill=220,spell=12614}}
+T[10518]={{boss="도안 필요",inst="기계공학",skill=225,spell=12616}}
+T[10542]={{boss="",inst="기계공학",skill=205,spell=12717}}
+T[10543]={{boss="",inst="기계공학",skill=205,spell=12718}}
+T[10545]={{boss="",inst="기계공학",skill=210,spell=12897}}
+T[10588]={{boss="",inst="기계공학",skill=245,spell=12758}}
+T[10721]={{boss="",inst="기계공학",skill=215,spell=12903}}
+T[10724]={{boss="",inst="기계공학",skill=225,spell=12905}}
+T[10726]={{boss="",inst="기계공학",skill=235,spell=12907}}
+T[11287]={{boss="",inst="마법부여",skill=10,spell=14293}}
+T[11288]={{boss="",inst="마법부여",skill=70,spell=14807}}
+T[11289]={{boss="",inst="마법부여",skill=155,spell=14809}}
+T[11290]={{boss="",inst="마법부여",skill=175,spell=14810}}
+T[11604]={{boss="도안 필요",inst="대장기술",skill=285,spell=15296}}
+T[11605]={{boss="도안 필요",inst="대장기술",skill=280,spell=15295}}
+T[11606]={{boss="도안 필요",inst="대장기술",skill=270,spell=15293}}
+T[11607]={{boss="도안 필요",inst="대장기술",skill=275,spell=15294}}
+T[11608]={{boss="도안 필요",inst="대장기술",skill=265,spell=15292}}
+T[11811]={{boss="도안 필요",inst="마법부여",skill=265,spell=15596}}
+T[12259]={{boss="",inst="대장기술",skill=180,spell=15972}}
+T[12260]={{boss="도안 필요",inst="대장기술",skill=190,spell=15973}}
+T[12405]={{boss="도안 필요",inst="대장기술",skill=250,spell=16642}}
+T[12406]={{boss="도안 필요",inst="대장기술",skill=250,spell=16643}}
+T[12408]={{boss="도안 필요",inst="대장기술",skill=255,spell=16644}}
+T[12409]={{boss="도안 필요",inst="대장기술",skill=280,spell=16652}}
+T[12410]={{boss="도안 필요",inst="대장기술",skill=280,spell=16653}}
+T[12414]={{boss="도안 필요",inst="대장기술",skill=300,spell=16662}}
+T[12415]={{boss="도안 필요",inst="대장기술",skill=270,spell=16648}}
+T[12416]={{boss="도안 필요",inst="대장기술",skill=260,spell=16645}}
+T[12417]={{boss="도안 필요",inst="대장기술",skill=295,spell=16659}}
+T[12418]={{boss="도안 필요",inst="대장기술",skill=285,spell=16654}}
+T[12419]={{boss="도안 필요",inst="대장기술",skill=290,spell=16656}}
+T[12420]={{boss="도안 필요",inst="대장기술",skill=300,spell=16725}}
+T[12422]={{boss="도안 필요",inst="대장기술",skill=300,spell=16663}}
+T[12424]={{boss="도안 필요",inst="대장기술",skill=265,spell=16647}}
+T[12425]={{boss="도안 필요",inst="대장기술",skill=270,spell=16649}}
+T[12426]={{boss="도안 필요",inst="대장기술",skill=295,spell=16657}}
+T[12427]={{boss="도안 필요",inst="대장기술",skill=295,spell=16658}}
+T[12428]={{boss="도안 필요",inst="대장기술",skill=265,spell=16646}}
+T[12429]={{boss="도안 필요",inst="대장기술",skill=300,spell=16730}}
+T[12610]={{boss="도안 필요",inst="대장기술",skill=300,spell=16664}}
+T[12611]={{boss="도안 필요",inst="대장기술",skill=300,spell=16665}}
+T[12612]={{boss="도안 필요",inst="대장기술",skill=300,spell=16726}}
+T[12613]={{boss="도안 필요",inst="대장기술",skill=300,spell=16731}}
+T[12614]={{boss="도안 필요",inst="대장기술",skill=300,spell=16732}}
+T[12618]={{boss="도안 필요",inst="대장기술",skill=300,spell=16745}}
+T[12619]={{boss="도안 필요",inst="대장기술",skill=300,spell=16744}}
+T[12620]={{boss="도안 필요",inst="대장기술",skill=300,spell=16742}}
+T[12624]={{boss="도안 필요",inst="대장기술",skill=270,spell=16650}}
+T[12625]={{boss="도안 필요",inst="대장기술",skill=290,spell=16660}}
+T[12628]={{boss="도안 필요",inst="대장기술",skill=285,spell=16667}}
+T[12631]={{boss="도안 필요",inst="대장기술",skill=290,spell=16655}}
+T[12632]={{boss="도안 필요",inst="대장기술",skill=295,spell=16661}}
+T[12633]={{boss="도안 필요",inst="대장기술",skill=300,spell=16724}}
+T[12636]={{boss="도안 필요",inst="대장기술",skill=300,spell=16728}}
+T[12639]={{boss="도안 필요",inst="대장기술",skill=300,spell=16741}}
+T[12640]={{boss="도안 필요",inst="대장기술",skill=300,spell=16729}}
+T[12641]={{boss="도안 필요",inst="대장기술",skill=300,spell=16746}}
+T[12764]={{boss="도안 필요",inst="대장기술",skill=260,spell=16960}}
+T[12769]={{boss="도안 필요",inst="대장기술",skill=270,spell=16965}}
+T[12772]={{boss="도안 필요",inst="대장기술",skill=270,spell=16967}}
+T[12773]={{boss="도안 필요",inst="대장기술",skill=275,spell=16969}}
+T[12774]={{boss="도안 필요",inst="대장기술",skill=275,spell=16970}}
+T[12775]={{boss="도안 필요",inst="대장기술",skill=280,spell=16971}}
+T[12776]={{boss="도안 필요",inst="대장기술",skill=280,spell=16973}}
+T[12777]={{boss="도안 필요",inst="대장기술",skill=280,spell=16978}}
+T[12779]={{boss="도안 필요",inst="대장기술",skill=285,spell=16980}}
+T[12781]={{boss="도안 필요",inst="대장기술",skill=285,spell=16983}}
+T[12782]={{boss="도안 필요",inst="대장기술",skill=290,spell=16985}}
+T[12783]={{boss="도안 필요",inst="대장기술",skill=300,spell=16995}}
+T[12784]={{boss="도안 필요",inst="대장기술",skill=300,spell=16994}}
+T[12790]={{boss="도안 필요",inst="대장기술",skill=300,spell=16990}}
+T[12792]={{boss="도안 필요",inst="대장기술",skill=290,spell=16984}}
+T[12794]={{boss="도안 필요",inst="대장기술",skill=300,spell=16993}}
+T[12795]={{boss="도안 필요",inst="대장기술",skill=300,spell=16986}}
+T[12796]={{boss="도안 필요",inst="대장기술",skill=300,spell=16988}}
+T[12797]={{boss="도안 필요",inst="대장기술",skill=300,spell=16992}}
+T[12798]={{boss="도안 필요",inst="대장기술",skill=300,spell=16991}}
+T[12802]={{boss="도안 필요",inst="대장기술",skill=300,spell=16987}}
+T[13856]={{boss="",inst="재봉술",skill=255,spell=18402}}
+T[13857]={{boss="도안 필요",inst="재봉술",skill=260,spell=18407}}
+T[13858]={{boss="도안 필요",inst="재봉술",skill=260,spell=18406}}
+T[13860]={{boss="도안 필요",inst="재봉술",skill=265,spell=18409}}
+T[13863]={{boss="도안 필요",inst="재봉술",skill=275,spell=18417}}
+T[13864]={{boss="도안 필요",inst="재봉술",skill=280,spell=18423}}
+T[13865]={{boss="도안 필요",inst="재봉술",skill=285,spell=18438}}
+T[13866]={{boss="도안 필요",inst="재봉술",skill=295,spell=18444}}
+T[13867]={{boss="도안 필요",inst="재봉술",skill=300,spell=18449}}
+T[13868]={{boss="도안 필요",inst="재봉술",skill=255,spell=18404}}
+T[13869]={{boss="도안 필요",inst="재봉술",skill=255,spell=18403}}
+T[13870]={{boss="도안 필요",inst="재봉술",skill=265,spell=18411}}
+T[13871]={{boss="도안 필요",inst="재봉술",skill=280,spell=18424}}
+T[14042]={{boss="도안 필요",inst="재봉술",skill=260,spell=18408}}
+T[14043]={{boss="도안 필요",inst="재봉술",skill=270,spell=18412}}
+T[14044]={{boss="도안 필요",inst="재봉술",skill=275,spell=18418}}
+T[14045]={{boss="도안 필요",inst="재봉술",skill=280,spell=18434}}
+T[14100]={{boss="도안 필요",inst="재봉술",skill=270,spell=18414}}
+T[14101]={{boss="도안 필요",inst="재봉술",skill=270,spell=18415}}
+T[14103]={{boss="도안 필요",inst="재봉술",skill=275,spell=18420}}
+T[14104]={{boss="도안 필요",inst="재봉술",skill=290,spell=18439}}
+T[14106]={{boss="도안 필요",inst="재봉술",skill=300,spell=18451}}
+T[14107]={{boss="도안 필요",inst="재봉술",skill=275,spell=18419}}
+T[14108]={{boss="도안 필요",inst="재봉술",skill=285,spell=18437}}
+T[14111]={{boss="도안 필요",inst="재봉술",skill=290,spell=18442}}
+T[14112]={{boss="도안 필요",inst="재봉술",skill=300,spell=18453}}
+T[14128]={{boss="도안 필요",inst="재봉술",skill=300,spell=18446}}
+T[14130]={{boss="도안 필요",inst="재봉술",skill=300,spell=18450}}
+T[14132]={{boss="도안 필요",inst="재봉술",skill=275,spell=18421}}
+T[14134]={{boss="도안 필요",inst="재봉술",skill=275,spell=18422}}
+T[14136]={{boss="도안 필요",inst="재봉술",skill=285,spell=18436}}
+T[14137]={{boss="도안 필요",inst="재봉술",skill=290,spell=18440}}
+T[14138]={{boss="도안 필요",inst="재봉술",skill=300,spell=18447}}
+T[14139]={{boss="도안 필요",inst="재봉술",skill=300,spell=18448}}
+T[14140]={{boss="도안 필요",inst="재봉술",skill=300,spell=18452}}
+T[14141]={{boss="도안 필요",inst="재봉술",skill=275,spell=18416}}
+T[14142]={{boss="도안 필요",inst="재봉술",skill=270,spell=18413}}
+T[14143]={{boss="도안 필요",inst="재봉술",skill=265,spell=18410}}
+T[14144]={{boss="도안 필요",inst="재봉술",skill=290,spell=18441}}
+T[14146]={{boss="도안 필요",inst="재봉술",skill=300,spell=18454}}
+T[14152]={{boss="도안 필요",inst="재봉술",skill=300,spell=18457}}
+T[14153]={{boss="도안 필요",inst="재봉술",skill=300,spell=18458}}
+T[14154]={{boss="도안 필요",inst="재봉술",skill=300,spell=18456}}
+T[15045]={{boss="도안 필요",inst="가죽세공",skill=260,spell=19050}}
+T[15046]={{boss="도안 필요",inst="가죽세공",skill=270,spell=19060}}
+T[15047]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19054}}
+T[15048]={{boss="도안 필요",inst="가죽세공",skill=285,spell=19077}}
+T[15049]={{boss="도안 필요",inst="가죽세공",skill=295,spell=19089}}
+T[15050]={{boss="도안 필요",inst="가죽세공",skill=290,spell=19085}}
+T[15051]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19094}}
+T[15052]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19107}}
+T[15053]={{boss="도안 필요",inst="가죽세공",skill=285,spell=19076}}
+T[15054]={{boss="도안 필요",inst="가죽세공",skill=270,spell=19059}}
+T[15055]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19101}}
+T[15056]={{boss="도안 필요",inst="가죽세공",skill=285,spell=19079}}
+T[15057]={{boss="도안 필요",inst="가죽세공",skill=275,spell=19067}}
+T[15058]={{boss="도안 필요",inst="가죽세공",skill=295,spell=19090}}
+T[15059]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19095}}
+T[15060]={{boss="도안 필요",inst="가죽세공",skill=285,spell=19078}}
+T[15061]={{boss="도안 필요",inst="가죽세공",skill=270,spell=19061}}
+T[15062]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19097}}
+T[15063]={{boss="도안 필요",inst="가죽세공",skill=290,spell=19084}}
+T[15064]={{boss="도안 필요",inst="가죽세공",skill=275,spell=19068}}
+T[15065]={{boss="도안 필요",inst="가죽세공",skill=285,spell=19080}}
+T[15066]={{boss="도안 필요",inst="가죽세공",skill=290,spell=19086}}
+T[15067]={{boss="도안 필요",inst="가죽세공",skill=270,spell=19062}}
+T[15068]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19104}}
+T[15069]={{boss="도안 필요",inst="가죽세공",skill=285,spell=19074}}
+T[15070]={{boss="도안 필요",inst="가죽세공",skill=295,spell=19087}}
+T[15071]={{boss="도안 필요",inst="가죽세공",skill=275,spell=19066}}
+T[15072]={{boss="도안 필요",inst="가죽세공",skill=280,spell=19073}}
+T[15073]={{boss="도안 필요",inst="가죽세공",skill=275,spell=19063}}
+T[15074]={{boss="도안 필요",inst="가죽세공",skill=265,spell=19053}}
+T[15075]={{boss="도안 필요",inst="가죽세공",skill=290,spell=19081}}
+T[15076]={{boss="도안 필요",inst="가죽세공",skill=265,spell=19051}}
+T[15077]={{boss="도안 필요",inst="가죽세공",skill=255,spell=19048}}
+T[15078]={{boss="도안 필요",inst="가죽세공",skill=275,spell=19064}}
+T[15079]={{boss="도안 필요",inst="가죽세공",skill=285,spell=19075}}
+T[15080]={{boss="도안 필요",inst="가죽세공",skill=295,spell=19088}}
+T[15081]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19100}}
+T[15082]={{boss="도안 필요",inst="가죽세공",skill=280,spell=19070}}
+T[15083]={{boss="도안 필요",inst="가죽세공",skill=260,spell=19049}}
+T[15084]={{boss="도안 필요",inst="가죽세공",skill=265,spell=19052}}
+T[15085]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19098}}
+T[15086]={{boss="도안 필요",inst="가죽세공",skill=280,spell=19071}}
+T[15087]={{boss="도안 필요",inst="가죽세공",skill=290,spell=19083}}
+T[15088]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19092}}
+T[15090]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19102}}
+T[15091]={{boss="도안 필요",inst="가죽세공",skill=270,spell=19055}}
+T[15092]={{boss="도안 필요",inst="가죽세공",skill=275,spell=19065}}
+T[15093]={{boss="도안 필요",inst="가죽세공",skill=280,spell=19072}}
+T[15094]={{boss="도안 필요",inst="가죽세공",skill=290,spell=19082}}
+T[15095]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19091}}
+T[15096]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19103}}
+T[15138]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19093}}
+T[15141]={{boss="도안 필요",inst="가죽세공",skill=300,spell=19106}}
+T[15995]={{boss="도안 필요",inst="기계공학",skill=260,spell=19792}}
+T[15999]={{boss="도안 필요",inst="기계공학",skill=270,spell=19794}}
+T[16004]={{boss="도안 필요",inst="기계공학",skill=275,spell=19796}}
+T[16007]={{boss="도안 필요",inst="기계공학",skill=300,spell=19833}}
+T[16008]={{boss="도안 필요",inst="기계공학",skill=290,spell=19825}}
+T[16009]={{boss="도안 필요",inst="기계공학",skill=290,spell=19819}}
+T[16022]={{boss="도안 필요",inst="기계공학",skill=300,spell=19830}}
+T[16979]={{boss="도안 필요",inst="재봉술",skill=300,spell=20849}}
+T[16980]={{boss="도안 필요",inst="재봉술",skill=300,spell=20848}}
+T[16982]={{boss="도안 필요",inst="가죽세공",skill=295,spell=20853}}
+T[16983]={{boss="도안 필요",inst="가죽세공",skill=300,spell=20854}}
+T[16984]={{boss="도안 필요",inst="가죽세공",skill=300,spell=20855}}
+T[16988]={{boss="도안 필요",inst="대장기술",skill=300,spell=20873}}
+T[16989]={{boss="도안 필요",inst="대장기술",skill=295,spell=20872}}
+T[17013]={{boss="도안 필요",inst="대장기술",skill=300,spell=20876}}
+T[17014]={{boss="도안 필요",inst="대장기술",skill=295,spell=20874}}
+T[17015]={{boss="도안 필요",inst="대장기술",skill=300,spell=20890}}
+T[17016]={{boss="도안 필요",inst="대장기술",skill=300,spell=20897}}
+T[17193]={{boss="도안 필요",inst="대장기술",skill=300,spell=21161}}
+T[17704]={{boss="도안 필요",inst="대장기술",skill=190,spell=21913}}
+T[17721]={{boss="도안 필요",inst="가죽세공",skill=190,spell=21943}}
+T[18168]={{boss="도안 필요",inst="기계공학",skill=300,spell=22797}}
+T[18238]={{boss="도안 필요",inst="가죽세공",skill=200,spell=22711}}
+T[18263]={{boss="도안 필요",inst="재봉술",skill=300,spell=22759}}
+T[18282]={{boss="도안 필요",inst="기계공학",skill=300,spell=22795}}
+T[18405]={{boss="도안 필요",inst="재봉술",skill=300,spell=22866}}
+T[18407]={{boss="도안 필요",inst="재봉술",skill=300,spell=22867}}
+T[18408]={{boss="도안 필요",inst="재봉술",skill=300,spell=22868}}
+T[18409]={{boss="도안 필요",inst="재봉술",skill=300,spell=22869}}
+T[18413]={{boss="도안 필요",inst="재봉술",skill=300,spell=22870}}
+T[18486]={{boss="도안 필요",inst="재봉술",skill=300,spell=22902}}
+T[18504]={{boss="도안 필요",inst="가죽세공",skill=300,spell=22921}}
+T[18506]={{boss="도안 필요",inst="가죽세공",skill=300,spell=22922}}
+T[18508]={{boss="도안 필요",inst="가죽세공",skill=300,spell=22923}}
+T[18509]={{boss="도안 필요",inst="가죽세공",skill=300,spell=22926}}
+T[18510]={{boss="도안 필요",inst="가죽세공",skill=300,spell=22927}}
+T[18511]={{boss="도안 필요",inst="가죽세공",skill=300,spell=22928}}
+T[18634]={{boss="도안 필요",inst="기계공학",skill=260,spell=23077}}
+T[18637]={{boss="도안 필요",inst="기계공학",skill=275,spell=23079}}
+T[18638]={{boss="도안 필요",inst="기계공학",skill=290,spell=23081}}
+T[18639]={{boss="도안 필요",inst="기계공학",skill=300,spell=23082}}
+T[18948]={{boss="도안 필요",inst="가죽세공",skill=155,spell=23399}}
+T[19043]={{boss="도안 필요",inst="대장기술",skill=290,spell=23628}}
+T[19044]={{boss="도안 필요",inst="가죽세공",skill=290,spell=23703}}
+T[19047]={{boss="도안 필요",inst="재봉술",skill=290,spell=23662}}
+T[19048]={{boss="도안 필요",inst="대장기술",skill=300,spell=23629}}
+T[19049]={{boss="도안 필요",inst="가죽세공",skill=300,spell=23704}}
+T[19050]={{boss="도안 필요",inst="재봉술",skill=300,spell=23663}}
+T[19051]={{boss="도안 필요",inst="대장기술",skill=290,spell=23632}}
+T[19052]={{boss="도안 필요",inst="가죽세공",skill=290,spell=23705}}
+T[19056]={{boss="도안 필요",inst="재봉술",skill=290,spell=23664}}
+T[19057]={{boss="도안 필요",inst="대장기술",skill=300,spell=23633}}
+T[19058]={{boss="도안 필요",inst="가죽세공",skill=300,spell=23706}}
+T[19059]={{boss="도안 필요",inst="재봉술",skill=300,spell=23665}}
+T[19148]={{boss="도안 필요",inst="대장기술",skill=300,spell=23636}}
+T[19149]={{boss="도안 필요",inst="가죽세공",skill=300,spell=23707}}
+T[19156]={{boss="도안 필요",inst="재봉술",skill=300,spell=23666}}
+T[19157]={{boss="도안 필요",inst="가죽세공",skill=300,spell=23708}}
+T[19162]={{boss="도안 필요",inst="가죽세공",skill=300,spell=23709}}
+T[19163]={{boss="도안 필요",inst="가죽세공",skill=300,spell=23710}}
+T[19164]={{boss="도안 필요",inst="대장기술",skill=300,spell=23637}}
+T[19165]={{boss="도안 필요",inst="재봉술",skill=300,spell=23667}}
+T[19166]={{boss="도안 필요",inst="대장기술",skill=300,spell=23638}}
+T[19167]={{boss="도안 필요",inst="대장기술",skill=300,spell=23639}}
+T[19168]={{boss="도안 필요",inst="대장기술",skill=300,spell=23652}}
+T[19169]={{boss="도안 필요",inst="대장기술",skill=300,spell=23653}}
+T[19170]={{boss="도안 필요",inst="대장기술",skill=300,spell=23650}}
+T[19682]={{boss="도안 필요",inst="재봉술",skill=300,spell=24091}}
 T[19683]={{boss="도안 필요",inst="재봉술",skill=300,spell=24092}}
 T[19684]={{boss="도안 필요",inst="재봉술",skill=300,spell=24093}}
 T[19685]={{boss="도안 필요",inst="가죽세공",skill=300,spell=24121}}
@@ -1567,118 +1976,4 @@ T[252512]={reag={{2319,12},{4233,2},{1210,3}},src="던전 드랍: 검은심연�
 T[252513]={reag={{2319,12},{4233,2},{6470,3}},src="던전 드랍: 스톰윈드 지하감옥, 검은심연의 나락, 가시덩굴 우리, 붉은십자군 수도원 묘지",srcEn="Dungeon drop: The Stockade, Blackfathom Deeps, Razorfen Kraul, Scarlet Monastery Graveyard"}
 T[252514]={reag={{2319,12},{4233,2},{249409,1}},src="던전 드랍: 검은심연의 나락, 스톰윈드 지하감옥",srcEn="Dungeon drop: Blackfathom Deeps, The Stockade"}
 T[252515]={reag={{2319,12},{4233,2},{5498,3}},src="던전 드랍: 스톰윈드 지하감옥, 가시덩굴 우리, 검은심연의 나락",srcEn="Dungeon drop: The Stockade, Razorfen Kraul, Blackfathom Deeps"}
-T[252516]={reag={{2319,12},{4233,4},{249427,8},{2321,3},{1210,8}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
-T[252517]={reag={{2319,12},{4233,4},{249427,8},{2321,3},{6470,8}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
-T[252518]={reag={{2319,12},{4233,4},{249427,8},{2321,3},{249409,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
-T[252519]={reag={{2319,12},{4233,4},{249427,8},{2321,3},{5498,8}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
-T[252520]={reag={{4234,8},{4233,2},{3182,1}},src="도안 · 할머니 파인스핀들 (아이언포지 39.5, 33.4) 판매",srcEn="Pattern · sold by Granny Finespindle (Ironforge 39.5, 33.4)"}
-T[252521]={reag={{4234,8},{4233,2},{7069,1}},src="도안 · 할머니 파인스핀들 (아이언포지 39.5, 33.4) 판매",srcEn="Pattern · sold by Granny Finespindle (Ironforge 39.5, 33.4)"}
-T[252522]={reag={{4234,8},{4233,2},{7070,1}},src="도안 · 할머니 파인스핀들 (아이언포지 39.5, 33.4) 판매",srcEn="Pattern · sold by Granny Finespindle (Ironforge 39.5, 33.4)"}
-T[252523]={reag={{4234,8},{4233,2},{5500,1}},src="도안 · 할머니 파인스핀들 (아이언포지 39.5, 33.4) 판매",srcEn="Pattern · sold by Granny Finespindle (Ironforge 39.5, 33.4)"}
-T[252524]={reag={{4234,16},{4236,2},{249428,2},{4291,2},{1529,2},{249427,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
-T[252525]={reag={{4234,16},{4236,2},{249428,2},{4291,2},{3182,2},{249427,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
-T[252526]={reag={{4234,16},{4236,2},{249428,2},{4291,2},{7069,1},{249427,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
-T[252527]={reag={{4234,16},{4236,2},{249428,2},{4291,2},{7067,1},{249427,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
-T[252528]={reag={{4234,16},{4236,2},{249428,2},{4291,2},{3864,2},{249427,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
-T[252529]={reag={{4234,16},{4236,2},{249428,2},{4291,2},{7070,1},{249427,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
-T[252530]={reag={{4234,16},{4236,2},{249428,2},{4291,2},{5500,2},{249427,1}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
-T[252531]={reag={{4234,8},{4233,2},{3182,2}},src="도안 · 붉은십자군 수도원 · 울다만 · 줄파락 … 드랍",srcEn="Pattern · drops in Scarlet Monastery · Uldaman · Zul'Farrak …"}
-T[252532]={reag={{4234,8},{4233,2},{7070,2}},src="도안 · 붉은십자군 수도원 · 울다만 · 줄파락 … 드랍",srcEn="Pattern · drops in Scarlet Monastery · Uldaman · Zul'Farrak …"}
-T[252533]={reag={{4234,8},{4233,2},{5500,2}},src="도안 · 붉은십자군 수도원 · 울다만 · 줄파락 … 드랍",srcEn="Pattern · drops in Scarlet Monastery · Uldaman · Zul'Farrak …"}
-T[252534]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{1529,3},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
-T[252535]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{3182,3},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
-T[252536]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{7067,1},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
-T[252537]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{7070,1},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
-T[252538]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{5500,3},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
-T[252539]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{1529,4},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
-T[252540]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{3182,4},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
-T[252541]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{7067,2},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
-T[252542]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{7070,2},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
-T[252543]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{5500,4},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
-T[252544]={reag={{8170,8},{14341,1},{6261,1}},src="도안 · 아즈샤라 드랍",srcEn="Pattern · drops in Azshara"}
-T[252545]={reag={{8170,8},{14341,1},{6261,1}},src="도안 · 악령의 숲 드랍",srcEn="Pattern · drops in Felwood"}
-T[252546]={reag={{8170,8},{14341,1},{6260,1}},src="도안 · 악령의 숲 드랍",srcEn="Pattern · drops in Felwood"}
-T[252547]={reag={{4304,16},{8172,2},{1529,4}},src="도안 · 울다만 · 아탈학카르 신전 · 줄파락 … 드랍",srcEn="Pattern · drops in Uldaman · The Temple of Atal'Hakkar · Zul'Farrak …"}
-T[252548]={reag={{4304,16},{8172,2},{3182,4}},src="도안 · 울다만 · 아탈학카르 신전 · 줄파락 … 드랍",srcEn="Pattern · drops in Uldaman · The Temple of Atal'Hakkar · Zul'Farrak …"}
-T[252549]={reag={{4304,16},{8172,2},{7067,2}},src="도안 · 울다만 · 아탈학카르 신전 · 줄파락 … 드랍",srcEn="Pattern · drops in Uldaman · The Temple of Atal'Hakkar · Zul'Farrak …"}
-T[252550]={reag={{4304,16},{8172,2},{7070,2}},src="도안 · 울다만 · 아탈학카르 신전 · 줄파락 … 드랍",srcEn="Pattern · drops in Uldaman · The Temple of Atal'Hakkar · Zul'Farrak …"}
-T[252551]={reag={{4304,16},{8172,2},{5500,4}},src="도안 · 울다만 · 아탈학카르 신전 · 줄파락 … 드랍",srcEn="Pattern · drops in Uldaman · The Temple of Atal'Hakkar · Zul'Farrak …"}
-T[252552]={reag={{8170,16},{14341,1},{6261,3},{15407,2},{13423,6}},src="도안 · 펙스미트 (하이잘 산 59.2, 45.5) 판매",srcEn="Pattern · sold by Pexmit (Mount Hyjal 59.2, 45.5)"}
-T[252553]={reag={{8170,10},{14341,1},{6261,1}},src="도안 · 서부 역병지대 드랍",srcEn="Pattern · drops in Western Plaguelands"}
-T[252554]={reag={{8170,10},{14341,1},{6260,2}},src="도안 · 서부 역병지대 드랍",srcEn="Pattern · drops in Western Plaguelands"}
-T[252555]={reag={{8170,14},{14341,1},{6261,1}},src="도안 · 운고로 분화구 드랍",srcEn="Pattern · drops in Un'Goro Crater"}
-T[252556]={reag={{8170,12},{14341,1},{2325,1},{15407,1}},src="도안 · 동부 역병지대 드랍",srcEn="Pattern · drops in Eastern Plaguelands"}
-T[252557]={reag={{8170,10},{14341,1},{6261,1}},src="도안 · 동부 역병지대 드랍",srcEn="Pattern · drops in Eastern Plaguelands"}
-T[252558]={reag={{8170,12},{14341,1},{6261,1},{15407,1}},src="도안 · 불타는 평원 드랍",srcEn="Pattern · drops in Burning Steppes"}
-T[252559]={reag={{8170,10},{14341,1},{6260,1}},src="도안 · 불타는 평원 드랍",srcEn="Pattern · drops in Burning Steppes"}
-T[252560]={reag={{8170,18},{14341,1},{6261,1},{15407,1}},src="도안 · 죽음의 고개 드랍",srcEn="Pattern · drops in Deadwind Pass"}
-T[252561]={reag={{8170,20},{12803,20},{7080,20},{249429,10},{15407,4},{14341,10},{248825,20}},src="도안 · 혈투의 전장 드랍",srcEn="Pattern · drops in Dire Maul"}
-T[252562]={reag={{4234,8},{4233,2},{7069,2}},src="도안 · 붉은십자군 수도원 · 울다만 · 줄파락 … 드랍",srcEn="Pattern · drops in Scarlet Monastery · Uldaman · Zul'Farrak …"}
-T[252563]=T[252532]
-T[252564]={reag={{4234,8},{4233,2},{3864,2}},src="도안 · 붉은십자군 수도원 · 울다만 · 줄파락 … 드랍",srcEn="Pattern · drops in Scarlet Monastery · Uldaman · Zul'Farrak …"}
-T[252565]=T[252533]
-T[252566]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{7069,1},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
-T[252567]=T[252537]
-T[252568]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{3864,3},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
-T[252569]=T[252538]
-T[252570]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{7069,1},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
-T[252571]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{7070,1},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
-T[252572]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{3864,4},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
-T[252573]=T[252543]
-T[252574]={reag={{8170,12},{15408,4},{14341,1}},src="도안 · 타나리스 드랍",srcEn="Pattern · drops in Tanaris"}
-T[252575]={reag={{8170,6},{15408,6},{14341,1}},src="도안 · 페랄라스 드랍",srcEn="Pattern · drops in Feralas"}
-T[252576]={reag={{4304,16},{8172,2},{249428,8},{8343,2},{7069,2},{249427,4}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
-T[252577]=T[252471]
-T[252578]={reag={{4304,16},{8172,2},{249428,8},{8343,2},{3864,6},{249427,4}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
-T[252579]=T[252472]
-T[252580]={reag={{8170,9},{15408,4},{14341,1}},src="도안 · 운고로 분화구 드랍",srcEn="Pattern · drops in Un'Goro Crater"}
-T[252581]={reag={{8170,4},{15408,6},{14341,1},{7069,2}},src="도안 · 이글거리는 협곡 드랍",srcEn="Pattern · drops in Searing Gorge"}
-T[252582]={reag={{8170,7},{15408,2},{14341,1}},src="도안 · 페랄라스 드랍",srcEn="Pattern · drops in Feralas"}
-T[252583]={reag={{8170,4},{15408,8},{14341,1},{7069,2}},src="도안 · 슬픔의 늪 드랍",srcEn="Pattern · drops in Swamp of Sorrows"}
-T[252584]={reag={{4304,16},{8172,2},{7069,2}},src="도안 · 울다만 · 아탈학카르 신전 · 줄파락 … 드랍",srcEn="Pattern · drops in Uldaman · The Temple of Atal'Hakkar · Zul'Farrak …"}
-T[252585]=T[252550]
-T[252586]={reag={{4304,16},{8172,2},{3864,4}},src="도안 · 울다만 · 아탈학카르 신전 · 줄파락 … 드랍",srcEn="Pattern · drops in Uldaman · The Temple of Atal'Hakkar · Zul'Farrak …"}
-T[252587]=T[252551]
-T[252588]={reag={{8170,12},{8172,4},{249428,10},{8343,2},{7069,3},{249427,5}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
-T[252589]=T[252476]
-T[252590]={reag={{8170,12},{8172,4},{249428,10},{8343,2},{3864,8},{249427,5}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
-T[252591]=T[252477]
-T[252592]={reag={{8170,9},{15408,6},{14341,1}},src="도안 · 악령의 숲 드랍",srcEn="Pattern · drops in Felwood"}
-T[252593]={reag={{8170,2},{15408,4},{14341,1},{7069,2}},src="도안 · 운고로 분화구 드랍",srcEn="Pattern · drops in Un'Goro Crater"}
-T[252594]={reag={{8170,6},{15408,8},{14341,1}},src="도안 · 저주받은 땅 드랍",srcEn="Pattern · drops in Blasted Lands"}
-T[252595]={reag={{8170,9},{15408,6},{14341,1}},src="도안 · 아즈샤라 드랍",srcEn="Pattern · drops in Azshara"}
-T[252596]={reag={{8170,4},{15408,8},{14341,1},{7069,2}},src="도안 · 서부 역병지대 드랍",srcEn="Pattern · drops in Western Plaguelands"}
-T[252597]={reag={{8170,11},{15408,10},{14341,1}},src="도안 · 저주받은 땅 드랍",srcEn="Pattern · drops in Blasted Lands"}
-T[252598]={reag={{8170,6},{15408,12},{14341,1},{7069,2}},src="도안 · 아즈샤라 드랍",srcEn="Pattern · drops in Azshara"}
-T[252599]={reag={{8170,20},{15408,10},{14341,1}},src="도안 · 펙스미트 (하이잘 산 59.2, 45.5) 판매",srcEn="Pattern · sold by Pexmit (Mount Hyjal 59.2, 45.5)"}
-T[252600]={reag={{8170,12},{15408,14},{14341,1},{7069,2}},src="도안 · 동부 역병지대 드랍",srcEn="Pattern · drops in Eastern Plaguelands"}
-T[252601]={reag={{8170,20},{15408,10},{14341,1}},src="도안 · 동부 역병지대 드랍",srcEn="Pattern · drops in Eastern Plaguelands"}
-T[252602]={reag={{8170,12},{15408,14},{14341,1},{7069,2}},src="도안 · 죽음의 고개 드랍",srcEn="Pattern · drops in Deadwind Pass"}
-T[252603]={reag={{8170,20},{15414,40},{12810,12},{15407,4},{249429,10},{14341,2},{248825,20}},src="도안 · 스트라솔름 드랍",srcEn="Pattern · drops in Stratholme"}
-T[252604]={reag={{8170,20},{15415,40},{12810,12},{15407,6},{249429,10},{14341,2},{248825,20}},src="도안 · 몹 드랍",srcEn="Pattern · mob drop"}
-T[252605]={reag={{8170,20},{15416,40},{12810,12},{15407,4},{249429,10},{14341,2},{248825,20}},src="도안 · 검은바위 첨탑 드랍",srcEn="Pattern · drops in Blackrock Spire"}
-T[252606]={reag={{8170,20},{15408,40},{12810,12},{15407,4},{249429,10},{14341,2},{248825,20}},src="도안 · 스칼로맨스 드랍",srcEn="Pattern · drops in Scholomance"}
-T[252683]={reag={{252948,1},{5471,1},{12207,1}},src="",srcEn=""}
-T[253664]={reag={{2996,6},{2320,6}},src="도안 · 알렉산드라 볼레로 (스톰윈드 53.1, 81.8) / 제나빙크 파워심 (저습지 8.1, 55.8) 판매\n도안 · 말렌 스웨인 (힐스브래드 구릉지 61.9, 21) / 시즈크 굿스티치 (가시덤불 골짜기 28.7, 76.9) 판매",srcEn="Pattern · sold by Alexandra Bolero (Stormwind City 53.1, 81.8) / Jennabink Powerseam (Wetlands 8.1, 55.8)\nPattern · sold by Mallen Swain (Hillsbrad Foothills 61.9, 21) / Xizk Goodstitch (Stranglethorn Vale 28.7, 76.9)"}
-T[253667]={reag={{2997,3},{2321,1},{249409,1}},src="도안 · 알렉산드라 볼레로 (스톰윈드 53.1, 81.8) / 제나빙크 파워심 (저습지 8.1, 55.8) 판매\n도안 · 말렌 스웨인 (힐스브래드 구릉지 61.9, 21) / 시즈크 굿스티치 (가시덤불 골짜기 28.7, 76.9) 판매",srcEn="Pattern · sold by Alexandra Bolero (Stormwind City 53.1, 81.8) / Jennabink Powerseam (Wetlands 8.1, 55.8)\nPattern · sold by Mallen Swain (Hillsbrad Foothills 61.9, 21) / Xizk Goodstitch (Stranglethorn Vale 28.7, 76.9)"}
-T[253885]={reag={{2996,8},{2321,2},{2455,2}},src="",srcEn=""}
-T[253887]={reag={{2996,8},{2321,2},{118,2}},src="",srcEn=""}
-T[253889]={reag={{2997,8},{2321,2},{249409,2},{249427,1}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
-T[253891]={reag={{2997,8},{2321,2},{249409,2},{3182,1}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
-T[253893]={reag={{2997,8},{2321,2},{249409,2},{6371,1}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
-T[253895]={reag={{2997,8},{2321,2},{249409,2},{1210,1}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
-T[253897]={reag={{2997,8},{2321,2},{249409,2},{5498,1}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
-T[253899]={reag={{2997,8},{2321,2},{249409,2},{249391,1}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
-T[253901]={reag={{2997,8},{2321,4},{249409,1},{249427,2}},src="도안 · 죽음의 폐광 · 그림자송곳니 성채 드랍",srcEn="Pattern · drops in The Deadmines · Shadowfang Keep"}
-T[253903]={reag={{2997,8},{2321,4},{249409,1},{3182,2}},src="도안 · 죽음의 폐광 · 그림자송곳니 성채 드랍",srcEn="Pattern · drops in The Deadmines · Shadowfang Keep"}
-T[253905]={reag={{2997,8},{2321,4},{249409,1},{6371,2}},src="도안 · 죽음의 폐광 · 그림자송곳니 성채 · 성난불길 협곡 드랍",srcEn="Pattern · drops in The Deadmines · Shadowfang Keep · Ragefire Chasm"}
-T[253907]={reag={{2997,8},{2321,4},{249409,1},{1210,2}},src="도안 · 그림자송곳니 성채 · 성난불길 협곡 · 죽음의 폐광 드랍",srcEn="Pattern · drops in Shadowfang Keep · Ragefire Chasm · The Deadmines"}
-T[253909]={reag={{2997,8},{2321,4},{249409,1},{5498,2}},src="도안 · 그림자송곳니 성채 · 죽음의 폐광 · 성난불길 협곡 드랍",srcEn="Pattern · drops in Shadowfang Keep · The Deadmines · Ragefire Chasm"}
-T[253911]={reag={{2997,8},{2321,4},{249409,1},{249391,2}},src="도안 · 죽음의 폐광 · 그림자송곳니 성채 · 성난불길 협곡 드랍",srcEn="Pattern · drops in The Deadmines · Shadowfang Keep · Ragefire Chasm"}
-T[253913]={reag={{2997,6},{2321,4},{249409,2},{249427,2}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
-T[253915]={reag={{2997,6},{2321,4},{249409,2},{3182,2}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
-T[253917]={reag={{2997,6},{2321,4},{249409,2},{6371,2}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
-T[253919]={reag={{2997,6},{2321,4},{249409,2},{1210,2}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
-T[253921]={reag={{2997,6},{2321,4},{249409,2},{5498,2}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
-T[253923]={reag={{2997,6},{2321,4},{249409,2},{249391,2}},src="도안 · 미빈 섀도위브 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 30\n도안 · 짐베크 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 30",srcEn="Pattern · sold by Mivin Shadowweave (Redridge Mountains 10, 72.5) · Merchant's Favor 30\nPattern · sold by Jim'bek (The Barrens 49.6, 29.6) · Merchant's Favor 30"}
 ]=])
