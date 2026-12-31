@@ -957,16 +957,16 @@ BayzUI_Data._RegisterPacked("Crafting", "sv", "crafted", [=[
 17967	22430|171|315|재료|Reagents|15410:1|교관|Trainer
 17968	22434|333|1|||17967:1,16204:2,16203:2||
 18045	22480|185|225|민첩성 음식|Agility Food|12208:1,3713:1|트루크 와일드비어드 (동부 내륙지 14.4, 42.3) 외 2곳 판매|Truk Wildbeard (The Hinterlands 14.4, 42.3) +2 more
-18168	22797|202|300|장치|Gadgets|12360:6,16006:2,7082:8,12803:12,7076:8|화산 심장부 · 페랄라스 · 잿빛 골짜기 … 드랍|drops in Molten Core · Feralas · Ashenvale …
+18168	22797|202|300|장치|Gadgets|12360:6,16006:2,7082:8,12803:12,7076:8|화산 심장부 드랍|drops in Molten Core
 18232	22704|202|300|소비용품 장치|Consumable Devices|12359:12,8170:4,7191:1,7067:2,7068:1||
 18238	22711|165|175|가죽 건틀릿|Leather Gauntlets|4304:6,7428:8,7971:2,4236:2,1210:4,8343:1|릭키즈 (가시덤불 골짜기 28.5, 76) 판매|Rikqiz (Stranglethorn Vale 28.5, 76)
-18251	22727|165|300|방어구 강화도구|Armor Kits|17012:3,14341:2|화산 심장부 · 동부 내륙지 · 그늘숲 … 드랍|drops in Molten Core · The Hinterlands · Duskwood …
+18251	22727|165|300|방어구 강화도구|Armor Kits|17012:3,14341:2|화산 심장부 드랍|drops in Molten Core
 18253	22732|171|300|회복 물약|Recovery Potions|10286:1,13464:4,13463:4,18256:1|조제법 · 화산 심장부 드랍|drops in Molten Core
 18254	22761|185|275|지능 음식|Intellect Food|18255:1,3713:1|혈투의 전장 드랍|drops in Dire Maul
 18258	22813|197|285|기타|Miscellaneous|14048:2,8170:4,18240:1,14341:1|교관|Trainer
-18262	22757|164|300|무기 돌|Weapon Stones|7067:2,12365:3|화산 심장부 · 잿빛 골짜기 · 페랄라스 … 드랍|drops in Molten Core · Ashenvale · Feralas …
+18262	22757|164|300|무기 돌|Weapon Stones|7067:2,12365:3|화산 심장부 드랍|drops in Molten Core
 18263	22759|197|300|손목보호구|Bracers|14342:6,17010:8,7078:2,12810:6,14341:4|화산 심장부 드랍|drops in Molten Core
-18282	22795|202|300|원거리 무기|Ranged Weapons|17010:4,17011:2,12360:6,16006:2,16000:2|화산 심장부 · 그늘숲 · 페랄라스 … 드랍|drops in Molten Core · Duskwood · Feralas …
+18282	22795|202|300|원거리 무기|Ranged Weapons|17010:4,17011:2,12360:6,16006:2,16000:2|화산 심장부 드랍|drops in Molten Core
 18283	22793|202|300|조준경|Scopes|17011:2,7076:2,16006:4,11371:6,16000:1|화산 심장부 드랍|drops in Molten Core
 18294	22808|171|215|비약|Draughts|7972:1,8831:2,8925:1|교관|Trainer
 18405	22866|197|295|허리띠|Belts|14048:16,9210:8,14342:8,7080:10,7078:10,14344:4,14341:6,249431:10|노트 팀블잭의 은닉품|Knot Thimblejack's Cache
@@ -1078,7 +1078,7 @@ BayzUI_Data._RegisterPacked("Crafting", "sv", "crafted", [=[
 21278	26279|165|290|가죽 건틀릿|Leather Gauntlets|12810:6,7080:4,7082:4,15407:2,14227:2|실리더스 · 여명의 설원 드랍|drops in Silithus · Winterspring
 21340	26085|197|215|특수 가방|Specialty Bags|14048:6,8170:4,7972:2,14341:1|비즈클릭 (타나리스 51, 27.4) 외 1곳 판매|Vizzklick (Tanaris 51, 27.4) +1 more
 21341	26086|197|260|특수 가방|Specialty Bags|14256:12,12810:6,20520:2,14227:4|교관|Trainer
-21342	26087|197|300|특수 가방|Specialty Bags|14256:20,17012:16,19726:8,7078:4,14227:4|화산 심장부 · 저주받은 땅 · 타락의 흉터 드랍|drops in Molten Core · Blasted Lands · The Tainted Scar
+21342	26087|197|300|특수 가방|Specialty Bags|14256:20,17012:16,19726:8,7078:4,14227:4|화산 심장부 드랍|drops in Molten Core
 21542	26407|197|205|특별한 날의 의상|Dressed for the Occasion|14048:4,4625:2,2604:2,14341:1|퀘스트 「축제 의복 도안」|quest “Festive Recipes”
 21546	26277|171|250|비약|Elixirs|6371:3,4625:3,8925:1|조제법 · 이글거리는 협곡 드랍|drops in Searing Gorge
 21557	26418|202|125|폭죽|Fireworks|4364:1,2319:1||

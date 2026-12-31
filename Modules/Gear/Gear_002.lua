@@ -1425,7 +1425,7 @@ T[17723]={reag={{4305,5},{2605,4},{4291,1}},src="도안 · 굴뚝나무 목장�
 T[17771]={reag={{18562,1},{12360,10},{17010,1},{18567,3}},src="교관",srcEn="Trainer"}
 T[17967]={reag={{15410,1}},src="교관",srcEn="Trainer"}
 T[18045]={reag={{12208,1},{3713,1}},src="조리법 · 트루크 와일드비어드 (동부 내륙지 14.4, 42.3) / 여관주인 피즈그림블 (타나리스 52.5, 27.9) 판매\n조리법 · 여관주인 피즈그림블 (타나리스 52.5, 27.9) / 더지 퀵클레이브 (타나리스 52.6, 28.1) 판매",srcEn="Recipe · sold by Truk Wildbeard (The Hinterlands 14.4, 42.3) / Innkeeper Fizzgrimble (Tanaris 52.5, 27.9)\nRecipe · sold by Innkeeper Fizzgrimble (Tanaris 52.5, 27.9) / Dirge Quikcleave (Tanaris 52.6, 28.1)"}
-T[18168]={reag={{12360,6},{16006,2},{7082,8},{12803,12},{7076,8}},src="설계도 · 화산 심장부 · 페랄라스 · 잿빛 골짜기 … 드랍",srcEn="Schematic · drops in Molten Core · Feralas · Ashenvale …"}
+T[18168]={reag={{12360,6},{16006,2},{7082,8},{12803,12},{7076,8}},src="설계도 · 화산 심장부 드랍",srcEn="Schematic · drops in Molten Core"}
 T[18232]={reag={{12359,12},{8170,4},{7191,1},{7067,2},{7068,1}},src="",srcEn=""}
 T[18238]={reag={{4304,6},{7428,8},{7971,2},{4236,2},{1210,4},{8343,1}},src="도안 · 릭키즈 (가시덤불 골짜기 28.5, 76) 판매",srcEn="Pattern · sold by Rikqiz (Stranglethorn Vale 28.5, 76)"}
 T[18251]={reag={{17012,3},{14341,2}},src="도안 · 화산 심장부 · 동부 내륙지 · 그늘숲 … 드랍",srcEn="Pattern · drops in Molten Core · The Hinterlands · Duskwood …"}
@@ -1434,7 +1434,7 @@ T[18254]={reag={{18255,1},{3713,1}},src="조리법 · 혈투의 전장 드랍",s
 T[18258]={reag={{8170,4},{14048,2},{18240,1},{14341,1}},src="교관",srcEn="Trainer"}
 T[18262]={reag={{7067,2},{12365,3}},src="도면 · 화산 심장부 · 잿빛 골짜기 · 페랄라스 … 드랍",srcEn="Plans · drops in Molten Core · Ashenvale · Feralas …"}
 T[18263]={reag={{14342,6},{17010,8},{7078,2},{12810,6},{14341,4}},src="도안 · 화산 심장부 드랍",srcEn="Pattern · drops in Molten Core"}
-T[18282]={reag={{17010,4},{17011,2},{12360,6},{16006,2},{16000,2}},src="설계도 · 화산 심장부 · 그늘숲 · 페랄라스 … 드랍",srcEn="Schematic · drops in Molten Core · Duskwood · Feralas …"}
+T[18282]={reag={{17010,4},{17011,2},{12360,6},{16006,2},{16000,2}},src="설계도 · 화산 심장부 드랍",srcEn="Schematic · drops in Molten Core"}
 T[18283]={reag={{17011,2},{7076,2},{16006,4},{11371,6},{16000,1}},src="설계도 · 화산 심장부 드랍",srcEn="Schematic · drops in Molten Core"}
 T[18294]={reag={{7972,1},{8831,2},{8925,1}},src="교관",srcEn="Trainer"}
 T[18405]={reag={{14048,16},{9210,8},{14342,8},{7080,10},{7078,10},{14344,4},{14341,6},{249431,10}},src="도안 · 노트 팀블잭의 은닉품",srcEn="Pattern · Knot Thimblejack's Cache"}
@@ -1546,7 +1546,7 @@ T[21277]={reag={{15407,1},{15994,4},{7079,2},{18631,2},{10558,1}},src="교관",s
 T[21278]={reag={{12810,6},{7080,4},{7082,4},{15407,2},{14227,2}},src="도안 · 실리더스 · 여명의 설원 드랍",srcEn="Pattern · drops in Silithus · Winterspring"}
 T[21340]={reag={{14048,6},{8170,4},{7972,2},{14341,1}},src="도안 · 비즈클릭 (타나리스 51, 27.4) / 스티치 핀위즐 (강물터 77.2, 51.5) 판매",srcEn="Pattern · sold by Vizzklick (Tanaris 51, 27.4) / Stitch Pinwizzle (Riverglades 77.2, 51.5)"}
 T[21341]={reag={{14256,12},{12810,6},{20520,2},{14227,4}},src="교관",srcEn="Trainer"}
-T[21342]={reag={{14256,20},{17012,16},{19726,8},{7078,4},{14227,4}},src="도안 · 화산 심장부 · 저주받은 땅 · 타락의 흉터 드랍",srcEn="Pattern · drops in Molten Core · Blasted Lands · The Tainted Scar"}
+T[21342]={reag={{14256,20},{17012,16},{19726,8},{7078,4},{14227,4}},src="도안 · 화산 심장부 드랍",srcEn="Pattern · drops in Molten Core"}
 T[21542]=T[21154]
 T[21546]={reag={{6371,3},{4625,3},{8925,1}},src="조제법 · 이글거리는 협곡 드랍",srcEn="Recipe · drops in Searing Gorge"}
 T[21557]={reag={{4364,1},{2319,1}},src="",srcEn=""}
